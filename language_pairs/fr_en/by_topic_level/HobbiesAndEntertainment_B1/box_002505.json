@@ -1,0 +1,176 @@
+{
+  "box_id": "box_002505",
+  "title": "Hobbies & Entertainment B1",
+  "language_pair": "fr_en",
+  "category": "by_topic_level",
+  "level": "B1",
+  "topic": "Hobbies & Entertainment",
+  "part_number": 1,
+  "card_count": 3,
+  "created_at": "2026-06-21T10:40:00.533170+00:00",
+  "cards": [
+    {
+      "card_id": "game_0453_02__fr_en",
+      "word_id": "game_0453",
+      "sense_id": "game_0453_02",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "gibier",
+      "target_word": "game",
+      "phonetic": "/ʒi.bje/",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Hobbies & Entertainment",
+      "source_definition": "animaux sauvages chassés pour le sport ou la nourriture",
+      "target_definition": "wild animals hunted for sport or food",
+      "source_examples": [
+        "Il est allé chasser le gibier dans la forêt."
+      ],
+      "target_examples": [
+        "He went hunting for game in the forest."
+      ],
+      "synonyms": {
+        "source": [
+          "proie",
+          "gibier"
+        ],
+        "target": [
+          "prey",
+          "quarry"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "animaux domestiques"
+        ],
+        "target": [
+          "domestic animals"
+        ]
+      },
+      "related_words": [
+        "gamer",
+        "gameplay",
+        "games"
+      ],
+      "frequency": 121499,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "funny_0534_02__fr_en",
+      "word_id": "funny_0534",
+      "sense_id": "funny_0534_02",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "bizarre",
+      "target_word": "funny",
+      "phonetic": "/bi.zaʁ/",
+      "part_of_speech": "adjective",
+      "level": "B1",
+      "topic": "Hobbies & Entertainment",
+      "source_definition": "étrange ou inhabituel; provoquant un sentiment de surprise",
+      "target_definition": "strange or unusual; causing a feeling of surprise",
+      "source_examples": [
+        "Il y a une drôle d'odeur ici.",
+        "C'est bizarre – je pensais que tu étais au travail."
+      ],
+      "target_examples": [
+        "There's a funny smell in here.",
+        "That's funny – I thought you were at work."
+      ],
+      "synonyms": {
+        "source": [
+          "bizarre",
+          "étrange",
+          "curieux"
+        ],
+        "target": [
+          "odd",
+          "peculiar",
+          "strange"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "normal",
+          "ordinaire"
+        ],
+        "target": [
+          "normal",
+          "usual"
+        ]
+      },
+      "related_words": [
+        "fun",
+        "funnily",
+        "humor"
+      ],
+      "frequency": 97197,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "stage_1236_02__fr_en",
+      "word_id": "stage_1236",
+      "sense_id": "stage_1236_02",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "monter",
+      "target_word": "stage",
+      "phonetic": "/mɔ̃.te/",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Hobbies & Entertainment",
+      "source_definition": "organiser et présenter une représentation ou un événement",
+      "target_definition": "to organize and present a performance or event",
+      "source_examples": [
+        "Ils ont organisé une manifestation.",
+        "La pièce a été montée à Londres."
+      ],
+      "target_examples": [
+        "They staged a protest.",
+        "The play was staged in London."
+      ],
+      "synonyms": {
+        "source": [
+          "représenter",
+          "produire"
+        ],
+        "target": [
+          "perform",
+          "produce"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "annuler",
+          "remettre"
+        ],
+        "target": [
+          "cancel",
+          "postpone"
+        ]
+      },
+      "related_words": [
+        "staging",
+        "staged",
+        "phase"
+      ],
+      "frequency": 31643,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "box_id": "box_002243",
+  "title": "Prepositions & Directions B1",
+  "language_pair": "fr_de",
+  "category": "by_topic_level",
+  "level": "B1",
+  "topic": "Prepositions & Directions",
+  "part_number": 1,
+  "card_count": 2,
+  "created_at": "2026-06-21T10:40:00.291601+00:00",
+  "cards": [
+    {
+      "card_id": "about_0046_02__fr_de",
+      "word_id": "about_0046",
+      "sense_id": "about_0046_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "environ",
+      "target_word": "ungefähr",
+      "phonetic": "/ɑ̃.vi.ʁɔ̃/",
+      "part_of_speech": "adverb",
+      "level": "B1",
+      "topic": "Prepositions & Directions",
+      "source_definition": "environ; à peu près",
+      "target_definition": "ungefähr; etwa",
+      "source_examples": [
+        "Ça coûte environ 10 dollars."
+      ],
+      "target_examples": [
+        "Es kostet ungefähr 10 Dollar."
+      ],
+      "synonyms": {
+        "source": [
+          "approximativement",
+          "autour de"
+        ],
+        "target": [
+          "circa",
+          "rund"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "exactement",
+          "précisément"
+        ],
+        "target": [
+          "genau",
+          "präzise"
+        ]
+      },
+      "related_words": [
+        "around",
+        "approximately"
+      ],
+      "frequency": 1911008,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "apart_1201_02__fr_de",
+      "word_id": "apart_1201",
+      "sense_id": "apart_1201_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "à part",
+      "target_word": "abgesehen von",
+      "phonetic": "/a paʁ/",
+      "part_of_speech": "preposition",
+      "level": "B1",
+      "topic": "Prepositions & Directions",
+      "source_definition": "utilisé pour dire que quelque chose n'est pas inclus (dans 'apart from')",
+      "target_definition": "wird verwendet, um auszudrücken, dass etwas nicht eingeschlossen ist (in 'apart from')",
+      "source_examples": [
+        "À part le temps, tout était parfait."
+      ],
+      "target_examples": [
+        "Abgesehen vom Wetter war alles großartig."
+      ],
+      "synonyms": {
+        "source": [
+          "sauf",
+          "en dehors de"
+        ],
+        "target": [
+          "außer",
+          "abgesehen von"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "y compris"
+        ],
+        "target": [
+          "einschließlich"
+        ]
+      },
+      "related_words": [
+        "apart from",
+        "separation",
+        "distance"
+      ],
+      "frequency": 32571,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

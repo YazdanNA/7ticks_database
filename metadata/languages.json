@@ -1,0 +1,38 @@
+{
+  "languages": [
+    {
+      "code": "de",
+      "name": "German",
+      "sense_count": 1978
+    },
+    {
+      "code": "en",
+      "name": "English",
+      "sense_count": 1978
+    },
+    {
+      "code": "fa",
+      "name": "Persian",
+      "sense_count": 1978
+    },
+    {
+      "code": "fr",
+      "name": "French",
+      "sense_count": 1978
+    }
+  ],
+  "language_pairs": [
+    "de_en",
+    "de_fa",
+    "de_fr",
+    "en_de",
+    "en_fa",
+    "en_fr",
+    "fa_de",
+    "fa_en",
+    "fa_fr",
+    "fr_de",
+    "fr_en",
+    "fr_fa"
+  ]
+}

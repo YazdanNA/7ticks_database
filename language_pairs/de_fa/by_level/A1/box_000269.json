@@ -1,0 +1,1531 @@
+{
+  "box_id": "box_000269",
+  "title": "A1 Part 34",
+  "language_pair": "de_fa",
+  "category": "by_level",
+  "level": "A1",
+  "topic": null,
+  "part_number": 34,
+  "card_count": 28,
+  "created_at": "2026-06-21T10:39:58.320797+00:00",
+  "cards": [
+    {
+      "card_id": "teeth_1514_01__de_fa",
+      "word_id": "teeth_1514",
+      "sense_id": "teeth_1514_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Zähne",
+      "target_word": "دندان‌ها",
+      "phonetic": "/ˈtsɛːnə/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "Plural von 'Zahn' – weiße knöcherne Strukturen im Mund zum Beißen und Kauen",
+      "target_definition": "جمع 'دندان' – ساختارهای استخوانی سفید در دهان برای گاز گرفتن و جویدن",
+      "source_examples": [
+        "Putze deine Zähne zweimal am Tag.",
+        "Sie hat weiße Zähne."
+      ],
+      "target_examples": [
+        "روزی دو بار دندان‌هایت را مسواک بزن.",
+        "او دندان‌های سفیدی دارد."
+      ],
+      "synonyms": {
+        "source": [
+          "Zähne",
+          "Gebiss"
+        ],
+        "target": [
+          "دندان‌ها",
+          "دندان"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Zahnfleisch",
+          "zahnlos"
+        ],
+        "target": [
+          "لثه",
+          "بی‌دندان"
+        ]
+      },
+      "related_words": [
+        "tooth",
+        "toothbrush",
+        "dental"
+      ],
+      "frequency": 24741,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "pack_1515_01__de_fa",
+      "word_id": "pack_1515",
+      "sense_id": "pack_1515_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "packen",
+      "target_word": "بسته‌بندی کردن",
+      "phonetic": "/ˈpakən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Actions & Processes",
+      "source_definition": "Dinge für eine Reise oder Aufbewahrung in einen Behälter oder eine Tasche legen",
+      "target_definition": "چیزها را در ظرف یا کیف برای سفر یا نگهداری گذاشتن",
+      "source_examples": [
+        "Ich muss meinen Koffer packen.",
+        "Sie packte ihre Taschen für die Reise."
+      ],
+      "target_examples": [
+        "باید چمدانم را ببندم.",
+        "او برای سفر کیف‌هایش را بست."
+      ],
+      "synonyms": {
+        "source": [
+          "verstauen",
+          "lagern"
+        ],
+        "target": [
+          "چیدن",
+          "انبار کردن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "auspacken",
+          "leeren"
+        ],
+        "target": [
+          "خالی کردن",
+          "باز کردن"
+        ]
+      },
+      "related_words": [
+        "packet",
+        "package",
+        "wrap"
+      ],
+      "frequency": 24730,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "pack_1515_02__de_fa",
+      "word_id": "pack_1515",
+      "sense_id": "pack_1515_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Pack",
+      "target_word": "بسته",
+      "phonetic": "/pak/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Actions & Processes",
+      "source_definition": "eine Gruppe von zusammengepackten Gegenständen; ein Bündel",
+      "target_definition": "گروهی از اشیاء که با هم بسته‌بندی شده‌اند؛ یک بسته",
+      "source_examples": [
+        "Ich kaufte ein Pack Kaugummi."
+      ],
+      "target_examples": [
+        "یک بسته آدامس خریدم."
+      ],
+      "synonyms": {
+        "source": [
+          "Bündel",
+          "Paket"
+        ],
+        "target": [
+          "بسته",
+          "مرسوله"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "einzeln",
+          "lose"
+        ],
+        "target": [
+          "تک",
+          "جدا"
+        ]
+      },
+      "related_words": [
+        "packet",
+        "package",
+        "wrap"
+      ],
+      "frequency": 24730,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "monster_1516_01__de_fa",
+      "word_id": "monster_1516",
+      "sense_id": "monster_1516_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Monster",
+      "target_word": "هیولا",
+      "phonetic": "/ˈmɔnstɐ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "ein großes, hässliches und furchterregendes Fantasiegeschöpf; eine grausame Person",
+      "target_definition": "یک موجود خیالی بزرگ، زشت و ترسناک؛ یک فرد ظالم",
+      "source_examples": [
+        "Das Monster im Film war gruselig.",
+        "Er benahm sich wie ein Monster."
+      ],
+      "target_examples": [
+        "هیولای فیلم ترسناک بود.",
+        "او مثل یک هیولا رفتار کرد."
+      ],
+      "synonyms": {
+        "source": [
+          "Bestie",
+          "Ungeheuer"
+        ],
+        "target": [
+          "وحش",
+          "غول"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Engel",
+          "Held"
+        ],
+        "target": [
+          "فرشته",
+          "قهرمان"
+        ]
+      },
+      "related_words": [
+        "monstrous",
+        "monster movie",
+        "beast"
+      ],
+      "frequency": 24707,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "ideas_1517_01__de_fa",
+      "word_id": "ideas_1517",
+      "sense_id": "ideas_1517_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Ideen",
+      "target_word": "ایده‌ها",
+      "phonetic": "/iˈdeːən/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "Plural von 'Idee' – Gedanken, Vorschläge oder Pläne",
+      "target_definition": "جمع 'ایده' – افکار، پیشنهادات یا برنامه‌ها",
+      "source_examples": [
+        "Sie hat großartige Ideen für das Projekt.",
+        "Ich mag seine Ideen nicht."
+      ],
+      "target_examples": [
+        "او ایده‌های عالی برای پروژه دارد.",
+        "من ایده‌های او را دوست ندارم."
+      ],
+      "synonyms": {
+        "source": [
+          "Gedanken",
+          "Konzepte"
+        ],
+        "target": [
+          "افکار",
+          "مفاهیم"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Realitäten",
+          "Fakten"
+        ],
+        "target": [
+          "واقعیات",
+          "حقایق"
+        ]
+      },
+      "related_words": [
+        "idea",
+        "thought",
+        "concept"
+      ],
+      "frequency": 24706,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "center_1518_01__de_fa",
+      "word_id": "center_1518",
+      "sense_id": "center_1518_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Mitte",
+      "target_word": "مرکز",
+      "phonetic": "/ˈmɪtə/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "der mittlere Punkt oder Teil von etwas; ein Ort, an dem Aktivitäten stattfinden",
+      "target_definition": "نقطه یا بخش میانی چیزی؛ محلی که فعالیت‌ها در آن اتفاق می‌افتند",
+      "source_examples": [
+        "Das Hotel liegt im Stadtzentrum.",
+        "Zeichne einen Kreis mit einem Mittelpunkt."
+      ],
+      "target_examples": [
+        "هتل در مرکز شهر است.",
+        "یک دایره با یک نقطه مرکزی بکش."
+      ],
+      "synonyms": {
+        "source": [
+          "Mitte",
+          "Kern"
+        ],
+        "target": [
+          "وسط",
+          "هسته"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Rand",
+          "Peripherie"
+        ],
+        "target": [
+          "لبه",
+          "حاشیه"
+        ]
+      },
+      "related_words": [
+        "central",
+        "middle",
+        "core"
+      ],
+      "frequency": 24706,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "forgotten_1519_01__de_fa",
+      "word_id": "forgotten_1519",
+      "sense_id": "forgotten_1519_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "vergessen",
+      "target_word": "فراموش شده",
+      "phonetic": "/fɛɐ̯ˈɡɛsn̩/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Actions & Processes",
+      "source_definition": "Partizip Perfekt von 'vergessen' – nicht mehr erinnert",
+      "target_definition": "اسم مفعول 'فراموش کردن' – دیگر به خاطر نیامده",
+      "source_examples": [
+        "Ich habe deinen Namen vergessen.",
+        "Die Schlüssel wurden auf dem Tisch vergessen."
+      ],
+      "target_examples": [
+        "اسم شما را فراموش کرده‌ام.",
+        "کلیدها روی میز فراموش شدند."
+      ],
+      "synonyms": {
+        "source": [
+          "vernachlässigt",
+          "übersehen"
+        ],
+        "target": [
+          "نادیده گرفته شده",
+          "فراموش‌شده"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "erinnert",
+          "behalten"
+        ],
+        "target": [
+          "به یاد آورده شده",
+          "حفظ شده"
+        ]
+      },
+      "related_words": [
+        "forget",
+        "forgot",
+        "remember"
+      ],
+      "frequency": 24699,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "travel_1520_01__de_fa",
+      "word_id": "travel_1520",
+      "sense_id": "travel_1520_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "reisen",
+      "target_word": "سفر کردن",
+      "phonetic": "/ˈʁaɪzən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "eine Reise unternehmen oder sich von einem Ort zum anderen bewegen",
+      "target_definition": "به سفر رفتن یا از جایی به جای دیگر حرکت کردن",
+      "source_examples": [
+        "Ich liebe es zu reisen.",
+        "Sie fährt mit dem Zug zur Arbeit."
+      ],
+      "target_examples": [
+        "من عاشق سفر کردن هستم.",
+        "او با قطار به سر کار می‌رود."
+      ],
+      "synonyms": {
+        "source": [
+          "reisen",
+          "fahren"
+        ],
+        "target": [
+          "سفر کردن",
+          "مسافرت کردن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "bleiben",
+          "verweilen"
+        ],
+        "target": [
+          "ماندن",
+          "توقف کردن"
+        ]
+      },
+      "related_words": [
+        "traveler",
+        "travelling",
+        "journey"
+      ],
+      "frequency": 24674,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "travel_1520_02__de_fa",
+      "word_id": "travel_1520",
+      "sense_id": "travel_1520_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Reise",
+      "target_word": "سفر",
+      "phonetic": "/ˈʁaɪzə/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "die Handlung des Reisens; Reisen",
+      "target_definition": "عمل سفر کردن؛ مسافرت‌ها",
+      "source_examples": [
+        "Reisen erweitert den Horizont."
+      ],
+      "target_examples": [
+        "سفر افق دید را باز می‌کند."
+      ],
+      "synonyms": {
+        "source": [
+          "Reise",
+          "Fahrt"
+        ],
+        "target": [
+          "سفر",
+          "مسافرت"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Zuhause",
+          "Urlaub zu Hause"
+        ],
+        "target": [
+          "خانه",
+          "تعطیلات در خانه"
+        ]
+      },
+      "related_words": [
+        "traveler",
+        "travelling",
+        "journey"
+      ],
+      "frequency": 24674,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "hurts_1521_01__de_fa",
+      "word_id": "hurts_1521",
+      "sense_id": "hurts_1521_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "verletzt",
+      "target_word": "درد می‌کند",
+      "phonetic": "/fɛɐ̯ˈlɛtst/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "dritte Person Singular von 'verletzen' – verursacht Schmerzen oder Verletzungen; fühlt Schmerz",
+      "target_definition": "سوم شخص مفرد 'صدمه زدن' – باعث درد یا آسیب می‌شود؛ درد می‌کشد",
+      "source_examples": [
+        "Mein Kopf tut weh.",
+        "Es tut weh, wenn ich gehe."
+      ],
+      "target_examples": [
+        "سرم درد می‌کند.",
+        "وقتی راه می‌روم درد می‌کند."
+      ],
+      "synonyms": {
+        "source": [
+          "schmerzt",
+          "tut weh"
+        ],
+        "target": [
+          "درد دارد",
+          "اذیت می‌کند"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "lindert",
+          "heilt"
+        ],
+        "target": [
+          "تسکین می‌دهد",
+          "شفا می‌دهد"
+        ]
+      },
+      "related_words": [
+        "hurt",
+        "hurting",
+        "pain"
+      ],
+      "frequency": 24666,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "belong_1522_01__de_fa",
+      "word_id": "belong_1522",
+      "sense_id": "belong_1522_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "gehören",
+      "target_word": "متعلق بودن",
+      "phonetic": "/ɡəˈhøːʁən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "jemandem gehören; Mitglied einer Gruppe sein",
+      "target_definition": "متعلق به کسی بودن؛ عضو یک گروه بودن",
+      "source_examples": [
+        "Dieses Buch gehört mir.",
+        "Sie gehört zum Club."
+      ],
+      "target_examples": [
+        "این کتاب متعلق به من است.",
+        "او به باشگاه تعلق دارد."
+      ],
+      "synonyms": {
+        "source": [
+          "gehören",
+          "zugehören"
+        ],
+        "target": [
+          "متعلق بودن",
+          "جزء بودن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "getrennt sein",
+          "ausgeschlossen sein"
+        ],
+        "target": [
+          "جدا بودن",
+          "مستثنی بودن"
+        ]
+      },
+      "related_words": [
+        "belonging",
+        "membership",
+        "possession"
+      ],
+      "frequency": 24591,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "grandpa_1523_01__de_fa",
+      "word_id": "grandpa_1523",
+      "sense_id": "grandpa_1523_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Opa",
+      "target_word": "پدربزرگ",
+      "phonetic": "/ˈoːpa/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "umgangssprachliche Bezeichnung für Großvater",
+      "target_definition": "اصطلاح غیررسمی برای پدربزرگ",
+      "source_examples": [
+        "Mein Opa ist 80 Jahre alt.",
+        "Ich liebe meinen Opa."
+      ],
+      "target_examples": [
+        "پدربزرگم ۸۰ سال دارد.",
+        "من پدربزرگم را دوست دارم."
+      ],
+      "synonyms": {
+        "source": [
+          "Großvater",
+          "Opa"
+        ],
+        "target": [
+          "پدربزرگ",
+          "بابا بزرگ"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Oma",
+          "Großmutter"
+        ],
+        "target": [
+          "مادربزرگ",
+          "مامان بزرگ"
+        ]
+      },
+      "related_words": [
+        "grandfather",
+        "grandparent",
+        "granddad"
+      ],
+      "frequency": 24585,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "games_1525_01__de_fa",
+      "word_id": "games_1525",
+      "sense_id": "games_1525_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Spiele",
+      "target_word": "بازی‌ها",
+      "phonetic": "/ˈʃpiːlə/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Hobbies & Entertainment",
+      "source_definition": "Plural von 'Spiel' – Aktivitäten zum Vergnügen oder Wettkampf; Sportveranstaltungen",
+      "target_definition": "جمع 'بازی' – فعالیت‌هایی برای سرگرمی یا مسابقه؛ مسابقات ورزشی",
+      "source_examples": [
+        "Wir spielten den ganzen Abend Brettspiele.",
+        "Die Olympischen Spiele werden alle vier Jahre ausgetragen."
+      ],
+      "target_examples": [
+        "ما تمام شب را بازی‌های رومیزی بازی کردیم.",
+        "بازی‌های المپیک هر چهار سال یک بار برگزار می‌شود."
+      ],
+      "synonyms": {
+        "source": [
+          "Spiele",
+          "Wettkämpfe"
+        ],
+        "target": [
+          "مسابقات",
+          "بازی‌ها"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Arbeit",
+          "Langeweile"
+        ],
+        "target": [
+          "کار",
+          "کسالت"
+        ]
+      },
+      "related_words": [
+        "game",
+        "play",
+        "sport"
+      ],
+      "frequency": 24564,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "science_1526_01__de_fa",
+      "word_id": "science_1526",
+      "sense_id": "science_1526_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Wissenschaft",
+      "target_word": "علم",
+      "phonetic": "/ˈvɪsn̩ʃaft/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Education & Learning",
+      "source_definition": "die systematische Untersuchung der physischen und natürlichen Welt durch Beobachtung und Experiment",
+      "target_definition": "مطالعه سیستماتیک جهان فیزیکی و طبیعی از طریق مشاهده و آزمایش",
+      "source_examples": [
+        "Wissenschaft ist mein Lieblingsfach in der Schule.",
+        "Sie möchte an der Universität Naturwissenschaften studieren."
+      ],
+      "target_examples": [
+        "علم موضوع مورد علاقه من در مدرسه است.",
+        "او می‌خواهد در دانشگاه علم بخواند."
+      ],
+      "synonyms": {
+        "source": [
+          "Wissen",
+          "Forschung"
+        ],
+        "target": [
+          "دانش",
+          "پژوهش"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Kunst",
+          "Fiktion"
+        ],
+        "target": [
+          "هنر",
+          "داستان"
+        ]
+      },
+      "related_words": [
+        "scientific",
+        "scientist",
+        "research"
+      ],
+      "frequency": 24531,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "planning_1527_01__de_fa",
+      "word_id": "planning_1527",
+      "sense_id": "planning_1527_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "planend",
+      "target_word": "در حال برنامه‌ریزی",
+      "phonetic": "/ˈplaːnənt/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Actions & Processes",
+      "source_definition": "Partizip Präsens von 'planen' – Vorbereitungen für die Zukunft treffen",
+      "target_definition": "حال استمراری 'برنامه ریزی' – ترتیب دادن برای آینده",
+      "source_examples": [
+        "Wir planen eine Reise nach Paris.",
+        "Sie plant eine Überraschungsparty."
+      ],
+      "target_examples": [
+        "ما در حال برنامه‌ریزی برای سفر به پاریس هستیم.",
+        "او در حال برنامه‌ریزی برای یک مهمانی سورپرایز است."
+      ],
+      "synonyms": {
+        "source": [
+          "organisierend",
+          "vorbereitend"
+        ],
+        "target": [
+          "سازماندهی",
+          "ترتیب"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "improvisierend",
+          "reagierend"
+        ],
+        "target": [
+          "بداهه",
+          "واکنش"
+        ]
+      },
+      "related_words": [
+        "plan",
+        "planner",
+        "organize"
+      ],
+      "frequency": 24518,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "project_1528_01__de_fa",
+      "word_id": "project_1528",
+      "sense_id": "project_1528_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Projekt",
+      "target_word": "پروژه",
+      "phonetic": "/pʁoˈjɛkt/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Work & Career",
+      "source_definition": "eine geplante Arbeit, oft mit Forschung oder Design",
+      "target_definition": "یک کار برنامه‌ریزی شده، اغلب شامل تحقیق یا طراحی",
+      "source_examples": [
+        "Wir haben ein großes Projekt bei der Arbeit.",
+        "Sie arbeitet an einem Wissenschaftsprojekt."
+      ],
+      "target_examples": [
+        "ما یک پروژه بزرگ در محل کار داریم.",
+        "او روی یک پروژه علمی کار می‌کند."
+      ],
+      "synonyms": {
+        "source": [
+          "Plan",
+          "Aufgabe"
+        ],
+        "target": [
+          "طرح",
+          "وظیفه"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Routine",
+          "Freizeit"
+        ],
+        "target": [
+          "روال",
+          "فراغت"
+        ]
+      },
+      "related_words": [
+        "projector",
+        "project management",
+        "plan"
+      ],
+      "frequency": 24517,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "paying_1531_01__de_fa",
+      "word_id": "paying_1531",
+      "sense_id": "paying_1531_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "zahlend",
+      "target_word": "در حال پرداخت",
+      "phonetic": "/ˈtsaːlənt/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "Partizip Präsens von 'zahlen' – Geld für Waren oder Dienstleistungen geben",
+      "target_definition": "حال استمراری 'پرداخت کردن' – پول برای کالا یا خدمات دادن",
+      "source_examples": [
+        "Ich bezahle die Tickets.",
+        "Sie achtet auf den Lehrer."
+      ],
+      "target_examples": [
+        "من دارم بلیط‌ها را پرداخت می‌کنم.",
+        "او به معلم توجه می‌کند."
+      ],
+      "synonyms": {
+        "source": [
+          "bezahlend",
+          "entlohnend"
+        ],
+        "target": [
+          "هزینه‌کننده",
+          "جبران‌کننده"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "empfangend",
+          "ignorierend"
+        ],
+        "target": [
+          "دریافت‌کننده",
+          "نادیده‌گیرنده"
+        ]
+      },
+      "related_words": [
+        "pay",
+        "paid",
+        "payment"
+      ],
+      "frequency": 24386,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "feed_1532_01__de_fa",
+      "word_id": "feed_1532",
+      "sense_id": "feed_1532_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "füttern",
+      "target_word": "غذا دادن",
+      "phonetic": "/ˈfʏtɐn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Actions & Processes",
+      "source_definition": "einer Person oder einem Tier Nahrung geben",
+      "target_definition": "به شخص یا حیوان غذا دادن",
+      "source_examples": [
+        "Ich füttere den Hund jeden Morgen.",
+        "Sie fütterte das Baby."
+      ],
+      "target_examples": [
+        "من هر روز صبح به سگ غذا می‌دهم.",
+        "او به بچه غذا داد."
+      ],
+      "synonyms": {
+        "source": [
+          "ernähren",
+          "verpflegen"
+        ],
+        "target": [
+          "تغذیه کردن",
+          "خوراک دادن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "verhungern lassen",
+          "vernachlässigen"
+        ],
+        "target": [
+          "گرسنه نگه داشتن",
+          "غفلت کردن"
+        ]
+      },
+      "related_words": [
+        "feeder",
+        "food",
+        "nourish"
+      ],
+      "frequency": 24315,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "numbers_1533_01__de_fa",
+      "word_id": "numbers_1533",
+      "sense_id": "numbers_1533_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Zahlen",
+      "target_word": "اعداد",
+      "phonetic": "/ˈtsaːlən/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "Plural von 'Zahl' – Symbole oder Wörter zum Zählen oder Messen",
+      "target_definition": "جمع 'عدد' – نمادها یا کلمات برای شمارش یا اندازه‌گیری",
+      "source_examples": [
+        "Schreibe die Zahlen von 1 bis 10.",
+        "Er ist gut mit Zahlen."
+      ],
+      "target_examples": [
+        "اعداد ۱ تا ۱۰ را بنویس.",
+        "او با اعداد خوب است."
+      ],
+      "synonyms": {
+        "source": [
+          "Ziffern",
+          "Figuren"
+        ],
+        "target": [
+          "ارقام",
+          "اعداد"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Buchstaben",
+          "Wörter"
+        ],
+        "target": [
+          "حروف",
+          "کلمات"
+        ]
+      },
+      "related_words": [
+        "number",
+        "numeric",
+        "count"
+      ],
+      "frequency": 24314,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "chris_1535_01__de_fa",
+      "word_id": "chris_1535",
+      "sense_id": "chris_1535_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Chris",
+      "target_word": "کریس",
+      "phonetic": "/krɪs/",
+      "part_of_speech": "proper noun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "ein häufiger Name, kurz für Christopher oder Christine (für Männer und Frauen verwendet)",
+      "target_definition": "یک نام رایج، مخفف کریستوفر یا کریستین (برای مردان و زنان استفاده می‌شود)",
+      "source_examples": [
+        "Chris ist ein guter Freund.",
+        "Ich arbeite mit Chris."
+      ],
+      "target_examples": [
+        "کریس یک دوست خوب است.",
+        "من با کریس کار می‌کنم."
+      ],
+      "synonyms": {
+        "source": [],
+        "target": []
+      },
+      "antonyms": {
+        "source": [],
+        "target": []
+      },
+      "related_words": [
+        "Christopher",
+        "Christine",
+        "Christian"
+      ],
+      "frequency": 24278,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "prepared_1536_01__de_fa",
+      "word_id": "prepared_1536",
+      "sense_id": "prepared_1536_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "vorbereitet",
+      "target_word": "آماده",
+      "phonetic": "/ˈfoːɐ̯bəˌʁaɪtət/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Actions & Processes",
+      "source_definition": "bereit und in der Lage, etwas zu tun; im Voraus vorbereitet",
+      "target_definition": "آماده و قادر به انجام کاری؛ از قبل آماده شده",
+      "source_examples": [
+        "Ich bin auf die Prüfung vorbereitet.",
+        "Sie ist bereit zu helfen."
+      ],
+      "target_examples": [
+        "من برای امتحان آماده هستم.",
+        "او آماده کمک است."
+      ],
+      "synonyms": {
+        "source": [
+          "bereit",
+          "vorbereitet"
+        ],
+        "target": [
+          "آماده",
+          "مهیا"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "unvorbereitet",
+          "nicht bereit"
+        ],
+        "target": [
+          "آماده نبودن",
+          "نا آماده"
+        ]
+      },
+      "related_words": [
+        "prepare",
+        "preparation",
+        "ready"
+      ],
+      "frequency": 24270,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "aw_1537_01__de_fa",
+      "word_id": "aw_1537",
+      "sense_id": "aw_1537_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "ach",
+      "target_word": "آه",
+      "phonetic": "/ax/",
+      "part_of_speech": "interjection",
+      "level": "A1",
+      "topic": "Communication",
+      "source_definition": "wird verwendet, um Mitgefühl, Bewunderung oder Enttäuschung auszudrücken",
+      "target_definition": "برای ابراز همدردی، تحسین یا ناامیدی استفاده می‌شود",
+      "source_examples": [
+        "Ach, das ist so süß!",
+        "Oh, ich habe den Bus verpasst."
+      ],
+      "target_examples": [
+        "آه، این خیلی بامزه است!",
+        "آه، اتوبوس را از دست دادم."
+      ],
+      "synonyms": {
+        "source": [
+          "oh",
+          "ach"
+        ],
+        "target": [
+          "آه",
+          "اوه"
+        ]
+      },
+      "antonyms": {
+        "source": [],
+        "target": []
+      },
+      "related_words": [
+        "oh",
+        "ah",
+        "wow"
+      ],
+      "frequency": 24238,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "nurse_1542_01__de_fa",
+      "word_id": "nurse_1542",
+      "sense_id": "nurse_1542_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Krankenschwester",
+      "target_word": "پرستار",
+      "phonetic": "/ˈkʁaŋkn̩ˌʃvɛstɐ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Work & Career",
+      "source_definition": "eine Person, die ausgebildet ist, kranke oder verletzte Menschen zu pflegen",
+      "target_definition": "شخصی که آموزش دیده تا از افراد بیمار یا مجروح مراقبت کند",
+      "source_examples": [
+        "Die Krankenschwester hat meine Temperatur gemessen.",
+        "Sie arbeitet als Krankenschwester in einem Krankenhaus."
+      ],
+      "target_examples": [
+        "پرستار دمای بدنم را بررسی کرد.",
+        "او به عنوان پرستار در یک بیمارستان کار می‌کند."
+      ],
+      "synonyms": {
+        "source": [
+          "Pfleger",
+          "Betreuer"
+        ],
+        "target": [
+          "مراقب",
+          "بهیار"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Patient",
+          "Arzt"
+        ],
+        "target": [
+          "بیمار",
+          "پزشک"
+        ]
+      },
+      "related_words": [
+        "nursing",
+        "medical",
+        "care"
+      ],
+      "frequency": 24168,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "oil_1543_01__de_fa",
+      "word_id": "oil_1543",
+      "sense_id": "oil_1543_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Öl",
+      "target_word": "روغن",
+      "phonetic": "/øːl/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "eine dicke Flüssigkeit zum Kochen, als Brennstoff oder zur Schmierung",
+      "target_definition": "مایع غلیظی که برای پخت و پز، سوخت یا روان‌کاری استفاده می‌شود",
+      "source_examples": [
+        "Kochen Sie das Gemüse in Öl.",
+        "Das Auto braucht einen Ölwechsel."
+      ],
+      "target_examples": [
+        "سبزیجات را در روغن بپز.",
+        "ماشین نیاز به تعویض روغن دارد."
+      ],
+      "synonyms": {
+        "source": [
+          "Fett",
+          "Schmiermittel"
+        ],
+        "target": [
+          "چربی",
+          "روان‌کننده"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Wasser",
+          "Trockenheit"
+        ],
+        "target": [
+          "آب",
+          "خشکی"
+        ]
+      },
+      "related_words": [
+        "oily",
+        "olive oil",
+        "petroleum"
+      ],
+      "frequency": 24139,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "soldier_1545_01__de_fa",
+      "word_id": "soldier_1545",
+      "sense_id": "soldier_1545_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Soldat",
+      "target_word": "سرباز",
+      "phonetic": "/zɔlˈdaːt/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "eine Person, die in einer Armee dient",
+      "target_definition": "شخصی که در ارتش خدمت می‌کند",
+      "source_examples": [
+        "Der Soldat war tapfer.",
+        "Er wurde mit 18 Jahren Soldat."
+      ],
+      "target_examples": [
+        "سرباز شجاع بود.",
+        "او در ۱۸ سالگی سرباز شد."
+      ],
+      "synonyms": {
+        "source": [
+          "Krieger",
+          "Armeeangehöriger"
+        ],
+        "target": [
+          "رزمنده",
+          "نظامی"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Zivilist",
+          "Pazifist"
+        ],
+        "target": [
+          "غیرنظامی",
+          "صلح‌طلب"
+        ]
+      },
+      "related_words": [
+        "soldierly",
+        "military",
+        "army"
+      ],
+      "frequency": 24101,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "loud_1547_01__de_fa",
+      "word_id": "loud_1547",
+      "sense_id": "loud_1547_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "laut",
+      "target_word": "بلند",
+      "phonetic": "/laʊt/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "viel Lärm machend; laut in der Tonstärke",
+      "target_definition": "صدای زیاد تولید کردن؛ قوی در صدا",
+      "source_examples": [
+        "Die Musik ist zu laut.",
+        "Sie hat eine laute Stimme."
+      ],
+      "target_examples": [
+        "موسیقی خیلی بلند است.",
+        "او صدای بلندی دارد."
+      ],
+      "synonyms": {
+        "source": [
+          "laut",
+          "dröhnend"
+        ],
+        "target": [
+          "پرسروصدا",
+          "پر صدا"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "leise",
+          "sanft"
+        ],
+        "target": [
+          "آرام",
+          "ملایم"
+        ]
+      },
+      "related_words": [
+        "loudly",
+        "loudness",
+        "noise"
+      ],
+      "frequency": 24060,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "plays_1548_01__de_fa",
+      "word_id": "plays_1548",
+      "sense_id": "plays_1548_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "spielt",
+      "target_word": "بازی می‌کند",
+      "phonetic": "/ʃpiːlt/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Hobbies & Entertainment",
+      "source_definition": "dritte Person Singular von 'spielen' – nimmt an einer Aktivität zum Vergnügen teil oder macht Musik",
+      "target_definition": "سوم شخص مفرد 'بازی کردن' – در فعالیتی برای سرگرمی شرکت می‌کند یا موسیقی اجرا می‌کند",
+      "source_examples": [
+        "Er spielt jedes Wochenende Fußball.",
+        "Sie spielt wunderschön Klavier."
+      ],
+      "target_examples": [
+        "او هر آخر هفته فوتبال بازی می‌کند.",
+        "او زیبا پیانو می‌نوازد."
+      ],
+      "synonyms": {
+        "source": [
+          "spielt",
+          "agiert"
+        ],
+        "target": [
+          "اجرا می‌کند",
+          "نوازش می‌کند"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "arbeitet",
+          "hört auf"
+        ],
+        "target": [
+          "کار می‌کند",
+          "متوقف می‌شود"
+        ]
+      },
+      "related_words": [
+        "play",
+        "player",
+        "game"
+      ],
+      "frequency": 24030,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "heads_1550_01__de_fa",
+      "word_id": "heads_1550",
+      "sense_id": "heads_1550_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Köpfe",
+      "target_word": "سرها",
+      "phonetic": "/ˈkœpfə/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "Plural von 'Kopf' – der obere Teil des Körpers; der vordere oder obere Teil von etwas",
+      "target_definition": "جمع 'سر' – قسمت بالای بدن؛ قسمت جلو یا بالای چیزی",
+      "source_examples": [
+        "Köpfe drehten sich, als sie eintrat.",
+        "Sie warfen eine Münze und sie landete auf Kopf."
+      ],
+      "target_examples": [
+        "وقتی وارد شد، سرها چرخید.",
+        "آنها سکه انداختند و روی شیر افتاد."
+      ],
+      "synonyms": {
+        "source": [
+          "Schädel",
+          "Oberseiten"
+        ],
+        "target": [
+          "جمجمه‌ها",
+          "بالا"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Zahl",
+          "Füße"
+        ],
+        "target": [
+          "خط",
+          "پاها"
+        ]
+      },
+      "related_words": [
+        "head",
+        "heading",
+        "leader"
+      ],
+      "frequency": 23986,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

@@ -1,0 +1,2743 @@
+{
+  "box_id": "box_000313",
+  "title": "Body & Health Part 1",
+  "language_pair": "de_fa",
+  "category": "by_topic",
+  "level": null,
+  "topic": "Body & Health",
+  "part_number": 1,
+  "card_count": 50,
+  "created_at": "2026-06-21T10:39:58.367592+00:00",
+  "cards": [
+    {
+      "card_id": "see_0062_01__de_fa",
+      "word_id": "see_0062",
+      "sense_id": "see_0062_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "sehen",
+      "target_word": "دیدن",
+      "phonetic": "/ˈzeːən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "mit den Augen wahrnehmen; verstehen oder bemerken",
+      "target_definition": "با چشم درک کردن؛ فهمیدن یا متوجه شدن",
+      "source_examples": [
+        "Ich sehe einen Vogel am Himmel.",
+        "Siehst du, was ich meine?"
+      ],
+      "target_examples": [
+        "یک پرنده در آسمان می‌بینم.",
+        "می‌بینی منظورم چیست؟"
+      ],
+      "synonyms": {
+        "source": [
+          "schauen",
+          "bemerken",
+          "verstehen"
+        ],
+        "target": [
+          "نگاه کردن",
+          "متوجه شدن",
+          "فهمیدن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "verpassen",
+          "übersehen",
+          "ignorieren"
+        ],
+        "target": [
+          "از دست دادن",
+          "نادیده گرفتن"
+        ]
+      },
+      "related_words": [
+        "saw",
+        "seen",
+        "sight"
+      ],
+      "frequency": 1386818,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "back_0077_01__de_fa",
+      "word_id": "back_0077",
+      "sense_id": "back_0077_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Rücken",
+      "target_word": "پشت",
+      "phonetic": "/ˈʁʏkən/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "der hintere Teil des Körpers; auch eine Rückkehr an einen früheren Ort",
+      "target_definition": "قسمت پشتی بدن؛ همچنین بازگشت به مکان قبلی",
+      "source_examples": [
+        "Ich habe mir den Rücken verletzt.",
+        "Komm bald zurück."
+      ],
+      "target_examples": [
+        "کمرم درد می‌کند.",
+        "زود برگرد."
+      ],
+      "synonyms": {
+        "source": [
+          "Rückseite",
+          "Hinten"
+        ],
+        "target": [
+          "پشت",
+          "عقب"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Vorderseite",
+          "vorwärts"
+        ],
+        "target": [
+          "جلو",
+          "جلوتر"
+        ]
+      },
+      "related_words": [
+        "backward",
+        "backup",
+        "return"
+      ],
+      "frequency": 1088055,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "look_0079_01__de_fa",
+      "word_id": "look_0079",
+      "sense_id": "look_0079_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "schauen",
+      "target_word": "نگاه کردن",
+      "phonetic": "/ˈʃaʊən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "die Augen richten; erscheinen oder scheinen",
+      "target_definition": "چشم‌ها را معطوف کردن؛ به نظر رسیدن",
+      "source_examples": [
+        "Schau dir dieses Bild an.",
+        "Du siehst müde aus."
+      ],
+      "target_examples": [
+        "به این عکس نگاه کن.",
+        "خسته به نظر می‌رسی."
+      ],
+      "synonyms": {
+        "source": [
+          "sehen",
+          "betrachten",
+          "scheinen"
+        ],
+        "target": [
+          "دیدن",
+          "تماشا کردن",
+          "به نظر آمدن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ignorieren",
+          "verstecken"
+        ],
+        "target": [
+          "نادیده گرفتن",
+          "پنهان کردن"
+        ]
+      },
+      "related_words": [
+        "looking",
+        "looks",
+        "watch"
+      ],
+      "frequency": 1050480,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "listen_0220_01__de_fa",
+      "word_id": "listen_0220",
+      "sense_id": "listen_0220_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "zuhören",
+      "target_word": "گوش دادن",
+      "phonetic": "/ˈtsuːhøːʁən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "auf Geräusche achten; mit Absicht hören",
+      "target_definition": "به صدا توجه کردن؛ با قصد شنیدن",
+      "source_examples": [
+        "Bitte hör mir zu.",
+        "Sie hört jeden Tag Musik."
+      ],
+      "target_examples": [
+        "لطفاً به من گوش بده.",
+        "او هر روز به موسیقی گوش می‌دهد."
+      ],
+      "synonyms": {
+        "source": [
+          "hören",
+          "achten",
+          "beachten"
+        ],
+        "target": [
+          "شنیدن",
+          "توجه کردن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ignorieren",
+          "missachten"
+        ],
+        "target": [
+          "نادیده گرفتن",
+          "بی‌توجهی"
+        ]
+      },
+      "related_words": [
+        "listener",
+        "listening",
+        "hear"
+      ],
+      "frequency": 289148,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "hear_0228_01__de_fa",
+      "word_id": "hear_0228",
+      "sense_id": "hear_0228_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "hören",
+      "target_word": "شنیدن",
+      "phonetic": "/ˈhøːʁən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "Geräusche mit den Ohren wahrnehmen",
+      "target_definition": "صدا را با گوش درک کردن",
+      "source_examples": [
+        "Ich kann dich hören.",
+        "Sie hörte ein Geräusch."
+      ],
+      "target_examples": [
+        "می‌توانم تو را بشنوم.",
+        "او یک صدا شنید."
+      ],
+      "synonyms": {
+        "source": [
+          "hören",
+          "wahrnehmen"
+        ],
+        "target": [
+          "شنیدن",
+          "درک کردن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ignorieren",
+          "verpassen"
+        ],
+        "target": [
+          "نادیده گرفتن",
+          "از دست دادن"
+        ]
+      },
+      "related_words": [
+        "hearing",
+        "heard",
+        "audio"
+      ],
+      "frequency": 280721,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "looking_0245_01__de_fa",
+      "word_id": "looking_0245",
+      "sense_id": "looking_0245_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "schauend",
+      "target_word": "نگاه کردن (حال)",
+      "phonetic": "/ˈʃaʊənt/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "Partizip Präsens von 'schauen' – die Augen zum Sehen oder Suchen verwenden",
+      "target_definition": "حال استمراری 'نگاه کردن' – با چشم‌ها نگاه کردن یا جستجو کردن",
+      "source_examples": [
+        "Er sucht seine Schlüssel.",
+        "Sie schaut aus dem Fenster."
+      ],
+      "target_examples": [
+        "او به دنبال کلیدهایش می‌گردد.",
+        "او از پنجره بیرون را نگاه می‌کند."
+      ],
+      "synonyms": {
+        "source": [
+          "anschauend",
+          "suchend"
+        ],
+        "target": [
+          "جستجوکننده",
+          "نگاه‌کننده"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ignorierend",
+          "übersehend"
+        ],
+        "target": [
+          "نادیده گرفتن",
+          "چشم‌پوشی"
+        ]
+      },
+      "related_words": [
+        "look",
+        "looked",
+        "watch"
+      ],
+      "frequency": 252523,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "dead_0247_01__de_fa",
+      "word_id": "dead_0247",
+      "sense_id": "dead_0247_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "tot",
+      "target_word": "مرده",
+      "phonetic": "/toːt/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "nicht mehr lebendig; nicht lebend",
+      "target_definition": "دیگر زنده نیست؛ زنده نیست",
+      "source_examples": [
+        "Der Vogel ist tot.",
+        "Er ist tot."
+      ],
+      "target_examples": [
+        "پرنده مرده است.",
+        "او مرده است."
+      ],
+      "synonyms": {
+        "source": [
+          "verstorben",
+          "gestorben"
+        ],
+        "target": [
+          "درگذشته",
+          "فوت شده"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "lebendig",
+          "lebend"
+        ],
+        "target": [
+          "زنده"
+        ]
+      },
+      "related_words": [
+        "deadly",
+        "death",
+        "die"
+      ],
+      "frequency": 252020,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "saw_0261_01__de_fa",
+      "word_id": "saw_0261",
+      "sense_id": "saw_0261_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "sah",
+      "target_word": "دید (گذشته)",
+      "phonetic": "/zaː/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "Vergangenheit von 'sehen' – mit den Augen wahrgenommen",
+      "target_definition": "گذشتهٔ 'دیدن' – با چشم درک کرد",
+      "source_examples": [
+        "Ich sah einen Vogel am Himmel.",
+        "Sie sah ihn gestern."
+      ],
+      "target_examples": [
+        "یک پرنده در آسمان دیدم.",
+        "دیروز او را دید."
+      ],
+      "synonyms": {
+        "source": [
+          "entdeckte",
+          "bemerkte"
+        ],
+        "target": [
+          "متوجه شد",
+          "تشخیص داد"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "verpasste",
+          "übersah"
+        ],
+        "target": [
+          "از دست داد",
+          "نادیده گرفت"
+        ]
+      },
+      "related_words": [
+        "see",
+        "seen",
+        "watch"
+      ],
+      "frequency": 231266,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "seen_0273_01__de_fa",
+      "word_id": "seen_0273",
+      "sense_id": "seen_0273_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "gesehen",
+      "target_word": "دیده (اسم مفعول)",
+      "phonetic": "/ɡəˈzeːən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "Partizip Perfekt von 'sehen' – mit den Augen wahrgenommen",
+      "target_definition": "اسم مفعول 'دیدن' – با چشم درک شده",
+      "source_examples": [
+        "Ich habe diesen Film gesehen.",
+        "Sie hat noch nie einen Löwen gesehen."
+      ],
+      "target_examples": [
+        "من آن فیلم را دیده‌ام.",
+        "او هرگز شیر ندیده است."
+      ],
+      "synonyms": {
+        "source": [
+          "betrachtet",
+          "entdeckt"
+        ],
+        "target": [
+          "مشاهده شده",
+          "دیده شده"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ungesehen",
+          "übersehen"
+        ],
+        "target": [
+          "دیده نشده",
+          "نادیده"
+        ]
+      },
+      "related_words": [
+        "see",
+        "saw",
+        "view"
+      ],
+      "frequency": 219818,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "heard_0279_01__de_fa",
+      "word_id": "heard_0279",
+      "sense_id": "heard_0279_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "hörte",
+      "target_word": "شنید (گذشته)",
+      "phonetic": "/ˈhœʁtə/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "Vergangenheit von 'hören' – Geräusch wahrgenommen",
+      "target_definition": "گذشتهٔ 'شنیدن' – صدا را درک کرد",
+      "source_examples": [
+        "Ich hörte ein seltsames Geräusch.",
+        "Sie hörte die Nachricht."
+      ],
+      "target_examples": [
+        "صدای عجیبی شنیدم.",
+        "او خبر را شنید."
+      ],
+      "synonyms": {
+        "source": [
+          "hörte",
+          "vernahm"
+        ],
+        "target": [
+          "شنید",
+          "گوش داد"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ignorierte",
+          "verpasste"
+        ],
+        "target": [
+          "نادیده گرفت",
+          "از دست داد"
+        ]
+      },
+      "related_words": [
+        "hear",
+        "hearing",
+        "listened"
+      ],
+      "frequency": 208596,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "head_0281_01__de_fa",
+      "word_id": "head_0281",
+      "sense_id": "head_0281_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Kopf",
+      "target_word": "سر",
+      "phonetic": "/kɔpf/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "der obere Teil des Körpers, der das Gehirn enthält",
+      "target_definition": "قسمت بالای بدن که مغز را در خود جای داده است",
+      "source_examples": [
+        "Ich habe Kopfschmerzen.",
+        "Sie nickte mit dem Kopf."
+      ],
+      "target_examples": [
+        "سرم درد می‌کند.",
+        "او سرش را تکان داد."
+      ],
+      "synonyms": {
+        "source": [
+          "Schädel",
+          "Haupt"
+        ],
+        "target": [
+          "جمجمه",
+          "کله"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Fuß",
+          "Schwanz"
+        ],
+        "target": [
+          "پا",
+          "دم"
+        ]
+      },
+      "related_words": [
+        "headed",
+        "headline",
+        "brain"
+      ],
+      "frequency": 206988,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "looks_0332_01__de_fa",
+      "word_id": "looks_0332",
+      "sense_id": "looks_0332_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Aussehen",
+      "target_word": "ظاهر",
+      "phonetic": "/ˈaʊszeːən/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "das Aussehen einer Person; Gesichtsausdruck",
+      "target_definition": "ظاهر یک شخص؛ حالت چهره",
+      "source_examples": [
+        "Sie sieht gut aus.",
+        "Sein Aussehen hat sich verändert."
+      ],
+      "target_examples": [
+        "او ظاهر خوبی دارد.",
+        "ظاهر او تغییر کرده است."
+      ],
+      "synonyms": {
+        "source": [
+          "Aussehen",
+          "Gesichtszüge"
+        ],
+        "target": [
+          "ظاهر",
+          "چهره"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Hässlichkeit"
+        ],
+        "target": [
+          "زشتی"
+        ]
+      },
+      "related_words": [
+        "look",
+        "appearance",
+        "seem"
+      ],
+      "frequency": 178541,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "looks_0332_02__de_fa",
+      "word_id": "looks_0332",
+      "sense_id": "looks_0332_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "schaut",
+      "target_word": "نگاه می‌کند",
+      "phonetic": "/ʃaʊt/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "dritte Person Singular von 'schauen' – scheint; richtet den Blick",
+      "target_definition": "سوم شخص مفرد 'نگاه کردن' – به نظر می‌رسد؛ نگاه می‌کند",
+      "source_examples": [
+        "Sie sieht müde aus.",
+        "Er schaut zum Himmel."
+      ],
+      "target_examples": [
+        "او خسته به نظر می‌رسد.",
+        "او به آسمان نگاه می‌کند."
+      ],
+      "synonyms": {
+        "source": [
+          "sieht aus",
+          "schaut"
+        ],
+        "target": [
+          "به نظر می‌رسد",
+          "نگاه می‌کند"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "versteckt",
+          "ignoriert"
+        ],
+        "target": [
+          "پنهان می‌کند",
+          "نادیده می‌گیرد"
+        ]
+      },
+      "related_words": [
+        "look",
+        "appearance",
+        "seem"
+      ],
+      "frequency": 178541,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "face_0341_01__de_fa",
+      "word_id": "face_0341",
+      "sense_id": "face_0341_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Gesicht",
+      "target_word": "صورت",
+      "phonetic": "/ɡəˈzɪçt/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "der vordere Teil des Kopfes einer Person",
+      "target_definition": "قسمت جلویی سر یک شخص",
+      "source_examples": [
+        "Sie hat ein hübsches Gesicht.",
+        "Wasch dein Gesicht."
+      ],
+      "target_examples": [
+        "او صورت زیبایی دارد.",
+        "صورتت را بشور."
+      ],
+      "synonyms": {
+        "source": [
+          "Antlitz",
+          "Gesichtszüge"
+        ],
+        "target": [
+          "چهره",
+          "سیم"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Hinterkopf"
+        ],
+        "target": [
+          "پشت سر"
+        ]
+      },
+      "related_words": [
+        "facial",
+        "face-to-face",
+        "confront"
+      ],
+      "frequency": 174197,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "face_0341_02__de_fa",
+      "word_id": "face_0341",
+      "sense_id": "face_0341_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "gegenüberstehen",
+      "target_word": "روبرو شدن",
+      "phonetic": "/ˈɡeːɡn̩ˌyːbɐʃteːən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "sich etwas stellen oder damit umgehen",
+      "target_definition": "روبرو شدن یا برخورد با چیزی",
+      "source_examples": [
+        "Wir stehen vor vielen Herausforderungen.",
+        "Sie stellte sich ihren Ängsten."
+      ],
+      "target_examples": [
+        "ما با چالش‌های زیادی روبرو هستیم.",
+        "او با ترس‌هایش روبرو شد."
+      ],
+      "synonyms": {
+        "source": [
+          "konfrontieren",
+          "begegnen"
+        ],
+        "target": [
+          "مواجه شدن",
+          "برخورد کردن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "vermeiden",
+          "ignorieren"
+        ],
+        "target": [
+          "اجتناب کردن",
+          "نادیده گرفتن"
+        ]
+      },
+      "related_words": [
+        "facial",
+        "face-to-face",
+        "confront"
+      ],
+      "frequency": 174197,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "die_0344_01__de_fa",
+      "word_id": "die_0344",
+      "sense_id": "die_0344_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "sterben",
+      "target_word": "مردن",
+      "phonetic": "/ˈʃtɛʁbən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "aufhören zu leben",
+      "target_definition": "از بین رفتن زندگی",
+      "source_examples": [
+        "Viele Menschen sterben in Kriegen.",
+        "Mein Großvater starb letztes Jahr."
+      ],
+      "target_examples": [
+        "بسیاری از مردم در جنگ‌ها می‌میرند.",
+        "پدربزرگ من سال گذشته فوت کرد."
+      ],
+      "synonyms": {
+        "source": [
+          "versterben",
+          "umkommen"
+        ],
+        "target": [
+          "فوت کردن",
+          "از دنیا رفتن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "leben",
+          "überleben"
+        ],
+        "target": [
+          "زندگی کردن",
+          "زنده ماندن"
+        ]
+      },
+      "related_words": [
+        "death",
+        "dead",
+        "dying"
+      ],
+      "frequency": 171043,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "heart_0347_01__de_fa",
+      "word_id": "heart_0347",
+      "sense_id": "heart_0347_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Herz",
+      "target_word": "قلب",
+      "phonetic": "/hɛʁts/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "das Organ, das Blut pumpt; auch das Zentrum der Gefühle",
+      "target_definition": "عضوی که خون را پمپاژ می‌کند؛ همچنین مرکز احساسات",
+      "source_examples": [
+        "Mein Herz schlägt schnell.",
+        "Sie hat ein gütiges Herz."
+      ],
+      "target_examples": [
+        "قلبم تند می‌زند.",
+        "او قلب مهربانی دارد."
+      ],
+      "synonyms": {
+        "source": [
+          "Herz",
+          "Seele"
+        ],
+        "target": [
+          "قلب",
+          "روح"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Stein",
+          "Kälte"
+        ],
+        "target": [
+          "سنگدل",
+          "بی‌عاطفه"
+        ]
+      },
+      "related_words": [
+        "heartbeat",
+        "heartfelt",
+        "courage"
+      ],
+      "frequency": 169205,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "hand_0359_01__de_fa",
+      "word_id": "hand_0359",
+      "sense_id": "hand_0359_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Hand",
+      "target_word": "دست",
+      "phonetic": "/hant/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "der Körperteil am Ende des Arms",
+      "target_definition": "قسمتی از بدن در انتهای بازو",
+      "source_examples": [
+        "Ich habe mir die Hand verletzt.",
+        "Sie schreibt mit ihrer rechten Hand."
+      ],
+      "target_examples": [
+        "دستم درد می‌کند.",
+        "او با دست راستش می‌نویسد."
+      ],
+      "synonyms": {
+        "source": [
+          "Hand",
+          "Faust"
+        ],
+        "target": [
+          "کف دست",
+          "مشت"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Fuß"
+        ],
+        "target": [
+          "پا"
+        ]
+      },
+      "related_words": [
+        "handy",
+        "handshake",
+        "give"
+      ],
+      "frequency": 161068,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "hand_0359_02__de_fa",
+      "word_id": "hand_0359",
+      "sense_id": "hand_0359_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "geben",
+      "target_word": "دادن",
+      "phonetic": "/ˈɡeːbən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "etwas mit der Hand an jemanden geben",
+      "target_definition": "با دست چیزی را به کسی دادن",
+      "source_examples": [
+        "Gib mir bitte das Salz."
+      ],
+      "target_examples": [
+        "لطفاً نمک را به من بده."
+      ],
+      "synonyms": {
+        "source": [
+          "geben",
+          "reichen"
+        ],
+        "target": [
+          "دادن",
+          "عبور دادن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "nehmen",
+          "erhalten"
+        ],
+        "target": [
+          "گرفتن",
+          "دریافت کردن"
+        ]
+      },
+      "related_words": [
+        "handy",
+        "handshake",
+        "give"
+      ],
+      "frequency": 161068,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "doctor_0362_01__de_fa",
+      "word_id": "doctor_0362",
+      "sense_id": "doctor_0362_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Arzt",
+      "target_word": "دکتر",
+      "phonetic": "/aːɐ̯tst/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "eine qualifizierte Person zur Behandlung von Krankheiten oder Verletzungen",
+      "target_definition": "شخصی که برای درمان بیماری یا آسیب مجوز دارد",
+      "source_examples": [
+        "Ich muss einen Arzt aufsuchen.",
+        "Der Arzt verschrieb Medizin."
+      ],
+      "target_examples": [
+        "باید به دکتر مراجعه کنم.",
+        "دکتر دارو تجویز کرد."
+      ],
+      "synonyms": {
+        "source": [
+          "Arzt",
+          "Mediziner"
+        ],
+        "target": [
+          "پزشک",
+          "حکیم"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Patient",
+          "Krankenschwester"
+        ],
+        "target": [
+          "بیمار",
+          "پرستار"
+        ]
+      },
+      "related_words": [
+        "medical",
+        "treatment",
+        "health"
+      ],
+      "frequency": 157732,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "death_0376_01__de_fa",
+      "word_id": "death_0376",
+      "sense_id": "death_0376_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Tod",
+      "target_word": "مرگ",
+      "phonetic": "/toːt/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "das Ende des Lebens; der Zustand des Totseins",
+      "target_definition": "پایان زندگی؛ حالت مردن",
+      "source_examples": [
+        "Sein Tod war ein Schock.",
+        "Angst vor dem Tod ist verbreitet."
+      ],
+      "target_examples": [
+        "مرگ او شوک‌آور بود.",
+        "ترس از مرگ رایج است."
+      ],
+      "synonyms": {
+        "source": [
+          "Tod",
+          "Ableben"
+        ],
+        "target": [
+          "فوت",
+          "درگذشت"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Leben",
+          "Geburt"
+        ],
+        "target": [
+          "زندگی",
+          "تولد"
+        ]
+      },
+      "related_words": [
+        "die",
+        "dead",
+        "mortal"
+      ],
+      "frequency": 148273,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "eyes_0393_01__de_fa",
+      "word_id": "eyes_0393",
+      "sense_id": "eyes_0393_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Augen",
+      "target_word": "چشم‌ها",
+      "phonetic": "/ˈaʊɡən/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "Plural von Auge – Organe des Sehens",
+      "target_definition": "جمع چشم – اندام‌های بینایی",
+      "source_examples": [
+        "Sie hat schöne blaue Augen.",
+        "Schließe deine Augen."
+      ],
+      "target_examples": [
+        "او چشم‌های آبی زیبایی دارد.",
+        "چشم‌هایت را ببند."
+      ],
+      "synonyms": {
+        "source": [
+          "Sehkraft",
+          "Blick"
+        ],
+        "target": [
+          "بینایی",
+          "نگاه"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Blindheit"
+        ],
+        "target": [
+          "نابینایی"
+        ]
+      },
+      "related_words": [
+        "eye",
+        "sight",
+        "vision"
+      ],
+      "frequency": 141523,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "hands_0400_01__de_fa",
+      "word_id": "hands_0400",
+      "sense_id": "hands_0400_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Hände",
+      "target_word": "دست‌ها",
+      "phonetic": "/ˈhɛndə/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "Plural von Hand – die Körperteile am Ende der Arme",
+      "target_definition": "جمع دست – قسمت‌های بدن در انتهای بازوها",
+      "source_examples": [
+        "Wasch dir die Hände.",
+        "Sie hat kleine Hände."
+      ],
+      "target_examples": [
+        "دست‌هایت را بشور.",
+        "او دست‌های کوچکی دارد."
+      ],
+      "synonyms": {
+        "source": [
+          "Handflächen",
+          "Fäuste"
+        ],
+        "target": [
+          "کف دست‌ها",
+          "مشت‌ها"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Füße"
+        ],
+        "target": [
+          "پاها"
+        ]
+      },
+      "related_words": [
+        "hand",
+        "handshake",
+        "manual"
+      ],
+      "frequency": 137651,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "sleep_0407_01__de_fa",
+      "word_id": "sleep_0407",
+      "sense_id": "sleep_0407_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "schlafen",
+      "target_word": "خوابیدن",
+      "phonetic": "/ˈʃlaːfən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "mit geschlossenen Augen ruhen und das Bewusstsein aussetzen",
+      "target_definition": "با چشمان بسته استراحت کردن و هوشیاری را متوقف کردن",
+      "source_examples": [
+        "Ich schlafe jede Nacht acht Stunden.",
+        "Sie schläft gerade."
+      ],
+      "target_examples": [
+        "هر شب هشت ساعت می‌خوابم.",
+        "او الان خوابیده است."
+      ],
+      "synonyms": {
+        "source": [
+          "ruhen",
+          "dösen"
+        ],
+        "target": [
+          "خواب رفتن",
+          "استراحت کردن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "aufwachen",
+          "wach bleiben"
+        ],
+        "target": [
+          "بیدار شدن",
+          "بیدار ماندن"
+        ]
+      },
+      "related_words": [
+        "sleepy",
+        "sleeping",
+        "asleep"
+      ],
+      "frequency": 134507,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "sleep_0407_02__de_fa",
+      "word_id": "sleep_0407",
+      "sense_id": "sleep_0407_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Schlaf",
+      "target_word": "خواب",
+      "phonetic": "/ʃlaːf/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "der Zustand des Schlafens",
+      "target_definition": "حالت خواب بودن",
+      "source_examples": [
+        "Ich brauche etwas Schlaf."
+      ],
+      "target_examples": [
+        "به کمی خواب نیاز دارم."
+      ],
+      "synonyms": {
+        "source": [
+          "Schlaf",
+          "Ruhe"
+        ],
+        "target": [
+          "خواب",
+          "استراحت"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Wachheit",
+          "Schlaflosigkeit"
+        ],
+        "target": [
+          "بیداری",
+          "بی‌خوابی"
+        ]
+      },
+      "related_words": [
+        "sleepy",
+        "sleeping",
+        "asleep"
+      ],
+      "frequency": 134507,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "body_0417_01__de_fa",
+      "word_id": "body_0417",
+      "sense_id": "body_0417_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Körper",
+      "target_word": "بدن",
+      "phonetic": "/ˈkœʁpɐ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "die physische Struktur eines Menschen oder Tieres",
+      "target_definition": "ساختار فیزیکی یک شخص یا حیوان",
+      "source_examples": [
+        "Er hat einen starken Körper.",
+        "Bewegung ist gut für deinen Körper."
+      ],
+      "target_examples": [
+        "او بدنی قوی دارد.",
+        "ورزش برای بدن شما مفید است."
+      ],
+      "synonyms": {
+        "source": [
+          "Körperbau",
+          "Gestalt"
+        ],
+        "target": [
+          "فیزیک",
+          "قواره"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Geist",
+          "Seele"
+        ],
+        "target": [
+          "ذهن",
+          "روح"
+        ]
+      },
+      "related_words": [
+        "bodily",
+        "bodyguard",
+        "physical"
+      ],
+      "frequency": 130763,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "hurt_0435_01__de_fa",
+      "word_id": "hurt_0435",
+      "sense_id": "hurt_0435_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "verletzen",
+      "target_word": "صدمه زدن",
+      "phonetic": "/fɛɐ̯ˈlɛtsən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "Schmerzen oder Verletzungen verursachen",
+      "target_definition": "درد یا آسیب ایجاد کردن",
+      "source_examples": [
+        "Ich habe mir das Knie verletzt.",
+        "Ihre Worte haben mich verletzt."
+      ],
+      "target_examples": [
+        "زانویم را صدمه زدم.",
+        "حرف‌هایش به من صدمه زد."
+      ],
+      "synonyms": {
+        "source": [
+          "verletzen",
+          "schmerzen"
+        ],
+        "target": [
+          "آسیب رساندن",
+          "درد داشتن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "heilen",
+          "lindern"
+        ],
+        "target": [
+          "شفا دادن",
+          "آرام کردن"
+        ]
+      },
+      "related_words": [
+        "hurtful",
+        "injure",
+        "pain"
+      ],
+      "frequency": 126494,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "hurt_0435_02__de_fa",
+      "word_id": "hurt_0435",
+      "sense_id": "hurt_0435_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "verletzt",
+      "target_word": "آسیب‌دیده",
+      "phonetic": "/fɛɐ̯ˈlɛtst/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "verletzt oder in Schmerzen",
+      "target_definition": "آسیب‌دیده یا در درد",
+      "source_examples": [
+        "Ich fühle mich verletzt."
+      ],
+      "target_examples": [
+        "احساس آزردگی می‌کنم."
+      ],
+      "synonyms": {
+        "source": [
+          "verletzt",
+          "schmerzhaft"
+        ],
+        "target": [
+          "مجروح",
+          "دردناک"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "gesund",
+          "geheilt"
+        ],
+        "target": [
+          "سالم",
+          "بهبودیافته"
+        ]
+      },
+      "related_words": [
+        "hurtful",
+        "injure",
+        "pain"
+      ],
+      "frequency": 126494,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "blood_0465_01__de_fa",
+      "word_id": "blood_0465",
+      "sense_id": "blood_0465_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Blut",
+      "target_word": "خون",
+      "phonetic": "/bluːt/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "die rote Flüssigkeit, die durch die Körper von Menschen und Tieren fließt",
+      "target_definition": "مایع قرمزی که در بدن انسان‌ها و حیوانات جریان دارد",
+      "source_examples": [
+        "Er verlor viel Blut.",
+        "Blut ist dicker als Wasser."
+      ],
+      "target_examples": [
+        "او خون زیادی از دست داد.",
+        "خون از آب غلیظ‌تر است."
+      ],
+      "synonyms": {
+        "source": [
+          "Blut",
+          "Leben"
+        ],
+        "target": [
+          "خون",
+          "جان"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Wasser",
+          "Plasma"
+        ],
+        "target": [
+          "آب",
+          "پلاسما"
+        ]
+      },
+      "related_words": [
+        "bloody",
+        "bleed",
+        "bloodstream"
+      ],
+      "frequency": 116384,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "died_0487_01__de_fa",
+      "word_id": "died_0487",
+      "sense_id": "died_0487_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "starb",
+      "target_word": "مرد (گذشته)",
+      "phonetic": "/ʃtaʁp/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "Vergangenheit von 'sterben' – aufhörte zu leben",
+      "target_definition": "گذشتهٔ 'مردن' – از زندگی باز ایستاد",
+      "source_examples": [
+        "Sein Großvater starb letztes Jahr.",
+        "Viele Soldaten starben im Krieg."
+      ],
+      "target_examples": [
+        "پدربزرگش سال گذشته فوت کرد.",
+        "بسیاری از سربازان در جنگ جان باختند."
+      ],
+      "synonyms": {
+        "source": [
+          "verstarb",
+          "kam ums Leben"
+        ],
+        "target": [
+          "فوت کرد",
+          "جان باخت"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "lebte",
+          "überlebte"
+        ],
+        "target": [
+          "زندگی کرد",
+          "زنده ماند"
+        ]
+      },
+      "related_words": [
+        "die",
+        "dying",
+        "death"
+      ],
+      "frequency": 108729,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "alive_0539_01__de_fa",
+      "word_id": "alive_0539",
+      "sense_id": "alive_0539_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "lebendig",
+      "target_word": "زنده",
+      "phonetic": "/leˈbɛndɪç/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "lebendig; nicht tot",
+      "target_definition": "زنده؛ نه مرده",
+      "source_examples": [
+        "Ist die Spinne lebendig oder tot?",
+        "Er ist noch am Leben."
+      ],
+      "target_examples": [
+        "عنکبوت زنده است یا مرده؟",
+        "او هنوز زنده است."
+      ],
+      "synonyms": {
+        "source": [
+          "lebendig",
+          "atmend",
+          "existierend"
+        ],
+        "target": [
+          "زنده",
+          "حی"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "tot",
+          "verstorben"
+        ],
+        "target": [
+          "مرده",
+          "فوت شده"
+        ]
+      },
+      "related_words": [
+        "alive and well",
+        "live",
+        "living"
+      ],
+      "frequency": 96183,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "living_0546_01__de_fa",
+      "word_id": "living_0546",
+      "sense_id": "living_0546_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "lebendig",
+      "target_word": "زنده",
+      "phonetic": "/leˈbɛndɪç/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "lebendig; das Leben habend",
+      "target_definition": "زنده؛ دارای حیات",
+      "source_examples": [
+        "Alle Lebewesen brauchen Wasser.",
+        "Sie ist eine lebende Legende."
+      ],
+      "target_examples": [
+        "همه موجودات زنده به آب نیاز دارند.",
+        "او یک افسانه زنده است."
+      ],
+      "synonyms": {
+        "source": [
+          "lebendig",
+          "existierend"
+        ],
+        "target": [
+          "زنده",
+          "حی"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "tot",
+          "unbelebt"
+        ],
+        "target": [
+          "مرده",
+          "بی‌جان"
+        ]
+      },
+      "related_words": [
+        "live",
+        "life",
+        "survive"
+      ],
+      "frequency": 93864,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "living_0546_02__de_fa",
+      "word_id": "living_0546",
+      "sense_id": "living_0546_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Lebensunterhalt",
+      "target_word": "معیشت",
+      "phonetic": "/ˈleːbənsˌʊntɐhalt/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Body & Health",
+      "source_definition": "eine Art, Geld zu verdienen; der Lebensunterhalt",
+      "target_definition": "یک راه برای کسب درآمد؛ معیشت",
+      "source_examples": [
+        "Er verdient seinen Lebensunterhalt als Lehrer.",
+        "Was machst du beruflich?"
+      ],
+      "target_examples": [
+        "او به عنوان معلم امرار معاش می‌کند.",
+        "شغل شما چیست؟"
+      ],
+      "synonyms": {
+        "source": [
+          "Lebensunterhalt",
+          "Einkommen",
+          "Arbeit"
+        ],
+        "target": [
+          "درآمد",
+          "کار"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Arbeitslosigkeit",
+          "Tod"
+        ],
+        "target": [
+          "بیکاری",
+          "مرگ"
+        ]
+      },
+      "related_words": [
+        "live",
+        "life",
+        "survive"
+      ],
+      "frequency": 93864,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "sick_0567_01__de_fa",
+      "word_id": "sick_0567",
+      "sense_id": "sick_0567_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "krank",
+      "target_word": "بیمار",
+      "phonetic": "/kʁaŋk/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "von Krankheit oder schlechter Gesundheit betroffen",
+      "target_definition": "تحت تأثیر بیماری یا سلامت ضعیف",
+      "source_examples": [
+        "Ich fühle mich krank.",
+        "Sie ist mit Grippe krank."
+      ],
+      "target_examples": [
+        "احساس بیماری می‌کنم.",
+        "او به آنفولانزا مبتلا است."
+      ],
+      "synonyms": {
+        "source": [
+          "krank",
+          "unwohl"
+        ],
+        "target": [
+          "بیمار",
+          "ناخوش"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "gesund",
+          "wohl"
+        ],
+        "target": [
+          "سالم",
+          "خوب"
+        ]
+      },
+      "related_words": [
+        "sickness",
+        "sickly",
+        "sickening"
+      ],
+      "frequency": 86304,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "sick_0567_02__de_fa",
+      "word_id": "sick_0567",
+      "sense_id": "sick_0567_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "leid",
+      "target_word": "خسته",
+      "phonetic": "/laɪt/, /yːbɐˈdʁʏsɪç/",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Body & Health",
+      "source_definition": "etwas leid sein; starke Abneigung empfinden",
+      "target_definition": "خسته از چیزی؛ احساس بیزاری شدید",
+      "source_examples": [
+        "Ich habe dieses Wetter satt.",
+        "Er hat es satt, dasselbe Essen zu essen."
+      ],
+      "target_examples": [
+        "از این هوا خسته شده‌ام.",
+        "از خوردن همان غذا خسته شده است."
+      ],
+      "synonyms": {
+        "source": [
+          "leid",
+          "überdrüssig"
+        ],
+        "target": [
+          "خسته",
+          "بیزار"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "begeistert",
+          "liebend"
+        ],
+        "target": [
+          "مشتاق",
+          "دوست‌دار"
+        ]
+      },
+      "related_words": [
+        "sickness",
+        "sickly",
+        "sickening"
+      ],
+      "frequency": 86304,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "lives_0570_01__de_fa",
+      "word_id": "lives_0570",
+      "sense_id": "lives_0570_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "lebt",
+      "target_word": "زندگی می‌کند",
+      "phonetic": "/leːpt/, /voːnt/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "dritte Person Singular von 'leben' – am Leben bleiben oder wohnen",
+      "target_definition": "سوم شخص مفرد 'زندگی کردن' – زنده ماندن یا ساکن بودن",
+      "source_examples": [
+        "Sie wohnt in einem großen Haus.",
+        "Er lebt ein glückliches Leben."
+      ],
+      "target_examples": [
+        "او در یک خانه بزرگ زندگی می‌کند.",
+        "او زندگی خوشی دارد."
+      ],
+      "synonyms": {
+        "source": [
+          "wohnt",
+          "existiert"
+        ],
+        "target": [
+          "ساکن است",
+          "زنده است"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "stirbt",
+          "verlässt"
+        ],
+        "target": [
+          "می‌میرد",
+          "ترک می‌کند"
+        ]
+      },
+      "related_words": [
+        "live",
+        "life",
+        "living"
+      ],
+      "frequency": 85964,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "lives_0570_02__de_fa",
+      "word_id": "lives_0570",
+      "sense_id": "lives_0570_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Leben",
+      "target_word": "زندگی‌ها",
+      "phonetic": "/ˈleːbən/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "Plural von Leben – die Existenz eines Menschen oder Tieres",
+      "target_definition": "جمع زندگی – وجود یک شخص یا حیوان",
+      "source_examples": [
+        "Sie retteten viele Leben.",
+        "Menschen haben unterschiedliche Leben."
+      ],
+      "target_examples": [
+        "آنها جان‌های زیادی را نجات دادند.",
+        "مردم زندگی‌های متفاوتی دارند."
+      ],
+      "synonyms": {
+        "source": [
+          "Existenzen",
+          "Lebensläufe"
+        ],
+        "target": [
+          "وجودها",
+          "عمرها"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Tode"
+        ],
+        "target": [
+          "مرگ‌ها"
+        ]
+      },
+      "related_words": [
+        "live",
+        "life",
+        "living"
+      ],
+      "frequency": 85964,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "hair_0594_01__de_fa",
+      "word_id": "hair_0594",
+      "sense_id": "hair_0594_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Haar",
+      "target_word": "مو",
+      "phonetic": "/haːɐ̯/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "die feinen Fäden, die aus der Haut von Menschen und Tieren wachsen",
+      "target_definition": "رشته‌های نرمی که از پوست انسان‌ها و حیوانات می‌روید",
+      "source_examples": [
+        "Ich wasche meine Haare jeden Tag.",
+        "Sie hat lange braune Haare."
+      ],
+      "target_examples": [
+        "هر روز موهایم را می‌شوییم.",
+        "او موهای بلند قهوه‌ای دارد."
+      ],
+      "synonyms": {
+        "source": [
+          "Haare",
+          "Mähne"
+        ],
+        "target": [
+          "مو",
+          "گیس"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Glatze",
+          "kahl"
+        ],
+        "target": [
+          "کچلی",
+          "بی‌مو"
+        ]
+      },
+      "related_words": [
+        "hairy",
+        "haircut",
+        "hairstyle"
+      ],
+      "frequency": 80176,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "sex_0613_01__de_fa",
+      "word_id": "sex_0613",
+      "sense_id": "sex_0613_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Geschlecht",
+      "target_word": "جنس",
+      "phonetic": "/ɡəˈʃlɛçt/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "der Zustand, männlich oder weiblich zu sein; Geschlecht",
+      "target_definition": "حالت مذکر یا مونث بودن؛ جنس",
+      "source_examples": [
+        "Bitte geben Sie Ihr Geschlecht an: männlich oder weiblich.",
+        "Es gibt zwei Geschlechter."
+      ],
+      "target_examples": [
+        "لطفاً جنسیت خود را مشخص کنید: مرد یا زن.",
+        "دو جنس وجود دارد."
+      ],
+      "synonyms": {
+        "source": [
+          "Geschlecht",
+          "Identität"
+        ],
+        "target": [
+          "جنسیت",
+          "هویت"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Androgynität"
+        ],
+        "target": [
+          "بی‌جنسیتی"
+        ]
+      },
+      "related_words": [
+        "sexual",
+        "sexy",
+        "gender"
+      ],
+      "frequency": 77309,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "sense_0632_01__de_fa",
+      "word_id": "sense_0632",
+      "sense_id": "sense_0632_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Sinn",
+      "target_word": "حس",
+      "phonetic": "/zɪn/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "eine der fünf körperlichen Fähigkeiten: Sehen, Hören, Riechen, Schmecken, Tasten",
+      "target_definition": "یکی از پنج توانایی فیزیکی: بینایی، شنوایی، بویایی، چشایی، لامسه",
+      "source_examples": [
+        "Sie hat einen guten Geruchssinn.",
+        "Die fünf Sinne sind wichtig."
+      ],
+      "target_examples": [
+        "او حس بویایی خوبی دارد.",
+        "پنج حس مهم هستند."
+      ],
+      "synonyms": {
+        "source": [
+          "Wahrnehmung",
+          "Gefühl",
+          "Intuition"
+        ],
+        "target": [
+          "ادراک",
+          "احساس"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Taubheit",
+          "Unempfindlichkeit"
+        ],
+        "target": [
+          "بی‌حسی",
+          "بی‌تفاوتی"
+        ]
+      },
+      "related_words": [
+        "sensible",
+        "sensitive",
+        "sensory"
+      ],
+      "frequency": 73637,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "sense_0632_02__de_fa",
+      "word_id": "sense_0632",
+      "sense_id": "sense_0632_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Gefühl",
+      "target_word": "احساس",
+      "phonetic": "/ɡəˈfyːl/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Body & Health",
+      "source_definition": "ein Gefühl oder Verständnis für etwas",
+      "target_definition": "احساس یا درک چیزی",
+      "source_examples": [
+        "Ich habe ein Gefühl des Verlustes.",
+        "Er hat keinen Orientierungssinn."
+      ],
+      "target_examples": [
+        "احساس از دست دادن دارم.",
+        "او حس جهت‌یابی ندارد."
+      ],
+      "synonyms": {
+        "source": [
+          "Gefühl",
+          "Eindruck",
+          "Ahnung"
+        ],
+        "target": [
+          "احساس",
+          "تصور"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Unsinn",
+          "Verwirrung"
+        ],
+        "target": [
+          "بی‌معنی",
+          "سردرگمی"
+        ]
+      },
+      "related_words": [
+        "sensible",
+        "sensitive",
+        "sensory"
+      ],
+      "frequency": 73637,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "voice_0638_01__de_fa",
+      "word_id": "voice_0638",
+      "sense_id": "voice_0638_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Stimme",
+      "target_word": "صدا",
+      "phonetic": "/ˈʃtɪmə/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "der Laut, den eine Person beim Sprechen oder Singen erzeugt",
+      "target_definition": "صدایی که یک شخص در هنگام صحبت یا آواز تولید می‌کند",
+      "source_examples": [
+        "Sie hat eine schöne Stimme.",
+        "Er erhob seine Stimme."
+      ],
+      "target_examples": [
+        "او صدای زیبایی دارد.",
+        "او صدای خود را بلند کرد."
+      ],
+      "synonyms": {
+        "source": [
+          "Stimme",
+          "Klang"
+        ],
+        "target": [
+          "صدا",
+          "آوا"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Schweigen",
+          "Stummheit"
+        ],
+        "target": [
+          "سکوت",
+          "لالی"
+        ]
+      },
+      "related_words": [
+        "vocal",
+        "voiceless",
+        "speak"
+      ],
+      "frequency": 72286,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "seeing_0664_01__de_fa",
+      "word_id": "seeing_0664",
+      "sense_id": "seeing_0664_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "sehend",
+      "target_word": "دیدن (حال)",
+      "phonetic": "/ˈzeːənt/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "Partizip Präsens von 'sehen' – mit den Augen wahrnehmen; treffen",
+      "target_definition": "حال استمراری 'دیدن' – درک کردن با چشم؛ ملاقات کردن",
+      "source_examples": [
+        "Ich sehe besser mit meiner neuen Brille.",
+        "Wir treffen heute Abend Freunde."
+      ],
+      "target_examples": [
+        "با عینک جدیدم بهتر می‌بینم.",
+        "امشب با دوستان ملاقات می‌کنیم."
+      ],
+      "synonyms": {
+        "source": [
+          "beobachtend",
+          "bemerkend"
+        ],
+        "target": [
+          "مشاهده کردن",
+          "متوجه شدن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ignorierend",
+          "verpassend"
+        ],
+        "target": [
+          "نادیده گرفتن",
+          "از دست دادن"
+        ]
+      },
+      "related_words": [
+        "see",
+        "seen",
+        "sight"
+      ],
+      "frequency": 67977,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "feet_0687_01__de_fa",
+      "word_id": "feet_0687",
+      "sense_id": "feet_0687_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Füße",
+      "target_word": "پاها",
+      "phonetic": "/ˈfyːsə/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "Plural von 'Fuß' – untere Teile des Beins zum Stehen und Gehen",
+      "target_definition": "جمع 'پا' – بخش‌های پایینی ساق پا که برای ایستادن و راه رفتن استفاده می‌شوند",
+      "source_examples": [
+        "Meine Füße sind kalt.",
+        "Er stand auf den Füßen."
+      ],
+      "target_examples": [
+        "پاهایم سرد است.",
+        "او روی پاهایش ایستاد."
+      ],
+      "synonyms": {
+        "source": [
+          "Füße"
+        ],
+        "target": [
+          "پاها"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Kopf",
+          "Hände"
+        ],
+        "target": [
+          "سر",
+          "دست‌ها"
+        ]
+      },
+      "related_words": [
+        "foot",
+        "footwear",
+        "leg"
+      ],
+      "frequency": 65155,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "eye_0698_01__de_fa",
+      "word_id": "eye_0698",
+      "sense_id": "eye_0698_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Auge",
+      "target_word": "چشم",
+      "phonetic": "/ˈaʊɡə/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "das Organ des Sehens bei Menschen und Tieren",
+      "target_definition": "اندام بینایی در انسان‌ها و حیوانات",
+      "source_examples": [
+        "Sie hat blaue Augen.",
+        "Schließ deine Augen."
+      ],
+      "target_examples": [
+        "او چشمان آبی دارد.",
+        "چشمانت را ببند."
+      ],
+      "synonyms": {
+        "source": [
+          "Auge",
+          "Sehorgan"
+        ],
+        "target": [
+          "چشم"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Blindheit"
+        ],
+        "target": [
+          "نابینایی"
+        ]
+      },
+      "related_words": [
+        "eyebrow",
+        "eyelash",
+        "sight"
+      ],
+      "frequency": 63149,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "tired_0718_01__de_fa",
+      "word_id": "tired_0718",
+      "sense_id": "tired_0718_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "müde",
+      "target_word": "خسته",
+      "phonetic": "/ˈmyːdə/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "das Bedürfnis nach Ruhe oder Schlaf habend; erschöpft",
+      "target_definition": "احساس نیاز به استراحت یا خواب؛ خسته",
+      "source_examples": [
+        "Ich bin sehr müde.",
+        "Sie sieht müde aus."
+      ],
+      "target_examples": [
+        "من خیلی خسته هستم.",
+        "او خسته به نظر می‌رسد."
+      ],
+      "synonyms": {
+        "source": [
+          "erschöpft",
+          "müde"
+        ],
+        "target": [
+          "خسته",
+          "کوفته"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "energiegeladen",
+          "ausgeruht"
+        ],
+        "target": [
+          "پر انرژی",
+          "سرحال"
+        ]
+      },
+      "related_words": [
+        "tire",
+        "tiresome",
+        "tiring"
+      ],
+      "frequency": 60654,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "tired_0718_02__de_fa",
+      "word_id": "tired_0718",
+      "sense_id": "tired_0718_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "überdrüssig",
+      "target_word": "خسته",
+      "phonetic": "/yːbɐˈdʁʏsɪç/, /laɪt/",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Body & Health",
+      "source_definition": "etwas leid sein; das Interesse verloren haben",
+      "target_definition": "از چیزی خسته شدن؛ از دست دادن علاقه",
+      "source_examples": [
+        "Ich habe es satt, das gleiche Essen zu essen."
+      ],
+      "target_examples": [
+        "از خوردن همان غذا خسته شدم."
+      ],
+      "synonyms": {
+        "source": [
+          "gelangweilt",
+          "satt"
+        ],
+        "target": [
+          "خسته",
+          "دل‌زده"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "interessiert",
+          "begeistert"
+        ],
+        "target": [
+          "مشتاق",
+          "علاقه‌مند"
+        ]
+      },
+      "related_words": [
+        "tire",
+        "tiresome",
+        "tiring"
+      ],
+      "frequency": 60654,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "pain_0719_01__de_fa",
+      "word_id": "pain_0719",
+      "sense_id": "pain_0719_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Schmerz",
+      "target_word": "درد",
+      "phonetic": "/ʃmɛʁts/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "körperliches Leiden oder Unbehagen, verursacht durch Verletzung oder Krankheit",
+      "target_definition": "رنج یا ناراحتی فیزیکی ناشی از آسیب یا بیماری",
+      "source_examples": [
+        "Ich habe Schmerzen im Rücken.",
+        "Der Schmerz ist sehr stark."
+      ],
+      "target_examples": [
+        "کمرم درد می‌کند.",
+        "درد خیلی شدید است."
+      ],
+      "synonyms": {
+        "source": [
+          "Schmerz",
+          "Qual"
+        ],
+        "target": [
+          "درد",
+          "رنج"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Vergnügen",
+          "Erleichterung"
+        ],
+        "target": [
+          "لذت",
+          "آرامش"
+        ]
+      },
+      "related_words": [
+        "painful",
+        "painless",
+        "pained"
+      ],
+      "frequency": 60448,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "pain_0719_02__de_fa",
+      "word_id": "pain_0719",
+      "sense_id": "pain_0719_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Kummer",
+      "target_word": "درد روحی",
+      "phonetic": "/ˈkʊmɐ/, /laɪt/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Body & Health",
+      "source_definition": "seelisches oder emotionales Leiden",
+      "target_definition": "رنج روحی یا عاطفی",
+      "source_examples": [
+        "Der Schmerz, einen geliebten Menschen zu verlieren, ist hart."
+      ],
+      "target_examples": [
+        "درد از دست دادن یک عزیز سخت است."
+      ],
+      "synonyms": {
+        "source": [
+          "Trauer",
+          "Leid"
+        ],
+        "target": [
+          "اندوه",
+          "غم"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Freude",
+          "Glück"
+        ],
+        "target": [
+          "شادی",
+          "خوشحالی"
+        ]
+      },
+      "related_words": [
+        "painful",
+        "painless",
+        "pained"
+      ],
+      "frequency": 60448,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "mouth_0746_01__de_fa",
+      "word_id": "mouth_0746",
+      "sense_id": "mouth_0746_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Mund",
+      "target_word": "دهان",
+      "phonetic": "/mʊnt/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "die Öffnung im Gesicht, die zum Essen, Sprechen und Atmen verwendet wird",
+      "target_definition": "دهانه صورت که برای خوردن، صحبت کردن و تنفس استفاده می‌شود",
+      "source_examples": [
+        "Öffne deinen Mund.",
+        "Sie hat ein breites Lächeln auf den Lippen."
+      ],
+      "target_examples": [
+        "دهانت را باز کن.",
+        "لبخندی پهن روی لب‌هایش دارد."
+      ],
+      "synonyms": {
+        "source": [
+          "Mund",
+          "Schnauze"
+        ],
+        "target": [
+          "دهان",
+          "لب"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Nase",
+          "Ohr"
+        ],
+        "target": [
+          "بینی",
+          "گوش"
+        ]
+      },
+      "related_words": [
+        "mouthful",
+        "mouthwash",
+        "oral"
+      ],
+      "frequency": 57306,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

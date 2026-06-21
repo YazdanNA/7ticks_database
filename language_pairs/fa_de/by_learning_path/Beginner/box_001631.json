@@ -1,0 +1,2686 @@
+{
+  "box_id": "box_001631",
+  "title": "Beginner Part 27",
+  "language_pair": "fa_de",
+  "category": "by_learning_path",
+  "level": null,
+  "topic": null,
+  "part_number": 27,
+  "card_count": 50,
+  "created_at": "2026-06-21T10:39:59.697619+00:00",
+  "cards": [
+    {
+      "card_id": "match_1131_01__fa_de",
+      "word_id": "match_1131",
+      "sense_id": "match_1131_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "مسابقه",
+      "target_word": "Spiel",
+      "phonetic": "/mosɑbæɣe/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Actions & Processes",
+      "source_definition": "یک مسابقه یا بازی؛ یک چوب کوچک برای روشن کردن آتش",
+      "target_definition": "ein Wettkampf oder Spiel; ein kleines Stäbchen zum Anzünden eines Feuers",
+      "source_examples": [
+        "ما مسابقه را بردیم.",
+        "او یک کبریت روشن کرد."
+      ],
+      "target_examples": [
+        "Wir haben das Spiel gewonnen.",
+        "Er zündete ein Streichholz an."
+      ],
+      "synonyms": {
+        "source": [
+          "مسابقه",
+          "بازی"
+        ],
+        "target": [
+          "Spiel",
+          "Wettkampf"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "کار",
+          "استراحت"
+        ],
+        "target": [
+          "Arbeit",
+          "Ruhe"
+        ]
+      },
+      "related_words": [
+        "matchless",
+        "matching",
+        "game"
+      ],
+      "frequency": 34815,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "match_1131_02__fa_de",
+      "word_id": "match_1131",
+      "sense_id": "match_1131_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "مطابقت داشتن",
+      "target_word": "übereinstimmen",
+      "phonetic": "/motɑbæɣæt dɑʃtæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Actions & Processes",
+      "source_definition": "برابر یا مطابق با چیزی بودن",
+      "target_definition": "gleich oder entsprechend sein",
+      "source_examples": [
+        "این کفش‌ها با لباست هماهنگ هستند.",
+        "رنگ‌ها هماهنگ نیستند."
+      ],
+      "target_examples": [
+        "Diese Schuhe passen zu deinem Kleid.",
+        "Die Farben stimmen nicht überein."
+      ],
+      "synonyms": {
+        "source": [
+          "متناسب بودن",
+          "هماهنگ بودن"
+        ],
+        "target": [
+          "übereinstimmen",
+          "passen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ناهماهنگ بودن",
+          "متفاوت بودن"
+        ],
+        "target": [
+          "nicht passen",
+          "abweichen"
+        ]
+      },
+      "related_words": [
+        "matchless",
+        "matching",
+        "game"
+      ],
+      "frequency": 34815,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "nervous_1132_01__fa_de",
+      "word_id": "nervous_1132",
+      "sense_id": "nervous_1132_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "عصبی",
+      "target_word": "nervös",
+      "phonetic": "/æsæbi/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "نگران و مضطرب؛ به راحتی می‌ترسد",
+      "target_definition": "besorgt und ängstlich; leicht zu erschrecken",
+      "source_examples": [
+        "او قبل از امتحانات عصبی می‌شود.",
+        "او خنده‌ای عصبی کرد."
+      ],
+      "target_examples": [
+        "Sie ist vor Prüfungen nervös.",
+        "Er lachte nervös."
+      ],
+      "synonyms": {
+        "source": [
+          "مضطرب",
+          "تنش"
+        ],
+        "target": [
+          "besorgt",
+          "angespannt"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "آرام",
+          "آسوده"
+        ],
+        "target": [
+          "ruhig",
+          "entspannt"
+        ]
+      },
+      "related_words": [
+        "nervously",
+        "nervousness",
+        "anxiety"
+      ],
+      "frequency": 34755,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "final_1133_01__fa_de",
+      "word_id": "final_1133",
+      "sense_id": "final_1133_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "نهایی",
+      "target_word": "final",
+      "phonetic": "/næhɑji/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "آخرین؛ پایانی؛ قابل تغییر نیست",
+      "target_definition": "letzt; abschließend; nicht zu ändern",
+      "source_examples": [
+        "این فصل آخر است.",
+        "تصمیم نهایی من گرفته شده است."
+      ],
+      "target_examples": [
+        "Das ist das letzte Kapitel.",
+        "Meine endgültige Entscheidung ist getroffen."
+      ],
+      "synonyms": {
+        "source": [
+          "آخرین",
+          "قطعی"
+        ],
+        "target": [
+          "letzt",
+          "endgültig"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "اولین",
+          "ابتدایی"
+        ],
+        "target": [
+          "erste",
+          "anfänglich"
+        ]
+      },
+      "related_words": [
+        "finally",
+        "finalize",
+        "last"
+      ],
+      "frequency": 34739,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "final_1133_02__fa_de",
+      "word_id": "final_1133",
+      "sense_id": "final_1133_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "امتحان نهایی",
+      "target_word": "Abschlussprüfung",
+      "phonetic": "/emtehɑn næhɑji/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "آخرین امتحان یک دوره (اغلب جمع)",
+      "target_definition": "die letzte Prüfung eines Kurses (oft Plural)",
+      "source_examples": [
+        "من هفته آینده امتحان نهایی دارم.",
+        "او امتحان نهایی خود را قبول شد."
+      ],
+      "target_examples": [
+        "Ich habe nächste Woche Abschlussprüfungen.",
+        "Sie bestand ihre Abschlussprüfungen."
+      ],
+      "synonyms": {
+        "source": [
+          "امتحان",
+          "آزمون"
+        ],
+        "target": [
+          "Prüfung",
+          "Test"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "امتحان میان‌ترم",
+          "آزمون آزمایشی"
+        ],
+        "target": [
+          "Zwischenprüfung",
+          "Probeprüfung"
+        ]
+      },
+      "related_words": [
+        "finally",
+        "finalize",
+        "last"
+      ],
+      "frequency": 34739,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "choose_1134_01__fa_de",
+      "word_id": "choose_1134",
+      "sense_id": "choose_1134_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "انتخاب کردن",
+      "target_word": "wählen",
+      "phonetic": "/enteχɑb kærdæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Actions & Processes",
+      "source_definition": "انتخاب کردن چیزی از بین چند گزینه",
+      "target_definition": "etwas aus einer Reihe von Alternativen auswählen oder wählen",
+      "source_examples": [
+        "من قرمز را انتخاب می‌کنم.",
+        "او تصمیم گرفت پزشکی بخواند."
+      ],
+      "target_examples": [
+        "Ich wähle das rote.",
+        "Sie wählte Medizin zu studieren."
+      ],
+      "synonyms": {
+        "source": [
+          "انتخاب کردن",
+          "برگزیدن"
+        ],
+        "target": [
+          "auswählen",
+          "wählen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "رد کردن",
+          "امتناع"
+        ],
+        "target": [
+          "ablehnen",
+          "verweigern"
+        ]
+      },
+      "related_words": [
+        "choice",
+        "chosen",
+        "select"
+      ],
+      "frequency": 34660,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "smoke_1135_01__fa_de",
+      "word_id": "smoke_1135",
+      "sense_id": "smoke_1135_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "دود",
+      "target_word": "Rauch",
+      "phonetic": "/dud/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Weather & Nature",
+      "source_definition": "تعلیق قابل مشاهده ذرات در هوا که در اثر سوختن ایجاد می‌شود",
+      "target_definition": "eine sichtbare Suspension von Partikeln in der Luft, die durch Verbrennung entsteht",
+      "source_examples": [
+        "دود از دودکش بلند شد.",
+        "دود را در دوردست می‌دیدم."
+      ],
+      "target_examples": [
+        "Rauch stieg aus dem Schornstein auf.",
+        "Ich konnte Rauch in der Ferne sehen."
+      ],
+      "synonyms": {
+        "source": [
+          "دود",
+          "مه"
+        ],
+        "target": [
+          "Dunst",
+          "Qualm"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "هوای تازه",
+          "شفافیت"
+        ],
+        "target": [
+          "frische Luft",
+          "Klarheit"
+        ]
+      },
+      "related_words": [
+        "smoking",
+        "smoker",
+        "smoky"
+      ],
+      "frequency": 34573,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "smoke_1135_02__fa_de",
+      "word_id": "smoke_1135",
+      "sense_id": "smoke_1135_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "سیگار کشیدن",
+      "target_word": "rauchen",
+      "phonetic": "/sigɑr keʃidæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Weather & Nature",
+      "source_definition": "دود سیگار و غیره را استنشاق و بازدم کردن؛ دود تولید کردن",
+      "target_definition": "Rauch von einer Zigarette usw. einatmen und ausatmen; Rauch abgeben",
+      "source_examples": [
+        "او سیگار می‌کشد.",
+        "دودکش دود می‌کند."
+      ],
+      "target_examples": [
+        "Er raucht eine Zigarette.",
+        "Der Schornstein raucht."
+      ],
+      "synonyms": {
+        "source": [
+          "دود کردن",
+          "استنشاق"
+        ],
+        "target": [
+          "rauchen",
+          "paffen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "خاموش کردن",
+          "از بین بردن"
+        ],
+        "target": [
+          "ausmachen",
+          "löschen"
+        ]
+      },
+      "related_words": [
+        "smoking",
+        "smoker",
+        "smoky"
+      ],
+      "frequency": 34573,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "orders_1136_01__fa_de",
+      "word_id": "orders_1136",
+      "sense_id": "orders_1136_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "دستورات",
+      "target_word": "Befehle",
+      "phonetic": "/dosturɑt/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Actions & Processes",
+      "source_definition": "جمع 'دستور' – دستورات؛ سفارشات کالا",
+      "target_definition": "Plural von 'Befehl' – Befehle; Bestellungen",
+      "source_examples": [
+        "او به سربازانش دستور داد.",
+        "ما سفارشات زیادی برای محصول جدید دریافت کردیم."
+      ],
+      "target_examples": [
+        "Er gab seinen Soldaten Befehle.",
+        "Wir erhielten viele Bestellungen für das neue Produkt."
+      ],
+      "synonyms": {
+        "source": [
+          "دستورات",
+          "درخواست‌ها"
+        ],
+        "target": [
+          "Befehle",
+          "Aufträge"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "درخواست‌ها",
+          "پیشنهادها"
+        ],
+        "target": [
+          "Bitten",
+          "Vorschläge"
+        ]
+      },
+      "related_words": [
+        "order",
+        "command",
+        "request"
+      ],
+      "frequency": 34567,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "orders_1136_02__fa_de",
+      "word_id": "orders_1136",
+      "sense_id": "orders_1136_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "دستور می‌دهد",
+      "target_word": "befiehlt",
+      "phonetic": "/dostur mi dæhæd/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Actions & Processes",
+      "source_definition": "سوم شخص مفرد 'دستور دادن' – دستور می‌دهد؛ کالا سفارش می‌دهد",
+      "target_definition": "dritte Person Singular von 'bestellen' – gibt einen Befehl; bestellt Waren",
+      "source_examples": [
+        "او به تیمش دستور می‌دهد که سخت کار کنند.",
+        "او پیتزا سفارش می‌دهد."
+      ],
+      "target_examples": [
+        "Er befiehlt seinem Team, hart zu arbeiten.",
+        "Sie bestellt eine Pizza."
+      ],
+      "synonyms": {
+        "source": [
+          "دستور می‌دهد",
+          "سفارش می‌دهد"
+        ],
+        "target": [
+          "befiehlt",
+          "bestellt"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "اطاعت می‌کند",
+          "لغو می‌کند"
+        ],
+        "target": [
+          "gehorcht",
+          "storniert"
+        ]
+      },
+      "related_words": [
+        "order",
+        "command",
+        "request"
+      ],
+      "frequency": 34567,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "otherwise_1137_01__fa_de",
+      "word_id": "otherwise_1137",
+      "sense_id": "otherwise_1137_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "در غیر این صورت",
+      "target_word": "andernfalls",
+      "phonetic": "/dær ɣejre in suræt/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "به روش دیگر؛ در غیر این صورت؛ جدای از آن",
+      "target_definition": "anders; wenn nicht; abgesehen davon",
+      "source_examples": [
+        "باید الان بروی، در غیر این صورت دیر می‌رسی.",
+        "او به روش دیگری مشغول است."
+      ],
+      "target_examples": [
+        "Du solltest jetzt gehen, sonst wirst du zu spät sein.",
+        "Er ist anderweitig beschäftigt."
+      ],
+      "synonyms": {
+        "source": [
+          "وگرنه",
+          "جز این"
+        ],
+        "target": [
+          "sonst",
+          "andernfalls"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بنابراین",
+          "در نتیجه"
+        ],
+        "target": [
+          "deshalb",
+          "folglich"
+        ]
+      },
+      "related_words": [
+        "else",
+        "if not",
+        "different"
+      ],
+      "frequency": 34540,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "books_1138_01__fa_de",
+      "word_id": "books_1138",
+      "sense_id": "books_1138_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "کتاب‌ها",
+      "target_word": "Bücher",
+      "phonetic": "/ketɑb hɑ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Education & Learning",
+      "source_definition": "جمع 'کتاب' – آثار نوشته شده؛ حساب‌ها",
+      "target_definition": "Plural von 'Buch' – schriftliche Werke; Konten",
+      "source_examples": [
+        "من عاشق خواندن کتاب هستم.",
+        "حسابدار کتاب‌ها را نگهداری می‌کند."
+      ],
+      "target_examples": [
+        "Ich liebe es, Bücher zu lesen.",
+        "Der Buchhalter führt die Bücher."
+      ],
+      "synonyms": {
+        "source": [
+          "کتاب‌ها",
+          "جلدها"
+        ],
+        "target": [
+          "Bücher",
+          "Bände"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "کتاب‌های الکترونیک",
+          "دیجیتال"
+        ],
+        "target": [
+          "E-Books",
+          "digital"
+        ]
+      },
+      "related_words": [
+        "book",
+        "reading",
+        "library"
+      ],
+      "frequency": 34474,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "blame_1139_01__fa_de",
+      "word_id": "blame_1139",
+      "sense_id": "blame_1139_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "سرزنش کردن",
+      "target_word": "beschuldigen",
+      "phonetic": "/særzenʃ kærdæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "مسئول یک خطا یا اشتباه دانستن",
+      "target_definition": "für einen Fehler oder ein Unrecht verantwortlich machen",
+      "source_examples": [
+        "من را سرزنش نکن!",
+        "او او را به خاطر تصادف سرزنش کرد."
+      ],
+      "target_examples": [
+        "Gib mir nicht die Schuld!",
+        "Sie gab ihm die Schuld für den Unfall."
+      ],
+      "synonyms": {
+        "source": [
+          "متهم کردن",
+          "مورد انتقاد قرار دادن"
+        ],
+        "target": [
+          "anklagen",
+          "tadeln"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ستایش کردن",
+          "تحسین کردن"
+        ],
+        "target": [
+          "loben",
+          "empfehlen"
+        ]
+      },
+      "related_words": [
+        "blameless",
+        "accusation",
+        "fault"
+      ],
+      "frequency": 34451,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "blame_1139_02__fa_de",
+      "word_id": "blame_1139",
+      "sense_id": "blame_1139_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "تقصیر",
+      "target_word": "Schuld",
+      "phonetic": "/tæɣsir/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "مسئولیت یک خطا یا اشتباه",
+      "target_definition": "Verantwortung für einen Fehler oder ein Verschulden",
+      "source_examples": [
+        "او تقصیر شکست را پذیرفت.",
+        "تقصیر با من است."
+      ],
+      "target_examples": [
+        "Er übernahm die Schuld für das Scheitern.",
+        "Die Schuld liegt bei mir."
+      ],
+      "synonyms": {
+        "source": [
+          "مسئولیت",
+          "خطا"
+        ],
+        "target": [
+          "Verantwortlichkeit",
+          "Schuld"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "اعتبار",
+          "ستایش"
+        ],
+        "target": [
+          "Verdienst",
+          "Lob"
+        ]
+      },
+      "related_words": [
+        "blameless",
+        "accusation",
+        "fault"
+      ],
+      "frequency": 34451,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "press_1140_01__fa_de",
+      "word_id": "press_1140",
+      "sense_id": "press_1140_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "فشار دادن",
+      "target_word": "drücken",
+      "phonetic": "/feʃɑr dɑdæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Actions & Processes",
+      "source_definition": "با فشار محکم به چیزی زدن",
+      "target_definition": "fest gegen etwas drücken",
+      "source_examples": [
+        "دکمه را فشار بده.",
+        "او زنگ در را فشار داد."
+      ],
+      "target_examples": [
+        "Drücke den Knopf.",
+        "Sie drückte die Klingel."
+      ],
+      "synonyms": {
+        "source": [
+          "فشار دادن",
+          "چلاندن"
+        ],
+        "target": [
+          "drücken",
+          "quetschen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "کشیدن",
+          "رها کردن"
+        ],
+        "target": [
+          "ziehen",
+          "loslassen"
+        ]
+      },
+      "related_words": [
+        "pressure",
+        "pressing",
+        "push"
+      ],
+      "frequency": 34451,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "press_1140_02__fa_de",
+      "word_id": "press_1140",
+      "sense_id": "press_1140_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "مطبوعات",
+      "target_word": "Presse",
+      "phonetic": "/mætbu'æt/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Actions & Processes",
+      "source_definition": "دستگاه پرس؛ رسانه‌ها (روزنامه‌ها، مجلات)",
+      "target_definition": "eine Maschine zum Pressen; die Medien (Zeitungen, Magazine)",
+      "source_examples": [
+        "مطبوعات بیرون دادگاه جمع شدند.",
+        "او برای روغن‌گیری از پرس استفاده کرد."
+      ],
+      "target_examples": [
+        "Die Presse versammelte sich vor dem Gericht.",
+        "Er benutzte eine Presse, um Öl zu gewinnen."
+      ],
+      "synonyms": {
+        "source": [
+          "رسانه‌ها",
+          "دستگاه"
+        ],
+        "target": [
+          "Medien",
+          "Maschine"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "فرد",
+          "دستی"
+        ],
+        "target": [
+          "Einzelperson",
+          "manuell"
+        ]
+      },
+      "related_words": [
+        "pressure",
+        "pressing",
+        "push"
+      ],
+      "frequency": 34451,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "ls_1141_01__fa_de",
+      "word_id": "ls_1141",
+      "sense_id": "ls_1141_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "ال‌ها",
+      "target_word": "ls",
+      "phonetic": "/el hɑ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Other",
+      "source_definition": "جمع حرف 'ال'",
+      "target_definition": "Plural des Buchstabens 'l'",
+      "source_examples": [
+        "در این کلمه سه 'ال' وجود دارد."
+      ],
+      "target_examples": [
+        "Es gibt drei 'l's in dem Wort."
+      ],
+      "synonyms": {
+        "source": [],
+        "target": []
+      },
+      "antonyms": {
+        "source": [],
+        "target": []
+      },
+      "related_words": [
+        "letter",
+        "alphabet",
+        "l"
+      ],
+      "frequency": 34387,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "decide_1142_01__fa_de",
+      "word_id": "decide_1142",
+      "sense_id": "decide_1142_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "تصمیم گرفتن",
+      "target_word": "entscheiden",
+      "phonetic": "/tæs'mim ɡereftæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Actions & Processes",
+      "source_definition": "انتخاب کردن یا به نتیجه رسیدن",
+      "target_definition": "eine Wahl treffen oder zu einem Schluss kommen",
+      "source_examples": [
+        "باید الان تصمیم بگیرم.",
+        "او تصمیم گرفت شغل را بپذیرد."
+      ],
+      "target_examples": [
+        "Ich muss jetzt entscheiden.",
+        "Sie entschied sich, den Job anzunehmen."
+      ],
+      "synonyms": {
+        "source": [
+          "انتخاب کردن",
+          "مشخص کردن"
+        ],
+        "target": [
+          "entscheiden",
+          "bestimmen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "مردد بودن",
+          "به تعویق انداختن"
+        ],
+        "target": [
+          "zögern",
+          "verschieben"
+        ]
+      },
+      "related_words": [
+        "decision",
+        "decisive",
+        "choose"
+      ],
+      "frequency": 34342,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "drugs_1143_01__fa_de",
+      "word_id": "drugs_1143",
+      "sense_id": "drugs_1143_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "مواد مخدر",
+      "target_word": "Drogen",
+      "phonetic": "/mavɑdde mohædder/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "جمع 'دارو' – مواد مورد استفاده به عنوان دارو یا مواد غیرقانونی",
+      "target_definition": "Plural von 'Drug' – Substanzen, die als Medikamente oder illegale Substanzen verwendet werden",
+      "source_examples": [
+        "پزشکان برای درمان بیماری‌ها دارو تجویز می‌کنند.",
+        "او به دلیل فروش مواد مخدر دستگیر شد."
+      ],
+      "target_examples": [
+        "Ärzte verschreiben Medikamente zur Behandlung von Krankheiten.",
+        "Er wurde wegen Drogenhandels verhaftet."
+      ],
+      "synonyms": {
+        "source": [
+          "داروها",
+          "مخدرها"
+        ],
+        "target": [
+          "Medikamente",
+          "Betäubungsmittel"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "داروهای مجاز",
+          "نسخه‌ها"
+        ],
+        "target": [
+          "Arzneimittel",
+          "Verschreibungen"
+        ]
+      },
+      "related_words": [
+        "drug",
+        "pharmacy",
+        "medication"
+      ],
+      "frequency": 34330,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "hadn_1144_01__fa_de",
+      "word_id": "hadn_1144",
+      "sense_id": "hadn_1144_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "نداشته بود",
+      "target_word": "hatte nicht",
+      "phonetic": "/nædɑʃte bud/",
+      "part_of_speech": "verb (contraction)",
+      "level": "A1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "مخفف 'had not'",
+      "target_definition": "Verkürzung von 'had not'",
+      "source_examples": [
+        "من او را قبل از این ندیده بودم.",
+        "او صبحانه نخورده بود."
+      ],
+      "target_examples": [
+        "Ich hatte ihn nicht gesehen.",
+        "Sie hatte kein Frühstück gegessen."
+      ],
+      "synonyms": {
+        "source": [
+          "نداشت"
+        ],
+        "target": [
+          "hatte nicht"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "داشت"
+        ],
+        "target": [
+          "hatte"
+        ]
+      },
+      "related_words": [
+        "had",
+        "not",
+        "hadn't"
+      ],
+      "frequency": 34248,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "max_1145_01__fa_de",
+      "word_id": "max_1145",
+      "sense_id": "max_1145_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "حداکثر",
+      "target_word": "Max",
+      "phonetic": "/hædɑksær/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "مخفف 'حداکثر'؛ بالاترین مقدار یا سطح",
+      "target_definition": "Kurzform von Maximum; die höchste Menge oder Stufe",
+      "source_examples": [
+        "دما حداکثر به ۳۰ درجه سانتی‌گراد خواهد رسید.",
+        "او با حداکثر ظرفیت کار می‌کند."
+      ],
+      "target_examples": [
+        "Die Temperatur wird maximal 30°C erreichen.",
+        "Er arbeitet mit voller Kapazität."
+      ],
+      "synonyms": {
+        "source": [
+          "حداکثر",
+          "بیشترین"
+        ],
+        "target": [
+          "Maximum",
+          "Spitze"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "حداقل"
+        ],
+        "target": [
+          "Minimum"
+        ]
+      },
+      "related_words": [
+        "maximum",
+        "min",
+        "full"
+      ],
+      "frequency": 34245,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "max_1145_02__fa_de",
+      "word_id": "max_1145",
+      "sense_id": "max_1145_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "حداکثری",
+      "target_word": "maximal",
+      "phonetic": "/hædɑksæri/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "حداکثر؛ بیشترین",
+      "target_definition": "maximal; größte",
+      "source_examples": [
+        "حداکثر سرعت ۱۰۰ کیلومتر بر ساعت است."
+      ],
+      "target_examples": [
+        "Die Höchstgeschwindigkeit beträgt 100 km/h."
+      ],
+      "synonyms": {
+        "source": [
+          "حداکثر",
+          "بالاترین"
+        ],
+        "target": [
+          "maximal",
+          "höchst"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "حداقل",
+          "پایین"
+        ],
+        "target": [
+          "minimal",
+          "niedrig"
+        ]
+      },
+      "related_words": [
+        "maximum",
+        "min",
+        "full"
+      ],
+      "frequency": 34245,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "themselves_1146_01__fa_de",
+      "word_id": "themselves_1146",
+      "sense_id": "themselves_1146_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "خودشان",
+      "target_word": "sich selbst",
+      "phonetic": "/xodeʃɑn/",
+      "part_of_speech": "pronoun",
+      "level": "A1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "شکل انعکاسی 'آنها' – به عنوان مفعول فعل یا حرف اضافه برای اشاره به همان افراد",
+      "target_definition": "Reflexivform von 'sie' – wird als Objekt eines Verbs oder einer Präposition verwendet, das sich auf dieselben Personen bezieht",
+      "source_examples": [
+        "آنها به خودشان صدمه زدند.",
+        "آنها خودشان این کار را کردند."
+      ],
+      "target_examples": [
+        "Sie haben sich verletzt.",
+        "Sie haben es selbst gemacht."
+      ],
+      "synonyms": {
+        "source": [
+          "خودشان",
+          "به تنهایی"
+        ],
+        "target": [
+          "sich selbst",
+          "eigenhändig"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "دیگران",
+          "کسی دیگر"
+        ],
+        "target": [
+          "andere",
+          "jemand anders"
+        ]
+      },
+      "related_words": [
+        "they",
+        "them",
+        "their"
+      ],
+      "frequency": 34219,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "smile_1147_01__fa_de",
+      "word_id": "smile_1147",
+      "sense_id": "smile_1147_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "لبخند زدن",
+      "target_word": "lächeln",
+      "phonetic": "/lebχænd zædæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "با بالا بردن گوشه‌های لب به سمت بالا لبخند زدن",
+      "target_definition": "ein Lächeln formen, indem man die Mundwinkel nach oben biegt",
+      "source_examples": [
+        "او به من لبخند زد.",
+        "او همیشه لبخند می‌زند."
+      ],
+      "target_examples": [
+        "Sie lächelte mich an.",
+        "Er lächelt immer."
+      ],
+      "synonyms": {
+        "source": [
+          "لبخند زدن",
+          "تبسم کردن"
+        ],
+        "target": [
+          "lächeln",
+          "strahlen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "اخم کردن",
+          "قوزک"
+        ],
+        "target": [
+          "runzeln",
+          "grimassieren"
+        ]
+      },
+      "related_words": [
+        "smiling",
+        "smiley",
+        "happy"
+      ],
+      "frequency": 34218,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "smile_1147_02__fa_de",
+      "word_id": "smile_1147",
+      "sense_id": "smile_1147_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "لبخند",
+      "target_word": "Lächeln",
+      "phonetic": "/lebχænd/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "حالتی در چهره که نشان‌دهنده خوشحالی یا لذت است",
+      "target_definition": "ein Gesichtsausdruck, der Glück oder Freude zeigt",
+      "source_examples": [
+        "او به من لبخندی گرم زد.",
+        "لبخند او مسری است."
+      ],
+      "target_examples": [
+        "Sie schenkte mir ein warmes Lächeln.",
+        "Sein Lächeln ist ansteckend."
+      ],
+      "synonyms": {
+        "source": [
+          "لبخند",
+          "تبسم"
+        ],
+        "target": [
+          "Lächeln",
+          "Strahl"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "اخم",
+          "قهر"
+        ],
+        "target": [
+          "Stirnrunzeln",
+          "finsteres Gesicht"
+        ]
+      },
+      "related_words": [
+        "smiling",
+        "smiley",
+        "happy"
+      ],
+      "frequency": 34218,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "type_1148_01__fa_de",
+      "word_id": "type_1148",
+      "sense_id": "type_1148_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "نوع",
+      "target_word": "Typ",
+      "phonetic": "/no'/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "یک دسته یا نوع از شخص یا چیز",
+      "target_definition": "eine Kategorie oder Art von Person oder Sache",
+      "source_examples": [
+        "چه نوع ماشینی سوار می‌شوی؟",
+        "من این نوع موسیقی را دوست ندارم."
+      ],
+      "target_examples": [
+        "Was für ein Auto fährst du?",
+        "Ich mag diese Art von Musik nicht."
+      ],
+      "synonyms": {
+        "source": [
+          "گونه",
+          "دسته"
+        ],
+        "target": [
+          "Art",
+          "Sorte"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "فردی",
+          "منحصر به فرد"
+        ],
+        "target": [
+          "einzigartig",
+          "individuell"
+        ]
+      },
+      "related_words": [
+        "typical",
+        "typist",
+        "keyboard"
+      ],
+      "frequency": 34177,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "type_1148_02__fa_de",
+      "word_id": "type_1148",
+      "sense_id": "type_1148_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "تایپ کردن",
+      "target_word": "tippen",
+      "phonetic": "/tɑip kærdæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "با صفحه کلید نوشتن",
+      "target_definition": "mit einer Tastatur schreiben",
+      "source_examples": [
+        "او سریع تایپ می‌کند.",
+        "باید یک نامه تایپ کنم."
+      ],
+      "target_examples": [
+        "Sie tippt schnell.",
+        "Ich muss einen Brief schreiben."
+      ],
+      "synonyms": {
+        "source": [
+          "تایپ کردن",
+          "کیبورد"
+        ],
+        "target": [
+          "tippen",
+          "tasten"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "دست‌نویس",
+          "نوشتن"
+        ],
+        "target": [
+          "handschriftlich schreiben",
+          "schreiben"
+        ]
+      },
+      "related_words": [
+        "typical",
+        "typist",
+        "keyboard"
+      ],
+      "frequency": 34177,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "ow_1149_01__fa_de",
+      "word_id": "ow_1149",
+      "sense_id": "ow_1149_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "آخ",
+      "target_word": "aua",
+      "phonetic": "/ɑx/",
+      "part_of_speech": "interjection",
+      "level": "A1",
+      "topic": "Communication",
+      "source_definition": "برای ابراز درد ناگهانی استفاده می‌شود",
+      "target_definition": "wird verwendet, um plötzlichen Schmerz auszudrücken",
+      "source_examples": [
+        "آخ! درد گرفت.",
+        "آخ، انگشت پام خورد!"
+      ],
+      "target_examples": [
+        "Aua! Das tut weh.",
+        "Aua, ich habe mir den Zeh gestoßen!"
+      ],
+      "synonyms": {
+        "source": [
+          "آخ",
+          "اوچ"
+        ],
+        "target": [
+          "aua",
+          "autsch"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "آه",
+          "آسودگی"
+        ],
+        "target": [
+          "puh",
+          "Erleichterung"
+        ]
+      },
+      "related_words": [
+        "ouch",
+        "pain",
+        "wince"
+      ],
+      "frequency": 34146,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "gay_1150_01__fa_de",
+      "word_id": "gay_1150",
+      "sense_id": "gay_1150_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "شاد",
+      "target_word": "fröhlich",
+      "phonetic": "/ʃɑd/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "شاد و خوشحال (قدیمی)؛ همجنس‌گرا",
+      "target_definition": "fröhlich und vergnügt (veraltet); homosexuell",
+      "source_examples": [
+        "آنها در مهمانی خوش گذشت (قدیمی).",
+        "او آشکارا همجنس‌گرا است."
+      ],
+      "target_examples": [
+        "Sie hatten eine fröhliche Zeit auf der Party (veraltet).",
+        "Er ist offen schwul."
+      ],
+      "synonyms": {
+        "source": [
+          "شاد",
+          "همجنس‌گرا",
+          "لزبین"
+        ],
+        "target": [
+          "fröhlich",
+          "homosexuell",
+          "lesbisch"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "غمگین",
+          "دگرجنس‌گرا"
+        ],
+        "target": [
+          "traurig",
+          "heterosexuell"
+        ]
+      },
+      "related_words": [
+        "gayness",
+        "homosexual",
+        "lesbian"
+      ],
+      "frequency": 34137,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "gay_1150_02__fa_de",
+      "word_id": "gay_1150",
+      "sense_id": "gay_1150_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "همجنس‌گرا",
+      "target_word": "Schwuler",
+      "phonetic": "/hæmdʒens ɡerɑ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "یک فرد همجنس‌گرا (معمولاً مرد)",
+      "target_definition": "eine homosexuelle Person (meist männlich)",
+      "source_examples": [
+        "جامعه همجنس‌گرایان فعال است."
+      ],
+      "target_examples": [
+        "Die Schwulengemeinschaft ist aktiv."
+      ],
+      "synonyms": {
+        "source": [
+          "همجنس‌گرا",
+          "لزبین"
+        ],
+        "target": [
+          "Homosexueller",
+          "Lesbe"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "دگرجنس‌گرا"
+        ],
+        "target": [
+          "Heterosexueller"
+        ]
+      },
+      "related_words": [
+        "gayness",
+        "homosexual",
+        "lesbian"
+      ],
+      "frequency": 34137,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "picked_1151_01__fa_de",
+      "word_id": "picked_1151",
+      "sense_id": "picked_1151_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "انتخاب کرد",
+      "target_word": "pflückte",
+      "phonetic": "/entexɒb kærd/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Actions & Processes",
+      "source_definition": "گذشتهٔ 'انتخاب کردن' – انتخاب کرد یا برگزید؛ جمع کرد",
+      "target_definition": "Vergangenheit von 'pflücken' – wählte oder auswählen; sammelte",
+      "source_examples": [
+        "او لباس قرمز را انتخاب کرد.",
+        "او در باغ گل چید."
+      ],
+      "target_examples": [
+        "Sie wählte das rote Kleid.",
+        "Er pflückte Blumen im Garten."
+      ],
+      "synonyms": {
+        "source": [
+          "انتخاب کرد",
+          "برگزید"
+        ],
+        "target": [
+          "wählte",
+          "ausgesucht"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "رد کرد",
+          "نادیده گرفت"
+        ],
+        "target": [
+          "ablehnen",
+          "ignorieren"
+        ]
+      },
+      "related_words": [
+        "pick",
+        "choosing",
+        "selection"
+      ],
+      "frequency": 34081,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "mission_1152_01__fa_de",
+      "word_id": "mission_1152",
+      "sense_id": "mission_1152_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "ماموریت",
+      "target_word": "Mission",
+      "phonetic": "/mɒmurijæt/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "یک وظیفه یا مأموریت مهم، اغلب نظامی یا مذهبی",
+      "target_definition": "eine wichtige Aufgabe oder Pflicht, oft militärisch oder religiös",
+      "source_examples": [
+        "سربازان مأموریت خود را به پایان رساندند."
+      ],
+      "target_examples": [
+        "Die Soldaten erfüllten ihre Mission."
+      ],
+      "synonyms": {
+        "source": [
+          "وظیفه",
+          "ماموریت"
+        ],
+        "target": [
+          "Aufgabe",
+          "Auftrag"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "فراغت",
+          "بیکاری"
+        ],
+        "target": [
+          "Muße",
+          "Untätigkeit"
+        ]
+      },
+      "related_words": [
+        "missionary",
+        "task",
+        "duty"
+      ],
+      "frequency": 34040,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "favor_1153_01__fa_de",
+      "word_id": "favor_1153",
+      "sense_id": "favor_1153_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "لطف",
+      "target_word": "Gefallen",
+      "phonetic": "/lofæt/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Actions & Processes",
+      "source_definition": "یک عمل مهربانانه یا مفید؛ تأیید یا حمایت",
+      "target_definition": "eine freundliche oder hilfreiche Handlung; Zustimmung oder Unterstützung",
+      "source_examples": [
+        "می‌توانی یک لطف در حق من بکنی؟",
+        "او موافق این طرح است."
+      ],
+      "target_examples": [
+        "Kannst du mir einen Gefallen tun?",
+        "Er ist für den Plan."
+      ],
+      "synonyms": {
+        "source": [
+          "محبت",
+          "موافقت"
+        ],
+        "target": [
+          "Gefälligkeit",
+          "Zustimmung"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بی‌محبتی",
+          "مخالفت"
+        ],
+        "target": [
+          "Gefälligkeit",
+          "Missbilligung"
+        ]
+      },
+      "related_words": [
+        "favorable",
+        "favorite",
+        "kindness"
+      ],
+      "frequency": 33983,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "nick_1154_01__fa_de",
+      "word_id": "nick_1154",
+      "sense_id": "nick_1154_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "نیک",
+      "target_word": "Nick",
+      "phonetic": "/nik/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "یک نام کوچک مردانه (مخفف نیکولاس)",
+      "target_definition": "ein männlicher Vorname (Kurzform von Nikolaus)",
+      "source_examples": [
+        "نیک بهترین دوست من است."
+      ],
+      "target_examples": [
+        "Nick ist mein bester Freund."
+      ],
+      "synonyms": {
+        "source": [
+          "نیکولاس"
+        ],
+        "target": [
+          "Nikolaus"
+        ]
+      },
+      "antonyms": {
+        "source": [],
+        "target": []
+      },
+      "related_words": [
+        "Nicholas",
+        "Nico"
+      ],
+      "frequency": 33903,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "named_1155_01__fa_de",
+      "word_id": "named_1155",
+      "sense_id": "named_1155_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "نامید",
+      "target_word": "nannte",
+      "phonetic": "/nɒmid/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Communication",
+      "source_definition": "گذشتهٔ 'نامیدن' – نامی گذاشت؛ به نام ذکر کرد",
+      "target_definition": "Vergangenheit von 'nennen' – einen Namen gegeben; mit Namen erwähnt",
+      "source_examples": [
+        "آنها نوزادشان را اما نامیدند.",
+        "او همه کشورها را نام برد."
+      ],
+      "target_examples": [
+        "Sie nannten ihr Baby Emma.",
+        "Sie nannte alle Länder."
+      ],
+      "synonyms": {
+        "source": [
+          "نام نهاد",
+          "خواند"
+        ],
+        "target": [
+          "genannt",
+          "bezeichnet"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بی‌نام",
+          "ناشناس"
+        ],
+        "target": [
+          "namenlos",
+          "unbenannt"
+        ]
+      },
+      "related_words": [
+        "name",
+        "naming",
+        "call"
+      ],
+      "frequency": 33874,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "arrived_1156_01__fa_de",
+      "word_id": "arrived_1156",
+      "sense_id": "arrived_1156_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "رسید",
+      "target_word": "kam an",
+      "phonetic": "/ræsid/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "گذشتهٔ 'رسیدن' – به مقصد رسید",
+      "target_definition": "Vergangenheit von 'ankommen' – ein Ziel erreicht",
+      "source_examples": [
+        "ما به فرودگاه رسیدیم.",
+        "او دیر رسید."
+      ],
+      "target_examples": [
+        "Wir kamen am Flughafen an.",
+        "Sie kam zu spät an."
+      ],
+      "synonyms": {
+        "source": [
+          "رسید",
+          "واصل شد"
+        ],
+        "target": [
+          "angekommen",
+          "erreicht"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ترک کرد",
+          "رفت"
+        ],
+        "target": [
+          "abgereist",
+          "verlassen"
+        ]
+      },
+      "related_words": [
+        "arrive",
+        "arrival",
+        "reach"
+      ],
+      "frequency": 33817,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "allowed_1157_01__fa_de",
+      "word_id": "allowed_1157",
+      "sense_id": "allowed_1157_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "اجازه داد",
+      "target_word": "erlaubte",
+      "phonetic": "/edʒɒze dɒd/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Actions & Processes",
+      "source_definition": "گذشتهٔ 'اجازه دادن' – اجازه داد؛ مجاز کرد",
+      "target_definition": "Vergangenheit von 'erlauben' – erlaubt; gestattet",
+      "source_examples": [
+        "والدینم به من اجازه رفتن دادند.",
+        "اینجا سیگار کشیدن مجاز نیست."
+      ],
+      "target_examples": [
+        "Meine Eltern erlaubten mir zu gehen.",
+        "Rauchen ist hier nicht erlaubt."
+      ],
+      "synonyms": {
+        "source": [
+          "مجاز",
+          "اجازه‌داده"
+        ],
+        "target": [
+          "erlaubt",
+          "gestattet"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ممنوع",
+          "غیرمجاز"
+        ],
+        "target": [
+          "verboten",
+          "untersagt"
+        ]
+      },
+      "related_words": [
+        "allow",
+        "permission",
+        "permit"
+      ],
+      "frequency": 33791,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "action_1158_01__fa_de",
+      "word_id": "action_1158",
+      "sense_id": "action_1158_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "عمل",
+      "target_word": "Aktion",
+      "phonetic": "/æmæl/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Actions & Processes",
+      "source_definition": "فرآیند انجام کاری؛ یک عمل یا کار",
+      "target_definition": "der Prozess des Tuns; eine Tat oder Handlung",
+      "source_examples": [
+        "ما باید اقدام کنیم.",
+        "فیلم پر از اکشن است."
+      ],
+      "target_examples": [
+        "Wir müssen handeln.",
+        "Der Film ist voller Action."
+      ],
+      "synonyms": {
+        "source": [
+          "کار",
+          "اقدام"
+        ],
+        "target": [
+          "Tat",
+          "Handlung"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بی‌عملی",
+          "رکود"
+        ],
+        "target": [
+          "Untätigkeit",
+          "Trägheit"
+        ]
+      },
+      "related_words": [
+        "active",
+        "actor",
+        "act"
+      ],
+      "frequency": 33770,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "c_1159_01__fa_de",
+      "word_id": "c_1159",
+      "sense_id": "c_1159_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "سی",
+      "target_word": "C",
+      "phonetic": "/si/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Other (Miscellaneous)",
+      "source_definition": "سومین حرف الفبای انگلیسی",
+      "target_definition": "der dritte Buchstabe des englischen Alphabets",
+      "source_examples": [
+        "کلمه 'cat' با سی شروع می‌شود."
+      ],
+      "target_examples": [
+        "Das Wort 'cat' beginnt mit C."
+      ],
+      "synonyms": {
+        "source": [],
+        "target": []
+      },
+      "antonyms": {
+        "source": [],
+        "target": []
+      },
+      "related_words": [
+        "letter",
+        "alphabet"
+      ],
+      "frequency": 33701,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "duty_1160_01__fa_de",
+      "word_id": "duty_1160",
+      "sense_id": "duty_1160_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "وظیفه",
+      "target_word": "Pflicht",
+      "phonetic": "/væzife/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "یک تعهد اخلاقی یا قانونی؛ یک وظیفه یا مسئولیت",
+      "target_definition": "eine moralische oder rechtliche Verpflichtung; eine Aufgabe oder Verantwortung",
+      "source_examples": [
+        "کمک کردن وظیفه تو است.",
+        "او امروز شیفت است."
+      ],
+      "target_examples": [
+        "Es ist deine Pflicht zu helfen.",
+        "Er hat heute Dienst."
+      ],
+      "synonyms": {
+        "source": [
+          "تعهد",
+          "مسئولیت"
+        ],
+        "target": [
+          "Pflicht",
+          "Verantwortung"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "حق",
+          "امتیاز"
+        ],
+        "target": [
+          "Recht",
+          "Privileg"
+        ]
+      },
+      "related_words": [
+        "dutiful",
+        "obligation",
+        "task"
+      ],
+      "frequency": 33698,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "price_1161_01__fa_de",
+      "word_id": "price_1161",
+      "sense_id": "price_1161_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "قیمت",
+      "target_word": "Preis",
+      "phonetic": "/ɣejmæt/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "مبلغ پول مورد نیاز برای خرید چیزی",
+      "target_definition": "der Geldbetrag, der zum Kauf von etwas erforderlich ist",
+      "source_examples": [
+        "قیمت این کتاب ۱۰ دلار است."
+      ],
+      "target_examples": [
+        "Der Preis dieses Buches beträgt 10 Dollar."
+      ],
+      "synonyms": {
+        "source": [
+          "هزینه",
+          "ارزش"
+        ],
+        "target": [
+          "Kosten",
+          "Wert"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ارزش",
+          "بها"
+        ],
+        "target": [
+          "Wert",
+          "Nutzen"
+        ]
+      },
+      "related_words": [
+        "priceless",
+        "cost",
+        "value"
+      ],
+      "frequency": 33684,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "guard_1162_01__fa_de",
+      "word_id": "guard_1162",
+      "sense_id": "guard_1162_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "نگهبان",
+      "target_word": "Wächter",
+      "phonetic": "/neɡæhbɒn/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "شخصی که از چیزی محافظت یا مراقبت می‌کند",
+      "target_definition": "eine Person, die etwas schützt oder bewacht",
+      "source_examples": [
+        "نگهبان پشت در ایستاده بود."
+      ],
+      "target_examples": [
+        "Der Wächter stand an der Tür."
+      ],
+      "synonyms": {
+        "source": [
+          "پاسبان",
+          "محافظ"
+        ],
+        "target": [
+          "Wache",
+          "Beschützer"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "مهاجم",
+          "تهدید"
+        ],
+        "target": [
+          "Angreifer",
+          "Bedrohung"
+        ]
+      },
+      "related_words": [
+        "guardian",
+        "safeguard",
+        "protect"
+      ],
+      "frequency": 33659,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "guard_1162_02__fa_de",
+      "word_id": "guard_1162",
+      "sense_id": "guard_1162_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "نگهبانی دادن",
+      "target_word": "bewachen",
+      "phonetic": "/neɡæhbɒni dɒdæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "محافظت یا مراقبت از چیزی",
+      "target_definition": "etwas schützen oder bewachen",
+      "source_examples": [
+        "سربازان از کاخ نگهبانی می‌دهند."
+      ],
+      "target_examples": [
+        "Die Soldaten bewachen den Palast."
+      ],
+      "synonyms": {
+        "source": [
+          "محافظت کردن",
+          "پاسداری"
+        ],
+        "target": [
+          "schützen",
+          "bewachen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "حمله کردن",
+          "غفلت کردن"
+        ],
+        "target": [
+          "angreifen",
+          "vernachlässigen"
+        ]
+      },
+      "related_words": [
+        "guardian",
+        "safeguard",
+        "protect"
+      ],
+      "frequency": 33659,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "pictures_1163_01__fa_de",
+      "word_id": "pictures_1163",
+      "sense_id": "pictures_1163_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "تصاویر",
+      "target_word": "Bilder",
+      "phonetic": "/tæsɒvir/",
+      "part_of_speech": "noun (plural)",
+      "level": "A1",
+      "topic": "Hobbies & Entertainment",
+      "source_definition": "جمع تصویر – عکس‌ها، نقاشی‌ها یا عکس‌ها",
+      "target_definition": "Plural von Bild – Abbildungen, Zeichnungen oder Fotos",
+      "source_examples": [
+        "او در سفرش عکس‌های زیادی گرفت."
+      ],
+      "target_examples": [
+        "Sie machte viele Bilder auf ihrer Reise."
+      ],
+      "synonyms": {
+        "source": [
+          "عکس‌ها",
+          "نگاره‌ها"
+        ],
+        "target": [
+          "Fotos",
+          "Abbildungen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "متن",
+          "کلمات"
+        ],
+        "target": [
+          "Text",
+          "Worte"
+        ]
+      },
+      "related_words": [
+        "picture",
+        "photo",
+        "image"
+      ],
+      "frequency": 33644,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "risk_1164_01__fa_de",
+      "word_id": "risk_1164",
+      "sense_id": "risk_1164_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "خطر",
+      "target_word": "Risiko",
+      "phonetic": "/xætær/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "احتمال ضرر، آسیب یا خطر",
+      "target_definition": "die Möglichkeit von Verlust, Verletzung oder Gefahr",
+      "source_examples": [
+        "خطر آتش‌سوزی وجود دارد."
+      ],
+      "target_examples": [
+        "Es besteht Brandgefahr."
+      ],
+      "synonyms": {
+        "source": [
+          "خطر",
+          "تهدید"
+        ],
+        "target": [
+          "Gefahr",
+          "Risiko"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ایمنی",
+          "قطعیت"
+        ],
+        "target": [
+          "Sicherheit",
+          "Gewissheit"
+        ]
+      },
+      "related_words": [
+        "risky",
+        "danger",
+        "hazard"
+      ],
+      "frequency": 33564,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "innocent_1165_01__fa_de",
+      "word_id": "innocent_1165",
+      "sense_id": "innocent_1165_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "بی‌گناه",
+      "target_word": "unschuldig",
+      "phonetic": "/biɡonɒh/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "بی‌گناه؛ بدون تجربه یا آگاهی از بدی",
+      "target_definition": "nicht schuldig eines Verbrechens; unschuldig, naiv",
+      "source_examples": [
+        "دادگاه او را بی‌گناه تشخیص داد.",
+        "او یک کودک بی‌گناه است."
+      ],
+      "target_examples": [
+        "Das Gericht befand ihn für unschuldig.",
+        "Sie ist ein unschuldiges Kind."
+      ],
+      "synonyms": {
+        "source": [
+          "بی‌گناه",
+          "پاک"
+        ],
+        "target": [
+          "schuldlos",
+          "rein"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "گناهکار",
+          "فاسد"
+        ],
+        "target": [
+          "schuldig",
+          "verdorben"
+        ]
+      },
+      "related_words": [
+        "innocence",
+        "blameless",
+        "naive"
+      ],
+      "frequency": 33522,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "danny_1166_01__fa_de",
+      "word_id": "danny_1166",
+      "sense_id": "danny_1166_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "دنی",
+      "target_word": "Danny",
+      "phonetic": "/dæni/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "یک نام کوچک مردانه (مخفف دنیل)",
+      "target_definition": "ein männlicher Vorname (Kurzform von Daniel)",
+      "source_examples": [
+        "دنی به مهمانی می‌آید."
+      ],
+      "target_examples": [
+        "Danny kommt zur Party."
+      ],
+      "synonyms": {
+        "source": [
+          "دنیل"
+        ],
+        "target": [
+          "Daniel"
+        ]
+      },
+      "antonyms": {
+        "source": [],
+        "target": []
+      },
+      "related_words": [
+        "Daniel",
+        "Dan"
+      ],
+      "frequency": 33511,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "legs_1167_01__fa_de",
+      "word_id": "legs_1167",
+      "sense_id": "legs_1167_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "پاها",
+      "target_word": "Beine",
+      "phonetic": "/pɒhɒ/",
+      "part_of_speech": "noun (plural)",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "جمع پا – اندام‌های مورد استفاده برای راه رفتن و ایستادن",
+      "target_definition": "Plural von Bein – die Gliedmaßen zum Gehen und Stehen",
+      "source_examples": [
+        "بعد از دویدن پاهایم خسته است."
+      ],
+      "target_examples": [
+        "Meine Beine sind nach dem Laufen müde."
+      ],
+      "synonyms": {
+        "source": [
+          "اندام‌های پایین",
+          "ساق‌ها"
+        ],
+        "target": [
+          "Beine",
+          "Gliedmaßen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بازوها",
+          "دست‌ها"
+        ],
+        "target": [
+          "Arme",
+          "Hände"
+        ]
+      },
+      "related_words": [
+        "leg",
+        "limb",
+        "walk"
+      ],
+      "frequency": 33499,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "notice_1168_01__fa_de",
+      "word_id": "notice_1168",
+      "sense_id": "notice_1168_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "متوجه شدن",
+      "target_word": "bemerken",
+      "phonetic": "/motævædʒe ʃodæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Actions & Processes",
+      "source_definition": "متوجه چیزی شدن؛ مشاهده کردن",
+      "target_definition": "etwas bemerken; beobachten",
+      "source_examples": [
+        "من تغییر حالت او را متوجه شدم."
+      ],
+      "target_examples": [
+        "Ich bemerkte eine Veränderung in ihrer Stimmung."
+      ],
+      "synonyms": {
+        "source": [
+          "مشاهده کردن",
+          "دریافتن"
+        ],
+        "target": [
+          "bemerken",
+          "feststellen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "نادیده گرفتن",
+          "چشم‌پوشی"
+        ],
+        "target": [
+          "ignorieren",
+          "übersehen"
+        ]
+      },
+      "related_words": [
+        "noticeable",
+        "notify",
+        "observe"
+      ],
+      "frequency": 33485,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "learned_1169_01__fa_de",
+      "word_id": "learned_1169",
+      "sense_id": "learned_1169_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "یاد گرفت",
+      "target_word": "lernte",
+      "phonetic": "/jɒd ɡereft/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Education & Learning",
+      "source_definition": "گذشتهٔ 'یاد گرفتن' – دانش یا مهارت کسب کرد",
+      "target_definition": "Vergangenheit von 'lernen' – Wissen oder Fähigkeit erworben",
+      "source_examples": [
+        "من در مدرسه خیلی یاد گرفتم.",
+        "او یاد گرفت که پیانو بنوازد."
+      ],
+      "target_examples": [
+        "Ich habe viel in der Schule gelernt.",
+        "Sie lernte Klavier spielen."
+      ],
+      "synonyms": {
+        "source": [
+          "به دست آورد",
+          "مسلط شد"
+        ],
+        "target": [
+          "erlernt",
+          "angeeignet"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "فراموش کرد",
+          "نادیده گرفت"
+        ],
+        "target": [
+          "vergessen",
+          "ignoriert"
+        ]
+      },
+      "related_words": [
+        "learn",
+        "learning",
+        "knowledge"
+      ],
+      "frequency": 33468,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

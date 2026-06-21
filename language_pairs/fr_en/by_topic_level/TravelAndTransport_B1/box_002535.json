@@ -1,0 +1,66 @@
+{
+  "box_id": "box_002535",
+  "title": "Travel & Transport B1",
+  "language_pair": "fr_en",
+  "category": "by_topic_level",
+  "level": "B1",
+  "topic": "Travel & Transport",
+  "part_number": 1,
+  "card_count": 1,
+  "created_at": "2026-06-21T10:40:00.553227+00:00",
+  "cards": [
+    {
+      "card_id": "plane_1039_02__fr_en",
+      "word_id": "plane_1039",
+      "sense_id": "plane_1039_02",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "plan",
+      "target_word": "plane",
+      "phonetic": "/plɑ̃/",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Travel & Transport",
+      "source_definition": "une surface plane, surtout en mathématiques",
+      "target_definition": "a flat surface, especially in mathematics",
+      "source_examples": [
+        "Une ligne se trouve sur un plan."
+      ],
+      "target_examples": [
+        "A line lies on a plane."
+      ],
+      "synonyms": {
+        "source": [
+          "surface",
+          "niveau"
+        ],
+        "target": [
+          "flat surface",
+          "level"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "courbe",
+          "tordu"
+        ],
+        "target": [
+          "curve",
+          "bent"
+        ]
+      },
+      "related_words": [
+        "airplane",
+        "planar",
+        "aeroplane"
+      ],
+      "frequency": 38874,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

@@ -1,0 +1,1982 @@
+{
+  "box_id": "box_000384",
+  "title": "Hobbies & Entertainment A1",
+  "language_pair": "de_fa",
+  "category": "by_topic_level",
+  "level": "A1",
+  "topic": "Hobbies & Entertainment",
+  "part_number": 1,
+  "card_count": 36,
+  "created_at": "2026-06-21T10:39:58.443056+00:00",
+  "cards": [
+    {
+      "card_id": "play_0322_01__de_fa",
+      "word_id": "play_0322",
+      "sense_id": "play_0322_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "spielen",
+      "target_word": "بازی کردن",
+      "phonetic": "/ˈʃpiːlən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Hobbies & Entertainment",
+      "source_definition": "sich zum Spaß oder im Sport betätigen",
+      "target_definition": "برای سرگرمی یا ورزش فعالیت کردن",
+      "source_examples": [
+        "Die Kinder spielen draußen.",
+        "Sie spielt Klavier."
+      ],
+      "target_examples": [
+        "بچه‌ها بیرون بازی می‌کنند.",
+        "او پیانو می‌نوازد."
+      ],
+      "synonyms": {
+        "source": [
+          "spielen",
+          "ausüben"
+        ],
+        "target": [
+          "بازی کردن",
+          "نواختن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "arbeiten",
+          "ruhen"
+        ],
+        "target": [
+          "کار کردن",
+          "استراحت کردن"
+        ]
+      },
+      "related_words": [
+        "player",
+        "playing",
+        "game"
+      ],
+      "frequency": 184286,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "play_0322_02__de_fa",
+      "word_id": "play_0322",
+      "sense_id": "play_0322_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Theaterstück",
+      "target_word": "بازی",
+      "phonetic": "/teˈaːtɐʃtʏk/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Hobbies & Entertainment",
+      "source_definition": "eine dramatische Aufführung oder ein Spiel",
+      "target_definition": "یک نمایشنامه یا بازی",
+      "source_examples": [
+        "Wir sahen ein Theaterstück."
+      ],
+      "target_examples": [
+        "ما یک نمایش در تئاتر دیدیم."
+      ],
+      "synonyms": {
+        "source": [
+          "Theaterstück",
+          "Spiel"
+        ],
+        "target": [
+          "نمایش",
+          "بازی"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Realität",
+          "Arbeit"
+        ],
+        "target": [
+          "واقعیت",
+          "کار"
+        ]
+      },
+      "related_words": [
+        "player",
+        "playing",
+        "game"
+      ],
+      "frequency": 184286,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "music_0405_01__de_fa",
+      "word_id": "music_0405",
+      "sense_id": "music_0405_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Musik",
+      "target_word": "موسیقی",
+      "phonetic": "/muˈziːk/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Hobbies & Entertainment",
+      "source_definition": "eine Kunstform, die aus zeitlich organisiertem Klang besteht",
+      "target_definition": "یک شکل هنری شامل صداهای سازمان‌یافته در زمان",
+      "source_examples": [
+        "Ich liebe es, Musik zu hören.",
+        "Sie spielt jeden Tag Musik."
+      ],
+      "target_examples": [
+        "من عاشق گوش دادن به موسیقی هستم.",
+        "او هر روز موسیقی می‌نوازد."
+      ],
+      "synonyms": {
+        "source": [
+          "Melodie",
+          "Klang"
+        ],
+        "target": [
+          "ملودی",
+          "آهنگ"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Stille",
+          "Lärm"
+        ],
+        "target": [
+          "سکوت",
+          "سر و صدا"
+        ]
+      },
+      "related_words": [
+        "musical",
+        "musician",
+        "song"
+      ],
+      "frequency": 135996,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "party_0427_01__de_fa",
+      "word_id": "party_0427",
+      "sense_id": "party_0427_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Party",
+      "target_word": "مهمانی",
+      "phonetic": "/ˈpaːʁti/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Hobbies & Entertainment",
+      "source_definition": "eine gesellschaftliche Zusammenkunft zum Feiern oder Vergnügen",
+      "target_definition": "یک گردهمایی اجتماعی برای جشن یا سرگرمی",
+      "source_examples": [
+        "Wir haben am Samstag eine Party.",
+        "Sie lud mich zu ihrer Party ein."
+      ],
+      "target_examples": [
+        "ما شنبه مهمانی داریم.",
+        "او مرا به مهمانی خود دعوت کرد."
+      ],
+      "synonyms": {
+        "source": [
+          "Feier",
+          "Zusammenkunft"
+        ],
+        "target": [
+          "جشن",
+          "گردهمایی"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Beerdigung",
+          "Einsamkeit"
+        ],
+        "target": [
+          "مراسم خاکسپاری",
+          "تنهایی"
+        ]
+      },
+      "related_words": [
+        "party-goer",
+        "birthday party",
+        "celebration"
+      ],
+      "frequency": 128048,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "fun_0432_01__de_fa",
+      "word_id": "fun_0432",
+      "sense_id": "fun_0432_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Spaß",
+      "target_word": "سرگرمی",
+      "phonetic": "/ʃpaːs/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Hobbies & Entertainment",
+      "source_definition": "Vergnügen oder Spaß",
+      "target_definition": "لذت یا سرگرمی",
+      "source_examples": [
+        "Wir hatten Spaß auf der Party.",
+        "Dieses Spiel macht Spaß."
+      ],
+      "target_examples": [
+        "در مهمانی خوش گذشت.",
+        "این بازی سرگرم‌کننده است."
+      ],
+      "synonyms": {
+        "source": [
+          "Vergnügen",
+          "Spaß"
+        ],
+        "target": [
+          "لذت",
+          "خوشی"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Langeweile",
+          "Elend"
+        ],
+        "target": [
+          "کسالت",
+          "بدبختی"
+        ]
+      },
+      "related_words": [
+        "funny",
+        "enjoy",
+        "entertainment"
+      ],
+      "frequency": 126809,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "story_0436_01__de_fa",
+      "word_id": "story_0436",
+      "sense_id": "story_0436_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Geschichte",
+      "target_word": "داستان",
+      "phonetic": "/ɡəˈʃɪçtə/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Hobbies & Entertainment",
+      "source_definition": "eine Erzählung oder Geschichte, echt oder erfunden",
+      "target_definition": "یک روایت یا داستان، واقعی یا تخیلی",
+      "source_examples": [
+        "Erzähl mir eine Geschichte.",
+        "Ich lese meinem Sohn eine Geschichte vor."
+      ],
+      "target_examples": [
+        "یک داستان برایم بگو.",
+        "برای پسرم داستان خواندم."
+      ],
+      "synonyms": {
+        "source": [
+          "Geschichte",
+          "Erzählung"
+        ],
+        "target": [
+          "روایت",
+          "حکایت"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Tatsache",
+          "Wahrheit"
+        ],
+        "target": [
+          "واقعیت",
+          "حقیقت"
+        ]
+      },
+      "related_words": [
+        "storyteller",
+        "storyline",
+        "tale"
+      ],
+      "frequency": 126405,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "game_0453_01__de_fa",
+      "word_id": "game_0453",
+      "sense_id": "game_0453_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Spiel",
+      "target_word": "بازی",
+      "phonetic": "/ʃpiːl/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Hobbies & Entertainment",
+      "source_definition": "eine Aktivität oder Sportart mit Regeln, die zum Vergnügen oder Wettbewerb gespielt wird",
+      "target_definition": "یک فعالیت یا ورزش با قوانین که برای سرگرمی یا مسابقه انجام می‌شود",
+      "source_examples": [
+        "Lass uns eine Schachpartie spielen.",
+        "Wir haben das Spiel gewonnen."
+      ],
+      "target_examples": [
+        "بیا یک بازی شطرنج کنیم.",
+        "ما بازی را بردیم."
+      ],
+      "synonyms": {
+        "source": [
+          "Wettkampf",
+          "Partie"
+        ],
+        "target": [
+          "مسابقه",
+          "رقابت"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Arbeit",
+          "Plackerei"
+        ],
+        "target": [
+          "کار",
+          "زحمت"
+        ]
+      },
+      "related_words": [
+        "gamer",
+        "gameplay",
+        "games"
+      ],
+      "frequency": 121499,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "playing_0510_01__de_fa",
+      "word_id": "playing_0510",
+      "sense_id": "playing_0510_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "spielend",
+      "target_word": "بازی کردن (حال)",
+      "phonetic": "/ˈʃpiːlənt/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Hobbies & Entertainment",
+      "source_definition": "Partizip Präsens von 'spielen' – eine Aktivität zum Vergnügen ausüben oder Musik machen",
+      "target_definition": "حال استمراری 'بازی کردن' – درگیر شدن در یک فعالیت برای سرگرمی یا اجرای موسیقی",
+      "source_examples": [
+        "Die Kinder spielen draußen.",
+        "Er spielt Gitarre."
+      ],
+      "target_examples": [
+        "بچه‌ها بیرون بازی می‌کنند.",
+        "او گیتار می‌نوازد."
+      ],
+      "synonyms": {
+        "source": [
+          "spielend",
+          "ausführend"
+        ],
+        "target": [
+          "سرگرم",
+          "نوازنده"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "arbeitend",
+          "aufhörend"
+        ],
+        "target": [
+          "کار کردن",
+          "متوقف کردن"
+        ]
+      },
+      "related_words": [
+        "play",
+        "player",
+        "game"
+      ],
+      "frequency": 104082,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "funny_0534_01__de_fa",
+      "word_id": "funny_0534",
+      "sense_id": "funny_0534_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "lustig",
+      "target_word": "خنده‌دار",
+      "phonetic": "/ˈlʊstɪç/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Hobbies & Entertainment",
+      "source_definition": "amüsant; zum Lachen bringend",
+      "target_definition": "سرگرم‌کننده؛ باعث خنده شدن",
+      "source_examples": [
+        "Dieser Witz ist lustig.",
+        "Er ist ein lustiger Mensch."
+      ],
+      "target_examples": [
+        "این جوک خنده‌دار است.",
+        "او یک آدم بامزه است."
+      ],
+      "synonyms": {
+        "source": [
+          "lustig",
+          "amüsant",
+          "komisch"
+        ],
+        "target": [
+          "بامزه",
+          "مضحک"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ernst",
+          "langweilig"
+        ],
+        "target": [
+          "جدی",
+          "خسته‌کننده"
+        ]
+      },
+      "related_words": [
+        "fun",
+        "funnily",
+        "humor"
+      ],
+      "frequency": 97197,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "dance_0612_01__de_fa",
+      "word_id": "dance_0612",
+      "sense_id": "dance_0612_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "tanzen",
+      "target_word": "رقصیدن",
+      "phonetic": "/ˈtantsən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Hobbies & Entertainment",
+      "source_definition": "den Körper rhythmisch zur Musik bewegen",
+      "target_definition": "حرکت دادن بدن به صورت ریتمیک با موسیقی",
+      "source_examples": [
+        "Sie liebt es zu tanzen.",
+        "Sie tanzten die ganze Nacht."
+      ],
+      "target_examples": [
+        "او عاشق رقصیدن است.",
+        "آنها تمام شب را رقصیدند."
+      ],
+      "synonyms": {
+        "source": [
+          "tanzen",
+          "schwingen"
+        ],
+        "target": [
+          "رقصیدن",
+          "شادمانی"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "stehen",
+          "still sitzen"
+        ],
+        "target": [
+          "ایستادن",
+          "بی‌حرکت نشستن"
+        ]
+      },
+      "related_words": [
+        "dancer",
+        "dancing",
+        "ballet"
+      ],
+      "frequency": 77447,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "dance_0612_02__de_fa",
+      "word_id": "dance_0612",
+      "sense_id": "dance_0612_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Tanz",
+      "target_word": "رقص",
+      "phonetic": "/tants/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Hobbies & Entertainment",
+      "source_definition": "eine Reihe von Bewegungen, die zur Musik ausgeführt werden",
+      "target_definition": "یک سری حرکات که با موسیقی انجام می‌شود",
+      "source_examples": [
+        "Lass uns tanzen.",
+        "Sie führte einen traditionellen Tanz auf."
+      ],
+      "target_examples": [
+        "بیا یک رقص کنیم.",
+        "او یک رقص سنتی اجرا کرد."
+      ],
+      "synonyms": {
+        "source": [
+          "Rhythmus",
+          "Bewegung"
+        ],
+        "target": [
+          "حرکت",
+          "ریتم"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Stille"
+        ],
+        "target": [
+          "سکوت"
+        ]
+      },
+      "related_words": [
+        "dancer",
+        "dancing",
+        "ballet"
+      ],
+      "frequency": 77447,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "song_0665_01__de_fa",
+      "word_id": "song_0665",
+      "sense_id": "song_0665_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Lied",
+      "target_word": "آهنگ",
+      "phonetic": "/liːt/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Hobbies & Entertainment",
+      "source_definition": "ein Musikstück mit Text, das gesungen wird",
+      "target_definition": "یک قطعه موسیقی با کلمات که خوانده می‌شود",
+      "source_examples": [
+        "Lasst uns ein Lied singen.",
+        "Das ist mein Lieblingslied."
+      ],
+      "target_examples": [
+        "بیا یک آهنگ بخوانیم.",
+        "این آهنگ مورد علاقه من است."
+      ],
+      "synonyms": {
+        "source": [
+          "Lied",
+          "Melodie",
+          "Stück"
+        ],
+        "target": [
+          "آهنگ",
+          "ترانه",
+          "تصنیف"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Stille",
+          "Instrumental"
+        ],
+        "target": [
+          "سکوت",
+          "بی‌کلام"
+        ]
+      },
+      "related_words": [
+        "singer",
+        "sing",
+        "music"
+      ],
+      "frequency": 67920,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "picture_0689_01__de_fa",
+      "word_id": "picture_0689",
+      "sense_id": "picture_0689_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Bild",
+      "target_word": "تصویر",
+      "phonetic": "/bɪlt/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Hobbies & Entertainment",
+      "source_definition": "ein Gemälde, eine Zeichnung oder ein Foto",
+      "target_definition": "یک نقاشی، طرح یا عکس",
+      "source_examples": [
+        "Sie zeichnete ein schönes Bild.",
+        "Ich machte ein Foto vom Sonnenuntergang."
+      ],
+      "target_examples": [
+        "او یک تصویر زیبا کشید.",
+        "من از غروب خورشید عکس گرفتم."
+      ],
+      "synonyms": {
+        "source": [
+          "Bild",
+          "Foto",
+          "Abbildung"
+        ],
+        "target": [
+          "تصویر",
+          "عکس"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Realität",
+          "Original"
+        ],
+        "target": [
+          "واقعیت",
+          "اصل"
+        ]
+      },
+      "related_words": [
+        "picturesque",
+        "photograph",
+        "drawing"
+      ],
+      "frequency": 64311,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "sing_0760_01__de_fa",
+      "word_id": "sing_0760",
+      "sense_id": "sing_0760_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "singen",
+      "target_word": "خواندن",
+      "phonetic": "/ˈzɪŋən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Hobbies & Entertainment",
+      "source_definition": "mit der Stimme musikalische Töne erzeugen",
+      "target_definition": "با صدا صداهای موسیقیایی تولید کردن",
+      "source_examples": [
+        "Sie singt wunderschön.",
+        "Er singt gerne unter der Dusche."
+      ],
+      "target_examples": [
+        "او قشنگ می‌خواند.",
+        "او دوست دارد زیر دوش آواز بخواند."
+      ],
+      "synonyms": {
+        "source": [
+          "singen",
+          "trällern"
+        ],
+        "target": [
+          "آواز خواندن",
+          "سرودن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "schweigen",
+          "flüstern"
+        ],
+        "target": [
+          "سکوت کردن",
+          "نجوا کردن"
+        ]
+      },
+      "related_words": [
+        "singer",
+        "song",
+        "singing"
+      ],
+      "frequency": 56452,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "film_0761_01__de_fa",
+      "word_id": "film_0761",
+      "sense_id": "film_0761_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Film",
+      "target_word": "فیلم",
+      "phonetic": "/fɪlm/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Hobbies & Entertainment",
+      "source_definition": "ein bewegtes Bild oder Film",
+      "target_definition": "یک فیلم سینمایی",
+      "source_examples": [
+        "Wir haben gestern Abend einen Film gesehen.",
+        "Was ist dein Lieblingsfilm?"
+      ],
+      "target_examples": [
+        "دیشب یک فیلم دیدیم.",
+        "فیلم مورد علاقه‌ات چیست؟"
+      ],
+      "synonyms": {
+        "source": [
+          "Film",
+          "Kinofilm"
+        ],
+        "target": [
+          "فیلم سینمایی",
+          "تصویر متحرک"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Standbild"
+        ],
+        "target": [
+          "عکس ثابت"
+        ]
+      },
+      "related_words": [
+        "filmmaker",
+        "cinema",
+        "movie"
+      ],
+      "frequency": 56244,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "film_0761_02__de_fa",
+      "word_id": "film_0761",
+      "sense_id": "film_0761_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "filmen",
+      "target_word": "فیلم گرفتن",
+      "phonetic": "/ˈfɪlmən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Hobbies & Entertainment",
+      "source_definition": "auf Video oder Film aufnehmen",
+      "target_definition": "ضبط کردن با فیلم یا ویدئو",
+      "source_examples": [
+        "Sie filmen einen Dokumentarfilm."
+      ],
+      "target_examples": [
+        "آنها در حال فیلم‌برداری یک مستند هستند."
+      ],
+      "synonyms": {
+        "source": [
+          "aufnehmen",
+          "drehen"
+        ],
+        "target": [
+          "ضبط کردن",
+          "فیلم‌برداری کردن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "löschen",
+          "entfernen"
+        ],
+        "target": [
+          "پاک کردن",
+          "حذف کردن"
+        ]
+      },
+      "related_words": [
+        "filmmaker",
+        "cinema",
+        "movie"
+      ],
+      "frequency": 56244,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "tv_0763_01__de_fa",
+      "word_id": "tv_0763",
+      "sense_id": "tv_0763_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "TV",
+      "target_word": "تلویزیون",
+      "phonetic": "/teːˈfaʊ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Hobbies & Entertainment",
+      "source_definition": "Fernsehen; ein Gerät oder System zur Übertragung von bewegten Bildern und Ton",
+      "target_definition": "تلویزیون؛ دستگاهی یا سیستم برای پخش تصاویر متحرک و صدا",
+      "source_examples": [
+        "Ich schaue jeden Abend fern.",
+        "Der Fernseher ist an."
+      ],
+      "target_examples": [
+        "من هر شب تلویزیون می‌بینم.",
+        "تلویزیون روشن است."
+      ],
+      "synonyms": {
+        "source": [
+          "Fernsehen",
+          "Glotze"
+        ],
+        "target": [
+          "تلویزیون",
+          "جعبه جادو"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Radio",
+          "Stille"
+        ],
+        "target": [
+          "رادیو",
+          "سکوت"
+        ]
+      },
+      "related_words": [
+        "television",
+        "TV show",
+        "remote"
+      ],
+      "frequency": 56160,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "movie_0764_01__de_fa",
+      "word_id": "movie_0764",
+      "sense_id": "movie_0764_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Film",
+      "target_word": "فیلم",
+      "phonetic": "/fɪlm/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Hobbies & Entertainment",
+      "source_definition": "ein Film oder ein bewegtes Bild",
+      "target_definition": "فیلم یا تصویر متحرک",
+      "source_examples": [
+        "Lass uns heute Abend einen Film schauen.",
+        "Ich liebe Actionfilme."
+      ],
+      "target_examples": [
+        "بیا امشب فیلم ببینیم.",
+        "من فیلم‌های اکشن را دوست دارم."
+      ],
+      "synonyms": {
+        "source": [
+          "Film",
+          "Kinofilm"
+        ],
+        "target": [
+          "فیلم سینمایی",
+          "تصویر متحرک"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Dokumentarfilm",
+          "Reality-Show"
+        ],
+        "target": [
+          "مستند",
+          "واقعیت"
+        ]
+      },
+      "related_words": [
+        "movie star",
+        "cinema",
+        "film"
+      ],
+      "frequency": 55929,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "club_0838_01__de_fa",
+      "word_id": "club_0838",
+      "sense_id": "club_0838_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Club",
+      "target_word": "باشگاه",
+      "phonetic": "/klʊp/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Hobbies & Entertainment",
+      "source_definition": "eine Vereinigung von Menschen mit einem gemeinsamen Interesse oder einer gemeinsamen Aktivität",
+      "target_definition": "یک انجمن از افراد که با علاقه یا فعالیت مشترک متحد شده‌اند",
+      "source_examples": [
+        "Er trat einem Schachclub bei.",
+        "Wir sind Mitglieder des Fotoclubs."
+      ],
+      "target_examples": [
+        "او به باشگاه شطرنج پیوست.",
+        "ما عضو باشگاه عکاسی هستیم."
+      ],
+      "synonyms": {
+        "source": [
+          "Verein",
+          "Gesellschaft"
+        ],
+        "target": [
+          "انجمن",
+          "سازمان"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Nichtmitglied",
+          "Einzelperson"
+        ],
+        "target": [
+          "غیرعضو",
+          "فرد"
+        ]
+      },
+      "related_words": [
+        "clubhouse",
+        "clubby"
+      ],
+      "frequency": 50203,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "club_0838_02__de_fa",
+      "word_id": "club_0838",
+      "sense_id": "club_0838_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Keule",
+      "target_word": "چماق",
+      "phonetic": "/ˈkɔɪ̯lə/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Hobbies & Entertainment",
+      "source_definition": "ein schwerer Stock, der als Waffe oder im Sport verwendet wird",
+      "target_definition": "یک چوب سنگین که به عنوان سلاح یا در ورزش استفاده می‌شود",
+      "source_examples": [
+        "Er schlug den Ball mit einem Golfschläger.",
+        "Sie verwendeten eine Keule als Waffe."
+      ],
+      "target_examples": [
+        "او توپ را با چوب گلف زد.",
+        "آنها از چماق به عنوان سلاح استفاده کردند."
+      ],
+      "synonyms": {
+        "source": [
+          "Knüppel",
+          "Schläger"
+        ],
+        "target": [
+          "چوب",
+          "بیس"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Feder",
+          "Kissen"
+        ],
+        "target": [
+          "پر",
+          "بالش"
+        ]
+      },
+      "related_words": [
+        "clubhouse",
+        "clubby"
+      ],
+      "frequency": 50203,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "scene_0943_01__de_fa",
+      "word_id": "scene_0943",
+      "sense_id": "scene_0943_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Szene",
+      "target_word": "صحنه",
+      "phonetic": "/ˈst͡seːnə/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Hobbies & Entertainment",
+      "source_definition": "eine Ansicht oder ein Teil eines Theaterstücks oder Films; ein Ort, an dem ein Ereignis stattfindet",
+      "target_definition": "یک منظره یا بخشی از نمایش یا فیلم؛ مکانی که رویدادی در آن رخ می‌دهد",
+      "source_examples": [
+        "Die Szene war sehr schön.",
+        "Der Detektiv kam am Tatort an."
+      ],
+      "target_examples": [
+        "صحنه بسیار زیبا بود.",
+        "کارآگاه به صحنه جرم رسید."
+      ],
+      "synonyms": {
+        "source": [
+          "Ansicht",
+          "Schauplatz"
+        ],
+        "target": [
+          "منظره",
+          "محل"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Versteck",
+          "Unklarheit"
+        ],
+        "target": [
+          "پنهان",
+          "ابهام"
+        ]
+      },
+      "related_words": [
+        "scenery",
+        "view",
+        "setting",
+        "location"
+      ],
+      "frequency": 44445,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "art_1001_01__de_fa",
+      "word_id": "art_1001",
+      "sense_id": "art_1001_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Kunst",
+      "target_word": "هنر",
+      "phonetic": "/kʊnst/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Hobbies & Entertainment",
+      "source_definition": "der Ausdruck oder die Anwendung menschlicher kreativer Fähigkeiten und Vorstellungskraft",
+      "target_definition": "بیان یا کاربرد مهارت خلاقانه و تخیل انسانی",
+      "source_examples": [
+        "Ich liebe moderne Kunst.",
+        "Sie studiert Kunst an der Universität."
+      ],
+      "target_examples": [
+        "من هنر مدرن را دوست دارم.",
+        "او در دانشگاه هنر می‌خواند."
+      ],
+      "synonyms": {
+        "source": [
+          "Kreativität",
+          "Handwerk"
+        ],
+        "target": [
+          "خلاقیت",
+          "صنعت"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Wissenschaft",
+          "Logik"
+        ],
+        "target": [
+          "علم",
+          "منطق"
+        ]
+      },
+      "related_words": [
+        "artist",
+        "artistic",
+        "artwork"
+      ],
+      "frequency": 41149,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "singing_1075_01__de_fa",
+      "word_id": "singing_1075",
+      "sense_id": "singing_1075_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "singend",
+      "target_word": "خواندن (حال)",
+      "phonetic": "/ˈzɪŋənt/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Hobbies & Entertainment",
+      "source_definition": "Partizip Präsens von 'singen' – musikalische Töne mit der Stimme erzeugen",
+      "target_definition": "حال استمراری 'خواندن' – تولید صداهای موسیقیایی با صدا",
+      "source_examples": [
+        "Sie singt ein Lied.",
+        "Wir hörten Gesang in der Kirche."
+      ],
+      "target_examples": [
+        "او در حال خواندن یک آهنگ است.",
+        "ما آواز در کلیسا شنیدیم."
+      ],
+      "synonyms": {
+        "source": [
+          "singend",
+          "trällernd"
+        ],
+        "target": [
+          "آواز خواندن",
+          "سرودن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Stille",
+          "Flüstern"
+        ],
+        "target": [
+          "سکوت",
+          "زمزمه"
+        ]
+      },
+      "related_words": [
+        "sing",
+        "song",
+        "vocal"
+      ],
+      "frequency": 37260,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "magic_1093_01__de_fa",
+      "word_id": "magic_1093",
+      "sense_id": "magic_1093_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Magie",
+      "target_word": "جادو",
+      "phonetic": "/maˈɡiː/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Hobbies & Entertainment",
+      "source_definition": "die Kraft, Dinge durch geheimnisvolle oder übernatürliche Mittel geschehen zu lassen",
+      "target_definition": "قدرت انجام کارها به روش‌های مرموز یا ماوراء طبیعی",
+      "source_examples": [
+        "Sie führte einen Zaubertrick vor.",
+        "Ich glaube an Magie."
+      ],
+      "target_examples": [
+        "او یک شعبده‌بازی انجام داد.",
+        "من به جادو اعتقاد دارم."
+      ],
+      "synonyms": {
+        "source": [
+          "Zauberei",
+          "Hexerei",
+          "Zauber"
+        ],
+        "target": [
+          "جادو",
+          "افسون"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Wissenschaft",
+          "Realität"
+        ],
+        "target": [
+          "علم",
+          "واقعیت"
+        ]
+      },
+      "related_words": [
+        "magical",
+        "magician",
+        "wizard"
+      ],
+      "frequency": 36304,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "magic_1093_02__de_fa",
+      "word_id": "magic_1093",
+      "sense_id": "magic_1093_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "magisch",
+      "target_word": "جادویی",
+      "phonetic": "/ˈmaːɡɪʃ/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Hobbies & Entertainment",
+      "source_definition": "übernatürliche Kräfte habend oder nutzend; wunderbar",
+      "target_definition": "داشتن یا استفاده از نیروهای ماوراء طبیعی؛ شگفت‌انگیز",
+      "source_examples": [
+        "Es war ein magischer Moment."
+      ],
+      "target_examples": [
+        "یک لحظه جادویی بود."
+      ],
+      "synonyms": {
+        "source": [
+          "magisch",
+          "bezaubernd",
+          "mystisch"
+        ],
+        "target": [
+          "جادویی",
+          "افسونگر"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "gewöhnlich",
+          "alltäglich"
+        ],
+        "target": [
+          "معمولی",
+          "عادی"
+        ]
+      },
+      "related_words": [
+        "magical",
+        "magician",
+        "wizard"
+      ],
+      "frequency": 36304,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "pictures_1163_01__de_fa",
+      "word_id": "pictures_1163",
+      "sense_id": "pictures_1163_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Bilder",
+      "target_word": "تصاویر",
+      "phonetic": "/ˈbɪldɐ/",
+      "part_of_speech": "noun (plural)",
+      "level": "A1",
+      "topic": "Hobbies & Entertainment",
+      "source_definition": "Plural von Bild – Abbildungen, Zeichnungen oder Fotos",
+      "target_definition": "جمع تصویر – عکس‌ها، نقاشی‌ها یا عکس‌ها",
+      "source_examples": [
+        "Sie machte viele Bilder auf ihrer Reise."
+      ],
+      "target_examples": [
+        "او در سفرش عکس‌های زیادی گرفت."
+      ],
+      "synonyms": {
+        "source": [
+          "Fotos",
+          "Abbildungen"
+        ],
+        "target": [
+          "عکس‌ها",
+          "نگاره‌ها"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Text",
+          "Worte"
+        ],
+        "target": [
+          "متن",
+          "کلمات"
+        ]
+      },
+      "related_words": [
+        "picture",
+        "photo",
+        "image"
+      ],
+      "frequency": 33644,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "played_1172_01__de_fa",
+      "word_id": "played_1172",
+      "sense_id": "played_1172_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "spielte",
+      "target_word": "بازی کرد",
+      "phonetic": "/ˈʃpiːltə/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Hobbies & Entertainment",
+      "source_definition": "Vergangenheit von 'spielen' – an einem Spiel oder Sport teilgenommen; Musik gemacht",
+      "target_definition": "گذشتهٔ 'بازی کردن' – در بازی یا ورزش شرکت کرد؛ موسیقی نواخت",
+      "source_examples": [
+        "Die Kinder spielten im Garten.",
+        "Sie spielte wunderschön Klavier."
+      ],
+      "target_examples": [
+        "بچه‌ها در باغ بازی کردند.",
+        "او زیبا پیانو نواخت."
+      ],
+      "synonyms": {
+        "source": [
+          "spielte",
+          "musizierte"
+        ],
+        "target": [
+          "بازی کرد",
+          "اجرا کرد"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "arbeitete",
+          "lernte"
+        ],
+        "target": [
+          "کار کرد",
+          "مطالعه کرد"
+        ]
+      },
+      "related_words": [
+        "play",
+        "player",
+        "performance"
+      ],
+      "frequency": 33423,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "band_1257_01__de_fa",
+      "word_id": "band_1257",
+      "sense_id": "band_1257_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Band",
+      "target_word": "گروه موسیقی",
+      "phonetic": "/bɛnt/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Hobbies & Entertainment",
+      "source_definition": "eine Gruppe von Musikern, die zusammen spielen",
+      "target_definition": "گروهی از نوازندگان که با هم می‌نوازند",
+      "source_examples": [
+        "Meine Lieblingsband spielt heute Abend.",
+        "Die Band spielte einen großartigen Song."
+      ],
+      "target_examples": [
+        "گروه مورد علاقه من امشب اجرا می‌کند.",
+        "گروه یک آهنگ عالی نواخت."
+      ],
+      "synonyms": {
+        "source": [
+          "Band",
+          "Kapelle"
+        ],
+        "target": [
+          "گروه",
+          "ارکستر"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Solist"
+        ],
+        "target": [
+          "تکنواز"
+        ]
+      },
+      "related_words": [
+        "bandage",
+        "bandstand",
+        "bandleader"
+      ],
+      "frequency": 31103,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "band_1257_02__de_fa",
+      "word_id": "band_1257",
+      "sense_id": "band_1257_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Band",
+      "target_word": "نوار",
+      "phonetic": "/bant/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Hobbies & Entertainment",
+      "source_definition": "ein dünner Streifen Material, oft verwendet, um Dinge zusammenzuhalten",
+      "target_definition": "یک نوار باریک از جنس، اغلب برای نگه داشتن چیزها استفاده می‌شود",
+      "source_examples": [
+        "Sie legte ein Band um die Papiere.",
+        "Er trug ein Gummiband am Handgelenk."
+      ],
+      "target_examples": [
+        "او یک نوار دور کاغذها بست.",
+        "او یک نوار لاستیکی دور مچش بسته بود."
+      ],
+      "synonyms": {
+        "source": [
+          "Band",
+          "Streifen"
+        ],
+        "target": [
+          "نوار",
+          "بند"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Stück",
+          "Fetzen"
+        ],
+        "target": [
+          "تکه",
+          "پاره"
+        ]
+      },
+      "related_words": [
+        "bandage",
+        "bandstand",
+        "bandleader"
+      ],
+      "frequency": 31103,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "acting_1299_01__de_fa",
+      "word_id": "acting_1299",
+      "sense_id": "acting_1299_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "handelnd",
+      "target_word": "بازی کردن (حال)",
+      "phonetic": "/ˈhandl̩nt/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Hobbies & Entertainment",
+      "source_definition": "Partizip Präsens von 'handeln' – eine Rolle spielen oder sich auf bestimmte Weise verhalten",
+      "target_definition": "حال استمراری 'بازی کردن' – نقش بازی کردن یا رفتار کردن به روش خاص",
+      "source_examples": [
+        "Sie spielt in einem neuen Theaterstück.",
+        "Er benimmt sich heute seltsam."
+      ],
+      "target_examples": [
+        "او در یک نمایش جدید بازی می‌کند.",
+        "او امروز عجیب رفتار می‌کند."
+      ],
+      "synonyms": {
+        "source": [
+          "schauspielernd",
+          "verhaltend"
+        ],
+        "target": [
+          "اجرا کردن",
+          "رفتار کردن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "man selbst sein",
+          "aufhören"
+        ],
+        "target": [
+          "خود بودن",
+          "متوقف کردن"
+        ]
+      },
+      "related_words": [
+        "act",
+        "actor",
+        "actress"
+      ],
+      "frequency": 29972,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "camp_1319_01__de_fa",
+      "word_id": "camp_1319",
+      "sense_id": "camp_1319_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Camp",
+      "target_word": "اردوگاه",
+      "phonetic": "/kɛmp/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Hobbies & Entertainment",
+      "source_definition": "ein Ort, an dem Menschen für kurze Zeit in Zelten oder Hütten wohnen",
+      "target_definition": "محلی که افراد برای مدت کوتاهی در چادر یا کلبه اقامت می‌کنند",
+      "source_examples": [
+        "Wir schlugen das Lager am Fluss auf.",
+        "Das Sommerlager macht Spaß."
+      ],
+      "target_examples": [
+        "ما اردوگاه را نزدیک رودخانه برپا کردیم.",
+        "اردوگاه تابستانی سرگرم‌کننده است."
+      ],
+      "synonyms": {
+        "source": [
+          "Zeltplatz",
+          "Lagerplatz"
+        ],
+        "target": [
+          "محل اردو",
+          "چادرگاه"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Stadt",
+          "Zuhause"
+        ],
+        "target": [
+          "شهر",
+          "خانه"
+        ]
+      },
+      "related_words": [
+        "camping",
+        "camper",
+        "campsite"
+      ],
+      "frequency": 29428,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "pop_1351_01__de_fa",
+      "word_id": "pop_1351",
+      "sense_id": "pop_1351_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Pop",
+      "target_word": "پاپ",
+      "phonetic": "/pɔp/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Hobbies & Entertainment",
+      "source_definition": "eine Art populäre Musik; auch ein süßes kohlensäurehaltiges Getränk",
+      "target_definition": "یک نوع موسیقی محبوب؛ همچنین یک نوشیدنی گازدار شیرین",
+      "source_examples": [
+        "Ich mag Popmusik.",
+        "Kann ich bitte eine Limonade haben?"
+      ],
+      "target_examples": [
+        "من موسیقی پاپ را دوست دارم.",
+        "می‌توانم یک نوشیدنی گازدار داشته باشم؟"
+      ],
+      "synonyms": {
+        "source": [
+          "Limonade",
+          "Popmusik"
+        ],
+        "target": [
+          "نوشیدنی گازدار",
+          "موسیقی پاپ"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Klassik",
+          "still Getränk"
+        ],
+        "target": [
+          "کلاسیک",
+          "نوشیدنی بدون گاز"
+        ]
+      },
+      "related_words": [
+        "pop music",
+        "soda",
+        "popcorn"
+      ],
+      "frequency": 28733,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "dancing_1439_01__de_fa",
+      "word_id": "dancing_1439",
+      "sense_id": "dancing_1439_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "tanzend",
+      "target_word": "رقصیدن (حال)",
+      "phonetic": "/ˈtantsənt/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Hobbies & Entertainment",
+      "source_definition": "Partizip Präsens von 'tanzen' – den Körper rhythmisch zur Musik bewegen",
+      "target_definition": "حال استمراری 'رقصیدن' – حرکت دادن بدن به صورت ریتمیک با موسیقی",
+      "source_examples": [
+        "Sie tanzt mit ihrem Partner.",
+        "Sie tanzten die ganze Nacht."
+      ],
+      "target_examples": [
+        "او با همسرش می‌رقصد.",
+        "آنها تمام شب را رقصیدند."
+      ],
+      "synonyms": {
+        "source": [
+          "tanzend",
+          "wippend"
+        ],
+        "target": [
+          "رقصان",
+          "جنبنده"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "stehend",
+          "sitzend"
+        ],
+        "target": [
+          "ایستاده",
+          "نشسته"
+        ]
+      },
+      "related_words": [
+        "dance",
+        "dancer",
+        "music"
+      ],
+      "frequency": 26639,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "dancing_1439_02__de_fa",
+      "word_id": "dancing_1439",
+      "sense_id": "dancing_1439_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Tanzen",
+      "target_word": "رقص",
+      "phonetic": "/ˈtantsən/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Hobbies & Entertainment",
+      "source_definition": "die Tätigkeit oder Kunst des Tanzens",
+      "target_definition": "فعالیت یا هنر رقصیدن",
+      "source_examples": [
+        "Tanzen ist eine lustige Aktivität."
+      ],
+      "target_examples": [
+        "رقص یک فعالیت سرگرم‌کننده است."
+      ],
+      "synonyms": {
+        "source": [
+          "Tanz",
+          "Ballett"
+        ],
+        "target": [
+          "رقص",
+          "باله"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Stille",
+          "statisch"
+        ],
+        "target": [
+          "سکون",
+          "ایستایی"
+        ]
+      },
+      "related_words": [
+        "dance",
+        "dancer",
+        "music"
+      ],
+      "frequency": 26639,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "games_1525_01__de_fa",
+      "word_id": "games_1525",
+      "sense_id": "games_1525_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Spiele",
+      "target_word": "بازی‌ها",
+      "phonetic": "/ˈʃpiːlə/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Hobbies & Entertainment",
+      "source_definition": "Plural von 'Spiel' – Aktivitäten zum Vergnügen oder Wettkampf; Sportveranstaltungen",
+      "target_definition": "جمع 'بازی' – فعالیت‌هایی برای سرگرمی یا مسابقه؛ مسابقات ورزشی",
+      "source_examples": [
+        "Wir spielten den ganzen Abend Brettspiele.",
+        "Die Olympischen Spiele werden alle vier Jahre ausgetragen."
+      ],
+      "target_examples": [
+        "ما تمام شب را بازی‌های رومیزی بازی کردیم.",
+        "بازی‌های المپیک هر چهار سال یک بار برگزار می‌شود."
+      ],
+      "synonyms": {
+        "source": [
+          "Spiele",
+          "Wettkämpfe"
+        ],
+        "target": [
+          "مسابقات",
+          "بازی‌ها"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Arbeit",
+          "Langeweile"
+        ],
+        "target": [
+          "کار",
+          "کسالت"
+        ]
+      },
+      "related_words": [
+        "game",
+        "play",
+        "sport"
+      ],
+      "frequency": 24564,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "plays_1548_01__de_fa",
+      "word_id": "plays_1548",
+      "sense_id": "plays_1548_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "spielt",
+      "target_word": "بازی می‌کند",
+      "phonetic": "/ʃpiːlt/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Hobbies & Entertainment",
+      "source_definition": "dritte Person Singular von 'spielen' – nimmt an einer Aktivität zum Vergnügen teil oder macht Musik",
+      "target_definition": "سوم شخص مفرد 'بازی کردن' – در فعالیتی برای سرگرمی شرکت می‌کند یا موسیقی اجرا می‌کند",
+      "source_examples": [
+        "Er spielt jedes Wochenende Fußball.",
+        "Sie spielt wunderschön Klavier."
+      ],
+      "target_examples": [
+        "او هر آخر هفته فوتبال بازی می‌کند.",
+        "او زیبا پیانو می‌نوازد."
+      ],
+      "synonyms": {
+        "source": [
+          "spielt",
+          "agiert"
+        ],
+        "target": [
+          "اجرا می‌کند",
+          "نوازش می‌کند"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "arbeitet",
+          "hört auf"
+        ],
+        "target": [
+          "کار می‌کند",
+          "متوقف می‌شود"
+        ]
+      },
+      "related_words": [
+        "play",
+        "player",
+        "game"
+      ],
+      "frequency": 24030,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

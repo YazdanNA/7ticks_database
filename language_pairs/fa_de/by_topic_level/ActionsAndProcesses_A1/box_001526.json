@@ -1,0 +1,396 @@
+{
+  "box_id": "box_001526",
+  "title": "Actions & Processes A1 Part 7",
+  "language_pair": "fa_de",
+  "category": "by_topic_level",
+  "level": "A1",
+  "topic": "Actions & Processes",
+  "part_number": 7,
+  "card_count": 7,
+  "created_at": "2026-06-21T10:39:59.580075+00:00",
+  "cards": [
+    {
+      "card_id": "breaking_1511_01__fa_de",
+      "word_id": "breaking_1511",
+      "sense_id": "breaking_1511_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "در حال شکستن",
+      "target_word": "brechend",
+      "phonetic": "/dær hɑl e ʃekæstæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Actions & Processes",
+      "source_definition": "حال استمراری 'شکستن' – تکه تکه شدن یا از کار افتادن",
+      "target_definition": "Partizip Präsens von 'brechen' – in Stücke trennen oder nicht mehr funktionieren",
+      "source_examples": [
+        "گلدان در حال شکستن است.",
+        "او در حال شکستن قوانین است."
+      ],
+      "target_examples": [
+        "Die Vase zerbricht.",
+        "Sie bricht die Regeln."
+      ],
+      "synonyms": {
+        "source": [
+          "ترک‌خورده",
+          "خردشونده"
+        ],
+        "target": [
+          "zerbrechend",
+          "splitternd"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "تعمیرکننده",
+          "درست‌کننده"
+        ],
+        "target": [
+          "reparierend",
+          "heilend"
+        ]
+      },
+      "related_words": [
+        "break",
+        "broken",
+        "crack"
+      ],
+      "frequency": 24792,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "pack_1515_01__fa_de",
+      "word_id": "pack_1515",
+      "sense_id": "pack_1515_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "بسته‌بندی کردن",
+      "target_word": "packen",
+      "phonetic": "/bæste bændi kærdæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Actions & Processes",
+      "source_definition": "چیزها را در ظرف یا کیف برای سفر یا نگهداری گذاشتن",
+      "target_definition": "Dinge für eine Reise oder Aufbewahrung in einen Behälter oder eine Tasche legen",
+      "source_examples": [
+        "باید چمدانم را ببندم.",
+        "او برای سفر کیف‌هایش را بست."
+      ],
+      "target_examples": [
+        "Ich muss meinen Koffer packen.",
+        "Sie packte ihre Taschen für die Reise."
+      ],
+      "synonyms": {
+        "source": [
+          "چیدن",
+          "انبار کردن"
+        ],
+        "target": [
+          "verstauen",
+          "lagern"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "خالی کردن",
+          "باز کردن"
+        ],
+        "target": [
+          "auspacken",
+          "leeren"
+        ]
+      },
+      "related_words": [
+        "packet",
+        "package",
+        "wrap"
+      ],
+      "frequency": 24730,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "pack_1515_02__fa_de",
+      "word_id": "pack_1515",
+      "sense_id": "pack_1515_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "بسته",
+      "target_word": "Pack",
+      "phonetic": "/bæste/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Actions & Processes",
+      "source_definition": "گروهی از اشیاء که با هم بسته‌بندی شده‌اند؛ یک بسته",
+      "target_definition": "eine Gruppe von zusammengepackten Gegenständen; ein Bündel",
+      "source_examples": [
+        "یک بسته آدامس خریدم."
+      ],
+      "target_examples": [
+        "Ich kaufte ein Pack Kaugummi."
+      ],
+      "synonyms": {
+        "source": [
+          "بسته",
+          "مرسوله"
+        ],
+        "target": [
+          "Bündel",
+          "Paket"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "تک",
+          "جدا"
+        ],
+        "target": [
+          "einzeln",
+          "lose"
+        ]
+      },
+      "related_words": [
+        "packet",
+        "package",
+        "wrap"
+      ],
+      "frequency": 24730,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "forgotten_1519_01__fa_de",
+      "word_id": "forgotten_1519",
+      "sense_id": "forgotten_1519_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "فراموش شده",
+      "target_word": "vergessen",
+      "phonetic": "/ferɑmuʃ ʃode/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Actions & Processes",
+      "source_definition": "اسم مفعول 'فراموش کردن' – دیگر به خاطر نیامده",
+      "target_definition": "Partizip Perfekt von 'vergessen' – nicht mehr erinnert",
+      "source_examples": [
+        "اسم شما را فراموش کرده‌ام.",
+        "کلیدها روی میز فراموش شدند."
+      ],
+      "target_examples": [
+        "Ich habe deinen Namen vergessen.",
+        "Die Schlüssel wurden auf dem Tisch vergessen."
+      ],
+      "synonyms": {
+        "source": [
+          "نادیده گرفته شده",
+          "فراموش‌شده"
+        ],
+        "target": [
+          "vernachlässigt",
+          "übersehen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "به یاد آورده شده",
+          "حفظ شده"
+        ],
+        "target": [
+          "erinnert",
+          "behalten"
+        ]
+      },
+      "related_words": [
+        "forget",
+        "forgot",
+        "remember"
+      ],
+      "frequency": 24699,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "planning_1527_01__fa_de",
+      "word_id": "planning_1527",
+      "sense_id": "planning_1527_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "در حال برنامه‌ریزی",
+      "target_word": "planend",
+      "phonetic": "/dær hɑl e bɑrnɑme rizi/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Actions & Processes",
+      "source_definition": "حال استمراری 'برنامه ریزی' – ترتیب دادن برای آینده",
+      "target_definition": "Partizip Präsens von 'planen' – Vorbereitungen für die Zukunft treffen",
+      "source_examples": [
+        "ما در حال برنامه‌ریزی برای سفر به پاریس هستیم.",
+        "او در حال برنامه‌ریزی برای یک مهمانی سورپرایز است."
+      ],
+      "target_examples": [
+        "Wir planen eine Reise nach Paris.",
+        "Sie plant eine Überraschungsparty."
+      ],
+      "synonyms": {
+        "source": [
+          "سازماندهی",
+          "ترتیب"
+        ],
+        "target": [
+          "organisierend",
+          "vorbereitend"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بداهه",
+          "واکنش"
+        ],
+        "target": [
+          "improvisierend",
+          "reagierend"
+        ]
+      },
+      "related_words": [
+        "plan",
+        "planner",
+        "organize"
+      ],
+      "frequency": 24518,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "feed_1532_01__fa_de",
+      "word_id": "feed_1532",
+      "sense_id": "feed_1532_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "غذا دادن",
+      "target_word": "füttern",
+      "phonetic": "/ɣæzɑ dɑdæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Actions & Processes",
+      "source_definition": "به شخص یا حیوان غذا دادن",
+      "target_definition": "einer Person oder einem Tier Nahrung geben",
+      "source_examples": [
+        "من هر روز صبح به سگ غذا می‌دهم.",
+        "او به بچه غذا داد."
+      ],
+      "target_examples": [
+        "Ich füttere den Hund jeden Morgen.",
+        "Sie fütterte das Baby."
+      ],
+      "synonyms": {
+        "source": [
+          "تغذیه کردن",
+          "خوراک دادن"
+        ],
+        "target": [
+          "ernähren",
+          "verpflegen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "گرسنه نگه داشتن",
+          "غفلت کردن"
+        ],
+        "target": [
+          "verhungern lassen",
+          "vernachlässigen"
+        ]
+      },
+      "related_words": [
+        "feeder",
+        "food",
+        "nourish"
+      ],
+      "frequency": 24315,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "prepared_1536_01__fa_de",
+      "word_id": "prepared_1536",
+      "sense_id": "prepared_1536_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "آماده",
+      "target_word": "vorbereitet",
+      "phonetic": "/ɑmɑde/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Actions & Processes",
+      "source_definition": "آماده و قادر به انجام کاری؛ از قبل آماده شده",
+      "target_definition": "bereit und in der Lage, etwas zu tun; im Voraus vorbereitet",
+      "source_examples": [
+        "من برای امتحان آماده هستم.",
+        "او آماده کمک است."
+      ],
+      "target_examples": [
+        "Ich bin auf die Prüfung vorbereitet.",
+        "Sie ist bereit zu helfen."
+      ],
+      "synonyms": {
+        "source": [
+          "آماده",
+          "مهیا"
+        ],
+        "target": [
+          "bereit",
+          "vorbereitet"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "آماده نبودن",
+          "نا آماده"
+        ],
+        "target": [
+          "unvorbereitet",
+          "nicht bereit"
+        ]
+      },
+      "related_words": [
+        "prepare",
+        "preparation",
+        "ready"
+      ],
+      "frequency": 24270,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

@@ -1,0 +1,2730 @@
+{
+  "box_id": "box_001947",
+  "title": "Time & Calendar Part 1",
+  "language_pair": "fa_fr",
+  "category": "by_topic",
+  "level": null,
+  "topic": "Time & Calendar",
+  "part_number": 1,
+  "card_count": 50,
+  "created_at": "2026-06-21T10:40:00.015522+00:00",
+  "cards": [
+    {
+      "card_id": "just_0035_01__fa_fr",
+      "word_id": "just_0035",
+      "sense_id": "just_0035_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "تازه",
+      "target_word": "juste",
+      "phonetic": "/tɑze/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "فقط؛ به تازگی؛ دقیقاً؛ به سادگی",
+      "target_definition": "seulement; très récemment; exactement; simplement",
+      "source_examples": [
+        "تازه رسیدم.",
+        "فقط انجامش بده."
+      ],
+      "target_examples": [
+        "Je viens d'arriver.",
+        "Fais-le simplement."
+      ],
+      "synonyms": {
+        "source": [
+          "فقط",
+          "اخیراً",
+          "دقیقاً",
+          "ساده"
+        ],
+        "target": [
+          "seulement",
+          "récemment",
+          "exactement",
+          "simplement"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ناعادلانه"
+        ],
+        "target": [
+          "injuste",
+          "injustement"
+        ]
+      },
+      "related_words": [
+        "justly",
+        "justice",
+        "adjust"
+      ],
+      "frequency": 2538768,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "now_0050_01__fa_fr",
+      "word_id": "now_0050",
+      "sense_id": "now_0050_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "اکنون",
+      "target_word": "maintenant",
+      "phonetic": "/æknuːn/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "در لحظهٔ حال؛ بلافاصله",
+      "target_definition": "au moment présent; immédiatement",
+      "source_examples": [
+        "من الان مشغول هستم.",
+        "الان انجامش بده!"
+      ],
+      "target_examples": [
+        "Je suis occupé maintenant.",
+        "Fais-le maintenant !"
+      ],
+      "synonyms": {
+        "source": [
+          "هم‌اکنون",
+          "بلافاصله"
+        ],
+        "target": [
+          "actuellement",
+          "immédiatement",
+          "présentement"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بعداً",
+          "آنگاه"
+        ],
+        "target": [
+          "plus tard",
+          "alors"
+        ]
+      },
+      "related_words": [
+        "nowadays",
+        "right now",
+        "just now"
+      ],
+      "frequency": 1768245,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "when_0072_01__fa_fr",
+      "word_id": "when_0072",
+      "sense_id": "when_0072_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "کی",
+      "target_word": "quand",
+      "phonetic": "/kej/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "در چه زمانی؛ در سوالات و جملات وابسته استفاده می‌شود",
+      "target_definition": "à quel moment; utilisé dans les questions et les propositions relatives",
+      "source_examples": [
+        "تولدت کی است؟",
+        "وقتی همدیگر را دیدیم به خاطر دارم."
+      ],
+      "target_examples": [
+        "Quand est ton anniversaire ?",
+        "Je me souviens quand nous nous sommes rencontrés."
+      ],
+      "synonyms": {
+        "source": [
+          "در چه زمانی",
+          "هر زمان که"
+        ],
+        "target": [
+          "à quel moment",
+          "quand"
+        ]
+      },
+      "antonyms": {
+        "source": [],
+        "target": []
+      },
+      "related_words": [
+        "whenever",
+        "since",
+        "then"
+      ],
+      "frequency": 1184778,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "time_0076_01__fa_fr",
+      "word_id": "time_0076",
+      "sense_id": "time_0076_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "زمان",
+      "target_word": "temps",
+      "phonetic": "/zæmɑn/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "مدت اندازه‌گیری‌شده رویدادها؛ لحظه خاص",
+      "target_definition": "la durée mesurée des événements; un moment précis",
+      "source_examples": [
+        "ساعت چند است؟",
+        "وقت ندارم."
+      ],
+      "target_examples": [
+        "Quelle heure est-il ?",
+        "Je n'ai pas le temps."
+      ],
+      "synonyms": {
+        "source": [
+          "لحظه",
+          "دوره",
+          "عصر"
+        ],
+        "target": [
+          "moment",
+          "période",
+          "ère"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بی‌زمانی"
+        ],
+        "target": [
+          "intemporalité"
+        ]
+      },
+      "related_words": [
+        "timely",
+        "timeout",
+        "today"
+      ],
+      "frequency": 1117449,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "then_0086_01__fa_fr",
+      "word_id": "then_0086",
+      "sense_id": "then_0086_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "سپس",
+      "target_word": "puis",
+      "phonetic": "/sepæs/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "در آن زمان؛ بعد؛ در نتیجه",
+      "target_definition": "à ce moment-là; ensuite; par conséquent",
+      "source_examples": [
+        "شام خوردم، سپس تلویزیون دیدم.",
+        "اگر خسته هستی، پس استراحت کن."
+      ],
+      "target_examples": [
+        "J'ai dîné, puis j'ai regardé la télé.",
+        "Si tu es fatigué, alors repose-toi."
+      ],
+      "synonyms": {
+        "source": [
+          "بعداً",
+          "بعد",
+          "پس"
+        ],
+        "target": [
+          "ensuite",
+          "après",
+          "donc"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "اکنون",
+          "قبل"
+        ],
+        "target": [
+          "maintenant",
+          "avant"
+        ]
+      },
+      "related_words": [
+        "thence",
+        "after",
+        "since"
+      ],
+      "frequency": 985863,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "never_0109_01__fa_fr",
+      "word_id": "never_0109",
+      "sense_id": "never_0109_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "هرگز",
+      "target_word": "jamais",
+      "phonetic": "/hærɡæz/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "در هیچ زمانی؛ هرگز",
+      "target_definition": "à aucun moment; jamais",
+      "source_examples": [
+        "من هرگز به فرانسه نرفته‌ام.",
+        "هرگز تسلیم نشو."
+      ],
+      "target_examples": [
+        "Je ne suis jamais allé en France.",
+        "N'abandonne jamais."
+      ],
+      "synonyms": {
+        "source": [
+          "هیچ‌وقت",
+          "نه هرگز"
+        ],
+        "target": [
+          "jamais",
+          "aucunement"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "همیشه",
+          "برای همیشه"
+        ],
+        "target": [
+          "toujours",
+          "pour toujours"
+        ]
+      },
+      "related_words": [
+        "nevermore",
+        "nevertheless",
+        "ever",
+        "not ever"
+      ],
+      "frequency": 728075,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "still_0138_01__fa_fr",
+      "word_id": "still_0138",
+      "sense_id": "still_0138_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "هنوز",
+      "target_word": "encore",
+      "phonetic": "/hænuz/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "تا به حال؛ با این وجود",
+      "target_definition": "jusqu'à maintenant; néanmoins",
+      "source_examples": [
+        "هنوز منتظر هستم.",
+        "هنوز باران می‌بارد."
+      ],
+      "target_examples": [
+        "J'attends encore.",
+        "Il pleut encore."
+      ],
+      "synonyms": {
+        "source": [
+          "هنوز",
+          "با این حال",
+          "با وجود"
+        ],
+        "target": [
+          "encore",
+          "cependant",
+          "toujours"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "قبلاً",
+          "دیگر نه"
+        ],
+        "target": [
+          "déjà",
+          "ne ... plus"
+        ]
+      },
+      "related_words": [
+        "still yet",
+        "nevertheless",
+        "yet",
+        "motionless"
+      ],
+      "frequency": 495161,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "still_0138_02__fa_fr",
+      "word_id": "still_0138",
+      "sense_id": "still_0138_02",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "ساکن",
+      "target_word": "calme",
+      "phonetic": "/sɑken/",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Time & Calendar",
+      "source_definition": "بی‌حرکت؛ آرام و ساکت",
+      "target_definition": "ne bougeant pas; calme et tranquille",
+      "source_examples": [
+        "آب ساکن است.",
+        "بی‌حرکت بنشین!"
+      ],
+      "target_examples": [
+        "L'eau est calme.",
+        "Reste tranquille !"
+      ],
+      "synonyms": {
+        "source": [
+          "ثابت",
+          "آرام",
+          "ساکت"
+        ],
+        "target": [
+          "immobile",
+          "calme",
+          "tranquille"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "متحرک",
+          "پر سر و صدا",
+          "بی‌قرار"
+        ],
+        "target": [
+          "mouvant",
+          "bruyant",
+          "agité"
+        ]
+      },
+      "related_words": [
+        "still yet",
+        "nevertheless",
+        "yet",
+        "motionless"
+      ],
+      "frequency": 495161,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "day_0144_01__fa_fr",
+      "word_id": "day_0144",
+      "sense_id": "day_0144_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "روز",
+      "target_word": "jour",
+      "phonetic": "/ruz/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "یک دوره ۲۴ ساعته؛ همچنین روز",
+      "target_definition": "une période de 24 heures; aussi la journée",
+      "source_examples": [
+        "هر روز او را می‌بینم.",
+        "روز زیبایی است."
+      ],
+      "target_examples": [
+        "Je le vois tous les jours.",
+        "C'est une belle journée."
+      ],
+      "synonyms": {
+        "source": [
+          "روز",
+          "روزانه"
+        ],
+        "target": [
+          "journée",
+          "date"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "شب"
+        ],
+        "target": [
+          "nuit"
+        ]
+      },
+      "related_words": [
+        "daily",
+        "daylight",
+        "today",
+        "date"
+      ],
+      "frequency": 478964,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "again_0146_01__fa_fr",
+      "word_id": "again_0146",
+      "sense_id": "again_0146_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "دوباره",
+      "target_word": "encore",
+      "phonetic": "/dobɑre/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "یک بار دیگر؛ یک بار دیگر",
+      "target_definition": "une fois de plus; une autre fois",
+      "source_examples": [
+        "لطفاً دوباره بگو.",
+        "فردا دوباره خواهم آمد."
+      ],
+      "target_examples": [
+        "Répète, s'il te plaît.",
+        "Je reviendrai demain."
+      ],
+      "synonyms": {
+        "source": [
+          "یک بار دیگر",
+          "از نو"
+        ],
+        "target": [
+          "encore une fois",
+          "à nouveau"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "هرگز",
+          "یک بار"
+        ],
+        "target": [
+          "jamais",
+          "une fois"
+        ]
+      },
+      "related_words": [
+        "again and again",
+        "repeatedly",
+        "once more",
+        "anew"
+      ],
+      "frequency": 461474,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "night_0159_01__fa_fr",
+      "word_id": "night_0159",
+      "sense_id": "night_0159_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "شب",
+      "target_word": "nuit",
+      "phonetic": "/ʃæb/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "دوره تاریکی بین غروب و طلوع خورشید",
+      "target_definition": "la période d'obscurité entre le coucher et le lever du soleil",
+      "source_examples": [
+        "من شب می‌خوابم.",
+        "شب تاریکی بود."
+      ],
+      "target_examples": [
+        "Je dors la nuit.",
+        "C'était une nuit sombre."
+      ],
+      "synonyms": {
+        "source": [
+          "شب",
+          "تاریکی"
+        ],
+        "target": [
+          "nuit",
+          "obscurité"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "روز",
+          "روشنایی"
+        ],
+        "target": [
+          "jour",
+          "lumière"
+        ]
+      },
+      "related_words": [
+        "nightly",
+        "tonight",
+        "midnight"
+      ],
+      "frequency": 435343,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "last_0166_01__fa_fr",
+      "word_id": "last_0166",
+      "sense_id": "last_0166_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "آخرین",
+      "target_word": "dernier",
+      "phonetic": "/ɑxærin/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "بعد از همه‌ی دیگران؛ نهایی؛ اخیر",
+      "target_definition": "venant après tous les autres; final; le plus récent",
+      "source_examples": [
+        "این آخرین روز مدرسه است.",
+        "هفته پیش او را دیدم."
+      ],
+      "target_examples": [
+        "C'est le dernier jour d'école.",
+        "Je l'ai vu la semaine dernière."
+      ],
+      "synonyms": {
+        "source": [
+          "نهایی",
+          "تازه‌ترین"
+        ],
+        "target": [
+          "final",
+          "ultime",
+          "dernier"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "اول",
+          "ابتدایی"
+        ],
+        "target": [
+          "premier",
+          "initial"
+        ]
+      },
+      "related_words": [
+        "lastly",
+        "last but not least"
+      ],
+      "frequency": 409312,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "always_0172_01__fa_fr",
+      "word_id": "always_0172",
+      "sense_id": "always_0172_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "همیشه",
+      "target_word": "toujours",
+      "phonetic": "/hæmiʃe/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "در همه زمان‌ها؛ برای همیشه",
+      "target_definition": "à tout moment; pour toujours",
+      "source_examples": [
+        "من همیشه زود بیدار می‌شوم.",
+        "او همیشه به من کمک می‌کند."
+      ],
+      "target_examples": [
+        "Je me réveille toujours tôt.",
+        "Elle m'aide toujours."
+      ],
+      "synonyms": {
+        "source": [
+          "برای همیشه",
+          "هر بار",
+          "پیوسته"
+        ],
+        "target": [
+          "pour toujours",
+          "chaque fois",
+          "constamment"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "هرگز",
+          "گاهی",
+          "به ندرت"
+        ],
+        "target": [
+          "jamais",
+          "parfois",
+          "rarement"
+        ]
+      },
+      "related_words": [
+        "always-on",
+        "everlasting",
+        "permanent"
+      ],
+      "frequency": 391777,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "years_0177_01__fa_fr",
+      "word_id": "years_0177",
+      "sense_id": "years_0177_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "سال‌ها",
+      "target_word": "ans",
+      "phonetic": "/sɑlhɑ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "جمع سال – دوره‌های ۳۶۵ روزه",
+      "target_definition": "pluriel de an – périodes de 365 jours",
+      "source_examples": [
+        "من ۲۰ سال دارم.",
+        "ما سال‌های زیادی آنجا زندگی کردیم."
+      ],
+      "target_examples": [
+        "J'ai 20 ans.",
+        "Nous y avons vécu pendant de nombreuses années."
+      ],
+      "synonyms": {
+        "source": [
+          "سال‌ها"
+        ],
+        "target": [
+          "ans",
+          "années"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ماه‌ها",
+          "روزها"
+        ],
+        "target": [
+          "mois",
+          "jours"
+        ]
+      },
+      "related_words": [
+        "year",
+        "yearly",
+        "anniversary"
+      ],
+      "frequency": 373813,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "ever_0187_01__fa_fr",
+      "word_id": "ever_0187",
+      "sense_id": "ever_0187_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "تا حالا",
+      "target_word": "jamais (dans le sens 'déjà')",
+      "phonetic": "/tɑ hɑlɑ/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "در هر زمانی؛ در سوالات و جملات منفی استفاده می‌شود",
+      "target_definition": "à tout moment; utilisé dans les questions et négations",
+      "source_examples": [
+        "آیا تا حالا به لندن رفته‌ای؟",
+        "فکر نمی‌کنم که هرگز فراموش کنم."
+      ],
+      "target_examples": [
+        "Es-tu jamais allé à Londres ?",
+        "Je ne pense pas que j'oublierai jamais."
+      ],
+      "synonyms": {
+        "source": [
+          "هر زمان",
+          "در هر صورت"
+        ],
+        "target": [
+          "jamais",
+          "en tout cas"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "هرگز"
+        ],
+        "target": [
+          "jamais (sens négatif)"
+        ]
+      },
+      "related_words": [
+        "forever",
+        "however",
+        "whenever"
+      ],
+      "frequency": 342727,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "today_0225_01__fa_fr",
+      "word_id": "today_0225",
+      "sense_id": "today_0225_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "امروز",
+      "target_word": "aujourd'hui",
+      "phonetic": "/æmruz/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "در این روز جاری",
+      "target_definition": "ce jour même",
+      "source_examples": [
+        "امروز یک جلسه دارم.",
+        "امروز روز خوبی است."
+      ],
+      "target_examples": [
+        "J'ai une réunion aujourd'hui.",
+        "Aujourd'hui est un bon jour."
+      ],
+      "synonyms": {
+        "source": [
+          "امروز",
+          "این روز"
+        ],
+        "target": [
+          "aujourd'hui",
+          "ce jour"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "دیروز",
+          "فردا"
+        ],
+        "target": [
+          "hier",
+          "demain"
+        ]
+      },
+      "related_words": [
+        "today's",
+        "now",
+        "present"
+      ],
+      "frequency": 285406,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "next_0242_01__fa_fr",
+      "word_id": "next_0242",
+      "sense_id": "next_0242_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "بعدی",
+      "target_word": "prochain",
+      "phonetic": "/bædi/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "بلافاصله بعدی؛ نزدیک‌ترین در زمان یا ترتیب",
+      "target_definition": "venant immédiatement après; le plus proche dans le temps ou l'ordre",
+      "source_examples": [
+        "هفته دیگر تو را می‌بینم.",
+        "چرخش بعدی را برو."
+      ],
+      "target_examples": [
+        "Je te verrai la semaine prochaine.",
+        "Prends le prochain tournant."
+      ],
+      "synonyms": {
+        "source": [
+          "بعد",
+          "نزدیک‌ترین"
+        ],
+        "target": [
+          "prochain",
+          "suivant"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "قبلی",
+          "آخرین"
+        ],
+        "target": [
+          "précédent",
+          "dernier"
+        ]
+      },
+      "related_words": [
+        "next to",
+        "near",
+        "following"
+      ],
+      "frequency": 257757,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "morning_0259_01__fa_fr",
+      "word_id": "morning_0259",
+      "sense_id": "morning_0259_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "صبح",
+      "target_word": "matin",
+      "phonetic": "/sobh/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "بخش اولیه روز از طلوع خورشید تا ظهر",
+      "target_definition": "la première partie de la journée du lever du soleil à midi",
+      "source_examples": [
+        "هر صبح قهوه می‌خورم.",
+        "صبح بخیر!"
+      ],
+      "target_examples": [
+        "Je bois du café tous les matins.",
+        "Bonjour !"
+      ],
+      "synonyms": {
+        "source": [
+          "صبحگاه",
+          "بامداد"
+        ],
+        "target": [
+          "matinée",
+          "avant-midi"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "عصر",
+          "شب"
+        ],
+        "target": [
+          "soir",
+          "nuit"
+        ]
+      },
+      "related_words": [
+        "morning",
+        "good morning",
+        "early"
+      ],
+      "frequency": 234014,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "already_0270_01__fa_fr",
+      "word_id": "already_0270",
+      "sense_id": "already_0270_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "قبلاً",
+      "target_word": "déjà",
+      "phonetic": "/ɡæblæn/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "پیش از این یا قبل از زمان مشخص",
+      "target_definition": "avant maintenant ou avant un moment précis",
+      "source_examples": [
+        "قبلاً غذا خوردم.",
+        "او قبلاً اینجا است."
+      ],
+      "target_examples": [
+        "J'ai déjà mangé.",
+        "Elle est déjà là."
+      ],
+      "synonyms": {
+        "source": [
+          "پیشتر",
+          "قبل"
+        ],
+        "target": [
+          "précédemment",
+          "auparavant"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "هنوز نه",
+          "بعداً"
+        ],
+        "target": [
+          "pas encore",
+          "plus tard"
+        ]
+      },
+      "related_words": [
+        "already",
+        "yet",
+        "previously"
+      ],
+      "frequency": 223003,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "once_0278_01__fa_fr",
+      "word_id": "once_0278",
+      "sense_id": "once_0278_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "یک بار",
+      "target_word": "une fois",
+      "phonetic": "/jek bɑr/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "یک بار؛ در زمانی در گذشته",
+      "target_definition": "une fois; à un moment dans le passé",
+      "source_examples": [
+        "یک بار به پاریس رفته‌ام.",
+        "او زمانی در آلمان زندگی می‌کرد."
+      ],
+      "target_examples": [
+        "Je suis allé à Paris une fois.",
+        "Il a vécu en Allemagne une fois."
+      ],
+      "synonyms": {
+        "source": [
+          "یک مرتبه",
+          "قبلاً"
+        ],
+        "target": [
+          "une fois",
+          "autrefois"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "هرگز",
+          "بارها"
+        ],
+        "target": [
+          "jamais",
+          "plusieurs fois"
+        ]
+      },
+      "related_words": [
+        "once more",
+        "one time",
+        "formerly"
+      ],
+      "frequency": 209308,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "yet_0295_01__fa_fr",
+      "word_id": "yet_0295",
+      "sense_id": "yet_0295_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "هنوز",
+      "target_word": "encore",
+      "phonetic": "/hænuz/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "تا به حال؛ با وجود این",
+      "target_definition": "jusqu'à maintenant; néanmoins",
+      "source_examples": [
+        "هنوز تمام نکرده‌ام.",
+        "او جوان است، با این حال بسیار باهوش."
+      ],
+      "target_examples": [
+        "Je n'ai pas encore fini.",
+        "Elle est jeune, mais très intelligente."
+      ],
+      "synonyms": {
+        "source": [
+          "هنوز",
+          "با وجود"
+        ],
+        "target": [
+          "encore",
+          "cependant"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "قبلاً",
+          "پس"
+        ],
+        "target": [
+          "déjà",
+          "alors"
+        ]
+      },
+      "related_words": [
+        "yet to",
+        "still",
+        "nevertheless"
+      ],
+      "frequency": 200667,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "days_0300_01__fa_fr",
+      "word_id": "days_0300",
+      "sense_id": "days_0300_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "روزها",
+      "target_word": "jours",
+      "phonetic": "/ruzhɑ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "جمع روز – دوره‌های ۲۴ ساعته",
+      "target_definition": "pluriel de jour – périodes de 24 heures",
+      "source_examples": [
+        "من پنج روز در هفته کار می‌کنم.",
+        "روزها بلندتر می‌شوند."
+      ],
+      "target_examples": [
+        "Je travaille cinq jours par semaine.",
+        "Les jours s'allongent."
+      ],
+      "synonyms": {
+        "source": [
+          "روزها",
+          "زمان"
+        ],
+        "target": [
+          "jours",
+          "périodes"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "شب‌ها",
+          "هفته‌ها"
+        ],
+        "target": [
+          "nuits",
+          "semaines"
+        ]
+      },
+      "related_words": [
+        "day",
+        "daily",
+        "today"
+      ],
+      "frequency": 197960,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "since_0301_01__fa_fr",
+      "word_id": "since_0301",
+      "sense_id": "since_0301_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "از",
+      "target_word": "depuis",
+      "phonetic": "/æz/",
+      "part_of_speech": "preposition",
+      "level": "A2",
+      "topic": "Time & Calendar",
+      "source_definition": "از یک زمان خاص در گذشته تا کنون",
+      "target_definition": "depuis un moment donné dans le passé jusqu'à maintenant",
+      "source_examples": [
+        "من از سال ۲۰۱۰ اینجا زندگی می‌کنم.",
+        "او از صبح منتظر بوده است."
+      ],
+      "target_examples": [
+        "J'habite ici depuis 2010.",
+        "Elle attend depuis le matin."
+      ],
+      "synonyms": {
+        "source": [
+          "از",
+          "پس از"
+        ],
+        "target": [
+          "depuis",
+          "à partir de"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "تا",
+          "پیش از"
+        ],
+        "target": [
+          "jusqu'à",
+          "avant"
+        ]
+      },
+      "related_words": [
+        "ever since",
+        "since then"
+      ],
+      "frequency": 197795,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "since_0301_02__fa_fr",
+      "word_id": "since_0301",
+      "sense_id": "since_0301_02",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "چون",
+      "target_word": "puisque",
+      "phonetic": "/tʃun/",
+      "part_of_speech": "conjunction",
+      "level": "A2",
+      "topic": "Time & Calendar",
+      "source_definition": "چون؛ از آنجا که",
+      "target_definition": "parce que; puisque",
+      "source_examples": [
+        "چون شما اینجا هستید، می‌توانیم شروع کنیم.",
+        "چون باران می‌بارد، داخل بمان."
+      ],
+      "target_examples": [
+        "Puisque tu es là, nous pouvons commencer.",
+        "Comme il pleut, reste à l'intérieur."
+      ],
+      "synonyms": {
+        "source": [
+          "چون",
+          "زیرا"
+        ],
+        "target": [
+          "parce que",
+          "puisque"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "اگرچه",
+          "با وجود"
+        ],
+        "target": [
+          "bien que",
+          "malgré"
+        ]
+      },
+      "related_words": [
+        "ever since",
+        "since then"
+      ],
+      "frequency": 197795,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "while_0302_01__fa_fr",
+      "word_id": "while_0302",
+      "sense_id": "while_0302_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "در حالی که",
+      "target_word": "pendant que",
+      "phonetic": "/dær hɑli ke/",
+      "part_of_speech": "conjunction",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "در مدتی که",
+      "target_definition": "pendant le temps que",
+      "source_examples": [
+        "من کتاب خواندم در حالی که او آشپزی می‌کرد.",
+        "در حین راه رفتن صحبت کردیم."
+      ],
+      "target_examples": [
+        "Je lisais pendant qu'elle cuisinait.",
+        "Nous avons parlé en marchant."
+      ],
+      "synonyms": {
+        "source": [
+          "همانطور که",
+          "در حالی که"
+        ],
+        "target": [
+          "pendant que",
+          "tandis que"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بعد از",
+          "قبل از"
+        ],
+        "target": [
+          "après",
+          "avant"
+        ]
+      },
+      "related_words": [
+        "whilst",
+        "worthwhile"
+      ],
+      "frequency": 197116,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "while_0302_02__fa_fr",
+      "word_id": "while_0302",
+      "sense_id": "while_0302_02",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "مدت",
+      "target_word": "moment",
+      "phonetic": "/mudæt/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "یک دوره زمانی",
+      "target_definition": "une période de temps",
+      "source_examples": [
+        "یک مدت صبر کن.",
+        "مدتی است او را ندیده‌ام."
+      ],
+      "target_examples": [
+        "Attends un moment.",
+        "Je ne l'ai pas vu depuis un moment."
+      ],
+      "synonyms": {
+        "source": [
+          "زمان",
+          "مدت"
+        ],
+        "target": [
+          "temps",
+          "instant"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "لحظه",
+          "آن"
+        ],
+        "target": [
+          "instant",
+          "moment"
+        ]
+      },
+      "related_words": [
+        "whilst",
+        "worthwhile"
+      ],
+      "frequency": 197116,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "tomorrow_0304_01__fa_fr",
+      "word_id": "tomorrow_0304",
+      "sense_id": "tomorrow_0304_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "فردا",
+      "target_word": "demain",
+      "phonetic": "/færˈdɑː/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "در روز بعد از امروز",
+      "target_definition": "le jour après aujourd'hui",
+      "source_examples": [
+        "فردا تو را می‌بینم.",
+        "فردا تولد من است."
+      ],
+      "target_examples": [
+        "Je te verrai demain.",
+        "Demain est mon anniversaire."
+      ],
+      "synonyms": {
+        "source": [
+          "روز بعد"
+        ],
+        "target": [
+          "le lendemain"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "دیروز"
+        ],
+        "target": [
+          "hier"
+        ]
+      },
+      "related_words": [
+        "today",
+        "tonight",
+        "yesterday"
+      ],
+      "frequency": 196855,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "tomorrow_0304_02__fa_fr",
+      "word_id": "tomorrow_0304",
+      "sense_id": "tomorrow_0304_02",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "فردا",
+      "target_word": "demain",
+      "phonetic": "/færˈdɑː/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "روز بعد از امروز",
+      "target_definition": "le jour après aujourd'hui",
+      "source_examples": [
+        "فردا آفتابی خواهد بود."
+      ],
+      "target_examples": [
+        "Demain sera ensoleillé."
+      ],
+      "synonyms": {
+        "source": [
+          "روز بعد"
+        ],
+        "target": [
+          "le lendemain"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "دیروز"
+        ],
+        "target": [
+          "hier"
+        ]
+      },
+      "related_words": [
+        "today",
+        "tonight",
+        "yesterday"
+      ],
+      "frequency": 196855,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "tonight_0312_01__fa_fr",
+      "word_id": "tonight_0312",
+      "sense_id": "tonight_0312_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "امشب",
+      "target_word": "ce soir",
+      "phonetic": "/æmʃæb/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "در عصر یا شب امروز",
+      "target_definition": "ce soir ou cette nuit",
+      "source_examples": [
+        "بیا امشب برویم بیرون.",
+        "امشب کنسرت است."
+      ],
+      "target_examples": [
+        "Sortons ce soir.",
+        "Ce soir, c'est le concert."
+      ],
+      "synonyms": {
+        "source": [
+          "امشب"
+        ],
+        "target": [
+          "ce soir"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "فردا شب"
+        ],
+        "target": [
+          "demain soir"
+        ]
+      },
+      "related_words": [
+        "today",
+        "tonight's",
+        "evening"
+      ],
+      "frequency": 191971,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "tonight_0312_02__fa_fr",
+      "word_id": "tonight_0312",
+      "sense_id": "tonight_0312_02",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "امشب",
+      "target_word": "ce soir",
+      "phonetic": "/æmʃæb/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "عصر یا شب امروز",
+      "target_definition": "le soir ou la nuit d'aujourd'hui",
+      "source_examples": [
+        "امشب سرگرم‌کننده خواهد بود."
+      ],
+      "target_examples": [
+        "Ce soir sera amusant."
+      ],
+      "synonyms": {
+        "source": [
+          "امشب"
+        ],
+        "target": [
+          "ce soir"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "فردا شب"
+        ],
+        "target": [
+          "demain soir"
+        ]
+      },
+      "related_words": [
+        "today",
+        "tonight's",
+        "evening"
+      ],
+      "frequency": 191971,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "end_0324_01__fa_fr",
+      "word_id": "end_0324",
+      "sense_id": "end_0324_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "پایان",
+      "target_word": "fin",
+      "phonetic": "/pɑjɑn/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "قسمت آخر چیزی",
+      "target_definition": "la dernière partie de quelque chose",
+      "source_examples": [
+        "فیلم پایان خوشی دارد.",
+        "ما در انتهای خیابان هستیم."
+      ],
+      "target_examples": [
+        "Le film a une fin heureuse.",
+        "Nous sommes au bout de la rue."
+      ],
+      "synonyms": {
+        "source": [
+          "پایان",
+          "خاتمه"
+        ],
+        "target": [
+          "fin",
+          "conclusion"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "شروع",
+          "آغاز"
+        ],
+        "target": [
+          "début",
+          "commencement"
+        ]
+      },
+      "related_words": [
+        "ending",
+        "endless",
+        "final"
+      ],
+      "frequency": 182462,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "end_0324_02__fa_fr",
+      "word_id": "end_0324",
+      "sense_id": "end_0324_02",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "پایان دادن",
+      "target_word": "finir",
+      "phonetic": "/pɑjɑn dɑdæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "به پایان رساندن یا رسیدن",
+      "target_definition": "finir ou arriver à une fin",
+      "source_examples": [
+        "مهمانی دیر تمام شد.",
+        "بحث را تمام کن."
+      ],
+      "target_examples": [
+        "La fête s'est terminée tard.",
+        "Termine la discussion."
+      ],
+      "synonyms": {
+        "source": [
+          "تمام کردن",
+          "متوقف کردن"
+        ],
+        "target": [
+          "finir",
+          "cesser"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "شروع کردن",
+          "آغاز کردن"
+        ],
+        "target": [
+          "commencer",
+          "débuter"
+        ]
+      },
+      "related_words": [
+        "ending",
+        "endless",
+        "final"
+      ],
+      "frequency": 182462,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "ago_0330_01__fa_fr",
+      "word_id": "ago_0330",
+      "sense_id": "ago_0330_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "پیش",
+      "target_word": "il y a",
+      "phonetic": "/piʃ/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "قبل از زمان حال؛ پیش‌تر",
+      "target_definition": "avant le moment présent; plus tôt",
+      "source_examples": [
+        "دو روز پیش او را دیدم.",
+        "یک سال پیش به اینجا نقل مکان کردیم."
+      ],
+      "target_examples": [
+        "Je l'ai vu il y a deux jours.",
+        "Nous avons déménagé ici il y a un an."
+      ],
+      "synonyms": {
+        "source": [
+          "پیش‌تر",
+          "قبل"
+        ],
+        "target": [
+          "avant",
+          "plus tôt"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بعد",
+          "بعداً"
+        ],
+        "target": [
+          "plus tard",
+          "après"
+        ]
+      },
+      "related_words": [
+        "past",
+        "before",
+        "since"
+      ],
+      "frequency": 178965,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "until_0343_01__fa_fr",
+      "word_id": "until_0343",
+      "sense_id": "until_0343_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "تا",
+      "target_word": "jusqu'à",
+      "phonetic": "/tɑː/",
+      "part_of_speech": "preposition",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "تا یک زمان مشخص",
+      "target_definition": "jusqu'à un moment précis",
+      "source_examples": [
+        "من تا ساعت ۵ کار می‌کنم.",
+        "تا زمانی که برگردم صبر کن."
+      ],
+      "target_examples": [
+        "Je travaille jusqu'à 17h.",
+        "Attends que je revienne."
+      ],
+      "synonyms": {
+        "source": [
+          "تا",
+          "تا زمانی که"
+        ],
+        "target": [
+          "jusqu'à",
+          "tant que"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بعد از",
+          "از"
+        ],
+        "target": [
+          "après",
+          "depuis"
+        ]
+      },
+      "related_words": [
+        "till",
+        "up to",
+        "before"
+      ],
+      "frequency": 171928,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "until_0343_02__fa_fr",
+      "word_id": "until_0343",
+      "sense_id": "until_0343_02",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "تا",
+      "target_word": "jusqu'à ce que",
+      "phonetic": "/tɑː/",
+      "part_of_speech": "conjunction",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "تا زمانی که",
+      "target_definition": "jusqu'à ce que",
+      "source_examples": [
+        "من ماندم تا زمانی که او رسید.",
+        "تا زمانی که من می‌گویم حرکت نکن."
+      ],
+      "target_examples": [
+        "Je suis resté jusqu'à ce qu'elle arrive.",
+        "Ne bouge pas jusqu'à ce que je le dise."
+      ],
+      "synonyms": {
+        "source": [
+          "تا",
+          "پیش از"
+        ],
+        "target": [
+          "jusqu'à ce que",
+          "avant que"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بعد از"
+        ],
+        "target": [
+          "après que"
+        ]
+      },
+      "related_words": [
+        "till",
+        "up to",
+        "before"
+      ],
+      "frequency": 171928,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "soon_0352_01__fa_fr",
+      "word_id": "soon_0352",
+      "sense_id": "soon_0352_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "به زودی",
+      "target_word": "bientôt",
+      "phonetic": "/be zudi/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "در آینده نزدیک؛ به زودی",
+      "target_definition": "dans un proche avenir; bientôt",
+      "source_examples": [
+        "به زودی تو را می‌بینم.",
+        "قطار به زودی می‌رسد."
+      ],
+      "target_examples": [
+        "Je te verrai bientôt.",
+        "Le train arrive bientôt."
+      ],
+      "synonyms": {
+        "source": [
+          "به زودی",
+          "عنقریب"
+        ],
+        "target": [
+          "bientôt",
+          "prochainement"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بعداً",
+          "هرگز"
+        ],
+        "target": [
+          "plus tard",
+          "jamais"
+        ]
+      },
+      "related_words": [
+        "sooner",
+        "soonest",
+        "shortly"
+      ],
+      "frequency": 165829,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "later_0355_01__fa_fr",
+      "word_id": "later_0355",
+      "sense_id": "later_0355_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "بعداً",
+      "target_word": "plus tard",
+      "phonetic": "/bædæn/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "بعد از زمان حال؛ در آینده",
+      "target_definition": "après le moment présent; dans le futur",
+      "source_examples": [
+        "بعداً به تو زنگ می‌زنم.",
+        "بعداً می‌بینمت!"
+      ],
+      "target_examples": [
+        "Je t'appellerai plus tard.",
+        "À plus tard !"
+      ],
+      "synonyms": {
+        "source": [
+          "بعداً",
+          "سرانجام"
+        ],
+        "target": [
+          "plus tard",
+          "ensuite"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "قبلاً",
+          "اکنون"
+        ],
+        "target": [
+          "plus tôt",
+          "maintenant"
+        ]
+      },
+      "related_words": [
+        "late",
+        "lately",
+        "after"
+      ],
+      "frequency": 164215,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "year_0358_01__fa_fr",
+      "word_id": "year_0358",
+      "sense_id": "year_0358_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "سال",
+      "target_word": "an",
+      "phonetic": "/sɑl/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "دوره ۳۶۵ روزه (یا ۳۶۶ در سال کبیسه)",
+      "target_definition": "une période de 365 jours (ou 366 lors d'une année bissextile)",
+      "source_examples": [
+        "یک سال است که همدیگر را می‌شناسیم.",
+        "او ۲۵ سال دارد."
+      ],
+      "target_examples": [
+        "Nous nous connaissons depuis un an.",
+        "Elle a 25 ans."
+      ],
+      "synonyms": {
+        "source": [
+          "سال",
+          "۱۲ ماه"
+        ],
+        "target": [
+          "année",
+          "ans"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ماه",
+          "روز"
+        ],
+        "target": [
+          "mois",
+          "jour"
+        ]
+      },
+      "related_words": [
+        "yearly",
+        "annual",
+        "anniversary"
+      ],
+      "frequency": 161555,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "late_0367_01__fa_fr",
+      "word_id": "late_0367",
+      "sense_id": "late_0367_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "دیر",
+      "target_word": "tard",
+      "phonetic": "/dir/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "بعد از زمان مورد انتظار یا معمول؛ نزدیک به پایان",
+      "target_definition": "après le moment attendu ou habituel; vers la fin",
+      "source_examples": [
+        "برای کار دیر رسیدم.",
+        "دارد دیر می‌شود."
+      ],
+      "target_examples": [
+        "J'étais en retard pour le travail.",
+        "Il se fait tard."
+      ],
+      "synonyms": {
+        "source": [
+          "دیر",
+          "تأخیر"
+        ],
+        "target": [
+          "en retard",
+          "tardif"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "زود",
+          "به موقع"
+        ],
+        "target": [
+          "tôt",
+          "ponctuel"
+        ]
+      },
+      "related_words": [
+        "later",
+        "lately",
+        "tardy"
+      ],
+      "frequency": 151455,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "second_0370_01__fa_fr",
+      "word_id": "second_0370",
+      "sense_id": "second_0370_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "ثانیه",
+      "target_word": "seconde",
+      "phonetic": "/sɑniye/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "واحد زمان برابر با ۱/۶۰ دقیقه",
+      "target_definition": "une unité de temps égale à 1/60 de minute",
+      "source_examples": [
+        "یک ثانیه صبر کن!"
+      ],
+      "target_examples": [
+        "Attends une seconde !"
+      ],
+      "synonyms": {
+        "source": [
+          "لحظه",
+          "آن"
+        ],
+        "target": [
+          "instant",
+          "moment"
+        ]
+      },
+      "antonyms": {
+        "source": [],
+        "target": []
+      },
+      "related_words": [
+        "secondary",
+        "secondly",
+        "minute"
+      ],
+      "frequency": 149931,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "second_0370_02__fa_fr",
+      "word_id": "second_0370",
+      "sense_id": "second_0370_02",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "دوم",
+      "target_word": "deuxième",
+      "phonetic": "/dovom/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "عدد دو در ترتیب؛ بعد از اول",
+      "target_definition": "numéro deux dans l'ordre; après le premier",
+      "source_examples": [
+        "او در طبقه دوم زندگی می‌کند."
+      ],
+      "target_examples": [
+        "Elle habite au deuxième étage."
+      ],
+      "synonyms": {
+        "source": [
+          "دوم",
+          "بعدی"
+        ],
+        "target": [
+          "deuxième",
+          "suivant"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "اول",
+          "اصلی"
+        ],
+        "target": [
+          "premier",
+          "principal"
+        ]
+      },
+      "related_words": [
+        "secondary",
+        "secondly",
+        "minute"
+      ],
+      "frequency": 149931,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "minute_0380_01__fa_fr",
+      "word_id": "minute_0380",
+      "sense_id": "minute_0380_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "دقیقه",
+      "target_word": "minute",
+      "phonetic": "/dæɣiɣe/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "واحد زمان برابر با ۶۰ ثانیه",
+      "target_definition": "une unité de temps égale à 60 secondes",
+      "source_examples": [
+        "ده دقیقه صبر کردم.",
+        "یک دقیقه لطفاً."
+      ],
+      "target_examples": [
+        "J'ai attendu dix minutes.",
+        "Une minute, s'il vous plaît."
+      ],
+      "synonyms": {
+        "source": [
+          "لحظه",
+          "آن"
+        ],
+        "target": [
+          "moment",
+          "instant"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ساعت",
+          "ثانیه"
+        ],
+        "target": [
+          "heure",
+          "seconde"
+        ]
+      },
+      "related_words": [
+        "hour",
+        "second",
+        "time"
+      ],
+      "frequency": 146345,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "minutes_0404_01__fa_fr",
+      "word_id": "minutes_0404",
+      "sense_id": "minutes_0404_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "دقیقه‌ها",
+      "target_word": "minutes",
+      "phonetic": "/dæɣiɣehɑ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "جمع دقیقه – دوره‌های زمانی برابر با ۶۰ ثانیه",
+      "target_definition": "pluriel de minute – périodes de temps égales à 60 secondes",
+      "source_examples": [
+        "ده دقیقه صبر کردم.",
+        "جلسه ۳۰ دقیقه طول کشید."
+      ],
+      "target_examples": [
+        "J'ai attendu dix minutes.",
+        "La réunion a duré 30 minutes."
+      ],
+      "synonyms": {
+        "source": [
+          "لحظات",
+          "ثانیه‌ها"
+        ],
+        "target": [
+          "instants",
+          "secondes"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ساعت‌ها",
+          "روزها"
+        ],
+        "target": [
+          "heures",
+          "jours"
+        ]
+      },
+      "related_words": [
+        "minute",
+        "hour",
+        "second"
+      ],
+      "frequency": 136080,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "moment_0449_01__fa_fr",
+      "word_id": "moment_0449",
+      "sense_id": "moment_0449_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "لحظه",
+      "target_word": "moment",
+      "phonetic": "/læhze/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "یک دوره زمانی بسیار کوتاه",
+      "target_definition": "une très courte période de temps",
+      "source_examples": [
+        "یک لحظه لطفاً.",
+        "آن لحظه را هرگز فراموش نمی‌کنم."
+      ],
+      "target_examples": [
+        "Un instant, s'il vous plaît.",
+        "Je n'oublierai jamais ce moment."
+      ],
+      "synonyms": {
+        "source": [
+          "آن",
+          "ثانیه"
+        ],
+        "target": [
+          "instant",
+          "seconde"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ابدیت",
+          "همیشه"
+        ],
+        "target": [
+          "éternité",
+          "pour toujours"
+        ]
+      },
+      "related_words": [
+        "momentary",
+        "momentum",
+        "instant"
+      ],
+      "frequency": 123055,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "week_0450_01__fa_fr",
+      "word_id": "week_0450",
+      "sense_id": "week_0450_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "هفته",
+      "target_word": "semaine",
+      "phonetic": "/hæfte/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "یک دوره هفت روزه",
+      "target_definition": "une période de sept jours",
+      "source_examples": [
+        "من پنج روز در هفته کار می‌کنم.",
+        "هفته دیگر می‌بینمت."
+      ],
+      "target_examples": [
+        "Je travaille cinq jours par semaine.",
+        "À la semaine prochaine."
+      ],
+      "synonyms": {
+        "source": [
+          "هفت روز"
+        ],
+        "target": [
+          "sept jours"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ماه",
+          "سال"
+        ],
+        "target": [
+          "mois",
+          "an"
+        ]
+      },
+      "related_words": [
+        "weekly",
+        "weekend",
+        "calendar"
+      ],
+      "frequency": 122947,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "hours_0463_01__fa_fr",
+      "word_id": "hours_0463",
+      "sense_id": "hours_0463_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "ساعت‌ها",
+      "target_word": "heures",
+      "phonetic": "/sɑ'æt hɑ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "جمع ساعت – واحدهای زمانی برابر با ۶۰ دقیقه",
+      "target_definition": "pluriel de heure – unités de temps de 60 minutes",
+      "source_examples": [
+        "من سه ساعت کار کردم.",
+        "فروشگاه ۲۴ ساعته باز است."
+      ],
+      "target_examples": [
+        "J'ai travaillé trois heures.",
+        "Le magasin est ouvert 24 heures."
+      ],
+      "synonyms": {
+        "source": [
+          "۶۰ دقیقه"
+        ],
+        "target": [
+          "60 minutes"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ثانیه‌ها",
+          "دقیقه‌ها"
+        ],
+        "target": [
+          "secondes",
+          "minutes"
+        ]
+      },
+      "related_words": [
+        "hour",
+        "hourly",
+        "time"
+      ],
+      "frequency": 116778,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "months_0518_01__fa_fr",
+      "word_id": "months_0518",
+      "sense_id": "months_0518_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "ماه‌ها",
+      "target_word": "mois",
+      "phonetic": "/mɑhhɑ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "جمع 'ماه' – دوره‌های زمانی حدود ۳۰ روزه",
+      "target_definition": "pluriel de 'mois' – périodes de temps d'environ 30 jours",
+      "source_examples": [
+        "سه ماه طول کشید تا تمام شود.",
+        "ما شش ماه سفر خواهیم کرد."
+      ],
+      "target_examples": [
+        "Il a fallu trois mois pour finir.",
+        "Nous voyagerons pendant six mois."
+      ],
+      "synonyms": {
+        "source": [
+          "ماه‌ها"
+        ],
+        "target": [
+          "mois"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "سال‌ها",
+          "هفته‌ها"
+        ],
+        "target": [
+          "années",
+          "semaines"
+        ]
+      },
+      "related_words": [
+        "month",
+        "monthly",
+        "calendar"
+      ],
+      "frequency": 101166,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "sometimes_0523_01__fa_fr",
+      "word_id": "sometimes_0523",
+      "sense_id": "sometimes_0523_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "گاهی",
+      "target_word": "parfois",
+      "phonetic": "/gɑhi/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "گاهی؛ نه همیشه، در بعضی مواقع",
+      "target_definition": "parfois; de temps en temps, pas toujours",
+      "source_examples": [
+        "گاهی پیاده‌روی می‌روم.",
+        "ما گاهی بیرون غذا می‌خوریم."
+      ],
+      "target_examples": [
+        "Parfois, je vais me promener.",
+        "Nous mangeons parfois au restaurant."
+      ],
+      "synonyms": {
+        "source": [
+          "گهگاه",
+          "هر از گاهی"
+        ],
+        "target": [
+          "parfois",
+          "de temps en temps",
+          "occasionnellement"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "هرگز",
+          "همیشه"
+        ],
+        "target": [
+          "jamais",
+          "toujours"
+        ]
+      },
+      "related_words": [
+        "some time",
+        "occasional",
+        "frequency"
+      ],
+      "frequency": 100158,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "hour_0563_01__fa_fr",
+      "word_id": "hour_0563",
+      "sense_id": "hour_0563_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "ساعت",
+      "target_word": "heure",
+      "phonetic": "/sɑ'æt/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "یک دوره ۶۰ دقیقه‌ای",
+      "target_definition": "une période de 60 minutes",
+      "source_examples": [
+        "ما یک ساعت صبر کردیم.",
+        "من روزی هشت ساعت کار می‌کنم."
+      ],
+      "target_examples": [
+        "Nous avons attendu une heure.",
+        "Je travaille huit heures par jour."
+      ],
+      "synonyms": {
+        "source": [
+          "۶۰ دقیقه"
+        ],
+        "target": [
+          "60 minutes"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ثانیه",
+          "دقیقه"
+        ],
+        "target": [
+          "seconde",
+          "minute"
+        ]
+      },
+      "related_words": [
+        "hourly",
+        "hourglass",
+        "time"
+      ],
+      "frequency": 87671,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "past_0587_01__fa_fr",
+      "word_id": "past_0587",
+      "sense_id": "past_0587_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "گذشته",
+      "target_word": "passé",
+      "phonetic": "/ɡozaʃte/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "زمان قبل از حال",
+      "target_definition": "le temps avant le présent",
+      "source_examples": [
+        "ما از گذشته یاد می‌گیریم.",
+        "در گذشته، مردم متفاوت زندگی می‌کردند."
+      ],
+      "target_examples": [
+        "Nous apprenons du passé.",
+        "Dans le passé, les gens vivaient différemment."
+      ],
+      "synonyms": {
+        "source": [
+          "تاریخ",
+          "زمان‌های گذشته"
+        ],
+        "target": [
+          "histoire",
+          "temps anciens"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "آینده",
+          "حال"
+        ],
+        "target": [
+          "futur",
+          "présent"
+        ]
+      },
+      "related_words": [
+        "pastime",
+        "pastoral",
+        "historical"
+      ],
+      "frequency": 81831,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

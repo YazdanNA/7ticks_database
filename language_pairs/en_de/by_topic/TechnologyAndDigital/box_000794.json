@@ -1,0 +1,726 @@
+{
+  "box_id": "box_000794",
+  "title": "Technology & Digital",
+  "language_pair": "en_de",
+  "category": "by_topic",
+  "level": null,
+  "topic": "Technology & Digital",
+  "part_number": 1,
+  "card_count": 13,
+  "created_at": "2026-06-21T10:39:58.848346+00:00",
+  "cards": [
+    {
+      "card_id": "phone_0337_01__en_de",
+      "word_id": "phone_0337",
+      "sense_id": "phone_0337_01",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "phone",
+      "target_word": "Telefon",
+      "phonetic": "/fəʊn/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Technology & Digital",
+      "source_definition": "a device for transmitting sound over distances",
+      "target_definition": "ein Gerät zur Übertragung von Sprache über Entfernungen",
+      "source_examples": [
+        "I need a new phone.",
+        "She answered the phone."
+      ],
+      "target_examples": [
+        "Ich brauche ein neues Telefon.",
+        "Sie nahm das Telefon ab."
+      ],
+      "synonyms": {
+        "source": [
+          "telephone",
+          "mobile"
+        ],
+        "target": [
+          "Telefon",
+          "Handy"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "letter",
+          "email"
+        ],
+        "target": [
+          "Brief",
+          "E-Mail"
+        ]
+      },
+      "related_words": [
+        "telephone",
+        "mobile",
+        "call"
+      ],
+      "frequency": 176725,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "phone_0337_02__en_de",
+      "word_id": "phone_0337",
+      "sense_id": "phone_0337_02",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "phone",
+      "target_word": "anrufen",
+      "phonetic": "/fəʊn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Technology & Digital",
+      "source_definition": "to call someone on the telephone",
+      "target_definition": "jemanden telefonisch anrufen",
+      "source_examples": [
+        "I'll phone you later."
+      ],
+      "target_examples": [
+        "Ich rufe dich später an."
+      ],
+      "synonyms": {
+        "source": [
+          "call",
+          "ring"
+        ],
+        "target": [
+          "anrufen",
+          "telefonieren"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "text",
+          "email"
+        ],
+        "target": [
+          "texten",
+          "mailen"
+        ]
+      },
+      "related_words": [
+        "telephone",
+        "mobile",
+        "call"
+      ],
+      "frequency": 176725,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "system_0759_01__en_de",
+      "word_id": "system_0759",
+      "sense_id": "system_0759_01",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "system",
+      "target_word": "System",
+      "phonetic": "/ˈsɪstəm/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Technology & Digital",
+      "source_definition": "a set of connected things or parts that work together",
+      "target_definition": "eine Menge miteinander verbundener Dinge oder Teile, die zusammenarbeiten",
+      "source_examples": [
+        "The computer system is down.",
+        "We need a new system for filing."
+      ],
+      "target_examples": [
+        "Das Computersystem ist ausgefallen.",
+        "Wir brauchen ein neues System für die Ablage."
+      ],
+      "synonyms": {
+        "source": [
+          "network",
+          "scheme"
+        ],
+        "target": [
+          "Netzwerk",
+          "Schema"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "chaos",
+          "disorder"
+        ],
+        "target": [
+          "Chaos",
+          "Unordnung"
+        ]
+      },
+      "related_words": [
+        "systematic",
+        "systemic",
+        "network"
+      ],
+      "frequency": 56479,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "radio_0902_01__en_de",
+      "word_id": "radio_0902",
+      "sense_id": "radio_0902_01",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "radio",
+      "target_word": "Radio",
+      "phonetic": "/ˈreɪdiəʊ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Technology & Digital",
+      "source_definition": "a device that receives and plays sound broadcasts",
+      "target_definition": "ein Gerät, das Radiosendungen empfängt und abspielt",
+      "source_examples": [
+        "I listen to the radio every morning.",
+        "Can you turn the radio on?"
+      ],
+      "target_examples": [
+        "Ich höre jeden Morgen Radio.",
+        "Kannst du das Radio anmachen?"
+      ],
+      "synonyms": {
+        "source": [
+          "receiver",
+          "wireless"
+        ],
+        "target": [
+          "Rundfunkempfänger",
+          "Radioapparat"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "TV",
+          "television"
+        ],
+        "target": [
+          "Fernseher",
+          "TV"
+        ]
+      },
+      "related_words": [
+        "broadcast",
+        "receiver",
+        "frequency",
+        "radio station"
+      ],
+      "frequency": 46423,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "record_0907_01__en_de",
+      "word_id": "record_0907",
+      "sense_id": "record_0907_01",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "record",
+      "target_word": "Aufzeichnung",
+      "phonetic": "/ˈrekɔːrd/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Technology & Digital",
+      "source_definition": "a written account or a physical medium for storing sound; a best achievement",
+      "target_definition": "ein schriftlicher Bericht oder ein physischer Tonträger; eine Bestleistung",
+      "source_examples": [
+        "He set a new record in the race.",
+        "She keeps a record of her expenses."
+      ],
+      "target_examples": [
+        "Er stellte einen neuen Rekord im Rennen auf.",
+        "Sie führt Aufzeichnungen über ihre Ausgaben."
+      ],
+      "synonyms": {
+        "source": [
+          "document",
+          "best",
+          "disc"
+        ],
+        "target": [
+          "Dokument",
+          "Bestleistung",
+          "Platte"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "worst",
+          "erase"
+        ],
+        "target": [
+          "schlechteste",
+          "löschen"
+        ]
+      },
+      "related_words": [
+        "recording",
+        "record player",
+        "vinyl",
+        "album"
+      ],
+      "frequency": 46257,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "record_0907_02__en_de",
+      "word_id": "record_0907",
+      "sense_id": "record_0907_02",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "record",
+      "target_word": "aufnehmen",
+      "phonetic": "/rɪˈkɔːrd/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Technology & Digital",
+      "source_definition": "to store sound or images on a device; to write something down",
+      "target_definition": "Töne oder Bilder auf einem Gerät speichern; etwas aufschreiben",
+      "source_examples": [
+        "I recorded the song on my phone."
+      ],
+      "target_examples": [
+        "Ich habe das Lied auf meinem Handy aufgenommen."
+      ],
+      "synonyms": {
+        "source": [
+          "document",
+          "capture"
+        ],
+        "target": [
+          "aufnehmen",
+          "dokumentieren"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "erase",
+          "delete"
+        ],
+        "target": [
+          "löschen",
+          "entfernen"
+        ]
+      },
+      "related_words": [
+        "recording",
+        "record player",
+        "vinyl",
+        "album"
+      ],
+      "frequency": 46257,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "camera_0974_01__en_de",
+      "word_id": "camera_0974",
+      "sense_id": "camera_0974_01",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "camera",
+      "target_word": "Kamera",
+      "phonetic": "/ˈkæmərə/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Technology & Digital",
+      "source_definition": "a device for taking photographs or recording video",
+      "target_definition": "ein Gerät zum Aufnehmen von Fotos oder Videos",
+      "source_examples": [
+        "I bought a new camera.",
+        "She took a picture with her camera."
+      ],
+      "target_examples": [
+        "Ich habe eine neue Kamera gekauft.",
+        "Sie machte ein Foto mit ihrer Kamera."
+      ],
+      "synonyms": {
+        "source": [
+          "camcorder",
+          "lens"
+        ],
+        "target": [
+          "Kamera",
+          "Fotoapparat"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "mirror",
+          "screen"
+        ],
+        "target": [
+          "Spiegel",
+          "Bildschirm"
+        ]
+      },
+      "related_words": [
+        "photograph",
+        "video"
+      ],
+      "frequency": 42303,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "machine_1002_01__en_de",
+      "word_id": "machine_1002",
+      "sense_id": "machine_1002_01",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "machine",
+      "target_word": "Maschine",
+      "phonetic": "/məˈʃiːn/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Technology & Digital",
+      "source_definition": "a piece of equipment with moving parts that uses power to do work",
+      "target_definition": "ein Gerät mit beweglichen Teilen, das Energie nutzt, um Arbeit zu verrichten",
+      "source_examples": [
+        "The machine is broken.",
+        "We use machines in factories."
+      ],
+      "target_examples": [
+        "Die Maschine ist kaputt.",
+        "Wir benutzen Maschinen in Fabriken."
+      ],
+      "synonyms": {
+        "source": [
+          "appliance",
+          "device"
+        ],
+        "target": [
+          "Gerät",
+          "Apparat"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "hand tool",
+          "manual"
+        ],
+        "target": [
+          "Handwerkzeug",
+          "manuell"
+        ]
+      },
+      "related_words": [
+        "machinery",
+        "mechanic",
+        "mechanical"
+      ],
+      "frequency": 41028,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "computer_1070_01__en_de",
+      "word_id": "computer_1070",
+      "sense_id": "computer_1070_01",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "computer",
+      "target_word": "Computer",
+      "phonetic": "/kəmˈpjuːtər/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Technology & Digital",
+      "source_definition": "an electronic device that can store, process, and retrieve data",
+      "target_definition": "ein elektronisches Gerät, das Daten speichern, verarbeiten und abrufen kann",
+      "source_examples": [
+        "I use a computer at work.",
+        "She bought a new computer."
+      ],
+      "target_examples": [
+        "Ich benutze einen Computer bei der Arbeit.",
+        "Sie kaufte einen neuen Computer."
+      ],
+      "synonyms": {
+        "source": [
+          "PC",
+          "laptop",
+          "machine"
+        ],
+        "target": [
+          "PC",
+          "Laptop",
+          "Rechner"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "manual",
+          "typewriter"
+        ],
+        "target": [
+          "manuell",
+          "Schreibmaschine"
+        ]
+      },
+      "related_words": [
+        "computing",
+        "computation",
+        "technology"
+      ],
+      "frequency": 37344,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "video_1317_01__en_de",
+      "word_id": "video_1317",
+      "sense_id": "video_1317_01",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "video",
+      "target_word": "Video",
+      "phonetic": "/ˈvɪdiəʊ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Technology & Digital",
+      "source_definition": "a recording of moving images and sound, or a system for doing this",
+      "target_definition": "eine Aufnahme von bewegten Bildern und Ton oder ein System dafür",
+      "source_examples": [
+        "We watched a video on YouTube.",
+        "She recorded a video of the concert."
+      ],
+      "target_examples": [
+        "Wir haben ein Video auf YouTube angesehen.",
+        "Sie hat ein Video vom Konzert aufgenommen."
+      ],
+      "synonyms": {
+        "source": [
+          "clip",
+          "recording"
+        ],
+        "target": [
+          "Aufnahme",
+          "Film"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "audio",
+          "still image"
+        ],
+        "target": [
+          "Audio",
+          "Standbild"
+        ]
+      },
+      "related_words": [
+        "video game",
+        "video call",
+        "recording"
+      ],
+      "frequency": 29481,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "engine_1349_01__en_de",
+      "word_id": "engine_1349",
+      "sense_id": "engine_1349_01",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "engine",
+      "target_word": "Motor",
+      "phonetic": "/ˈendʒɪn/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Technology & Digital",
+      "source_definition": "a machine that produces power and makes a vehicle or machine move",
+      "target_definition": "eine Maschine, die Energie erzeugt und ein Fahrzeug oder eine Maschine antreibt",
+      "source_examples": [
+        "The car engine is very powerful.",
+        "The engine started with a roar."
+      ],
+      "target_examples": [
+        "Der Automotor ist sehr leistungsstark.",
+        "Der Motor sprang mit einem Dröhnen an."
+      ],
+      "synonyms": {
+        "source": [
+          "motor",
+          "machine"
+        ],
+        "target": [
+          "Motor",
+          "Antrieb"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "body",
+          "frame"
+        ],
+        "target": [
+          "Karosserie",
+          "Chassis"
+        ]
+      },
+      "related_words": [
+        "engineer",
+        "engine room",
+        "motor"
+      ],
+      "frequency": 28754,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "code_1385_01__en_de",
+      "word_id": "code_1385",
+      "sense_id": "code_1385_01",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "code",
+      "target_word": "Code",
+      "phonetic": "/koʊd/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Technology & Digital",
+      "source_definition": "a system of words, letters, or symbols used to represent a message",
+      "target_definition": "ein System von Wörtern, Buchstaben oder Symbolen zur Darstellung einer Nachricht",
+      "source_examples": [
+        "Enter the secret code."
+      ],
+      "target_examples": [
+        "Gib den Geheimcode ein."
+      ],
+      "synonyms": {
+        "source": [
+          "cipher",
+          "key"
+        ],
+        "target": [
+          "Chiffre",
+          "Schlüssel"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "plain text",
+          "decoded"
+        ],
+        "target": [
+          "Klartext",
+          "decodiert"
+        ]
+      },
+      "related_words": [
+        "coder",
+        "programming",
+        "encryption"
+      ],
+      "frequency": 27938,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "code_1385_02__en_de",
+      "word_id": "code_1385",
+      "sense_id": "code_1385_02",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "code",
+      "target_word": "programmieren",
+      "phonetic": "/koʊd/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Technology & Digital",
+      "source_definition": "to write computer code; to encode",
+      "target_definition": "Computercode schreiben; codieren",
+      "source_examples": [
+        "She codes websites."
+      ],
+      "target_examples": [
+        "Sie programmiert Webseiten."
+      ],
+      "synonyms": {
+        "source": [
+          "program",
+          "encode"
+        ],
+        "target": [
+          "programmieren",
+          "verschlüsseln"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "decode",
+          "decrypt"
+        ],
+        "target": [
+          "decodieren",
+          "entschlüsseln"
+        ]
+      },
+      "related_words": [
+        "coder",
+        "programming",
+        "encryption"
+      ],
+      "frequency": 27938,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

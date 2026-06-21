@@ -1,0 +1,178 @@
+{
+  "box_id": "box_002721",
+  "title": "Grammar & Function Words B1",
+  "language_pair": "fr_fa",
+  "category": "by_topic_level",
+  "level": "B1",
+  "topic": "Grammar & Function Words",
+  "part_number": 1,
+  "card_count": 3,
+  "created_at": "2026-06-21T10:40:00.743193+00:00",
+  "cards": [
+    {
+      "card_id": "very_0110_02__fr_fa",
+      "word_id": "very_0110",
+      "sense_id": "very_0110_02",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "même",
+      "target_word": "همان",
+      "phonetic": "/mɛm/",
+      "part_of_speech": "adjective",
+      "level": "B1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "utilisé pour souligner que la chose exacte est désignée",
+      "target_definition": "برای تأکید بر اینکه دقیقاً همان چیز مورد نظر است استفاده می‌شود",
+      "source_examples": [
+        "C'est le livre même que je voulais.",
+        "Il a dit cette chose même."
+      ],
+      "target_examples": [
+        "این همان کتابی است که می‌خواستم.",
+        "او دقیقاً همان را گفت."
+      ],
+      "synonyms": {
+        "source": [
+          "exact",
+          "précis",
+          "même"
+        ],
+        "target": [
+          "دقیق",
+          "همان"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "différent",
+          "autre"
+        ],
+        "target": [
+          "متفاوت",
+          "دیگر"
+        ]
+      },
+      "related_words": [
+        "very much",
+        "extremely",
+        "exact",
+        "precise"
+      ],
+      "frequency": 726857,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "though_0466_02__fr_fa",
+      "word_id": "though_0466",
+      "sense_id": "though_0466_02",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "cependant",
+      "target_word": "با این حال",
+      "phonetic": "/sə.pɑ̃.dɑ̃/, /kɑ̃ mɛm/",
+      "part_of_speech": "adverb",
+      "level": "B1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "néanmoins; cependant (utilisé en fin de proposition)",
+      "target_definition": "با این حال؛ هرچند (در پایان یک بند استفاده می‌شود)",
+      "source_examples": [
+        "C'est cher ; je l'achète quand même."
+      ],
+      "target_examples": [
+        "گران است؛ با این حال می‌خرمش."
+      ],
+      "synonyms": {
+        "source": [
+          "cependant",
+          "néanmoins"
+        ],
+        "target": [
+          "با این حال",
+          "هرچند"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "donc",
+          "par conséquent"
+        ],
+        "target": [
+          "بنابراین",
+          "در نتیجه"
+        ]
+      },
+      "related_words": [
+        "although",
+        "through",
+        "thought"
+      ],
+      "frequency": 116101,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "indeed_1246_01__fr_fa",
+      "word_id": "indeed_1246",
+      "sense_id": "indeed_1246_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "en effet",
+      "target_word": "در واقع",
+      "phonetic": "/ɑ̃.n‿e.fɛ/",
+      "part_of_speech": "adverb",
+      "level": "B1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "utilisé pour souligner une affirmation ou exprimer un accord",
+      "target_definition": "برای تأکید بر یک جمله یا ابراز موافقت استفاده می‌شود",
+      "source_examples": [
+        "C'était effectivement une tâche difficile.",
+        "En effet, je suis d'accord avec vous."
+      ],
+      "target_examples": [
+        "در واقع کار دشواری بود.",
+        "به راستی، با شما موافقم."
+      ],
+      "synonyms": {
+        "source": [
+          "vraiment",
+          "sans doute"
+        ],
+        "target": [
+          "واقعاً",
+          "بدون شک"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "à peine",
+          "guère"
+        ],
+        "target": [
+          "به سختی",
+          "تقریباً نه"
+        ]
+      },
+      "related_words": [
+        "true",
+        "certainly",
+        "really"
+      ],
+      "frequency": 31423,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

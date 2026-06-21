@@ -1,0 +1,117 @@
+{
+  "box_id": "box_000154",
+  "title": "Education & Learning A2",
+  "language_pair": "de_en",
+  "category": "by_topic_level",
+  "level": "A2",
+  "topic": "Education & Learning",
+  "part_number": 1,
+  "card_count": 2,
+  "created_at": "2026-06-21T10:39:58.213610+00:00",
+  "cards": [
+    {
+      "card_id": "read_0451_02__de_en",
+      "word_id": "read_0451",
+      "sense_id": "read_0451_02",
+      "source_language": "de",
+      "target_language": "en",
+      "source_word": "Lektüre",
+      "target_word": "read",
+      "phonetic": "/lɛkˈtyːʁə/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Education & Learning",
+      "source_definition": "ein gutes Buch oder ein guter Text",
+      "target_definition": "a good book or piece of writing",
+      "source_examples": [
+        "Dieses Buch ist eine großartige Lektüre."
+      ],
+      "target_examples": [
+        "This book is a great read."
+      ],
+      "synonyms": {
+        "source": [
+          "Buch",
+          "Schrift"
+        ],
+        "target": [
+          "book",
+          "publication"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "leere Seite"
+        ],
+        "target": [
+          "blank page"
+        ]
+      },
+      "related_words": [
+        "reading",
+        "reader",
+        "readable"
+      ],
+      "frequency": 122095,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "class_0729_02__de_en",
+      "word_id": "class_0729",
+      "sense_id": "class_0729_02",
+      "source_language": "de",
+      "target_language": "en",
+      "source_word": "Klasse",
+      "target_word": "class",
+      "phonetic": "/ˈklasə/, /ʃɪçt/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Education & Learning",
+      "source_definition": "eine gesellschaftliche Rangstufe oder Einteilung",
+      "target_definition": "a social rank or division in society",
+      "source_examples": [
+        "Er stammt aus einer Arbeiterfamilie."
+      ],
+      "target_examples": [
+        "He comes from a working-class family."
+      ],
+      "synonyms": {
+        "source": [
+          "Stand",
+          "Schicht"
+        ],
+        "target": [
+          "rank",
+          "stratum"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Gleichheit",
+          "Egalitarismus"
+        ],
+        "target": [
+          "equality",
+          "egalitarianism"
+        ]
+      },
+      "related_words": [
+        "classic",
+        "classify",
+        "classroom"
+      ],
+      "frequency": 59200,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

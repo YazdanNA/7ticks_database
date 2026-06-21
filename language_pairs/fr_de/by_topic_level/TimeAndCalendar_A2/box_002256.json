@@ -1,0 +1,393 @@
+{
+  "box_id": "box_002256",
+  "title": "Time & Calendar A2",
+  "language_pair": "fr_de",
+  "category": "by_topic_level",
+  "level": "A2",
+  "topic": "Time & Calendar",
+  "part_number": 1,
+  "card_count": 7,
+  "created_at": "2026-06-21T10:40:00.302999+00:00",
+  "cards": [
+    {
+      "card_id": "still_0138_02__fr_de",
+      "word_id": "still_0138",
+      "sense_id": "still_0138_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "calme",
+      "target_word": "still",
+      "phonetic": "/kalm/",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Time & Calendar",
+      "source_definition": "ne bougeant pas; calme et tranquille",
+      "target_definition": "sich nicht bewegend; ruhig und gelassen",
+      "source_examples": [
+        "L'eau est calme.",
+        "Reste tranquille !"
+      ],
+      "target_examples": [
+        "Das Wasser ist still.",
+        "Sitz still!"
+      ],
+      "synonyms": {
+        "source": [
+          "immobile",
+          "calme",
+          "tranquille"
+        ],
+        "target": [
+          "unbeweglich",
+          "ruhig",
+          "still"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "mouvant",
+          "bruyant",
+          "agité"
+        ],
+        "target": [
+          "bewegt",
+          "laut",
+          "unruhig"
+        ]
+      },
+      "related_words": [
+        "still yet",
+        "nevertheless",
+        "yet",
+        "motionless"
+      ],
+      "frequency": 495161,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "since_0301_01__fr_de",
+      "word_id": "since_0301",
+      "sense_id": "since_0301_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "depuis",
+      "target_word": "seit",
+      "phonetic": "/də.pɥi/",
+      "part_of_speech": "preposition",
+      "level": "A2",
+      "topic": "Time & Calendar",
+      "source_definition": "depuis un moment donné dans le passé jusqu'à maintenant",
+      "target_definition": "von einem bestimmten Zeitpunkt in der Vergangenheit bis jetzt",
+      "source_examples": [
+        "J'habite ici depuis 2010.",
+        "Elle attend depuis le matin."
+      ],
+      "target_examples": [
+        "Ich lebe hier seit 2010.",
+        "Sie wartet seit dem Morgen."
+      ],
+      "synonyms": {
+        "source": [
+          "depuis",
+          "à partir de"
+        ],
+        "target": [
+          "seit",
+          "ab"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "jusqu'à",
+          "avant"
+        ],
+        "target": [
+          "bis",
+          "vor"
+        ]
+      },
+      "related_words": [
+        "ever since",
+        "since then"
+      ],
+      "frequency": 197795,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "since_0301_02__fr_de",
+      "word_id": "since_0301",
+      "sense_id": "since_0301_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "puisque",
+      "target_word": "da",
+      "phonetic": "/pɥisk/",
+      "part_of_speech": "conjunction",
+      "level": "A2",
+      "topic": "Time & Calendar",
+      "source_definition": "parce que; puisque",
+      "target_definition": "weil; da",
+      "source_examples": [
+        "Puisque tu es là, nous pouvons commencer.",
+        "Comme il pleut, reste à l'intérieur."
+      ],
+      "target_examples": [
+        "Da du hier bist, können wir anfangen.",
+        "Da es regnet, bleib drinnen."
+      ],
+      "synonyms": {
+        "source": [
+          "parce que",
+          "puisque"
+        ],
+        "target": [
+          "weil",
+          "da"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "bien que",
+          "malgré"
+        ],
+        "target": [
+          "obwohl",
+          "trotz"
+        ]
+      },
+      "related_words": [
+        "ever since",
+        "since then"
+      ],
+      "frequency": 197795,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "past_0587_03__fr_de",
+      "word_id": "past_0587",
+      "sense_id": "past_0587_03",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "passé",
+      "target_word": "vergangen",
+      "phonetic": "/pa.se/, /ɑ̃.sjɛ̃/",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Time & Calendar",
+      "source_definition": "passé dans le temps",
+      "target_definition": "zeitlich vergangen",
+      "source_examples": [
+        "Les événements passés sont de l'histoire."
+      ],
+      "target_examples": [
+        "Vergangene Ereignisse sind Geschichte."
+      ],
+      "synonyms": {
+        "source": [
+          "ancien",
+          "précédent"
+        ],
+        "target": [
+          "früher",
+          "ehemalig"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "futur",
+          "actuel"
+        ],
+        "target": [
+          "zukünftig",
+          "gegenwärtig"
+        ]
+      },
+      "related_words": [
+        "pastime",
+        "pastoral",
+        "historical"
+      ],
+      "frequency": 81831,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "date_0651_02__fr_de",
+      "word_id": "date_0651",
+      "sense_id": "date_0651_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "rendez-vous",
+      "target_word": "Verabredung",
+      "phonetic": "/ʁɑ̃.de.vu/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Time & Calendar",
+      "source_definition": "une rencontre sociale entre deux personnes dans une relation amoureuse",
+      "target_definition": "ein gesellschaftliches Treffen zwischen zwei Personen in einer romantischen Beziehung",
+      "source_examples": [
+        "J'ai un rendez-vous ce soir.",
+        "Nous sommes allés à un rendez-vous au cinéma."
+      ],
+      "target_examples": [
+        "Ich habe heute Abend ein Date.",
+        "Wir haben uns für ein Date im Kino verabredet."
+      ],
+      "synonyms": {
+        "source": [
+          "rendez-vous",
+          "rencontre"
+        ],
+        "target": [
+          "Verabredung",
+          "Treffen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "rupture"
+        ],
+        "target": [
+          "Trennung"
+        ]
+      },
+      "related_words": [
+        "dated",
+        "dating",
+        "calendar"
+      ],
+      "frequency": 69923,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "date_0651_03__fr_de",
+      "word_id": "date_0651",
+      "sense_id": "date_0651_03",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "sortir avec",
+      "target_word": "datieren",
+      "phonetic": "/sɔʁ.tiʁ avɛk/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Time & Calendar",
+      "source_definition": "sortir avec quelqu'un sur le plan romantique",
+      "target_definition": "sich mit jemandem romantisch treffen",
+      "source_examples": [
+        "Ils sortent ensemble depuis six mois.",
+        "Est-ce qu'elle sort avec quelqu'un ?"
+      ],
+      "target_examples": [
+        "Sie sind seit sechs Monaten zusammen.",
+        "Geht sie mit jemandem?"
+      ],
+      "synonyms": {
+        "source": [
+          "sortir avec",
+          "voir"
+        ],
+        "target": [
+          "ausgehen",
+          "sich treffen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "rompre"
+        ],
+        "target": [
+          "trennen"
+        ]
+      },
+      "related_words": [
+        "dated",
+        "dating",
+        "calendar"
+      ],
+      "frequency": 69923,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "seconds_1064_02__fr_de",
+      "word_id": "seconds_1064",
+      "sense_id": "seconds_1064_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "rappel",
+      "target_word": "Nachschlag",
+      "phonetic": "/ʁa.pɛl/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Time & Calendar",
+      "source_definition": "une deuxième portion de nourriture",
+      "target_definition": "eine zweite Portion Essen",
+      "source_examples": [
+        "En voulez-vous encore ?"
+      ],
+      "target_examples": [
+        "Möchtest du Nachschlag?"
+      ],
+      "synonyms": {
+        "source": [
+          "rappel",
+          "portion supplémentaire"
+        ],
+        "target": [
+          "Nachschlag",
+          "zweite Portion"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "premier service",
+          "entrée"
+        ],
+        "target": [
+          "erste Portion",
+          "Vorspeise"
+        ]
+      },
+      "related_words": [
+        "second",
+        "secondly",
+        "time"
+      ],
+      "frequency": 37490,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

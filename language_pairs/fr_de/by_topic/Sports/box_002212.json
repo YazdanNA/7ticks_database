@@ -1,0 +1,172 @@
+{
+  "box_id": "box_002212",
+  "title": "Sports",
+  "language_pair": "fr_de",
+  "category": "by_topic",
+  "level": null,
+  "topic": "Sports",
+  "part_number": 1,
+  "card_count": 3,
+  "created_at": "2026-06-21T10:40:00.263364+00:00",
+  "cards": [
+    {
+      "card_id": "race_1174_01__fr_de",
+      "word_id": "race_1174",
+      "sense_id": "race_1174_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "course",
+      "target_word": "Rennen",
+      "phonetic": "/kuʁs/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Sports",
+      "source_definition": "une compétition de vitesse",
+      "target_definition": "ein Wettbewerb der Geschwindigkeit",
+      "source_examples": [
+        "Il a gagné la course."
+      ],
+      "target_examples": [
+        "Er gewann das Rennen."
+      ],
+      "synonyms": {
+        "source": [
+          "compétition",
+          "course"
+        ],
+        "target": [
+          "Wettkampf",
+          "Wettrennen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "promenade",
+          "marche"
+        ],
+        "target": [
+          "Spaziergang",
+          "Gehen"
+        ]
+      },
+      "related_words": [
+        "racer",
+        "racing",
+        "competition"
+      ],
+      "frequency": 33324,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "race_1174_02__fr_de",
+      "word_id": "race_1174",
+      "sense_id": "race_1174_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "race",
+      "target_word": "Rasse",
+      "phonetic": "/ʁas/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Sports",
+      "source_definition": "un groupe de personnes partageant des caractéristiques physiques communes (ethnie)",
+      "target_definition": "eine Gruppe von Menschen mit gemeinsamen körperlichen Merkmalen (Ethnie)",
+      "source_examples": [
+        "Les personnes de toutes races sont les bienvenues."
+      ],
+      "target_examples": [
+        "Menschen aller Rassen sind willkommen."
+      ],
+      "synonyms": {
+        "source": [
+          "ethnie",
+          "origine"
+        ],
+        "target": [
+          "Ethnie",
+          "Herkunft"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "individu",
+          "personne"
+        ],
+        "target": [
+          "Einzelperson",
+          "Mensch"
+        ]
+      },
+      "related_words": [
+        "racer",
+        "racing",
+        "competition"
+      ],
+      "frequency": 33324,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "race_1174_03__fr_de",
+      "word_id": "race_1174",
+      "sense_id": "race_1174_03",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "courir",
+      "target_word": "rennen",
+      "phonetic": "/ku.ʁiʁ/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Sports",
+      "source_definition": "participer à une course; se déplacer rapidement",
+      "target_definition": "an einem Rennen teilnehmen; sich schnell bewegen",
+      "source_examples": [
+        "Ils ont couru vers la ligne d'arrivée."
+      ],
+      "target_examples": [
+        "Sie rannten zur Ziellinie."
+      ],
+      "synonyms": {
+        "source": [
+          "concourir",
+          "se précipiter"
+        ],
+        "target": [
+          "wetteifern",
+          "eilen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "marcher",
+          "ambler"
+        ],
+        "target": [
+          "gehen",
+          "schlendern"
+        ]
+      },
+      "related_words": [
+        "racer",
+        "racing",
+        "competition"
+      ],
+      "frequency": 33324,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

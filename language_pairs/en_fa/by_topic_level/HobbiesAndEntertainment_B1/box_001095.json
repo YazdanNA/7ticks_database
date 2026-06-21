@@ -1,0 +1,175 @@
+{
+  "box_id": "box_001095",
+  "title": "Hobbies & Entertainment B1",
+  "language_pair": "en_fa",
+  "category": "by_topic_level",
+  "level": "B1",
+  "topic": "Hobbies & Entertainment",
+  "part_number": 1,
+  "card_count": 3,
+  "created_at": "2026-06-21T10:39:59.165262+00:00",
+  "cards": [
+    {
+      "card_id": "game_0453_02__en_fa",
+      "word_id": "game_0453",
+      "sense_id": "game_0453_02",
+      "source_language": "en",
+      "target_language": "fa",
+      "source_word": "game",
+      "target_word": "شکار",
+      "phonetic": "/ɡeɪm/",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Hobbies & Entertainment",
+      "source_definition": "wild animals hunted for sport or food",
+      "target_definition": "حیوانات وحشی شکار شده برای ورزش یا غذا",
+      "source_examples": [
+        "He went hunting for game in the forest."
+      ],
+      "target_examples": [
+        "او برای شکار به جنگل رفت."
+      ],
+      "synonyms": {
+        "source": [
+          "prey",
+          "quarry"
+        ],
+        "target": [
+          "شکار",
+          "طعمه"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "domestic animals"
+        ],
+        "target": [
+          "حیوانات اهلی"
+        ]
+      },
+      "related_words": [
+        "gamer",
+        "gameplay",
+        "games"
+      ],
+      "frequency": 121499,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "funny_0534_02__en_fa",
+      "word_id": "funny_0534",
+      "sense_id": "funny_0534_02",
+      "source_language": "en",
+      "target_language": "fa",
+      "source_word": "funny",
+      "target_word": "عجیب",
+      "phonetic": "/ˈfʌni/",
+      "part_of_speech": "adjective",
+      "level": "B1",
+      "topic": "Hobbies & Entertainment",
+      "source_definition": "strange or unusual; causing a feeling of surprise",
+      "target_definition": "عجیب یا غیرعادی؛ ایجاد حس شگفتی",
+      "source_examples": [
+        "There's a funny smell in here.",
+        "That's funny – I thought you were at work."
+      ],
+      "target_examples": [
+        "اینجا بوی عجیبی می‌آید.",
+        "عجیب است – فکر می‌کردم سر کار هستی."
+      ],
+      "synonyms": {
+        "source": [
+          "odd",
+          "peculiar",
+          "strange"
+        ],
+        "target": [
+          "عجیب",
+          "غریب"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "normal",
+          "usual"
+        ],
+        "target": [
+          "عادی",
+          "معمولی"
+        ]
+      },
+      "related_words": [
+        "fun",
+        "funnily",
+        "humor"
+      ],
+      "frequency": 97197,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "stage_1236_02__en_fa",
+      "word_id": "stage_1236",
+      "sense_id": "stage_1236_02",
+      "source_language": "en",
+      "target_language": "fa",
+      "source_word": "stage",
+      "target_word": "اجرا کردن",
+      "phonetic": "/steɪdʒ/",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Hobbies & Entertainment",
+      "source_definition": "to organize and present a performance or event",
+      "target_definition": "سازماندهی و ارائه یک اجرا یا رویداد",
+      "source_examples": [
+        "They staged a protest.",
+        "The play was staged in London."
+      ],
+      "target_examples": [
+        "آنها یک اعتراض ترتیب دادند.",
+        "نمایش در لندن اجرا شد."
+      ],
+      "synonyms": {
+        "source": [
+          "perform",
+          "produce"
+        ],
+        "target": [
+          "اجرا کردن",
+          "تولید کردن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "cancel",
+          "postpone"
+        ],
+        "target": [
+          "لغو کردن",
+          "به تعویق انداختن"
+        ]
+      },
+      "related_words": [
+        "staging",
+        "staged",
+        "phase"
+      ],
+      "frequency": 31643,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

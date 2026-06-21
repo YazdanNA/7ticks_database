@@ -1,0 +1,68 @@
+{
+  "box_id": "box_000881",
+  "title": "Senses B1",
+  "language_pair": "en_de",
+  "category": "by_topic_level",
+  "level": "B1",
+  "topic": "Senses",
+  "part_number": 1,
+  "card_count": 1,
+  "created_at": "2026-06-21T10:39:58.928443+00:00",
+  "cards": [
+    {
+      "card_id": "sound_0592_03__en_de",
+      "word_id": "sound_0592",
+      "sense_id": "sound_0592_03",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "sound",
+      "target_word": "gesund",
+      "phonetic": "/saʊnd/",
+      "part_of_speech": "adjective",
+      "level": "B1",
+      "topic": "Senses",
+      "source_definition": "in good condition; stable or reliable",
+      "target_definition": "in gutem Zustand; stabil oder zuverlässig",
+      "source_examples": [
+        "He is a sound thinker.",
+        "The building is structurally sound."
+      ],
+      "target_examples": [
+        "Er ist ein solider Denker.",
+        "Das Gebäude ist baulich einwandfrei."
+      ],
+      "synonyms": {
+        "source": [
+          "solid",
+          "stable"
+        ],
+        "target": [
+          "solide",
+          "stabil"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "weak",
+          "unstable"
+        ],
+        "target": [
+          "schwach",
+          "instabil"
+        ]
+      },
+      "related_words": [
+        "soundly",
+        "soundproof",
+        "soundtrack"
+      ],
+      "frequency": 80575,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

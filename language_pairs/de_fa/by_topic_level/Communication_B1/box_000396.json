@@ -1,0 +1,119 @@
+{
+  "box_id": "box_000396",
+  "title": "Communication B1",
+  "language_pair": "de_fa",
+  "category": "by_topic_level",
+  "level": "B1",
+  "topic": "Communication",
+  "part_number": 1,
+  "card_count": 2,
+  "created_at": "2026-06-21T10:39:58.455217+00:00",
+  "cards": [
+    {
+      "card_id": "welcome_0496_03__de_fa",
+      "word_id": "welcome_0496",
+      "sense_id": "welcome_0496_03",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "willkommen",
+      "target_word": "خوش‌آمد",
+      "phonetic": "/vɪlˈkɔmən/, /ɛɐ̯ˈvʏnʃt/",
+      "part_of_speech": "adjective",
+      "level": "B1",
+      "topic": "Communication",
+      "source_definition": "erfreulich oder gerne gesehen",
+      "target_definition": "خوشایند یا با خوشی پذیرفته شده",
+      "source_examples": [
+        "Deine Hilfe ist willkommen."
+      ],
+      "target_examples": [
+        "کمک شما خوش‌آمد است."
+      ],
+      "synonyms": {
+        "source": [
+          "erwünscht",
+          "geschätzt"
+        ],
+        "target": [
+          "قابل قدردانی",
+          "خوشایند"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "unwillkommen",
+          "unangenehm"
+        ],
+        "target": [
+          "ناخوشایند",
+          "نپذیرفته"
+        ]
+      },
+      "related_words": [
+        "welcoming",
+        "welcome mat",
+        "greeting"
+      ],
+      "frequency": 107033,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "bullshit_1391_01__de_fa",
+      "word_id": "bullshit_1391",
+      "sense_id": "bullshit_1391_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Blödsinn",
+      "target_word": "چرت",
+      "phonetic": "/ˈbløːtzɪn/",
+      "part_of_speech": "noun (informal, offensive)",
+      "level": "B1",
+      "topic": "Communication",
+      "source_definition": "Unsinn; unwahre oder törichte Reden",
+      "target_definition": "چرند؛ صحبت‌های نادرست یا احمقانه",
+      "source_examples": [
+        "Das ist eine Menge Blödsinn."
+      ],
+      "target_examples": [
+        "این یک مشت چرت است."
+      ],
+      "synonyms": {
+        "source": [
+          "Unsinn",
+          "Quatsch"
+        ],
+        "target": [
+          "مزخرف",
+          "یاوه"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Wahrheit",
+          "Tatsache"
+        ],
+        "target": [
+          "حقیقت",
+          "واقعیت"
+        ]
+      },
+      "related_words": [
+        "bull",
+        "nonsense",
+        "lie"
+      ],
+      "frequency": 27636,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

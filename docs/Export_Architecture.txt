@@ -1,0 +1,337 @@
+==============================================================================
+WORDDATAMANAGER - EXPORT ARCHITECTURE (V4.1 - FROZEN)
+==============================================================================
+
+STATUS: APPROVED. This architecture is frozen and production-ready.
+Future features must EXTEND this architecture, not redesign it.
+
+Generated from export at: output
+Total words:  1500
+Total senses: 1978
+Total cards:  23736
+Total boxes:  2820
+Max cards per box: 50
+
+CORE RULES
+------------------------------------------------------------------------------
+1. The mobile application must NEVER scan folders.
+2. All navigation happens through index files only.
+3. One Sense = One Card (meanings are never merged).
+4. Unknown/future fields are always preserved (see section 7).
+5. Stable, global ids are used everywhere (box ids never reused).
+6. The pipeline supports datasets with millions of words and cards.
+
+1. COMPLETE EXPORT TREE
+------------------------------------------------------------------------------
+output/
+  index.json
+  manifest.json
+  main.sqlite
+  search_index.sqlite
+  metadata/
+    topics.json
+    levels.json
+    languages.json
+    statistics.json
+  docs/
+    Export_Architecture.txt
+    Schema_Reference.txt
+    English_User_Guide.md
+    Persian_User_Guide.md
+  assets/
+    images/<2-char shard>/<sense_id>.<ext>
+    audio/<2-char shard>/<sense_id>.<ext>
+    videos/<2-char shard>/<sense_id>.<ext>
+  export_state.json
+  language_pairs/
+    de_en/
+      index.json
+      by_level/  (index.json + one subfolder per level, each with index.json + boxes)
+      by_topic/  (index.json + one subfolder per topic, each with index.json + boxes)
+      by_topic_level/  (index.json + one subfolder per topic+level combo)
+      by_learning_path/  (index.json + Beginner/Intermediate/Advanced/...)
+    de_fa/
+      index.json
+      by_level/  (index.json + one subfolder per level, each with index.json + boxes)
+      by_topic/  (index.json + one subfolder per topic, each with index.json + boxes)
+      by_topic_level/  (index.json + one subfolder per topic+level combo)
+      by_learning_path/  (index.json + Beginner/Intermediate/Advanced/...)
+    de_fr/
+      index.json
+      by_level/  (index.json + one subfolder per level, each with index.json + boxes)
+      by_topic/  (index.json + one subfolder per topic, each with index.json + boxes)
+      by_topic_level/  (index.json + one subfolder per topic+level combo)
+      by_learning_path/  (index.json + Beginner/Intermediate/Advanced/...)
+    en_de/
+      index.json
+      by_level/  (index.json + one subfolder per level, each with index.json + boxes)
+      by_topic/  (index.json + one subfolder per topic, each with index.json + boxes)
+      by_topic_level/  (index.json + one subfolder per topic+level combo)
+      by_learning_path/  (index.json + Beginner/Intermediate/Advanced/...)
+    en_fa/
+      index.json
+      by_level/  (index.json + one subfolder per level, each with index.json + boxes)
+      by_topic/  (index.json + one subfolder per topic, each with index.json + boxes)
+      by_topic_level/  (index.json + one subfolder per topic+level combo)
+      by_learning_path/  (index.json + Beginner/Intermediate/Advanced/...)
+    en_fr/
+      index.json
+      by_level/  (index.json + one subfolder per level, each with index.json + boxes)
+      by_topic/  (index.json + one subfolder per topic, each with index.json + boxes)
+      by_topic_level/  (index.json + one subfolder per topic+level combo)
+      by_learning_path/  (index.json + Beginner/Intermediate/Advanced/...)
+    fa_de/
+      index.json
+      by_level/  (index.json + one subfolder per level, each with index.json + boxes)
+      by_topic/  (index.json + one subfolder per topic, each with index.json + boxes)
+      by_topic_level/  (index.json + one subfolder per topic+level combo)
+      by_learning_path/  (index.json + Beginner/Intermediate/Advanced/...)
+    fa_en/
+      index.json
+      by_level/  (index.json + one subfolder per level, each with index.json + boxes)
+      by_topic/  (index.json + one subfolder per topic, each with index.json + boxes)
+      by_topic_level/  (index.json + one subfolder per topic+level combo)
+      by_learning_path/  (index.json + Beginner/Intermediate/Advanced/...)
+    fa_fr/
+      index.json
+      by_level/  (index.json + one subfolder per level, each with index.json + boxes)
+      by_topic/  (index.json + one subfolder per topic, each with index.json + boxes)
+      by_topic_level/  (index.json + one subfolder per topic+level combo)
+      by_learning_path/  (index.json + Beginner/Intermediate/Advanced/...)
+    fr_de/
+      index.json
+      by_level/  (index.json + one subfolder per level, each with index.json + boxes)
+      by_topic/  (index.json + one subfolder per topic, each with index.json + boxes)
+      by_topic_level/  (index.json + one subfolder per topic+level combo)
+      by_learning_path/  (index.json + Beginner/Intermediate/Advanced/...)
+    fr_en/
+      index.json
+      by_level/  (index.json + one subfolder per level, each with index.json + boxes)
+      by_topic/  (index.json + one subfolder per topic, each with index.json + boxes)
+      by_topic_level/  (index.json + one subfolder per topic+level combo)
+      by_learning_path/  (index.json + Beginner/Intermediate/Advanced/...)
+    fr_fa/
+      index.json
+      by_level/  (index.json + one subfolder per level, each with index.json + boxes)
+      by_topic/  (index.json + one subfolder per topic, each with index.json + boxes)
+      by_topic_level/  (index.json + one subfolder per topic+level combo)
+      by_learning_path/  (index.json + Beginner/Intermediate/Advanced/...)
+
+2. ROOT INDEX (output/index.json)
+------------------------------------------------------------------------------
+Purpose: global router for the application; the FIRST file read on
+  startup or sync.
+Fields: version, updated_at, language_pairs (list of {pair_id,
+  card_count, box_count}), statistics (mirrors metadata/statistics.json).
+
+MANIFEST (output/manifest.json)
+------------------------------------------------------------------------------
+Purpose: fast update detection without re-reading the whole export.
+Fields: database_id, schema_version, export_version, database_version,
+  created_at, updated_at, word_count, sense_count, card_count, box_count.
+`database_id` and `created_at` are preserved across export runs (read
+  from the previous manifest.json before the export directory is wiped),
+  so the app can tell 'same database, new content' from 'different
+  database entirely'.
+Example:
+  {"database_id": "db_20260621_140957", "schema_version": "1.0.0", "export_version": "1.0.0"}
+
+3. METADATA (metadata/*.json)
+------------------------------------------------------------------------------
+topics.json     - every topic observed, with word_count.
+levels.json     - every CEFR level observed, with sense_count.
+languages.json  - every language code + display name + sense_count,
+                  plus the full list of generated language_pairs.
+statistics.json - aggregate counts (words, senses, topics, levels,
+                  languages, language pairs, parts of speech).
+Purpose: let the app populate filters/menus at startup with ZERO folder
+  scanning and zero box-file reads.
+
+4. LANGUAGE PAIRS
+------------------------------------------------------------------------------
+Generated automatically for every ordered pair of distinct languages
+present in the database. Identifiers and folder names use ISO language
+codes ONLY, e.g. 'en_fa', 'en_de', 'fa_de' - never human-readable names
+such as 'English_Persian'. Display names exist only inside
+metadata/languages.json and this documentation.
+
+5. PAIR INDEX (language_pairs/<pair_id>/index.json)
+------------------------------------------------------------------------------
+Fields: pair_id, source_language, target_language, card_count,
+  box_count, categories (by_level / by_topic / by_topic_level /
+  by_learning_path, each {folder, groups: [{key, folder, box_count,
+  card_count}], box_count}).
+How the mobile app should use it: load this file once per language
+  pair the user selects, then descend into exactly the category/group
+  folder needed - never more.
+
+6. CATEGORY / SUBCATEGORY INDEX STRUCTURE
+------------------------------------------------------------------------------
+by_level/index.json, by_topic/index.json, by_topic_level/index.json, and
+by_learning_path/index.json each list their groups (e.g. A1, A2 ... or
+Animals, Food ... or Beginner, Intermediate, Advanced). Each group also
+has its OWN index.json inside its subfolder (e.g. by_level/A1/index.json)
+containing the box index: {"boxes": [{box_id, title, card_count,
+size_bytes, checksum, file}]}. Future learning paths (IELTS, TOEFL,
+Business, Academic, Medical, ...) slot into by_learning_path/ as
+additional groups without any redesign.
+
+7. FLASHCARD BOX ARCHITECTURE
+------------------------------------------------------------------------------
+Box files use STABLE, GLOBALLY-ALLOCATED, content-independent ids:
+  box_000001.json, box_000002.json, box_000003.json, ...
+Ids are never derived from topic/level/path/pair/folder name, and are
+never reused, even across separate export runs (see section 13). Box
+file structure (flat, not wrapped):
+  {"box_id": "box_000001", "title": "A1 Part 1", "language_pair": "en_fa",
+   "category": "by_level", "level": "A1", "topic": null, "part_number": 1,
+   "card_count": 50, "created_at": "...", "cards": [...]}
+Box descriptors recorded in the parent index (box_id, title, card_count,
+size_bytes, checksum, file) let the app show progress/labels and verify
+integrity without opening the box file itself.
+
+8. FLASHCARD CARD STRUCTURE
+------------------------------------------------------------------------------
+  card_id              Stable unique id: '<sense_id>__<src>_<tgt>'.
+  word_id              Id of the parent word entry.
+  sense_id             Id of the specific sense/meaning this card represents.
+  source_language      Language code the learner already knows.
+  target_language      Language code being learned.
+  source_word          The word/phrase in the source language.
+  target_word          The word/phrase in the target language.
+  phonetic             IPA or phonetic transcription of the source word, if available.
+  part_of_speech       Grammatical category of this sense.
+  level                CEFR level (A1-C2) used for sorting/filtering/learning paths.
+  topic                Topical category used for by_topic boxes.
+  source_definition    Definition text in the source language.
+  target_definition    Definition text in the target language.
+  source_examples      List of example sentences in the source language.
+  target_examples      List of example sentences in the target language.
+  synonyms             {source: [...], target: [...]} synonym lists.
+  antonyms             {source: [...], target: [...]} antonym lists.
+  related_words        Morphologically related headwords.
+  frequency            Corpus frequency, used for sorting and learning paths.
+  assets               {image, audio, video} deterministic sharded asset paths (see section 11).
+  extra                Any unknown/future field, namespaced under 'word' or 'sense'.
+
+One Sense = One Card: a word with 5 meanings always produces 5 cards.
+
+9. FUTURE FIELD SUPPORT
+------------------------------------------------------------------------------
+Every word entry and sense is a plain dict. Any key that is not part of
+the modeled schema (KNOWN_WORD_FIELDS / KNOWN_SENSE_FIELDS) is collected
+automatically into card['extra']['word'] or card['extra']['sense'] -
+for example image_url, audio_url, video_url, youtube_url, thumbnail_url,
+mnemonic, etymology, usage_notes, ai_explanation. The same applies to
+main.sqlite (words.extra_json / senses.extra_json). No code change is
+required for a new field to flow through end to end.
+
+10. SQLITE ARCHITECTURE (main.sqlite)
+------------------------------------------------------------------------------
+Table words:  word_id PK, base_word, part_of_speech_main, frequency,
+  topic_json, related_words_json, metadata_json, extra_json.
+Table senses: sense_id PK, word_id (FK -> words.word_id), meaning_number,
+  part_of_speech, cefr_json, definition_json, forms_json, examples_json,
+  synonyms_json, antonyms_json, extra_json.
+Table topics: topic_id PK, name UNIQUE.
+Table levels: level_id PK, code UNIQUE.
+Table metadata: key/value pairs mirroring manifest.json's version info.
+Indexes: idx_words_base_word, idx_senses_word_id, idx_senses_pos.
+
+SEARCH SQLITE (search_index.sqlite)
+------------------------------------------------------------------------------
+Table search_index: id PK, word_id, sense_id, language, word,
+  normalized_word, definition_snippet.
+Table suggestions: (normalized_word, language) PK, display_word, frequency.
+Purpose: autocomplete, fully offline search, and the custom box builder -
+  all without ever touching main.sqlite or a network connection.
+Search index must support case-insensitive, prefix, and offline search
+  at the scale of millions of records (indexed on normalized_word).
+
+11. ASSET STORAGE (MD5 SHARDING)
+------------------------------------------------------------------------------
+To avoid millions of files in a single folder and guarantee identical
+behavior across every OS, media assets are sharded into 256 (00-ff)
+subfolders using the first two hex characters of md5(sense_id):
+  folder_name = first_two_characters(md5(sense_id))
+Example: sense_id='word_0001_01' -> md5(...)='a4f8c91d...' -> folder 'a4'
+Resulting path: assets/images/a4/word_0001_01.jpg
+Card output: {"assets": {"image": "assets/images/a4/word_0001_01.jpg",
+              "audio": "assets/audio/a4/word_0001_01.mp3", "video": "..."}}
+Rules: deterministic, never changes for a given sense_id; the mobile app
+  NEVER computes this path itself, it only ever reads the value already
+  written into a card's `assets` field.
+
+12. BOX SPLITTING ARCHITECTURE
+------------------------------------------------------------------------------
+max_cards_per_box = 50 (config.json).
+Any group of cards larger than this limit is split into sequential
+chunks, each becoming its own box file with a stable, globally
+allocated box id. No box ever exceeds the configured limit. Box titles
+(not filenames) follow '<group> Part N' for readability.
+
+13. GLOBAL BOX ID GENERATOR
+------------------------------------------------------------------------------
+Every box produced anywhere in the export - any pair, any category, any
+level/topic/path - is numbered from ONE global counter. The id never
+depends on topic, level, learning path, language pair, or folder name.
+Persistence file: output/export_state.json -> {"next_box_id": N}.
+Process: (1) read next_box_id before wiping the previous export, (2)
+allocate ids while generating the new export, (3) write the advanced
+counter back into export_state.json once generation finishes. Box ids
+are NEVER reused, even when a box is later removed; future incremental
+exports must keep using this same counter so that ids stay globally
+unique across every export this project ever produces.
+
+14. MOBILE NAVIGATION FLOW
+------------------------------------------------------------------------------
+  index.json
+    -> language_pairs/<pair_id>/index.json          (pair index)
+    -> by_level|by_topic|by_topic_level|by_learning_path/index.json
+                                                      (category index)
+    -> <group>/index.json                            (subcategory / box index)
+    -> box_NNNNNN.json                                (box file)
+Folder scanning is forbidden at every step; each file points to the
+exact next file(s) needed.
+
+15. IMPORT -> EXPORT PIPELINE
+------------------------------------------------------------------------------
+  Raw Files -> Validation -> Normalization -> Main Database (main.json)
+  -> Flashcard Generator -> Indexes -> SQLite + Box Export -> Mobile App
+
+16. VERSIONING STRATEGY
+------------------------------------------------------------------------------
+  database_version = 1.0.0  (content of main.json)
+  schema_version   = 1.0.0    (fields registered in schema.json)
+  export_version   = 1.0.0    (on-disk export layout/format - FROZEN at V4.1)
+
+17. PERFORMANCE
+------------------------------------------------------------------------------
+Designed to support 1,000,000+ words, 5,000,000+ senses, and
+20,000,000+ cards via streaming exporters (JSONL), chunked box writing,
+batched SQLite inserts, and SQLite indexes - avoiding loading the full
+dataset into RAM at any single point beyond the in-memory card list for
+the language pair currently being written.
+
+18. DEVELOPER NOTES
+------------------------------------------------------------------------------
+Flutter / mobile developers:
+  - Never scan a folder; always follow the navigation chain in section 14.
+  - Ship/sync main.sqlite + search_index.sqlite as local assets and
+    query them directly (sqflite/sqlite3) with zero network calls.
+  - For custom flashcard building: query suggestions for autocomplete,
+    then look up the matching sense_id rows in main.sqlite.senses.
+  - Resolve media purely from the `assets` field already present on
+    each card; never recompute the sharding path client-side.
+Backend / pipeline developers:
+  - Never hand-edit anything under output/; it is fully disposable and
+    regenerated from main.json on every run (except export_state.json's
+    counter and manifest.json's database_id/created_at, which persist
+    intentionally across runs).
+  - Add new fields via Field Management, never by editing main.json by
+    hand, so schema.json and main.json never drift apart.
+Future maintainers:
+  - This architecture (V4.1) is FROZEN. Add capabilities by extending it
+    (e.g. new by_learning_path buckets, new asset kinds) - do not change
+    the directory layout, box id scheme, or index file contracts.
+==============================================================================

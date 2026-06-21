@@ -1,0 +1,2621 @@
+{
+  "box_id": "box_002134",
+  "title": "A1 Part 19",
+  "language_pair": "fr_de",
+  "category": "by_level",
+  "level": "A1",
+  "topic": null,
+  "part_number": 19,
+  "card_count": 50,
+  "created_at": "2026-06-21T10:40:00.188615+00:00",
+  "cards": [
+    {
+      "card_id": "floor_0808_01__fr_de",
+      "word_id": "floor_0808",
+      "sense_id": "floor_0808_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "sol",
+      "target_word": "Boden",
+      "phonetic": "/sɔl/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "House & Home",
+      "source_definition": "la surface inférieure d'une pièce; un niveau d'un bâtiment",
+      "target_definition": "die untere Fläche eines Raumes; eine Ebene eines Gebäudes",
+      "source_examples": [
+        "Le livre est tombé par terre.",
+        "Nous habitons au deuxième étage."
+      ],
+      "target_examples": [
+        "Das Buch fiel auf den Boden.",
+        "Wir wohnen im zweiten Stock."
+      ],
+      "synonyms": {
+        "source": [
+          "sol",
+          "niveau"
+        ],
+        "target": [
+          "Boden",
+          "Etage"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "plafond",
+          "toit"
+        ],
+        "target": [
+          "Decke",
+          "Dach"
+        ]
+      },
+      "related_words": [
+        "flooring",
+        "ground"
+      ],
+      "frequency": 51827,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "sun_0809_01__fr_de",
+      "word_id": "sun_0809",
+      "sense_id": "sun_0809_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "soleil",
+      "target_word": "Sonne",
+      "phonetic": "/sɔ.lɛj/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Weather & Nature",
+      "source_definition": "l'étoile qui fournit lumière et chaleur à la Terre",
+      "target_definition": "der Stern, der der Erde Licht und Wärme spendet",
+      "source_examples": [
+        "Le soleil brille.",
+        "Nous nous sommes assis au soleil."
+      ],
+      "target_examples": [
+        "Die Sonne scheint.",
+        "Wir saßen in der Sonne."
+      ],
+      "synonyms": {
+        "source": [
+          "soleil",
+          "astre"
+        ],
+        "target": [
+          "Sonne",
+          "Gestirn"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "lune",
+          "nuit"
+        ],
+        "target": [
+          "Mond",
+          "Nacht"
+        ]
+      },
+      "related_words": [
+        "sunny",
+        "sunshine"
+      ],
+      "frequency": 51825,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "handle_0810_01__fr_de",
+      "word_id": "handle_0810",
+      "sense_id": "handle_0810_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "gérer",
+      "target_word": "handhaben",
+      "phonetic": "/ʒe.ʁe/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Materials & Objects",
+      "source_definition": "s'occuper de ou gérer quelque chose",
+      "target_definition": "sich mit etwas befassen oder etwas verwalten",
+      "source_examples": [
+        "Il peut gérer la situation.",
+        "Elle gère les réclamations des clients."
+      ],
+      "target_examples": [
+        "Er kann die Situation bewältigen.",
+        "Sie bearbeitet Kundenbeschwerden."
+      ],
+      "synonyms": {
+        "source": [
+          "gérer",
+          "traiter"
+        ],
+        "target": [
+          "handhaben",
+          "umgehen mit"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ignorer",
+          "négliger"
+        ],
+        "target": [
+          "ignorieren",
+          "vernachlässigen"
+        ]
+      },
+      "related_words": [
+        "handler",
+        "handling"
+      ],
+      "frequency": 51724,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "handle_0810_02__fr_de",
+      "word_id": "handle_0810",
+      "sense_id": "handle_0810_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "poignée",
+      "target_word": "Griff",
+      "phonetic": "/pwa.ɲe/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Materials & Objects",
+      "source_definition": "la partie d'un objet conçue pour être tenue à la main",
+      "target_definition": "der Teil eines Objekts, der zum Halten mit der Hand bestimmt ist",
+      "source_examples": [
+        "La poignée de la porte est cassée.",
+        "J'ai ouvert la valise par la poignée."
+      ],
+      "target_examples": [
+        "Der Türgriff ist kaputt.",
+        "Ich öffnete den Koffer am Griff."
+      ],
+      "synonyms": {
+        "source": [
+          "poignée",
+          "manette"
+        ],
+        "target": [
+          "Griff",
+          "Handgriff"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "bord",
+          "surface"
+        ],
+        "target": [
+          "Rand",
+          "Oberfläche"
+        ]
+      },
+      "related_words": [
+        "handler",
+        "handling"
+      ],
+      "frequency": 51724,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "army_0811_01__fr_de",
+      "word_id": "army_0811",
+      "sense_id": "army_0811_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "armée",
+      "target_word": "Armee",
+      "phonetic": "/aʁ.me/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Politics & Society",
+      "source_definition": "un grand groupe organisé de soldats entraînés pour la guerre",
+      "target_definition": "eine große organisierte Gruppe von Soldaten, die für den Krieg ausgebildet ist",
+      "source_examples": [
+        "Il a rejoint l'armée.",
+        "L'armée défend la frontière."
+      ],
+      "target_examples": [
+        "Er trat der Armee bei.",
+        "Die Armee verteidigt die Grenze."
+      ],
+      "synonyms": {
+        "source": [
+          "militaire",
+          "forces armées"
+        ],
+        "target": [
+          "Militär",
+          "Streitkräfte"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "civil",
+          "police"
+        ],
+        "target": [
+          "Zivilist",
+          "Polizei"
+        ]
+      },
+      "related_words": [
+        "army officer",
+        "military"
+      ],
+      "frequency": 51696,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "david_0812_01__fr_de",
+      "word_id": "david_0812",
+      "sense_id": "david_0812_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "David",
+      "target_word": "David",
+      "phonetic": "/da.vid/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "un prénom masculin",
+      "target_definition": "ein männlicher Vorname",
+      "source_examples": [
+        "David est mon meilleur ami."
+      ],
+      "target_examples": [
+        "David ist mein bester Freund."
+      ],
+      "synonyms": {
+        "source": [],
+        "target": []
+      },
+      "antonyms": {
+        "source": [],
+        "target": []
+      },
+      "related_words": [],
+      "frequency": 51639,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "d_0813_01__fr_de",
+      "word_id": "d_0813",
+      "sense_id": "d_0813_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "D",
+      "target_word": "D",
+      "phonetic": "/de/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "la quatrième lettre de l'alphabet anglais",
+      "target_definition": "der vierte Buchstabe des englischen Alphabets",
+      "source_examples": [
+        "Le mot commence par un D.",
+        "J'ai eu un D à mon test."
+      ],
+      "target_examples": [
+        "Das Wort beginnt mit einem D.",
+        "Ich habe ein D in meinem Test bekommen."
+      ],
+      "synonyms": {
+        "source": [
+          "lettre"
+        ],
+        "target": [
+          "Buchstabe"
+        ]
+      },
+      "antonyms": {
+        "source": [],
+        "target": []
+      },
+      "related_words": [
+        "letter",
+        "alphabet"
+      ],
+      "frequency": 51529,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "d_0813_02__fr_de",
+      "word_id": "d_0813",
+      "sense_id": "d_0813_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "'d",
+      "target_word": "'d",
+      "phonetic": "/d/",
+      "part_of_speech": "abbreviation",
+      "level": "A1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "contraction de 'would' ou 'had' (informel, comme dans 'I'd')",
+      "target_definition": "Verkürzung von 'would' oder 'had' (informell, wie in 'I'd', 'he'd')",
+      "source_examples": [
+        "Je voudrais y aller.",
+        "Elle était déjà partie."
+      ],
+      "target_examples": [
+        "Ich möchte gehen.",
+        "Sie war schon gegangen."
+      ],
+      "synonyms": {
+        "source": [
+          "voudrais",
+          "avait"
+        ],
+        "target": [
+          "würde",
+          "hatte"
+        ]
+      },
+      "antonyms": {
+        "source": [],
+        "target": []
+      },
+      "related_words": [
+        "letter",
+        "alphabet"
+      ],
+      "frequency": 51529,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "joe_0814_01__fr_de",
+      "word_id": "joe_0814",
+      "sense_id": "joe_0814_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "Joe",
+      "target_word": "Joe",
+      "phonetic": "/dʒo/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "un prénom masculin, souvent utilisé comme nom typique d'un homme",
+      "target_definition": "ein männlicher Vorname, oft als typischer Name für Männer verwendet",
+      "source_examples": [
+        "Joe est un nom commun."
+      ],
+      "target_examples": [
+        "Joe ist ein häufiger Name."
+      ],
+      "synonyms": {
+        "source": [],
+        "target": []
+      },
+      "antonyms": {
+        "source": [],
+        "target": []
+      },
+      "related_words": [
+        "average Joe"
+      ],
+      "frequency": 51518,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "spend_0815_01__fr_de",
+      "word_id": "spend_0815",
+      "sense_id": "spend_0815_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "dépenser",
+      "target_word": "ausgeben",
+      "phonetic": "/de.pɑ̃.se/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "dépenser de l'argent pour quelque chose",
+      "target_definition": "Geld für etwas ausgeben",
+      "source_examples": [
+        "Je dépense beaucoup d'argent en vêtements.",
+        "Elle a dépensé 50 dollars en courses."
+      ],
+      "target_examples": [
+        "Ich gebe viel Geld für Kleidung aus.",
+        "Sie gab 50 Dollar für Lebensmittel aus."
+      ],
+      "synonyms": {
+        "source": [
+          "payer",
+          "dépenser"
+        ],
+        "target": [
+          "ausgeben",
+          "zahlen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "économiser",
+          "gagner"
+        ],
+        "target": [
+          "sparen",
+          "verdienen"
+        ]
+      },
+      "related_words": [
+        "spent",
+        "spender"
+      ],
+      "frequency": 51470,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "spend_0815_02__fr_de",
+      "word_id": "spend_0815",
+      "sense_id": "spend_0815_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "passer",
+      "target_word": "verbringen",
+      "phonetic": "/pa.se/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "passer du temps d'une certaine manière",
+      "target_definition": "Zeit auf eine bestimmte Weise verbringen",
+      "source_examples": [
+        "Nous avons passé la journée à la plage.",
+        "Il passe ses week-ends à jouer au football."
+      ],
+      "target_examples": [
+        "Wir verbrachten den Tag am Strand.",
+        "Er verbringt seine Wochenenden mit Fußballspielen."
+      ],
+      "synonyms": {
+        "source": [
+          "passer",
+          "consacrer"
+        ],
+        "target": [
+          "verbringen",
+          "aufwenden"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "gâcher",
+          "gaspiller"
+        ],
+        "target": [
+          "verschwenden",
+          "vergeuden"
+        ]
+      },
+      "related_words": [
+        "spent",
+        "spender"
+      ],
+      "frequency": 51470,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "charlie_0816_01__fr_de",
+      "word_id": "charlie_0816",
+      "sense_id": "charlie_0816_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "Charlie",
+      "target_word": "Charlie",
+      "phonetic": "/ʃaʁ.li/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "un prénom masculin, aussi utilisé comme surnom",
+      "target_definition": "ein männlicher Vorname, auch als Spitzname verwendet",
+      "source_examples": [
+        "Charlie vient à la fête."
+      ],
+      "target_examples": [
+        "Charlie kommt zur Party."
+      ],
+      "synonyms": {
+        "source": [],
+        "target": []
+      },
+      "antonyms": {
+        "source": [],
+        "target": []
+      },
+      "related_words": [
+        "Charles"
+      ],
+      "frequency": 51466,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "across_0817_01__fr_de",
+      "word_id": "across_0817",
+      "sense_id": "across_0817_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "à travers",
+      "target_word": "über",
+      "phonetic": "/a tʁa.vɛʁ/",
+      "part_of_speech": "preposition",
+      "level": "A1",
+      "topic": "Prepositions & Directions",
+      "source_definition": "d'un côté à l'autre de quelque chose",
+      "target_definition": "von einer Seite zur anderen von etwas",
+      "source_examples": [
+        "Nous avons traversé le pont.",
+        "Le magasin est de l'autre côté de la rue."
+      ],
+      "target_examples": [
+        "Wir gingen über die Brücke.",
+        "Das Geschäft ist auf der anderen Straßenseite."
+      ],
+      "synonyms": {
+        "source": [
+          "à travers",
+          "par"
+        ],
+        "target": [
+          "über",
+          "durch"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "le long de",
+          "à côté"
+        ],
+        "target": [
+          "entlang",
+          "neben"
+        ]
+      },
+      "related_words": [
+        "cross",
+        "over"
+      ],
+      "frequency": 51421,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "across_0817_02__fr_de",
+      "word_id": "across_0817",
+      "sense_id": "across_0817_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "en face",
+      "target_word": "drüben",
+      "phonetic": "/ɑ̃ fas/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Prepositions & Directions",
+      "source_definition": "vers ou sur le côté opposé",
+      "target_definition": "auf die oder auf der gegenüberliegenden Seite",
+      "source_examples": [
+        "Viens de l'autre côté."
+      ],
+      "target_examples": [
+        "Komm zu mir rüber."
+      ],
+      "synonyms": {
+        "source": [
+          "en face",
+          "de l'autre côté"
+        ],
+        "target": [
+          "drüben",
+          "gegenüber"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ici"
+        ],
+        "target": [
+          "hier"
+        ]
+      },
+      "related_words": [
+        "cross",
+        "over"
+      ],
+      "frequency": 51421,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "finished_0818_01__fr_de",
+      "word_id": "finished_0818",
+      "sense_id": "finished_0818_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "fini",
+      "target_word": "fertig",
+      "phonetic": "/fi.ni/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Actions & Processes",
+      "source_definition": "terminé; fini",
+      "target_definition": "abgeschlossen; beendet",
+      "source_examples": [
+        "J'ai fini mes devoirs.",
+        "Le jeu est terminé."
+      ],
+      "target_examples": [
+        "Ich bin mit meinen Hausaufgaben fertig.",
+        "Das Spiel ist beendet."
+      ],
+      "synonyms": {
+        "source": [
+          "fini",
+          "achevé"
+        ],
+        "target": [
+          "fertig",
+          "vollendet"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "inachevé",
+          "incomplet"
+        ],
+        "target": [
+          "unvollendet",
+          "unfertig"
+        ]
+      },
+      "related_words": [
+        "finish",
+        "completion"
+      ],
+      "frequency": 51415,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "marriage_0819_01__fr_de",
+      "word_id": "marriage_0819",
+      "sense_id": "marriage_0819_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "mariage",
+      "target_word": "Ehe",
+      "phonetic": "/ma.ʁjaʒ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "l'union légalement reconnue de deux personnes comme partenaires",
+      "target_definition": "die rechtlich anerkannte Verbindung zweier Menschen als Partner",
+      "source_examples": [
+        "Ils ont un mariage heureux.",
+        "Le mariage est un grand engagement."
+      ],
+      "target_examples": [
+        "Sie haben eine glückliche Ehe.",
+        "Die Ehe ist eine große Verpflichtung."
+      ],
+      "synonyms": {
+        "source": [
+          "mariage",
+          "union"
+        ],
+        "target": [
+          "Ehe",
+          "Ehestand"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "divorce",
+          "séparation"
+        ],
+        "target": [
+          "Scheidung",
+          "Trennung"
+        ]
+      },
+      "related_words": [
+        "married",
+        "marry"
+      ],
+      "frequency": 51386,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "letter_0820_01__fr_de",
+      "word_id": "letter_0820",
+      "sense_id": "letter_0820_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "lettre",
+      "target_word": "Brief",
+      "phonetic": "/lɛtʁ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Communication",
+      "source_definition": "un message écrit ou imprimé envoyé à quelqu'un",
+      "target_definition": "eine geschriebene oder gedruckte Nachricht, die an jemanden gesendet wird",
+      "source_examples": [
+        "J'ai reçu une lettre de mon ami.",
+        "Elle a écrit une longue lettre."
+      ],
+      "target_examples": [
+        "Ich habe einen Brief von meinem Freund bekommen.",
+        "Sie schrieb einen langen Brief."
+      ],
+      "synonyms": {
+        "source": [
+          "lettre",
+          "correspondance"
+        ],
+        "target": [
+          "Brief",
+          "Schreiben"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "appel téléphonique",
+          "email"
+        ],
+        "target": [
+          "Anruf",
+          "E-Mail"
+        ]
+      },
+      "related_words": [
+        "letterbox",
+        "letterhead"
+      ],
+      "frequency": 51379,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "letter_0820_02__fr_de",
+      "word_id": "letter_0820",
+      "sense_id": "letter_0820_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "lettre",
+      "target_word": "Buchstabe",
+      "phonetic": "/lɛtʁ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Communication",
+      "source_definition": "un symbole représentant un son à l'écrit",
+      "target_definition": "ein Symbol, das einen Laut in der Schrift darstellt",
+      "source_examples": [
+        "Le mot a cinq lettres.",
+        "Veuillez écrire votre nom en lettres majuscules."
+      ],
+      "target_examples": [
+        "Das Wort hat fünf Buchstaben.",
+        "Bitte schreiben Sie Ihren Namen in Großbuchstaben."
+      ],
+      "synonyms": {
+        "source": [
+          "caractère",
+          "symbole"
+        ],
+        "target": [
+          "Buchstabe",
+          "Schriftzeichen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "nombre",
+          "espace"
+        ],
+        "target": [
+          "Zahl",
+          "Leerzeichen"
+        ]
+      },
+      "related_words": [
+        "letterbox",
+        "letterhead"
+      ],
+      "frequency": 51379,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "ran_0821_01__fr_de",
+      "word_id": "ran_0821",
+      "sense_id": "ran_0821_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "a couru",
+      "target_word": "lief",
+      "phonetic": "/a ku.ʁy/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Actions & Processes",
+      "source_definition": "passé de 'courir' – s'est déplacé rapidement à pied",
+      "target_definition": "Vergangenheit von 'laufen' – schnell zu Fuß bewegen",
+      "source_examples": [
+        "J'ai couru jusqu'à l'arrêt de bus.",
+        "Elle a couru un marathon."
+      ],
+      "target_examples": [
+        "Ich lief zur Bushaltestelle.",
+        "Sie lief einen Marathon."
+      ],
+      "synonyms": {
+        "source": [
+          "a couru",
+          "a sprinté"
+        ],
+        "target": [
+          "rannte",
+          "sprintete"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "a marché",
+          "s'est promené"
+        ],
+        "target": [
+          "ging",
+          "schlenderte"
+        ]
+      },
+      "related_words": [
+        "run",
+        "runner"
+      ],
+      "frequency": 51372,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "seriously_0822_01__fr_de",
+      "word_id": "seriously_0822",
+      "sense_id": "seriously_0822_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "sérieusement",
+      "target_word": "ernsthaft",
+      "phonetic": "/se.ʁjøz.mɑ̃/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "de manière sérieuse; beaucoup",
+      "target_definition": "in ernster Weise; sehr",
+      "source_examples": [
+        "Elle l'a pris au sérieux.",
+        "Il est gravement malade."
+      ],
+      "target_examples": [
+        "Sie nahm ihn ernst.",
+        "Er ist schwer krank."
+      ],
+      "synonyms": {
+        "source": [
+          "gravement",
+          "extrêmement"
+        ],
+        "target": [
+          "ernsthaft",
+          "schwer"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "en plaisantant",
+          "légèrement"
+        ],
+        "target": [
+          "spaßhaft",
+          "leicht"
+        ]
+      },
+      "related_words": [
+        "serious",
+        "seriousness"
+      ],
+      "frequency": 51353,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "paid_0823_01__fr_de",
+      "word_id": "paid_0823",
+      "sense_id": "paid_0823_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "a payé",
+      "target_word": "bezahlt",
+      "phonetic": "/a pɛ.je/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "passé et participe passé de 'payer' – a donné de l'argent pour des biens ou services",
+      "target_definition": "Vergangenheit und Partizip Perfekt von 'bezahlen' – Geld für Waren oder Dienstleistungen gegeben",
+      "source_examples": [
+        "J'ai payé 10 dollars pour le livre.",
+        "As-tu payé le loyer ?"
+      ],
+      "target_examples": [
+        "Ich habe 10 Dollar für das Buch bezahlt.",
+        "Hast du die Miete bezahlt?"
+      ],
+      "synonyms": {
+        "source": [
+          "payé",
+          "réglé"
+        ],
+        "target": [
+          "bezahlt",
+          "beglichen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "dû",
+          "impayé"
+        ],
+        "target": [
+          "geschuldet",
+          "unbezahlt"
+        ]
+      },
+      "related_words": [
+        "pay",
+        "payment"
+      ],
+      "frequency": 51338,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "bought_0824_01__fr_de",
+      "word_id": "bought_0824",
+      "sense_id": "bought_0824_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "a acheté",
+      "target_word": "kaufte",
+      "phonetic": "/a aʃ.te/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "passé et participe passé de 'acheter' – a acquis en payant",
+      "target_definition": "Vergangenheit und Partizip Perfekt von 'kaufen' – durch Bezahlung erworben",
+      "source_examples": [
+        "J'ai acheté une nouvelle voiture.",
+        "Elle a acheté des courses pour la semaine."
+      ],
+      "target_examples": [
+        "Ich habe ein neues Auto gekauft.",
+        "Sie kaufte Lebensmittel für die Woche."
+      ],
+      "synonyms": {
+        "source": [
+          "a acheté",
+          "a acquis"
+        ],
+        "target": [
+          "kaufte",
+          "erwarb"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "a vendu",
+          "a donné"
+        ],
+        "target": [
+          "verkaufte",
+          "verschenkte"
+        ]
+      },
+      "related_words": [
+        "buy",
+        "buyer"
+      ],
+      "frequency": 51325,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "york_0825_01__fr_de",
+      "word_id": "york_0825",
+      "sense_id": "york_0825_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "York",
+      "target_word": "York",
+      "phonetic": "/jɔʁk/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "une ville du nord de l'Angleterre ou un nom de lieu courant",
+      "target_definition": "eine Stadt im Norden Englands oder ein häufiger Ortsname",
+      "source_examples": [
+        "New York est une grande ville."
+      ],
+      "target_examples": [
+        "New York ist eine große Stadt."
+      ],
+      "synonyms": {
+        "source": [],
+        "target": []
+      },
+      "antonyms": {
+        "source": [],
+        "target": []
+      },
+      "related_words": [
+        "New York",
+        "Yorkshire"
+      ],
+      "frequency": 51181,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "attention_0826_01__fr_de",
+      "word_id": "attention_0826",
+      "sense_id": "attention_0826_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "attention",
+      "target_word": "Aufmerksamkeit",
+      "phonetic": "/a.tɑ̃.sjɔ̃/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "l'action d'écouter, de regarder ou de penser attentivement",
+      "target_definition": "die Handlung des aufmerksamen Zuhörens, Hinsehens oder Denkens",
+      "source_examples": [
+        "Veuillez prêter attention au professeur.",
+        "Le problème nécessite une attention immédiate."
+      ],
+      "target_examples": [
+        "Bitte schenke dem Lehrer Aufmerksamkeit.",
+        "Das Problem erfordert sofortige Aufmerksamkeit."
+      ],
+      "synonyms": {
+        "source": [
+          "concentration",
+          "égard"
+        ],
+        "target": [
+          "Aufmerksamkeit",
+          "Beachtung"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "négligence",
+          "indifférence"
+        ],
+        "target": [
+          "Vernachlässigung",
+          "Unwissenheit"
+        ]
+      },
+      "related_words": [
+        "attentive",
+        "attentively"
+      ],
+      "frequency": 51164,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "anywhere_0827_01__fr_de",
+      "word_id": "anywhere_0827",
+      "sense_id": "anywhere_0827_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "n'importe où",
+      "target_word": "irgendwo",
+      "phonetic": "/nɛ̃.pɔʁt u/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Prepositions & Directions",
+      "source_definition": "dans, à ou vers n'importe quel endroit",
+      "target_definition": "in, an oder an jedem Ort",
+      "source_examples": [
+        "Tu peux t'asseoir n'importe où.",
+        "Je ne trouve mes clés nulle part."
+      ],
+      "target_examples": [
+        "Du kannst dich hinsetzen, wo du möchtest.",
+        "Ich kann meine Schlüssel nirgends finden."
+      ],
+      "synonyms": {
+        "source": [
+          "partout",
+          "où que"
+        ],
+        "target": [
+          "überall",
+          "wo auch immer"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "nulle part"
+        ],
+        "target": [
+          "nirgends"
+        ]
+      },
+      "related_words": [
+        "anywhere else",
+        "somewhere"
+      ],
+      "frequency": 50967,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "dangerous_0828_01__fr_de",
+      "word_id": "dangerous_0828",
+      "sense_id": "dangerous_0828_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "dangereux",
+      "target_word": "gefährlich",
+      "phonetic": "/dɑ̃ʒ.ʁø/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "susceptible de causer du tort ou des blessures",
+      "target_definition": "wahrscheinlich Schaden oder Verletzung zu verursachen",
+      "source_examples": [
+        "Cette route est dangereuse.",
+        "Fumer est dangereux pour la santé."
+      ],
+      "target_examples": [
+        "Diese Straße ist gefährlich.",
+        "Rauchen ist gesundheitsgefährdend."
+      ],
+      "synonyms": {
+        "source": [
+          "risquée",
+          "périlleux"
+        ],
+        "target": [
+          "riskant",
+          "gefährlich"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "sûr",
+          "inoffensif"
+        ],
+        "target": [
+          "sicher",
+          "ungefährlich"
+        ]
+      },
+      "related_words": [
+        "danger",
+        "endanger"
+      ],
+      "frequency": 50960,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "peace_0829_01__fr_de",
+      "word_id": "peace_0829",
+      "sense_id": "peace_0829_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "paix",
+      "target_word": "Frieden",
+      "phonetic": "/pɛ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "absence de guerre ou de conflit; état de calme",
+      "target_definition": "Freiheit von Krieg oder Konflikt; ein Zustand der Ruhe",
+      "source_examples": [
+        "Nous voulons tous la paix dans le monde.",
+        "J'ai besoin de paix et de tranquillité."
+      ],
+      "target_examples": [
+        "Wir wollen alle Frieden in der Welt.",
+        "Ich brauche etwas Ruhe und Frieden."
+      ],
+      "synonyms": {
+        "source": [
+          "paix",
+          "tranquillité"
+        ],
+        "target": [
+          "Frieden",
+          "Ruhe"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "guerre",
+          "conflit"
+        ],
+        "target": [
+          "Krieg",
+          "Konflikt"
+        ]
+      },
+      "related_words": [
+        "peaceful",
+        "peacemaker"
+      ],
+      "frequency": 50793,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "simple_0830_01__fr_de",
+      "word_id": "simple_0830",
+      "sense_id": "simple_0830_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "simple",
+      "target_word": "einfach",
+      "phonetic": "/sɛ̃pl/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "facile à comprendre ou à faire; pas compliqué",
+      "target_definition": "leicht zu verstehen oder zu tun; nicht kompliziert",
+      "source_examples": [
+        "Les instructions sont très simples.",
+        "Je veux juste une vie simple."
+      ],
+      "target_examples": [
+        "Die Anleitung ist sehr einfach.",
+        "Ich möchte nur ein einfaches Leben."
+      ],
+      "synonyms": {
+        "source": [
+          "facile",
+          "direct"
+        ],
+        "target": [
+          "einfach",
+          "unkompliziert"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "compliqué",
+          "complexe"
+        ],
+        "target": [
+          "kompliziert",
+          "komplex"
+        ]
+      },
+      "related_words": [
+        "simply",
+        "simplicity"
+      ],
+      "frequency": 50688,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "forgot_0831_01__fr_de",
+      "word_id": "forgot_0831",
+      "sense_id": "forgot_0831_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "a oublié",
+      "target_word": "vergass",
+      "phonetic": "/a u.bli.je/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Actions & Processes",
+      "source_definition": "passé de 'oublier' – a oublié",
+      "target_definition": "Vergangenheit von 'vergessen' – nicht erinnern können",
+      "source_examples": [
+        "J'ai oublié son nom.",
+        "Il a oublié de verrouiller la porte."
+      ],
+      "target_examples": [
+        "Ich habe ihren Namen vergessen.",
+        "Er vergaß, die Tür abzuschließen."
+      ],
+      "synonyms": {
+        "source": [
+          "a oublié",
+          "a négligé"
+        ],
+        "target": [
+          "vergessen",
+          "übersehen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "s'est souvenu",
+          "a rappelé"
+        ],
+        "target": [
+          "erinnerte sich",
+          "fiel ein"
+        ]
+      },
+      "related_words": [
+        "forget",
+        "forgetful"
+      ],
+      "frequency": 50685,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "situation_0832_01__fr_de",
+      "word_id": "situation_0832",
+      "sense_id": "situation_0832_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "situation",
+      "target_word": "Situation",
+      "phonetic": "/si.tɥa.sjɔ̃/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "l'ensemble des circonstances à un moment donné",
+      "target_definition": "die Gesamtheit der Umstände zu einem bestimmten Zeitpunkt",
+      "source_examples": [
+        "La situation est sous contrôle.",
+        "Je suis dans une situation difficile."
+      ],
+      "target_examples": [
+        "Die Situation ist unter Kontrolle.",
+        "Ich befinde mich in einer schwierigen Situation."
+      ],
+      "synonyms": {
+        "source": [
+          "circonstance",
+          "état"
+        ],
+        "target": [
+          "Lage",
+          "Zustand"
+        ]
+      },
+      "antonyms": {
+        "source": [],
+        "target": []
+      },
+      "related_words": [
+        "situational"
+      ],
+      "frequency": 50558,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "middle_0833_01__fr_de",
+      "word_id": "middle_0833",
+      "sense_id": "middle_0833_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "milieu",
+      "target_word": "Mitte",
+      "phonetic": "/mi.ljø/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Prepositions & Directions",
+      "source_definition": "le point ou la partie centrale de quelque chose",
+      "target_definition": "der zentrale Punkt oder Teil von etwas",
+      "source_examples": [
+        "Le ballon est au milieu de la pièce.",
+        "Il se tient au milieu du groupe."
+      ],
+      "target_examples": [
+        "Der Ball ist in der Mitte des Raumes.",
+        "Er steht in der Mitte der Gruppe."
+      ],
+      "synonyms": {
+        "source": [
+          "centre",
+          "cœur"
+        ],
+        "target": [
+          "Zentrum",
+          "Kern"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "bord",
+          "extrémité"
+        ],
+        "target": [
+          "Rand",
+          "Ende"
+        ]
+      },
+      "related_words": [
+        "middle-aged",
+        "middleman"
+      ],
+      "frequency": 50544,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "middle_0833_02__fr_de",
+      "word_id": "middle_0833",
+      "sense_id": "middle_0833_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "milieu",
+      "target_word": "mittler",
+      "phonetic": "/mi.ljø/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Prepositions & Directions",
+      "source_definition": "au milieu; à mi-chemin entre",
+      "target_definition": "in der Mitte; auf halbem Wege zwischen",
+      "source_examples": [
+        "Elle a la trentaine.",
+        "J'habite dans la maison du milieu."
+      ],
+      "target_examples": [
+        "Sie ist Mitte dreißig.",
+        "Ich wohne im mittleren Haus."
+      ],
+      "synonyms": {
+        "source": [
+          "central",
+          "intermédiaire"
+        ],
+        "target": [
+          "mittig",
+          "durchschnittlich"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "extrême",
+          "extérieur"
+        ],
+        "target": [
+          "extrem",
+          "außen"
+        ]
+      },
+      "related_words": [
+        "middle-aged",
+        "middleman"
+      ],
+      "frequency": 50544,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "rock_0834_01__fr_de",
+      "word_id": "rock_0834",
+      "sense_id": "rock_0834_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "roche",
+      "target_word": "Stein",
+      "phonetic": "/ʁɔʃ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Weather & Nature",
+      "source_definition": "un matériau minéral dur et solide",
+      "target_definition": "ein hartes, festes mineralisches Material",
+      "source_examples": [
+        "Nous avons escaladé les rochers.",
+        "Le bâtiment est en pierre."
+      ],
+      "target_examples": [
+        "Wir kletterten über die Felsen.",
+        "Das Gebäude ist aus Stein."
+      ],
+      "synonyms": {
+        "source": [
+          "pierre",
+          "rocher"
+        ],
+        "target": [
+          "Stein",
+          "Felsblock"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "sol",
+          "sable"
+        ],
+        "target": [
+          "Erde",
+          "Sand"
+        ]
+      },
+      "related_words": [
+        "rocky",
+        "rocking"
+      ],
+      "frequency": 50521,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "rock_0834_02__fr_de",
+      "word_id": "rock_0834",
+      "sense_id": "rock_0834_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "rock",
+      "target_word": "Rock",
+      "phonetic": "/ʁɔk/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Weather & Nature",
+      "source_definition": "un style de musique populaire avec un rythme fort",
+      "target_definition": "ein Stil populärer Musik mit starkem Beat",
+      "source_examples": [
+        "J'adore écouter du rock.",
+        "Elle est une rock star."
+      ],
+      "target_examples": [
+        "Ich liebe Rockmusik.",
+        "Sie ist ein Rockstar."
+      ],
+      "synonyms": {
+        "source": [
+          "rock and roll"
+        ],
+        "target": [
+          "Rockmusik"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "classique",
+          "jazz"
+        ],
+        "target": [
+          "Klassik",
+          "Jazz"
+        ]
+      },
+      "related_words": [
+        "rocky",
+        "rocking"
+      ],
+      "frequency": 50521,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "rock_0834_03__fr_de",
+      "word_id": "rock_0834",
+      "sense_id": "rock_0834_03",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "bercer",
+      "target_word": "wiegen",
+      "phonetic": "/bɛʁ.se/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Weather & Nature",
+      "source_definition": "se balancer doucement d'avant en arrière",
+      "target_definition": "sanft hin- und herbewegen",
+      "source_examples": [
+        "Elle a bercé le bébé pour l'endormir.",
+        "Le bateau se balançait sur les vagues."
+      ],
+      "target_examples": [
+        "Sie wiegte das Baby in den Schlaf.",
+        "Das Boot schaukelte auf den Wellen."
+      ],
+      "synonyms": {
+        "source": [
+          "balancer",
+          "osciller"
+        ],
+        "target": [
+          "schaukeln",
+          "wiegen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "immobile",
+          "fixe"
+        ],
+        "target": [
+          "still",
+          "unbeweglich"
+        ]
+      },
+      "related_words": [
+        "rocky",
+        "rocking"
+      ],
+      "frequency": 50521,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "test_0835_01__fr_de",
+      "word_id": "test_0835",
+      "sense_id": "test_0835_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "test",
+      "target_word": "Test",
+      "phonetic": "/tɛst/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Education & Learning",
+      "source_definition": "une procédure destinée à évaluer les connaissances ou les compétences",
+      "target_definition": "ein Verfahren zur Bewertung von Wissen oder Fähigkeiten",
+      "source_examples": [
+        "Nous avons un test de maths demain.",
+        "Elle a réussi le test haut la main."
+      ],
+      "target_examples": [
+        "Wir haben morgen einen Mathetest.",
+        "Sie bestand den Test mit Bravour."
+      ],
+      "synonyms": {
+        "source": [
+          "examen",
+          "évaluation"
+        ],
+        "target": [
+          "Prüfung",
+          "Klausur"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "corrigé"
+        ],
+        "target": [
+          "Lösung"
+        ]
+      },
+      "related_words": [
+        "testing",
+        "test-taker"
+      ],
+      "frequency": 50487,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "test_0835_02__fr_de",
+      "word_id": "test_0835",
+      "sense_id": "test_0835_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "tester",
+      "target_word": "testen",
+      "phonetic": "/tɛs.te/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Education & Learning",
+      "source_definition": "examiner quelque chose pour déterminer sa qualité ou sa fonction",
+      "target_definition": "etwas untersuchen, um seine Qualität oder Funktion zu bestimmen",
+      "source_examples": [
+        "Le docteur a testé mon sang.",
+        "Nous devons tester le système avant le lancement."
+      ],
+      "target_examples": [
+        "Der Arzt testete mein Blut.",
+        "Wir müssen das System vor dem Start testen."
+      ],
+      "synonyms": {
+        "source": [
+          "contrôler",
+          "évaluer"
+        ],
+        "target": [
+          "prüfen",
+          "überprüfen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ignorer",
+          "négliger"
+        ],
+        "target": [
+          "ignorieren",
+          "vernachlässigen"
+        ]
+      },
+      "related_words": [
+        "testing",
+        "test-taker"
+      ],
+      "frequency": 50487,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "lead_0836_01__fr_de",
+      "word_id": "lead_0836",
+      "sense_id": "lead_0836_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "diriger",
+      "target_word": "führen",
+      "phonetic": "/di.ʁi.ʒe/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Actions & Processes",
+      "source_definition": "guider ou montrer le chemin",
+      "target_definition": "führen oder den Weg zeigen",
+      "source_examples": [
+        "Elle dirige l'équipe.",
+        "La route mène au village."
+      ],
+      "target_examples": [
+        "Sie leitet das Team.",
+        "Die Straße führt zum Dorf."
+      ],
+      "synonyms": {
+        "source": [
+          "guider",
+          "mener"
+        ],
+        "target": [
+          "leiten",
+          "anführen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "suivre",
+          "obéir"
+        ],
+        "target": [
+          "folgen",
+          "gehorchen"
+        ]
+      },
+      "related_words": [
+        "leader",
+        "leading"
+      ],
+      "frequency": 50464,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "lead_0836_02__fr_de",
+      "word_id": "lead_0836",
+      "sense_id": "lead_0836_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "piste",
+      "target_word": "Spur",
+      "phonetic": "/pist/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Actions & Processes",
+      "source_definition": "un indice ou une information; la position de tête",
+      "target_definition": "eine Spur oder Information; die vorderste Position",
+      "source_examples": [
+        "La police a une piste.",
+        "Il est en tête."
+      ],
+      "target_examples": [
+        "Die Polizei hat eine Spur.",
+        "Er liegt in Führung."
+      ],
+      "synonyms": {
+        "source": [
+          "indice",
+          "avantage"
+        ],
+        "target": [
+          "Hinweis",
+          "Vorsprung"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "désavantage",
+          "arrière"
+        ],
+        "target": [
+          "Nachteil",
+          "Rückstand"
+        ]
+      },
+      "related_words": [
+        "leader",
+        "leading"
+      ],
+      "frequency": 50464,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "protect_0837_01__fr_de",
+      "word_id": "protect_0837",
+      "sense_id": "protect_0837_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "protéger",
+      "target_word": "schützen",
+      "phonetic": "/pʁɔ.te.ʒe/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Actions & Processes",
+      "source_definition": "garder quelqu'un ou quelque chose en sécurité contre un dommage",
+      "target_definition": "jemanden oder etwas vor Schaden bewahren",
+      "source_examples": [
+        "Portez des lunettes de soleil pour protéger vos yeux.",
+        "La loi protège les enfants contre les mauvais traitements."
+      ],
+      "target_examples": [
+        "Trage eine Sonnenbrille, um deine Augen zu schützen.",
+        "Das Gesetz schützt Kinder vor Missbrauch."
+      ],
+      "synonyms": {
+        "source": [
+          "garder",
+          "préserver"
+        ],
+        "target": [
+          "beschützen",
+          "bewahren"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "nuire",
+          "mettre en danger"
+        ],
+        "target": [
+          "schädigen",
+          "gefährden"
+        ]
+      },
+      "related_words": [
+        "protection",
+        "protective"
+      ],
+      "frequency": 50358,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "club_0838_01__fr_de",
+      "word_id": "club_0838",
+      "sense_id": "club_0838_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "club",
+      "target_word": "Club",
+      "phonetic": "/klœb/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Hobbies & Entertainment",
+      "source_definition": "une association de personnes unies par un intérêt ou une activité commune",
+      "target_definition": "eine Vereinigung von Menschen mit einem gemeinsamen Interesse oder einer gemeinsamen Aktivität",
+      "source_examples": [
+        "Il a rejoint un club d'échecs.",
+        "Nous sommes membres du club de photo."
+      ],
+      "target_examples": [
+        "Er trat einem Schachclub bei.",
+        "Wir sind Mitglieder des Fotoclubs."
+      ],
+      "synonyms": {
+        "source": [
+          "association",
+          "société"
+        ],
+        "target": [
+          "Verein",
+          "Gesellschaft"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "non-membre",
+          "individu"
+        ],
+        "target": [
+          "Nichtmitglied",
+          "Einzelperson"
+        ]
+      },
+      "related_words": [
+        "clubhouse",
+        "clubby"
+      ],
+      "frequency": 50203,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "club_0838_02__fr_de",
+      "word_id": "club_0838",
+      "sense_id": "club_0838_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "massue",
+      "target_word": "Keule",
+      "phonetic": "/ma.sy/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Hobbies & Entertainment",
+      "source_definition": "un bâton lourd utilisé comme arme ou dans le sport",
+      "target_definition": "ein schwerer Stock, der als Waffe oder im Sport verwendet wird",
+      "source_examples": [
+        "Il a frappé la balle avec un club de golf.",
+        "Ils ont utilisé une massue comme arme."
+      ],
+      "target_examples": [
+        "Er schlug den Ball mit einem Golfschläger.",
+        "Sie verwendeten eine Keule als Waffe."
+      ],
+      "synonyms": {
+        "source": [
+          "gourdin",
+          "batte"
+        ],
+        "target": [
+          "Knüppel",
+          "Schläger"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "plume",
+          "oreiller"
+        ],
+        "target": [
+          "Feder",
+          "Kissen"
+        ]
+      },
+      "related_words": [
+        "clubhouse",
+        "clubby"
+      ],
+      "frequency": 50203,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "fear_0839_01__fr_de",
+      "word_id": "fear_0839",
+      "sense_id": "fear_0839_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "peur",
+      "target_word": "Angst",
+      "phonetic": "/pœʁ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "une émotion désagréable causée par la menace d'un danger, d'une douleur ou d'un dommage",
+      "target_definition": "ein unangenehmes Gefühl, das durch die Drohung von Gefahr, Schmerz oder Schaden verursacht wird",
+      "source_examples": [
+        "Elle a peur du vide.",
+        "Il tremblait de peur."
+      ],
+      "target_examples": [
+        "Sie hat Höhenangst.",
+        "Er zitterte vor Angst."
+      ],
+      "synonyms": {
+        "source": [
+          "effroi",
+          "crainte"
+        ],
+        "target": [
+          "Furcht",
+          "Schrecken"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "courage",
+          "confiance"
+        ],
+        "target": [
+          "Mut",
+          "Selbstvertrauen"
+        ]
+      },
+      "related_words": [
+        "fearful",
+        "fearless"
+      ],
+      "frequency": 50141,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "fear_0839_02__fr_de",
+      "word_id": "fear_0839",
+      "sense_id": "fear_0839_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "craindre",
+      "target_word": "fürchten",
+      "phonetic": "/kʁɛ̃dʁ/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "avoir peur de quelqu'un ou de quelque chose",
+      "target_definition": "Angst vor jemandem oder etwas haben",
+      "source_examples": [
+        "Je crains le noir.",
+        "Elle craint l'échec."
+      ],
+      "target_examples": [
+        "Ich fürchte die Dunkelheit.",
+        "Sie fürchtet das Scheitern."
+      ],
+      "synonyms": {
+        "source": [
+          "craindre",
+          "redouter"
+        ],
+        "target": [
+          "fürchten",
+          "sich ängstigen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "accueillir",
+          "embrasser"
+        ],
+        "target": [
+          "willkommen heißen",
+          "begrüßen"
+        ]
+      },
+      "related_words": [
+        "fearful",
+        "fearless"
+      ],
+      "frequency": 50141,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "fair_0840_01__fr_de",
+      "word_id": "fair_0840",
+      "sense_id": "fair_0840_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "juste",
+      "target_word": "gerecht",
+      "phonetic": "/ʒyst/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "traiter les gens de manière égale et juste",
+      "target_definition": "Menschen gleich und gerecht behandeln",
+      "source_examples": [
+        "Ce n'est pas juste qu'il gagne plus d'argent.",
+        "Nous avons besoin d'un juge équitable."
+      ],
+      "target_examples": [
+        "Es ist nicht gerecht, dass er mehr Geld bekommt.",
+        "Wir brauchen einen fairen Richter."
+      ],
+      "synonyms": {
+        "source": [
+          "juste",
+          "impartial"
+        ],
+        "target": [
+          "gerecht",
+          "unparteiisch"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "injuste",
+          "partial"
+        ],
+        "target": [
+          "ungerecht",
+          "parteiisch"
+        ]
+      },
+      "related_words": [
+        "fairly",
+        "fairness"
+      ],
+      "frequency": 50011,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "fair_0840_02__fr_de",
+      "word_id": "fair_0840",
+      "sense_id": "fair_0840_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "assez bon",
+      "target_word": "ganz gut",
+      "phonetic": "/a.se bɔ̃/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "assez bon; raisonnable; (temps) sec et doux",
+      "target_definition": "ziemlich gut; angemessen; (vom Wetter) trocken und mild",
+      "source_examples": [
+        "Elle a une assez bonne chance de gagner.",
+        "Le temps est beau aujourd'hui."
+      ],
+      "target_examples": [
+        "Sie hat eine gute Chance zu gewinnen.",
+        "Das Wetter ist heute schön."
+      ],
+      "synonyms": {
+        "source": [
+          "correct",
+          "beau"
+        ],
+        "target": [
+          "ordentlich",
+          "schön"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "mauvais",
+          "pluvieux"
+        ],
+        "target": [
+          "schlecht",
+          "regnerisch"
+        ]
+      },
+      "related_words": [
+        "fairly",
+        "fairness"
+      ],
+      "frequency": 50011,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "present_0841_01__fr_de",
+      "word_id": "present_0841",
+      "sense_id": "present_0841_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "présent",
+      "target_word": "anwesend",
+      "phonetic": "/pʁe.zɑ̃/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "dans un endroit particulier; existant maintenant",
+      "target_definition": "an einem bestimmten Ort; jetzt bestehend",
+      "source_examples": [
+        "Tout le monde était présent à la réunion.",
+        "La situation actuelle est difficile."
+      ],
+      "target_examples": [
+        "Alle waren bei der Besprechung anwesend.",
+        "Die gegenwärtige Situation ist schwierig."
+      ],
+      "synonyms": {
+        "source": [
+          "présent",
+          "actuel"
+        ],
+        "target": [
+          "anwesend",
+          "aktuell"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "absent",
+          "passé"
+        ],
+        "target": [
+          "abwesend",
+          "vergangen"
+        ]
+      },
+      "related_words": [
+        "presence",
+        "presentation"
+      ],
+      "frequency": 49997,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "present_0841_02__fr_de",
+      "word_id": "present_0841",
+      "sense_id": "present_0841_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "cadeau",
+      "target_word": "Geschenk",
+      "phonetic": "/ka.do/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "un cadeau offert à une occasion spéciale",
+      "target_definition": "ein Geschenk, das zu einem besonderen Anlass gegeben wird",
+      "source_examples": [
+        "J'ai acheté un cadeau pour ma mère.",
+        "Il lui a offert un cadeau d'anniversaire."
+      ],
+      "target_examples": [
+        "Ich habe ein Geschenk für meine Mutter gekauft.",
+        "Er machte ihr ein Geburtstagsgeschenk."
+      ],
+      "synonyms": {
+        "source": [
+          "cadeau",
+          "don"
+        ],
+        "target": [
+          "Geschenk",
+          "Gabe"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "malédiction",
+          "punition"
+        ],
+        "target": [
+          "Fluch",
+          "Strafe"
+        ]
+      },
+      "related_words": [
+        "presence",
+        "presentation"
+      ],
+      "frequency": 49997,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "present_0841_03__fr_de",
+      "word_id": "present_0841",
+      "sense_id": "present_0841_03",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "présenter",
+      "target_word": "präsentieren",
+      "phonetic": "/pʁe.zɑ̃.te/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "donner ou montrer quelque chose à d'autres",
+      "target_definition": "jemandem etwas geben oder zeigen",
+      "source_examples": [
+        "Elle a présenté son rapport à l'équipe.",
+        "Ils ont remis le prix au gagnant."
+      ],
+      "target_examples": [
+        "Sie präsentierte ihren Bericht dem Team.",
+        "Sie überreichten den Preis dem Gewinner."
+      ],
+      "synonyms": {
+        "source": [
+          "offrir",
+          "introduire"
+        ],
+        "target": [
+          "vorlegen",
+          "darbieten"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "retirer",
+          "cacher"
+        ],
+        "target": [
+          "zurückziehen",
+          "verbergen"
+        ]
+      },
+      "related_words": [
+        "presence",
+        "presentation"
+      ],
+      "frequency": 49997,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "idiot_0842_01__fr_de",
+      "word_id": "idiot_0842",
+      "sense_id": "idiot_0842_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "idiot",
+      "target_word": "Idiot",
+      "phonetic": "/i.djo/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "une personne stupide (informel, offensant)",
+      "target_definition": "eine dumme Person (informell, beleidigend)",
+      "source_examples": [
+        "Tu es un idiot !",
+        "Arrête de faire l'idiot."
+      ],
+      "target_examples": [
+        "Du bist ein Idiot!",
+        "Hör auf, dich wie ein Idiot zu benehmen."
+      ],
+      "synonyms": {
+        "source": [
+          "imbécile",
+          "crétin"
+        ],
+        "target": [
+          "Dummkopf",
+          "Trottel"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "génie",
+          "intellectuel"
+        ],
+        "target": [
+          "Genie",
+          "Intellektueller"
+        ]
+      },
+      "related_words": [
+        "idiotic",
+        "idiocy"
+      ],
+      "frequency": 49973,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

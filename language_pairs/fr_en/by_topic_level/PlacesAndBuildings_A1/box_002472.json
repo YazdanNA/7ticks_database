@@ -1,0 +1,1564 @@
+{
+  "box_id": "box_002472",
+  "title": "Places & Buildings A1",
+  "language_pair": "fr_en",
+  "category": "by_topic_level",
+  "level": "A1",
+  "topic": "Places & Buildings",
+  "part_number": 1,
+  "card_count": 29,
+  "created_at": "2026-06-21T10:40:00.503121+00:00",
+  "cards": [
+    {
+      "card_id": "here_0036_01__fr_en",
+      "word_id": "here_0036",
+      "sense_id": "here_0036_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "ici",
+      "target_word": "here",
+      "phonetic": "/i.si/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "dans ou à cet endroit",
+      "target_definition": "in or at this place",
+      "source_examples": [
+        "J'habite ici.",
+        "Viens ici, s'il te plaît."
+      ],
+      "target_examples": [
+        "I live here.",
+        "Come here, please."
+      ],
+      "synonyms": {
+        "source": [
+          "dans ce lieu",
+          "à cet endroit"
+        ],
+        "target": [
+          "in this place",
+          "at this point"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "là"
+        ],
+        "target": [
+          "there"
+        ]
+      },
+      "related_words": [
+        "hereby",
+        "herein",
+        "herewith"
+      ],
+      "frequency": 2448203,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "there_0037_01__fr_en",
+      "word_id": "there_0037",
+      "sense_id": "there_0037_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "là",
+      "target_word": "there",
+      "phonetic": "/la/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "dans ou à cet endroit-là",
+      "target_definition": "in or at that place",
+      "source_examples": [
+        "Mets le livre là.",
+        "Il y a un chat sur le toit."
+      ],
+      "target_examples": [
+        "Put the book there.",
+        "There is a cat on the roof."
+      ],
+      "synonyms": {
+        "source": [
+          "à cet endroit",
+          "là-bas"
+        ],
+        "target": [
+          "at that place",
+          "yonder"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ici"
+        ],
+        "target": [
+          "here"
+        ]
+      },
+      "related_words": [
+        "thereby",
+        "therefore",
+        "therein"
+      ],
+      "frequency": 2435611,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "place_0185_01__fr_en",
+      "word_id": "place_0185",
+      "sense_id": "place_0185_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "lieu",
+      "target_word": "place",
+      "phonetic": "/ljø/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "une position ou zone particulière; un emplacement",
+      "target_definition": "a particular position or area; a location",
+      "source_examples": [
+        "C'est un bel endroit.",
+        "Nous nous sommes assis à notre place habituelle."
+      ],
+      "target_examples": [
+        "This is a nice place.",
+        "We sat in our usual place."
+      ],
+      "synonyms": {
+        "source": [
+          "lieu",
+          "endroit",
+          "zone"
+        ],
+        "target": [
+          "location",
+          "spot",
+          "area"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "nulle part"
+        ],
+        "target": [
+          "nowhere"
+        ]
+      },
+      "related_words": [
+        "placement",
+        "replace",
+        "workplace"
+      ],
+      "frequency": 343632,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "world_0226_01__fr_en",
+      "word_id": "world_0226",
+      "sense_id": "world_0226_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "monde",
+      "target_word": "world",
+      "phonetic": "/mɔ̃d/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "la Terre et tous ses peuples; l'univers",
+      "target_definition": "the earth and all its people; the universe",
+      "source_examples": [
+        "Elle veut voyager dans le monde.",
+        "Le monde change."
+      ],
+      "target_examples": [
+        "She wants to travel the world.",
+        "The world is changing."
+      ],
+      "synonyms": {
+        "source": [
+          "terre",
+          "globe",
+          "univers"
+        ],
+        "target": [
+          "earth",
+          "globe",
+          "universe"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ciel",
+          "au-delà"
+        ],
+        "target": [
+          "heaven",
+          "afterlife"
+        ]
+      },
+      "related_words": [
+        "worldly",
+        "worldwide",
+        "global"
+      ],
+      "frequency": 284978,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "city_0482_01__fr_en",
+      "word_id": "city_0482",
+      "sense_id": "city_0482_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "ville",
+      "target_word": "city",
+      "phonetic": "/vil/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "une grande ville importante",
+      "target_definition": "a large and important town",
+      "source_examples": [
+        "New York est une grande ville.",
+        "J'habite en centre-ville."
+      ],
+      "target_examples": [
+        "New York is a big city.",
+        "I live in the city center."
+      ],
+      "synonyms": {
+        "source": [
+          "métropole",
+          "ville"
+        ],
+        "target": [
+          "metropolis",
+          "urban area"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "village",
+          "hameau"
+        ],
+        "target": [
+          "village",
+          "hamlet"
+        ]
+      },
+      "related_words": [
+        "cityscape",
+        "citizen",
+        "metropolis"
+      ],
+      "frequency": 109884,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "town_0483_01__fr_en",
+      "word_id": "town_0483",
+      "sense_id": "town_0483_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "ville",
+      "target_word": "town",
+      "phonetic": "/vil/, /buʁ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "un lieu où les gens vivent et travaillent, plus petit qu'une ville mais plus grand qu'un village",
+      "target_definition": "a place where people live and work, smaller than a city but larger than a village",
+      "source_examples": [
+        "Je suis né dans une petite ville.",
+        "Nous sommes allés faire du shopping en ville."
+      ],
+      "target_examples": [
+        "I was born in a small town.",
+        "We went shopping in town."
+      ],
+      "synonyms": {
+        "source": [
+          "village",
+          "localité"
+        ],
+        "target": [
+          "village",
+          "settlement"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ville",
+          "campagne"
+        ],
+        "target": [
+          "city",
+          "countryside"
+        ]
+      },
+      "related_words": [
+        "township",
+        "downtown",
+        "townsfolk"
+      ],
+      "frequency": 109619,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "country_0538_01__fr_en",
+      "word_id": "country_0538",
+      "sense_id": "country_0538_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "pays",
+      "target_word": "country",
+      "phonetic": "/pɛ.i/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "une nation avec son propre gouvernement et son propre territoire",
+      "target_definition": "a nation with its own government and territory",
+      "source_examples": [
+        "La France est un beau pays.",
+        "Je vis dans ce pays."
+      ],
+      "target_examples": [
+        "France is a beautiful country.",
+        "I live in this country."
+      ],
+      "synonyms": {
+        "source": [
+          "nation",
+          "État"
+        ],
+        "target": [
+          "nation",
+          "state",
+          "land"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ville",
+          "région"
+        ],
+        "target": [
+          "city",
+          "region"
+        ]
+      },
+      "related_words": [
+        "countryside",
+        "countryman",
+        "nation"
+      ],
+      "frequency": 96402,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "hospital_0615_01__fr_en",
+      "word_id": "hospital_0615",
+      "sense_id": "hospital_0615_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "hôpital",
+      "target_word": "hospital",
+      "phonetic": "/ɔ.pi.tal/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "un bâtiment où les personnes malades ou blessées reçoivent des soins médicaux",
+      "target_definition": "a building where sick or injured people receive medical care",
+      "source_examples": [
+        "Elle a été emmenée à l'hôpital.",
+        "Il travaille dans un hôpital."
+      ],
+      "target_examples": [
+        "She was taken to the hospital.",
+        "He works in a hospital."
+      ],
+      "synonyms": {
+        "source": [
+          "hôpital",
+          "clinique"
+        ],
+        "target": [
+          "medical center",
+          "clinic"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "domicile",
+          "ambulatoire"
+        ],
+        "target": [
+          "home",
+          "outpatient"
+        ]
+      },
+      "related_words": [
+        "hospitalize",
+        "patient",
+        "doctor"
+      ],
+      "frequency": 76485,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "street_0616_01__fr_en",
+      "word_id": "street_0616",
+      "sense_id": "street_0616_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "rue",
+      "target_word": "street",
+      "phonetic": "/ʁy/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "une voie publique dans une ville avec des immeubles d'un côté ou des deux côtés",
+      "target_definition": "a public road in a city or town with buildings on one or both sides",
+      "source_examples": [
+        "Elle habite dans cette rue.",
+        "Il y a un café en face de la rue."
+      ],
+      "target_examples": [
+        "She lives on this street.",
+        "There's a café across the street."
+      ],
+      "synonyms": {
+        "source": [
+          "rue",
+          "avenue",
+          "chemin"
+        ],
+        "target": [
+          "road",
+          "avenue",
+          "lane"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "allée",
+          "sentier"
+        ],
+        "target": [
+          "alley",
+          "path"
+        ]
+      },
+      "related_words": [
+        "streetlight",
+        "streetcar",
+        "road"
+      ],
+      "frequency": 76444,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "building_0756_01__fr_en",
+      "word_id": "building_0756",
+      "sense_id": "building_0756_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "bâtiment",
+      "target_word": "building",
+      "phonetic": "/ba.ti.mɑ̃/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "une structure avec des murs et un toit, comme une maison ou une usine",
+      "target_definition": "a structure with walls and a roof, such as a house or factory",
+      "source_examples": [
+        "C'est un grand bâtiment.",
+        "Notre bureau est dans ce bâtiment."
+      ],
+      "target_examples": [
+        "This is a tall building.",
+        "Our office is in that building."
+      ],
+      "synonyms": {
+        "source": [
+          "structure",
+          "édifice"
+        ],
+        "target": [
+          "structure",
+          "edifice"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ruine",
+          "décombres"
+        ],
+        "target": [
+          "ruin",
+          "rubble"
+        ]
+      },
+      "related_words": [
+        "build",
+        "built",
+        "construction"
+      ],
+      "frequency": 56630,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "building_0756_02__fr_en",
+      "word_id": "building_0756",
+      "sense_id": "building_0756_02",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "construisant",
+      "target_word": "building",
+      "phonetic": "/kɔ̃s.tʁɥi.zɑ̃/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "participe présent de 'construire' – construisant ou créant",
+      "target_definition": "present participle of 'build' – constructing or creating",
+      "source_examples": [
+        "Ils construisent un nouvel hôpital."
+      ],
+      "target_examples": [
+        "They are building a new hospital."
+      ],
+      "synonyms": {
+        "source": [
+          "construisant",
+          "érigeant"
+        ],
+        "target": [
+          "constructing",
+          "erecting"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "détruisant",
+          "démolissant"
+        ],
+        "target": [
+          "destroying",
+          "demolishing"
+        ]
+      },
+      "related_words": [
+        "build",
+        "built",
+        "construction"
+      ],
+      "frequency": 56630,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "court_0762_01__fr_en",
+      "word_id": "court_0762",
+      "sense_id": "court_0762_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "terrain",
+      "target_word": "court",
+      "phonetic": "/tɛ.ʁɛ̃/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "un endroit où l'on joue à un jeu (tennis, basket-ball, etc.)",
+      "target_definition": "an area where a game is played (tennis, basketball, etc.)",
+      "source_examples": [
+        "Nous jouons au tennis sur le court.",
+        "Le terrain de basket est dehors."
+      ],
+      "target_examples": [
+        "We play tennis on the court.",
+        "The basketball court is outside."
+      ],
+      "synonyms": {
+        "source": [
+          "terrain",
+          "aire"
+        ],
+        "target": [
+          "field",
+          "pitch"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "tribune",
+          "gradin"
+        ],
+        "target": [
+          "bleacher",
+          "stand"
+        ]
+      },
+      "related_words": [
+        "courtside",
+        "courthouse",
+        "lawsuit"
+      ],
+      "frequency": 56202,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "court_0762_02__fr_en",
+      "word_id": "court_0762",
+      "sense_id": "court_0762_02",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "tribunal",
+      "target_word": "court",
+      "phonetic": "/tʁi.by.nal/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "un tribunal ou les personnes qui y travaillent",
+      "target_definition": "a law court or the people who work there",
+      "source_examples": [
+        "L'affaire est au tribunal.",
+        "Elle travaille au tribunal."
+      ],
+      "target_examples": [
+        "The case is in court.",
+        "She works at the court."
+      ],
+      "synonyms": {
+        "source": [
+          "justice",
+          "palais de justice"
+        ],
+        "target": [
+          "tribunal",
+          "judiciary"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "rue",
+          "informel"
+        ],
+        "target": [
+          "street",
+          "informal"
+        ]
+      },
+      "related_words": [
+        "courtside",
+        "courthouse",
+        "lawsuit"
+      ],
+      "frequency": 56202,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "york_0825_01__fr_en",
+      "word_id": "york_0825",
+      "sense_id": "york_0825_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "York",
+      "target_word": "York",
+      "phonetic": "/jɔʁk/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "une ville du nord de l'Angleterre ou un nom de lieu courant",
+      "target_definition": "a city in northern England, or a common place name",
+      "source_examples": [
+        "New York est une grande ville."
+      ],
+      "target_examples": [
+        "New York is a big city."
+      ],
+      "synonyms": {
+        "source": [],
+        "target": []
+      },
+      "antonyms": {
+        "source": [],
+        "target": []
+      },
+      "related_words": [
+        "New York",
+        "Yorkshire"
+      ],
+      "frequency": 51181,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "bar_0877_01__fr_en",
+      "word_id": "bar_0877",
+      "sense_id": "bar_0877_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "bar",
+      "target_word": "bar",
+      "phonetic": "/baʁ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "un endroit où l'on peut acheter et boire des boissons alcoolisées; un long morceau solide de quelque chose",
+      "target_definition": "a place where you can buy and drink alcoholic drinks; a long solid piece of something",
+      "source_examples": [
+        "Nous sommes allés dans un bar pour boire.",
+        "Il a mangé une barre de chocolat."
+      ],
+      "target_examples": [
+        "We went to a bar for a drink.",
+        "He ate a chocolate bar."
+      ],
+      "synonyms": {
+        "source": [
+          "pub",
+          "barre"
+        ],
+        "target": [
+          "pub",
+          "candy bar"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "restaurant",
+          "liquide"
+        ],
+        "target": [
+          "restaurant",
+          "liquid"
+        ]
+      },
+      "related_words": [
+        "barrier",
+        "barroom",
+        "pub"
+      ],
+      "frequency": 47752,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "bar_0877_02__fr_en",
+      "word_id": "bar_0877",
+      "sense_id": "bar_0877_02",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "barrer",
+      "target_word": "bar",
+      "phonetic": "/ba.ʁe/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "bloquer ou interdire quelque chose",
+      "target_definition": "to block or forbid something",
+      "source_examples": [
+        "Ils ont barré la porte.",
+        "Il a été interdit d'entrée."
+      ],
+      "target_examples": [
+        "They barred the door.",
+        "He was barred from entering."
+      ],
+      "synonyms": {
+        "source": [
+          "bloquer",
+          "interdire"
+        ],
+        "target": [
+          "block",
+          "prohibit"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ouvrir",
+          "autoriser"
+        ],
+        "target": [
+          "open",
+          "allow"
+        ]
+      },
+      "related_words": [
+        "barrier",
+        "barroom",
+        "pub"
+      ],
+      "frequency": 47752,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "america_0909_01__fr_en",
+      "word_id": "america_0909",
+      "sense_id": "america_0909_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "Amérique",
+      "target_word": "America",
+      "phonetic": "/a.me.ʁik/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "les États-Unis d'Amérique; aussi le continent américain",
+      "target_definition": "the United States of America; also the American continents",
+      "source_examples": [
+        "Elle vient d'Amérique.",
+        "Ils voyagent en Amérique l'année prochaine."
+      ],
+      "target_examples": [
+        "She comes from America.",
+        "They are traveling to America next year."
+      ],
+      "synonyms": {
+        "source": [
+          "États-Unis",
+          "USA"
+        ],
+        "target": [
+          "USA",
+          "US"
+        ]
+      },
+      "antonyms": {
+        "source": [],
+        "target": []
+      },
+      "related_words": [
+        "American",
+        "US",
+        "United States"
+      ],
+      "frequency": 46178,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "park_0930_01__fr_en",
+      "word_id": "park_0930",
+      "sense_id": "park_0930_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "parc",
+      "target_word": "park",
+      "phonetic": "/paʁk/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "une zone publique avec herbe et arbres pour les loisirs",
+      "target_definition": "a public area with grass and trees for recreation",
+      "source_examples": [
+        "Nous allons au parc tous les week-ends.",
+        "Les enfants ont joué dans le parc."
+      ],
+      "target_examples": [
+        "We go to the park every weekend.",
+        "The children played in the park."
+      ],
+      "synonyms": {
+        "source": [
+          "jardin",
+          "espace vert"
+        ],
+        "target": [
+          "garden",
+          "green space"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ville",
+          "bâtiment"
+        ],
+        "target": [
+          "city",
+          "building"
+        ]
+      },
+      "related_words": [
+        "parking",
+        "parkway",
+        "playground",
+        "garage"
+      ],
+      "frequency": 45085,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "park_0930_02__fr_en",
+      "word_id": "park_0930",
+      "sense_id": "park_0930_02",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "garer",
+      "target_word": "park",
+      "phonetic": "/ɡa.ʁe/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "laisser un véhicule à un endroit pour un moment",
+      "target_definition": "to leave a vehicle in a place for a while",
+      "source_examples": [
+        "Peux-tu garer la voiture ici ?",
+        "Il s'est garé devant le bâtiment."
+      ],
+      "target_examples": [
+        "Can you park the car here?",
+        "He parked in front of the building."
+      ],
+      "synonyms": {
+        "source": [
+          "garer",
+          "stationner"
+        ],
+        "target": [
+          "leave",
+          "stop"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "conduire",
+          "bouger"
+        ],
+        "target": [
+          "drive",
+          "move"
+        ]
+      },
+      "related_words": [
+        "parking",
+        "parkway",
+        "playground",
+        "garage"
+      ],
+      "frequency": 45085,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "church_0951_01__fr_en",
+      "word_id": "church_0951",
+      "sense_id": "church_0951_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "église",
+      "target_word": "church",
+      "phonetic": "/e.ɡliz/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "un bâtiment utilisé pour le culte chrétien public",
+      "target_definition": "a building used for public Christian worship",
+      "source_examples": [
+        "Nous allons à l'église tous les dimanches.",
+        "L'église est très ancienne."
+      ],
+      "target_examples": [
+        "We go to church every Sunday.",
+        "The church is very old."
+      ],
+      "synonyms": {
+        "source": [
+          "église",
+          "cathédrale"
+        ],
+        "target": [
+          "chapel",
+          "cathedral"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "mosquée",
+          "temple"
+        ],
+        "target": [
+          "mosque",
+          "temple"
+        ]
+      },
+      "related_words": [
+        "churchgoer",
+        "churchyard"
+      ],
+      "frequency": 43866,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "village_1013_01__fr_en",
+      "word_id": "village_1013",
+      "sense_id": "village_1013_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "village",
+      "target_word": "village",
+      "phonetic": "/vi.laʒ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "une petite communauté ou un groupe de maisons dans une zone rurale",
+      "target_definition": "a small community or group of houses in a rural area",
+      "source_examples": [
+        "Ils vivent dans un petit village.",
+        "Le village a une église."
+      ],
+      "target_examples": [
+        "They live in a small village.",
+        "The village has a church."
+      ],
+      "synonyms": {
+        "source": [
+          "hameau",
+          "bourg"
+        ],
+        "target": [
+          "hamlet",
+          "settlement"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ville",
+          "métropole"
+        ],
+        "target": [
+          "city",
+          "town"
+        ]
+      },
+      "related_words": [
+        "villager",
+        "village green",
+        "rural"
+      ],
+      "frequency": 40287,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "paris_1108_01__fr_en",
+      "word_id": "paris_1108",
+      "sense_id": "paris_1108_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "Paris",
+      "target_word": "Paris",
+      "phonetic": "/pa.ʁi/",
+      "part_of_speech": "proper noun",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "la capitale de la France",
+      "target_definition": "the capital city of France",
+      "source_examples": [
+        "Je veux visiter Paris.",
+        "Paris est célèbre pour la tour Eiffel."
+      ],
+      "target_examples": [
+        "I want to visit Paris.",
+        "Paris is famous for the Eiffel Tower."
+      ],
+      "synonyms": {
+        "source": [
+          "Ville Lumière"
+        ],
+        "target": [
+          "City of Light"
+        ]
+      },
+      "antonyms": {
+        "source": [],
+        "target": []
+      },
+      "related_words": [
+        "Parisian",
+        "France",
+        "Eiffel"
+      ],
+      "frequency": 35617,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "london_1223_01__fr_en",
+      "word_id": "london_1223",
+      "sense_id": "london_1223_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "Londres",
+      "target_word": "London",
+      "phonetic": "/lɔ̃dʁ/",
+      "part_of_speech": "proper noun",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "la capitale du Royaume-Uni",
+      "target_definition": "the capital city of the United Kingdom",
+      "source_examples": [
+        "Je vis à Londres.",
+        "Londres est célèbre pour ses musées."
+      ],
+      "target_examples": [
+        "I live in London.",
+        "London is famous for its museums."
+      ],
+      "synonyms": {
+        "source": [
+          "Londres"
+        ],
+        "target": [
+          "the Big Smoke",
+          "Londinium"
+        ]
+      },
+      "antonyms": {
+        "source": [],
+        "target": []
+      },
+      "related_words": [
+        "Londoner",
+        "UK",
+        "capital"
+      ],
+      "frequency": 31978,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "places_1244_01__fr_en",
+      "word_id": "places_1244",
+      "sense_id": "places_1244_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "lieux",
+      "target_word": "places",
+      "phonetic": "/ljø/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "pluriel de 'lieu' – emplacements, positions ou zones",
+      "target_definition": "plural of 'place' – locations, positions, or areas",
+      "source_examples": [
+        "Il y a beaucoup d'endroits intéressants à visiter.",
+        "Nous avons réservé des places pour tout le monde."
+      ],
+      "target_examples": [
+        "There are many interesting places to visit.",
+        "We saved places for everyone."
+      ],
+      "synonyms": {
+        "source": [
+          "lieux",
+          "emplacements"
+        ],
+        "target": [
+          "locations",
+          "spots"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "nulle part",
+          "partout"
+        ],
+        "target": [
+          "nowhere",
+          "everywhere"
+        ]
+      },
+      "related_words": [
+        "place",
+        "location",
+        "position"
+      ],
+      "frequency": 31472,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "beach_1377_01__fr_en",
+      "word_id": "beach_1377",
+      "sense_id": "beach_1377_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "plage",
+      "target_word": "beach",
+      "phonetic": "/plaʒ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "une rive sablonneuse ou caillouteuse au bord de la mer ou d'un lac",
+      "target_definition": "a sandy or pebbly shore by the sea or a lake",
+      "source_examples": [
+        "Nous avons nagé à la plage."
+      ],
+      "target_examples": [
+        "We swam at the beach."
+      ],
+      "synonyms": {
+        "source": [
+          "rivage",
+          "côte"
+        ],
+        "target": [
+          "shore",
+          "coast"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "désert",
+          "montagne"
+        ],
+        "target": [
+          "desert",
+          "mountain"
+        ]
+      },
+      "related_words": [
+        "beachfront",
+        "beachball",
+        "shore"
+      ],
+      "frequency": 28127,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "local_1382_01__fr_en",
+      "word_id": "local_1382",
+      "sense_id": "local_1382_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "local",
+      "target_word": "local",
+      "phonetic": "/lɔ.kal/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "relatif à une zone ou un quartier particulier",
+      "target_definition": "relating to a particular area or neighborhood",
+      "source_examples": [
+        "Je fais mes courses au marché local."
+      ],
+      "target_examples": [
+        "I shop at the local market."
+      ],
+      "synonyms": {
+        "source": [
+          "régional",
+          "de quartier"
+        ],
+        "target": [
+          "regional",
+          "neighborhood"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "national",
+          "mondial"
+        ],
+        "target": [
+          "national",
+          "global"
+        ]
+      },
+      "related_words": [
+        "locality",
+        "location",
+        "native"
+      ],
+      "frequency": 28001,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "local_1382_02__fr_en",
+      "word_id": "local_1382",
+      "sense_id": "local_1382_02",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "habitant",
+      "target_word": "local",
+      "phonetic": "/a.bi.tɑ̃/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "une personne qui vit dans une zone particulière",
+      "target_definition": "a person who lives in a particular area",
+      "source_examples": [
+        "Les habitants sont très sympathiques."
+      ],
+      "target_examples": [
+        "The locals are very friendly."
+      ],
+      "synonyms": {
+        "source": [
+          "résident",
+          "indigène"
+        ],
+        "target": [
+          "resident",
+          "native"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "touriste",
+          "étranger"
+        ],
+        "target": [
+          "tourist",
+          "outsider"
+        ]
+      },
+      "related_words": [
+        "locality",
+        "location",
+        "native"
+      ],
+      "frequency": 28001,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "hall_1389_01__fr_en",
+      "word_id": "hall_1389",
+      "sense_id": "hall_1389_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "salle",
+      "target_word": "hall",
+      "phonetic": "/sal/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "une grande salle ou bâtiment pour des événements publics; un espace d'entrée",
+      "target_definition": "a large room or building used for public events; an entrance area",
+      "source_examples": [
+        "Le concert a eu lieu dans une grande salle."
+      ],
+      "target_examples": [
+        "The concert was held in a big hall."
+      ],
+      "synonyms": {
+        "source": [
+          "auditorium",
+          "couloir"
+        ],
+        "target": [
+          "auditorium",
+          "corridor"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "chambre",
+          "cabine"
+        ],
+        "target": [
+          "room",
+          "cubicle"
+        ]
+      },
+      "related_words": [
+        "hallway",
+        "auditorium",
+        "entrance"
+      ],
+      "frequency": 27695,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "center_1518_01__fr_en",
+      "word_id": "center_1518",
+      "sense_id": "center_1518_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "centre",
+      "target_word": "center",
+      "phonetic": "/sɑ̃tʁ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "le point central ou la partie centrale de quelque chose ; un lieu d'activités",
+      "target_definition": "the middle point or part of something; a place where activities happen",
+      "source_examples": [
+        "L'hôtel est au centre de la ville.",
+        "Dessine un cercle avec un point central."
+      ],
+      "target_examples": [
+        "The hotel is in the center of the city.",
+        "Draw a circle with a center point."
+      ],
+      "synonyms": {
+        "source": [
+          "milieu",
+          "cœur"
+        ],
+        "target": [
+          "middle",
+          "core"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "bord",
+          "périphérie"
+        ],
+        "target": [
+          "edge",
+          "periphery"
+        ]
+      },
+      "related_words": [
+        "central",
+        "middle",
+        "core"
+      ],
+      "frequency": 24706,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "box_id": "box_002303",
+  "title": "Clothes & Appearance A2",
+  "language_pair": "fr_de",
+  "category": "by_topic_level",
+  "level": "A2",
+  "topic": "Clothes & Appearance",
+  "part_number": 1,
+  "card_count": 1,
+  "created_at": "2026-06-21T10:40:00.341279+00:00",
+  "cards": [
+    {
+      "card_id": "suit_1175_02__fr_de",
+      "word_id": "suit_1175",
+      "sense_id": "suit_1175_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "convenir",
+      "target_word": "passen",
+      "phonetic": "/kɔ̃.və.niʁ/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Clothes & Appearance",
+      "source_definition": "convenir ou être adapté à quelqu'un",
+      "target_definition": "für jemanden bequem oder passend sein",
+      "source_examples": [
+        "Cette couleur te va bien."
+      ],
+      "target_examples": [
+        "Diese Farbe steht dir."
+      ],
+      "synonyms": {
+        "source": [
+          "aller",
+          "correspondre"
+        ],
+        "target": [
+          "passen",
+          "stehen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "déplaire",
+          "ne pas convenir"
+        ],
+        "target": [
+          "nicht passen",
+          "nicht gefallen"
+        ]
+      },
+      "related_words": [
+        "suitable",
+        "costume",
+        "fit"
+      ],
+      "frequency": 33272,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

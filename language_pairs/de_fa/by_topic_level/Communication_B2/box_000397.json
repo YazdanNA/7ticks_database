@@ -1,0 +1,121 @@
+{
+  "box_id": "box_000397",
+  "title": "Communication B2",
+  "language_pair": "de_fa",
+  "category": "by_topic_level",
+  "level": "B2",
+  "topic": "Communication",
+  "part_number": 1,
+  "card_count": 2,
+  "created_at": "2026-06-21T10:39:58.455877+00:00",
+  "cards": [
+    {
+      "card_id": "telling_0500_02__de_fa",
+      "word_id": "telling_0500",
+      "sense_id": "telling_0500_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "aufschlussreich",
+      "target_word": "گويا",
+      "phonetic": "/ˈaʊfʃlʊsˌʁaɪç/, /bəˈt͡saɪçnənt/",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "Communication",
+      "source_definition": "eine auffällige oder aufschlussreiche Wirkung habend",
+      "target_definition": "دارای تأثیر قابل توجه یا آشکارکننده",
+      "source_examples": [
+        "Das Schweigen war aufschlussreich.",
+        "Ihre Reaktion war sehr bezeichnend."
+      ],
+      "target_examples": [
+        "سکوت گویا بود.",
+        "واکنش او بسیار گویا بود."
+      ],
+      "synonyms": {
+        "source": [
+          "aufschlussreich",
+          "bezeichnend"
+        ],
+        "target": [
+          "آشکارکننده",
+          "پر معنی"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "irreführend",
+          "unaufschlussreich"
+        ],
+        "target": [
+          "گمراه‌کننده",
+          "بی‌معنی"
+        ]
+      },
+      "related_words": [
+        "tell",
+        "told",
+        "tellingly"
+      ],
+      "frequency": 105128,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "bullshit_1391_02__de_fa",
+      "word_id": "bullshit_1391",
+      "sense_id": "bullshit_1391_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "quatschen",
+      "target_word": "چرت گفتن",
+      "phonetic": "/ˈkvatʃən/",
+      "part_of_speech": "verb (informal, offensive)",
+      "level": "B2",
+      "topic": "Communication",
+      "source_definition": "Unsinn reden oder täuschen",
+      "target_definition": "چرت گفتن یا فریب دادن",
+      "source_examples": [
+        "Er quatscht nur."
+      ],
+      "target_examples": [
+        "او فقط چرت می‌گوید."
+      ],
+      "synonyms": {
+        "source": [
+          "lügen",
+          "erfinden"
+        ],
+        "target": [
+          "دروغ گفتن",
+          "جعلی گفتن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "die Wahrheit sagen",
+          "ehrlich sein"
+        ],
+        "target": [
+          "راست گفتن",
+          "صادق بودن"
+        ]
+      },
+      "related_words": [
+        "bull",
+        "nonsense",
+        "lie"
+      ],
+      "frequency": 27636,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

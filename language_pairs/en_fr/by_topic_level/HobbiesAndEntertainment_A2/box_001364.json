@@ -1,0 +1,178 @@
+{
+  "box_id": "box_001364",
+  "title": "Hobbies & Entertainment A2",
+  "language_pair": "en_fr",
+  "category": "by_topic_level",
+  "level": "A2",
+  "topic": "Hobbies & Entertainment",
+  "part_number": 1,
+  "card_count": 3,
+  "created_at": "2026-06-21T10:39:59.406705+00:00",
+  "cards": [
+    {
+      "card_id": "stage_1236_01__en_fr",
+      "word_id": "stage_1236",
+      "sense_id": "stage_1236_01",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "stage",
+      "target_word": "scène",
+      "phonetic": "/steɪdʒ/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Hobbies & Entertainment",
+      "source_definition": "a raised platform for performers; a phase or step in a process",
+      "target_definition": "une plate-forme surélevée pour les artistes; une phase ou une étape dans un processus",
+      "source_examples": [
+        "The actor stepped onto the stage.",
+        "We are in the early stages of the project."
+      ],
+      "target_examples": [
+        "L'acteur est monté sur scène.",
+        "Nous sommes aux premières étapes du projet."
+      ],
+      "synonyms": {
+        "source": [
+          "platform",
+          "phase"
+        ],
+        "target": [
+          "plateforme",
+          "phase"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "audience",
+          "final"
+        ],
+        "target": [
+          "public",
+          "fin"
+        ]
+      },
+      "related_words": [
+        "staging",
+        "staged",
+        "phase"
+      ],
+      "frequency": 31643,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "acting_1299_02__en_fr",
+      "word_id": "acting_1299",
+      "sense_id": "acting_1299_02",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "acting",
+      "target_word": "art dramatique",
+      "phonetic": "/ˈæktɪŋ/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Hobbies & Entertainment",
+      "source_definition": "the art or profession of performing in plays, films, etc.",
+      "target_definition": "l'art ou la profession de jouer dans des pièces, des films, etc.",
+      "source_examples": [
+        "She is studying acting.",
+        "He has a passion for acting."
+      ],
+      "target_examples": [
+        "Elle étudie l'art dramatique.",
+        "Il a une passion pour le théâtre."
+      ],
+      "synonyms": {
+        "source": [
+          "performance",
+          "dramatics"
+        ],
+        "target": [
+          "jeu d'acteur",
+          "théâtre"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "reality",
+          "real life"
+        ],
+        "target": [
+          "réalité",
+          "vie réelle"
+        ]
+      },
+      "related_words": [
+        "act",
+        "actor",
+        "actress"
+      ],
+      "frequency": 29972,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "pop_1351_02__en_fr",
+      "word_id": "pop_1351",
+      "sense_id": "pop_1351_02",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "pop",
+      "target_word": "éclater",
+      "phonetic": "/pɒp/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Hobbies & Entertainment",
+      "source_definition": "to make a short, sharp sound, or to burst with a such sound",
+      "target_definition": "faire un bruit court et fort, ou éclater avec un tel bruit",
+      "source_examples": [
+        "The balloon popped.",
+        "She popped the bubble wrap."
+      ],
+      "target_examples": [
+        "Le ballon a éclaté.",
+        "Elle a fait éclater le papier bulle."
+      ],
+      "synonyms": {
+        "source": [
+          "burst",
+          "crack"
+        ],
+        "target": [
+          "éclater",
+          "craquer"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "silence",
+          "deflate"
+        ],
+        "target": [
+          "silence",
+          "dégonfler"
+        ]
+      },
+      "related_words": [
+        "pop music",
+        "soda",
+        "popcorn"
+      ],
+      "frequency": 28733,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

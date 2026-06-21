@@ -1,0 +1,121 @@
+{
+  "box_id": "box_000162",
+  "title": "Communication B2",
+  "language_pair": "de_en",
+  "category": "by_topic_level",
+  "level": "B2",
+  "topic": "Communication",
+  "part_number": 1,
+  "card_count": 2,
+  "created_at": "2026-06-21T10:39:58.219706+00:00",
+  "cards": [
+    {
+      "card_id": "telling_0500_02__de_en",
+      "word_id": "telling_0500",
+      "sense_id": "telling_0500_02",
+      "source_language": "de",
+      "target_language": "en",
+      "source_word": "aufschlussreich",
+      "target_word": "telling",
+      "phonetic": "/ˈaʊfʃlʊsˌʁaɪç/, /bəˈt͡saɪçnənt/",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "Communication",
+      "source_definition": "eine auffällige oder aufschlussreiche Wirkung habend",
+      "target_definition": "having a striking or revealing effect",
+      "source_examples": [
+        "Das Schweigen war aufschlussreich.",
+        "Ihre Reaktion war sehr bezeichnend."
+      ],
+      "target_examples": [
+        "The silence was telling.",
+        "Her reaction was very telling."
+      ],
+      "synonyms": {
+        "source": [
+          "aufschlussreich",
+          "bezeichnend"
+        ],
+        "target": [
+          "revealing",
+          "significant"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "irreführend",
+          "unaufschlussreich"
+        ],
+        "target": [
+          "misleading",
+          "unrevealing"
+        ]
+      },
+      "related_words": [
+        "tell",
+        "told",
+        "tellingly"
+      ],
+      "frequency": 105128,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "bullshit_1391_02__de_en",
+      "word_id": "bullshit_1391",
+      "sense_id": "bullshit_1391_02",
+      "source_language": "de",
+      "target_language": "en",
+      "source_word": "quatschen",
+      "target_word": "bullshit",
+      "phonetic": "/ˈkvatʃən/",
+      "part_of_speech": "verb (informal, offensive)",
+      "level": "B2",
+      "topic": "Communication",
+      "source_definition": "Unsinn reden oder täuschen",
+      "target_definition": "to talk nonsense or to deceive",
+      "source_examples": [
+        "Er quatscht nur."
+      ],
+      "target_examples": [
+        "He's just bullshitting."
+      ],
+      "synonyms": {
+        "source": [
+          "lügen",
+          "erfinden"
+        ],
+        "target": [
+          "lie",
+          "fabricate"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "die Wahrheit sagen",
+          "ehrlich sein"
+        ],
+        "target": [
+          "tell the truth",
+          "be honest"
+        ]
+      },
+      "related_words": [
+        "bull",
+        "nonsense",
+        "lie"
+      ],
+      "frequency": 27636,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

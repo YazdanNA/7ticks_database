@@ -1,0 +1,172 @@
+{
+  "box_id": "box_001570",
+  "title": "Shopping & Money B1",
+  "language_pair": "fa_de",
+  "category": "by_topic_level",
+  "level": "B1",
+  "topic": "Shopping & Money",
+  "part_number": 1,
+  "card_count": 3,
+  "created_at": "2026-06-21T10:39:59.640139+00:00",
+  "cards": [
+    {
+      "card_id": "buy_0489_02__fa_de",
+      "word_id": "buy_0489",
+      "sense_id": "buy_0489_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "خرید",
+      "target_word": "Kauf",
+      "phonetic": "/xærid/, /moɑmele/",
+      "part_of_speech": "noun (informal)",
+      "level": "B1",
+      "topic": "Shopping & Money",
+      "source_definition": "یک خرید یا یک معامله خوب",
+      "target_definition": "ein Kauf oder ein Schnäppchen",
+      "source_examples": [
+        "این یک خرید خوب بود."
+      ],
+      "target_examples": [
+        "Das war ein guter Kauf."
+      ],
+      "synonyms": {
+        "source": [
+          "خرید",
+          "معامله خوب"
+        ],
+        "target": [
+          "Kauf",
+          "Schnäppchen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "فروش",
+          "کلاهبرداری"
+        ],
+        "target": [
+          "Verkauf",
+          "Abzocke"
+        ]
+      },
+      "related_words": [
+        "buyer",
+        "buying",
+        "purchase"
+      ],
+      "frequency": 108052,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "cash_1040_02__fa_de",
+      "word_id": "cash_1040",
+      "sense_id": "cash_1040_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "نقد کردن",
+      "target_word": "einlösen",
+      "phonetic": "/næɣd kærdæn/",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Shopping & Money",
+      "source_definition": "چک را به پول تبدیل کردن",
+      "target_definition": "einen Scheck in Geld umwandeln",
+      "source_examples": [
+        "باید این چک را نقد کنم."
+      ],
+      "target_examples": [
+        "Ich muss diesen Scheck einlösen."
+      ],
+      "synonyms": {
+        "source": [
+          "تبدیل کردن",
+          "دریافت"
+        ],
+        "target": [
+          "einlösen",
+          "wechseln"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "چک نوشتن",
+          "اعتبار"
+        ],
+        "target": [
+          "Scheck ausstellen",
+          "auf Kredit"
+        ]
+      },
+      "related_words": [
+        "cashier",
+        "cashless",
+        "payment"
+      ],
+      "frequency": 38862,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "owe_1094_02__fa_de",
+      "word_id": "owe_1094",
+      "sense_id": "owe_1094_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "مدیون بودن",
+      "target_word": "verdanken",
+      "phonetic": "/mædjun budæn/",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Shopping & Money",
+      "source_definition": "چیزی را به خاطر چیز دیگری داشتن",
+      "target_definition": "etwas aufgrund von etwas anderem haben",
+      "source_examples": [
+        "من موفقیت خود را مدیون خانواده‌ام هستم."
+      ],
+      "target_examples": [
+        "Ich verdanke meinen Erfolg meiner Familie."
+      ],
+      "synonyms": {
+        "source": [
+          "مدیون بودن",
+          "سپاسگزار بودن"
+        ],
+        "target": [
+          "verdanken",
+          "dankbar sein"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "مقصر دانستن",
+          "انکار"
+        ],
+        "target": [
+          "beschuldigen",
+          "verleugnen"
+        ]
+      },
+      "related_words": [
+        "owing",
+        "debt",
+        "obligation"
+      ],
+      "frequency": 36280,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "box_id": "box_000424",
+  "title": "Hobbies & Entertainment A2",
+  "language_pair": "de_fa",
+  "category": "by_topic_level",
+  "level": "A2",
+  "topic": "Hobbies & Entertainment",
+  "part_number": 1,
+  "card_count": 3,
+  "created_at": "2026-06-21T10:39:58.473943+00:00",
+  "cards": [
+    {
+      "card_id": "stage_1236_01__de_fa",
+      "word_id": "stage_1236",
+      "sense_id": "stage_1236_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Bühne",
+      "target_word": "صحنه",
+      "phonetic": "/ˈbyːnə/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Hobbies & Entertainment",
+      "source_definition": "eine erhöhte Plattform für Künstler; eine Phase oder ein Schritt in einem Prozess",
+      "target_definition": "یک سکوی بلند برای اجراکنندگان؛ یک مرحله یا گام در یک فرآیند",
+      "source_examples": [
+        "Der Schauspieler betrat die Bühne.",
+        "Wir befinden uns in den frühen Phasen des Projekts."
+      ],
+      "target_examples": [
+        "بازیگر روی صحنه رفت.",
+        "ما در مراحل اولیه پروژه هستیم."
+      ],
+      "synonyms": {
+        "source": [
+          "Bühne",
+          "Phase"
+        ],
+        "target": [
+          "سکو",
+          "مرحله"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Publikum",
+          "Ende"
+        ],
+        "target": [
+          "تماشاگران",
+          "پایان"
+        ]
+      },
+      "related_words": [
+        "staging",
+        "staged",
+        "phase"
+      ],
+      "frequency": 31643,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "acting_1299_02__de_fa",
+      "word_id": "acting_1299",
+      "sense_id": "acting_1299_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Schauspielerei",
+      "target_word": "بازیگری",
+      "phonetic": "/ˈʃaʊʃpiːləʁaɪ/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Hobbies & Entertainment",
+      "source_definition": "die Kunst oder der Beruf des Spielens in Theaterstücken, Filmen usw.",
+      "target_definition": "هنر یا حرفه بازی در تئاتر، فیلم و غیره",
+      "source_examples": [
+        "Sie studiert Schauspielerei.",
+        "Er hat eine Leidenschaft für die Schauspielerei."
+      ],
+      "target_examples": [
+        "او بازیگری می‌خواند.",
+        "او به بازیگری علاقه دارد."
+      ],
+      "synonyms": {
+        "source": [
+          "Schauspielkunst",
+          "Theater"
+        ],
+        "target": [
+          "اجرا",
+          "هنرهای نمایشی"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Realität",
+          "wirkliches Leben"
+        ],
+        "target": [
+          "واقعیت",
+          "زندگی واقعی"
+        ]
+      },
+      "related_words": [
+        "act",
+        "actor",
+        "actress"
+      ],
+      "frequency": 29972,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "pop_1351_02__de_fa",
+      "word_id": "pop_1351",
+      "sense_id": "pop_1351_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "knallen",
+      "target_word": "ترکیدن",
+      "phonetic": "/ˈknalən/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Hobbies & Entertainment",
+      "source_definition": "einen kurzen, scharfen Ton machen oder mit einem solchen Ton platzen",
+      "target_definition": "صدای کوتاه و تیز تولید کردن یا با چنین صدایی ترکیدن",
+      "source_examples": [
+        "Der Ballon platzte.",
+        "Sie ließ die Luftpolsterfolie knallen."
+      ],
+      "target_examples": [
+        "بادکنک ترکید.",
+        "او حباب‌های نایلون را ترکاند."
+      ],
+      "synonyms": {
+        "source": [
+          "platzen",
+          "knallen"
+        ],
+        "target": [
+          "ترکیدن",
+          "صدای تیز"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Stille",
+          "entlüften"
+        ],
+        "target": [
+          "سکوت",
+          "باد خالی کردن"
+        ]
+      },
+      "related_words": [
+        "pop music",
+        "soda",
+        "popcorn"
+      ],
+      "frequency": 28733,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

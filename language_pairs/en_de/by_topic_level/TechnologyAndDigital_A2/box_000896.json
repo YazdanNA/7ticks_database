@@ -1,0 +1,66 @@
+{
+  "box_id": "box_000896",
+  "title": "Technology & Digital A2",
+  "language_pair": "en_de",
+  "category": "by_topic_level",
+  "level": "A2",
+  "topic": "Technology & Digital",
+  "part_number": 1,
+  "card_count": 1,
+  "created_at": "2026-06-21T10:39:58.962356+00:00",
+  "cards": [
+    {
+      "card_id": "code_1385_02__en_de",
+      "word_id": "code_1385",
+      "sense_id": "code_1385_02",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "code",
+      "target_word": "programmieren",
+      "phonetic": "/koʊd/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Technology & Digital",
+      "source_definition": "to write computer code; to encode",
+      "target_definition": "Computercode schreiben; codieren",
+      "source_examples": [
+        "She codes websites."
+      ],
+      "target_examples": [
+        "Sie programmiert Webseiten."
+      ],
+      "synonyms": {
+        "source": [
+          "program",
+          "encode"
+        ],
+        "target": [
+          "programmieren",
+          "verschlüsseln"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "decode",
+          "decrypt"
+        ],
+        "target": [
+          "decodieren",
+          "entschlüsseln"
+        ]
+      },
+      "related_words": [
+        "coder",
+        "programming",
+        "encryption"
+      ],
+      "frequency": 27938,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

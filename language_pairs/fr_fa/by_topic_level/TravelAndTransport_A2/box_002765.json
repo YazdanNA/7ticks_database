@@ -1,0 +1,175 @@
+{
+  "box_id": "box_002765",
+  "title": "Travel & Transport A2",
+  "language_pair": "fr_fa",
+  "category": "by_topic_level",
+  "level": "A2",
+  "topic": "Travel & Transport",
+  "part_number": 1,
+  "card_count": 3,
+  "created_at": "2026-06-21T10:40:00.778630+00:00",
+  "cards": [
+    {
+      "card_id": "ship_0726_02__fr_fa",
+      "word_id": "ship_0726",
+      "sense_id": "ship_0726_02",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "expédier",
+      "target_word": "فرستادن",
+      "phonetic": "/ɛks.pe.dje/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Travel & Transport",
+      "source_definition": "expédier ou transporter des marchandises par bateau ou autre moyen",
+      "target_definition": "ارسال یا حمل کالا با کشتی یا وسایل دیگر",
+      "source_examples": [
+        "Nous expédions nos produits dans le monde entier."
+      ],
+      "target_examples": [
+        "ما محصولاتمان را به سراسر جهان ارسال می‌کنیم."
+      ],
+      "synonyms": {
+        "source": [
+          "expédier",
+          "transporter"
+        ],
+        "target": [
+          "ارسال کردن",
+          "انتقال دادن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "recevoir",
+          "retenir"
+        ],
+        "target": [
+          "دریافت کردن",
+          "نگه داشتن"
+        ]
+      },
+      "related_words": [
+        "shipment",
+        "shipping",
+        "shipwreck"
+      ],
+      "frequency": 59648,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "trip_0901_02__fr_fa",
+      "word_id": "trip_0901",
+      "sense_id": "trip_0901_02",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "trébucher",
+      "target_word": "لغزیدن",
+      "phonetic": "/tʁe.by.ʃe/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Travel & Transport",
+      "source_definition": "accrocher son pied à quelque chose et perdre l'équilibre",
+      "target_definition": "پا به چیزی گیر کردن و تعادل را از دست دادن",
+      "source_examples": [
+        "J'ai trébuché sur une pierre."
+      ],
+      "target_examples": [
+        "روی یک سنگ لغزیدم."
+      ],
+      "synonyms": {
+        "source": [
+          "trébucher",
+          "tomber"
+        ],
+        "target": [
+          "افتادن",
+          "لنگیدن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "se tenir",
+          "stable"
+        ],
+        "target": [
+          "ایستادن",
+          "پابرجا"
+        ]
+      },
+      "related_words": [
+        "travel",
+        "journey",
+        "tour",
+        "trip up"
+      ],
+      "frequency": 46466,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "track_1263_02__fr_fa",
+      "word_id": "track_1263",
+      "sense_id": "track_1263_02",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "suivre",
+      "target_word": "ردیابی کردن",
+      "phonetic": "/sɥivʁ/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Travel & Transport",
+      "source_definition": "suivre le mouvement ou le parcours de quelque chose",
+      "target_definition": "ردیابی کردن حرکت یا مسیر چیزی",
+      "source_examples": [
+        "La police a pisté le criminel.",
+        "Nous suivons nos dépenses chaque mois."
+      ],
+      "target_examples": [
+        "پلیس مجرم را ردیابی کرد.",
+        "ما هر ماه هزینه‌های خود را ردیابی می‌کنیم."
+      ],
+      "synonyms": {
+        "source": [
+          "suivre",
+          "tracer"
+        ],
+        "target": [
+          "دنبال کردن",
+          "پیگیری"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ignorer",
+          "perdre"
+        ],
+        "target": [
+          "نادیده گرفتن",
+          "گم کردن"
+        ]
+      },
+      "related_words": [
+        "tracker",
+        "tracking",
+        "trace"
+      ],
+      "frequency": 30900,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

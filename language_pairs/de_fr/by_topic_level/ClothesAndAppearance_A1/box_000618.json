@@ -1,0 +1,616 @@
+{
+  "box_id": "box_000618",
+  "title": "Clothes & Appearance A1",
+  "language_pair": "de_fr",
+  "category": "by_topic_level",
+  "level": "A1",
+  "topic": "Clothes & Appearance",
+  "part_number": 1,
+  "card_count": 11,
+  "created_at": "2026-06-21T10:39:58.677894+00:00",
+  "cards": [
+    {
+      "card_id": "pretty_0299_01__de_fr",
+      "word_id": "pretty_0299",
+      "sense_id": "pretty_0299_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "hübsch",
+      "target_word": "joli",
+      "phonetic": "/hʏpʃ/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Clothes & Appearance",
+      "source_definition": "attraktiv; angenehm für das Auge",
+      "target_definition": "attrayant; agréable à regarder",
+      "source_examples": [
+        "Sie hat ein hübsches Gesicht.",
+        "Das ist ein hübsches Kleid."
+      ],
+      "target_examples": [
+        "Elle a un joli visage.",
+        "C'est une jolie robe."
+      ],
+      "synonyms": {
+        "source": [
+          "schön",
+          "reizend"
+        ],
+        "target": [
+          "beau",
+          "charmant"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "hässlich",
+          "einfach"
+        ],
+        "target": [
+          "laid",
+          "simple"
+        ]
+      },
+      "related_words": [
+        "pretty well",
+        "attractive",
+        "nice"
+      ],
+      "frequency": 198155,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "beautiful_0361_01__de_fr",
+      "word_id": "beautiful_0361",
+      "sense_id": "beautiful_0361_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "schön",
+      "target_word": "beau",
+      "phonetic": "/ʃøːn/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Clothes & Appearance",
+      "source_definition": "für das Auge, Ohr oder den Geist angenehm; sehr attraktiv",
+      "target_definition": "agréable à l'œil, à l'oreille ou à l'esprit; très attrayant",
+      "source_examples": [
+        "Sie ist eine schöne Frau.",
+        "Wir sahen einen schönen Sonnenuntergang."
+      ],
+      "target_examples": [
+        "C'est une belle femme.",
+        "Nous avons vu un beau coucher de soleil."
+      ],
+      "synonyms": {
+        "source": [
+          "wunderschön",
+          "prächtig"
+        ],
+        "target": [
+          "magnifique",
+          "superbe"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "hässlich",
+          "scheußlich"
+        ],
+        "target": [
+          "laid",
+          "hideux"
+        ]
+      },
+      "related_words": [
+        "beauty",
+        "beautifully",
+        "pretty"
+      ],
+      "frequency": 158066,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "clothes_0750_01__de_fr",
+      "word_id": "clothes_0750",
+      "sense_id": "clothes_0750_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Kleidung",
+      "target_word": "vêtements",
+      "phonetic": "/ˈklaɪdʊŋ/, /klaˈmɔtən/",
+      "part_of_speech": "noun (plural)",
+      "level": "A1",
+      "topic": "Clothes & Appearance",
+      "source_definition": "Gegenstände, die getragen werden, um den Körper zu bedecken",
+      "target_definition": "articles portés pour couvrir le corps",
+      "source_examples": [
+        "Ich muss neue Kleidung kaufen.",
+        "Sie zog ihre Winterkleidung an."
+      ],
+      "target_examples": [
+        "Je dois acheter des vêtements neufs.",
+        "Elle a mis ses vêtements d'hiver."
+      ],
+      "synonyms": {
+        "source": [
+          "Kleidung",
+          "Bekleidung"
+        ],
+        "target": [
+          "vêtements",
+          "habits"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Nacktheit",
+          "bloße Haut"
+        ],
+        "target": [
+          "nudité",
+          "peau nue"
+        ]
+      },
+      "related_words": [
+        "clothe",
+        "clothing",
+        "garment"
+      ],
+      "frequency": 56880,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "wear_0766_01__de_fr",
+      "word_id": "wear_0766",
+      "sense_id": "wear_0766_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "tragen",
+      "target_word": "porter",
+      "phonetic": "/ˈtʁaːɡən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Clothes & Appearance",
+      "source_definition": "Kleidung oder Accessoires am Körper tragen",
+      "target_definition": "porter des vêtements ou des accessoires sur soi",
+      "source_examples": [
+        "Ich trage eine Brille.",
+        "Sie trägt ein rotes Kleid."
+      ],
+      "target_examples": [
+        "Je porte des lunettes.",
+        "Elle porte une robe rouge."
+      ],
+      "synonyms": {
+        "source": [
+          "tragen",
+          "anziehen"
+        ],
+        "target": [
+          "porter",
+          "revêtir"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ausziehen",
+          "ablegen"
+        ],
+        "target": [
+          "enlever",
+          "ôter"
+        ]
+      },
+      "related_words": [
+        "wearing",
+        "wore",
+        "worn"
+      ],
+      "frequency": 55899,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "wearing_0875_01__de_fr",
+      "word_id": "wearing_0875",
+      "sense_id": "wearing_0875_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "tragend",
+      "target_word": "portant",
+      "phonetic": "/ˈtʁaːɡənt/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Clothes & Appearance",
+      "source_definition": "Partizip Präsens von 'tragen' – Kleidung oder Accessoires am Körper haben",
+      "target_definition": "participe présent de 'porter' – ayant des vêtements ou accessoires sur le corps",
+      "source_examples": [
+        "Sie trägt ein rotes Kleid.",
+        "Er trägt einen Anzug."
+      ],
+      "target_examples": [
+        "Elle porte une robe rouge.",
+        "Il porte un costume."
+      ],
+      "synonyms": {
+        "source": [
+          "tragend",
+          "bekleidet mit"
+        ],
+        "target": [
+          "portant",
+          "vêtu de"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ausziehend",
+          "ablegend"
+        ],
+        "target": [
+          "enlevant",
+          "ôtant"
+        ]
+      },
+      "related_words": [
+        "wear",
+        "wore",
+        "dressed"
+      ],
+      "frequency": 47785,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "dress_0898_01__de_fr",
+      "word_id": "dress_0898",
+      "sense_id": "dress_0898_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Kleid",
+      "target_word": "robe",
+      "phonetic": "/klaɪt/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Clothes & Appearance",
+      "source_definition": "ein Kleidungsstück für Frauen; Bedeckung für den Körper",
+      "target_definition": "un vêtement porté par les femmes; couverture pour le corps",
+      "source_examples": [
+        "Sie trug ein schönes Kleid.",
+        "Ich muss ein neues Kleid kaufen."
+      ],
+      "target_examples": [
+        "Elle portait une belle robe.",
+        "Je dois acheter une nouvelle robe."
+      ],
+      "synonyms": {
+        "source": [
+          "Kleid",
+          "Gewand"
+        ],
+        "target": [
+          "robe",
+          "vêtement"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Hose",
+          "Hemd"
+        ],
+        "target": [
+          "pantalon",
+          "chemise"
+        ]
+      },
+      "related_words": [
+        "dressing",
+        "dresser",
+        "clothing"
+      ],
+      "frequency": 46552,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "dress_0898_02__de_fr",
+      "word_id": "dress_0898",
+      "sense_id": "dress_0898_02",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "anziehen",
+      "target_word": "habiller",
+      "phonetic": "/ˈanˌtsiːən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Clothes & Appearance",
+      "source_definition": "sich selbst oder jemand anderem Kleidung anziehen",
+      "target_definition": "mettre des vêtements à soi-même ou à quelqu'un d'autre",
+      "source_examples": [
+        "Sie zieht sich schnell an.",
+        "Ich muss das Baby anziehen."
+      ],
+      "target_examples": [
+        "Elle s'habille rapidement.",
+        "Je dois habiller le bébé."
+      ],
+      "synonyms": {
+        "source": [
+          "bekleiden",
+          "einkleiden"
+        ],
+        "target": [
+          "vêtir",
+          "habiller"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ausziehen",
+          "entkleiden"
+        ],
+        "target": [
+          "déshabiller",
+          "dénuder"
+        ]
+      },
+      "related_words": [
+        "dressing",
+        "dresser",
+        "clothing"
+      ],
+      "frequency": 46552,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "shoes_1077_01__de_fr",
+      "word_id": "shoes_1077",
+      "sense_id": "shoes_1077_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Schuhe",
+      "target_word": "chaussures",
+      "phonetic": "/ˈʃuːə/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Clothes & Appearance",
+      "source_definition": "Plural von 'Schuh' – äußere Bedeckung für den Fuß, meist aus Leder oder Stoff",
+      "target_definition": "pluriel de 'chaussure' – couverture extérieure pour le pied, généralement en cuir ou en tissu",
+      "source_examples": [
+        "Ich brauche neue Schuhe.",
+        "Sie trug schwarze Schuhe."
+      ],
+      "target_examples": [
+        "J'ai besoin de nouvelles chaussures.",
+        "Elle portait des chaussures noires."
+      ],
+      "synonyms": {
+        "source": [
+          "Schuhe",
+          "Stiefel",
+          "Turnschuhe"
+        ],
+        "target": [
+          "chaussures",
+          "bottes",
+          "baskets"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "barfuß",
+          "Socken"
+        ],
+        "target": [
+          "pieds nus",
+          "chaussettes"
+        ]
+      },
+      "related_words": [
+        "shoe",
+        "footwear",
+        "boot"
+      ],
+      "frequency": 37061,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "suit_1175_01__de_fr",
+      "word_id": "suit_1175",
+      "sense_id": "suit_1175_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Anzug",
+      "target_word": "costume",
+      "phonetic": "/ˈantsuːk/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Clothes & Appearance",
+      "source_definition": "ein Kleidungsstück aus Jacke und Hose oder Rock",
+      "target_definition": "un ensemble de vêtements composé d'une veste et d'un pantalon ou d'une jupe",
+      "source_examples": [
+        "Er trägt einen Anzug zur Arbeit."
+      ],
+      "target_examples": [
+        "Il porte un costume pour aller au travail."
+      ],
+      "synonyms": {
+        "source": [
+          "Anzug",
+          "Kostüm"
+        ],
+        "target": [
+          "costume",
+          "ensemble"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Freizeitkleidung",
+          "Jeans"
+        ],
+        "target": [
+          "tenue décontractée",
+          "jean"
+        ]
+      },
+      "related_words": [
+        "suitable",
+        "costume",
+        "fit"
+      ],
+      "frequency": 33272,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "pants_1330_01__de_fr",
+      "word_id": "pants_1330",
+      "sense_id": "pants_1330_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Hose",
+      "target_word": "pantalon",
+      "phonetic": "/ˈhoːzə/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Clothes & Appearance",
+      "source_definition": "ein Kleidungsstück, das am unteren Teil des Körpers getragen wird und jedes Bein einzeln bedeckt",
+      "target_definition": "un vêtement porté sur la partie inférieure du corps, couvrant chaque jambe séparément",
+      "source_examples": [
+        "Ich habe eine neue Hose gekauft.",
+        "Er trägt eine schwarze Hose zur Arbeit."
+      ],
+      "target_examples": [
+        "J'ai acheté un nouveau pantalon.",
+        "Il porte un pantalon noir pour aller au travail."
+      ],
+      "synonyms": {
+        "source": [
+          "Hose",
+          "Jeans"
+        ],
+        "target": [
+          "pantalon",
+          "jean"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Rock",
+          "Kleid"
+        ],
+        "target": [
+          "jupe",
+          "robe"
+        ]
+      },
+      "related_words": [
+        "trousers",
+        "jeans",
+        "legwear"
+      ],
+      "frequency": 29201,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "hat_1378_01__de_fr",
+      "word_id": "hat_1378",
+      "sense_id": "hat_1378_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Hut",
+      "target_word": "chapeau",
+      "phonetic": "/huːt/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Clothes & Appearance",
+      "source_definition": "eine Kopfbedeckung, oft mit einer Krempe",
+      "target_definition": "une coiffure, souvent avec un bord",
+      "source_examples": [
+        "Sie setzte ihren Hut auf."
+      ],
+      "target_examples": [
+        "Elle a mis son chapeau."
+      ],
+      "synonyms": {
+        "source": [
+          "Kappe",
+          "Kopfbedeckung"
+        ],
+        "target": [
+          "casquette",
+          "couvre-chef"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "kahler Kopf",
+          "Perücke"
+        ],
+        "target": [
+          "tête nue",
+          "perruque"
+        ]
+      },
+      "related_words": [
+        "hatter",
+        "headwear",
+        "cap"
+      ],
+      "frequency": 28126,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

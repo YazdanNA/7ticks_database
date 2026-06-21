@@ -1,0 +1,909 @@
+{
+  "box_id": "box_002456",
+  "title": "Prepositions & Directions A1 Part 2",
+  "language_pair": "fr_en",
+  "category": "by_topic_level",
+  "level": "A1",
+  "topic": "Prepositions & Directions",
+  "part_number": 2,
+  "card_count": 17,
+  "created_at": "2026-06-21T10:40:00.488018+00:00",
+  "cards": [
+    {
+      "card_id": "south_1052_02__fr_en",
+      "word_id": "south_1052",
+      "sense_id": "south_1052_02",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "sud",
+      "target_word": "south",
+      "phonetic": "/syd/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Prepositions & Directions",
+      "source_definition": "situé dans ou faisant face au sud",
+      "target_definition": "located in or facing the south",
+      "source_examples": [
+        "Elle habite sur la côte sud."
+      ],
+      "target_examples": [
+        "She lives on the south coast."
+      ],
+      "synonyms": {
+        "source": [
+          "méridional"
+        ],
+        "target": [
+          "southern"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "nord"
+        ],
+        "target": [
+          "north",
+          "northern"
+        ]
+      },
+      "related_words": [
+        "southern",
+        "southward",
+        "southbound"
+      ],
+      "frequency": 38314,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "lt_1054_01__fr_en",
+      "word_id": "lt_1054",
+      "sense_id": "lt_1054_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "g.",
+      "target_word": "lt",
+      "phonetic": "/ɡoʃ/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Prepositions & Directions",
+      "source_definition": "abréviation de 'gauche' – du côté du corps qui est à l'ouest en regardant vers le nord",
+      "target_definition": "abbreviation for 'left' – on or towards the side of your body that is to the west when facing north",
+      "source_examples": [
+        "Tournez à gauche à la prochaine rue."
+      ],
+      "target_examples": [
+        "Turn lt at the next street."
+      ],
+      "synonyms": {
+        "source": [
+          "gauche"
+        ],
+        "target": [
+          "left"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "droite"
+        ],
+        "target": [
+          "right",
+          "rt"
+        ]
+      },
+      "related_words": [
+        "left",
+        "left-hand",
+        "direction"
+      ],
+      "frequency": 38235,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "north_1062_01__fr_en",
+      "word_id": "north_1062",
+      "sense_id": "north_1062_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "nord",
+      "target_word": "north",
+      "phonetic": "/nɔʁ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Prepositions & Directions",
+      "source_definition": "la direction opposée au sud, pointant vers le pôle Nord",
+      "target_definition": "the direction that is opposite south, pointing towards the North Pole",
+      "source_examples": [
+        "Nous avons voyagé vers le nord.",
+        "Le Canada est au nord des États-Unis."
+      ],
+      "target_examples": [
+        "We traveled north.",
+        "Canada is north of the US."
+      ],
+      "synonyms": {
+        "source": [
+          "nord"
+        ],
+        "target": [
+          "northern direction"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "sud"
+        ],
+        "target": [
+          "south"
+        ]
+      },
+      "related_words": [
+        "northern",
+        "northward",
+        "northbound"
+      ],
+      "frequency": 37630,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "north_1062_02__fr_en",
+      "word_id": "north_1062",
+      "sense_id": "north_1062_02",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "nord",
+      "target_word": "north",
+      "phonetic": "/nɔʁ/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Prepositions & Directions",
+      "source_definition": "situé dans ou faisant face au nord",
+      "target_definition": "located in or facing the north",
+      "source_examples": [
+        "Ils habitent du côté nord de la ville."
+      ],
+      "target_examples": [
+        "They live on the north side of the city."
+      ],
+      "synonyms": {
+        "source": [
+          "septentrional"
+        ],
+        "target": [
+          "northern"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "sud"
+        ],
+        "target": [
+          "south",
+          "southern"
+        ]
+      },
+      "related_words": [
+        "northern",
+        "northward",
+        "northbound"
+      ],
+      "frequency": 37630,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "upon_1074_01__fr_en",
+      "word_id": "upon_1074",
+      "sense_id": "upon_1074_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "sur",
+      "target_word": "upon",
+      "phonetic": "/syʁ/",
+      "part_of_speech": "preposition",
+      "level": "A1",
+      "topic": "Prepositions & Directions",
+      "source_definition": "sur; utilisé dans des contextes formels ou dans des verbes à particule",
+      "target_definition": "on; used in formal contexts or in phrasal verbs",
+      "source_examples": [
+        "Le livre est sur la table.",
+        "Elle a insisté pour partir tôt."
+      ],
+      "target_examples": [
+        "The book is upon the table.",
+        "She insisted upon leaving early."
+      ],
+      "synonyms": {
+        "source": [
+          "sur"
+        ],
+        "target": [
+          "on",
+          "onto"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "sous"
+        ],
+        "target": [
+          "off",
+          "below"
+        ]
+      },
+      "related_words": [
+        "on",
+        "onto",
+        "above"
+      ],
+      "frequency": 37261,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "everywhere_1114_01__fr_en",
+      "word_id": "everywhere_1114",
+      "sense_id": "everywhere_1114_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "partout",
+      "target_word": "everywhere",
+      "phonetic": "/paʁ.tu/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Prepositions & Directions",
+      "source_definition": "partout",
+      "target_definition": "in all places",
+      "source_examples": [
+        "J'ai cherché mes clés partout.",
+        "Il y a de la poussière partout."
+      ],
+      "target_examples": [
+        "I looked everywhere for my keys.",
+        "There is dust everywhere."
+      ],
+      "synonyms": {
+        "source": [
+          "partout",
+          "universellement"
+        ],
+        "target": [
+          "all over",
+          "universally"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "nulle part",
+          "quelque part"
+        ],
+        "target": [
+          "nowhere",
+          "somewhere"
+        ]
+      },
+      "related_words": [
+        "anywhere",
+        "somewhere",
+        "nowhere"
+      ],
+      "frequency": 35427,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "further_1186_01__fr_en",
+      "word_id": "further_1186",
+      "sense_id": "further_1186_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "plus loin",
+      "target_word": "further",
+      "phonetic": "/ply lwɛ̃/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Prepositions & Directions",
+      "source_definition": "à ou vers une plus grande distance; plus",
+      "target_definition": "at or to a greater distance; more",
+      "source_examples": [
+        "Nous devons marcher plus loin.",
+        "Je n'ai rien de plus à ajouter."
+      ],
+      "target_examples": [
+        "We need to walk further.",
+        "I have nothing further to add."
+      ],
+      "synonyms": {
+        "source": [
+          "plus",
+          "supplémentaire"
+        ],
+        "target": [
+          "more",
+          "additional"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "moins",
+          "plus près"
+        ],
+        "target": [
+          "less",
+          "closer"
+        ]
+      },
+      "related_words": [
+        "farther",
+        "additional",
+        "more"
+      ],
+      "frequency": 32966,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "upstairs_1192_01__fr_en",
+      "word_id": "upstairs_1192",
+      "sense_id": "upstairs_1192_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "en haut",
+      "target_word": "upstairs",
+      "phonetic": "/ɑ̃ o/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Prepositions & Directions",
+      "source_definition": "à ou vers un étage supérieur d'un bâtiment",
+      "target_definition": "on or to a higher floor of a building",
+      "source_examples": [
+        "Les chambres sont en haut.",
+        "Je suis monté chercher mon sac."
+      ],
+      "target_examples": [
+        "The bedrooms are upstairs.",
+        "I went upstairs to get my bag."
+      ],
+      "synonyms": {
+        "source": [
+          "en haut",
+          "au-dessus"
+        ],
+        "target": [
+          "above",
+          "up"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "en bas",
+          "au-dessous"
+        ],
+        "target": [
+          "downstairs",
+          "below"
+        ]
+      },
+      "related_words": [
+        "downstairs",
+        "up",
+        "stairs"
+      ],
+      "frequency": 32810,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "west_1224_01__fr_en",
+      "word_id": "west_1224",
+      "sense_id": "west_1224_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "ouest",
+      "target_word": "west",
+      "phonetic": "/wɛst/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Prepositions & Directions",
+      "source_definition": "la direction vers le point de l'horizon où le soleil se couche; la partie occidentale d'un pays",
+      "target_definition": "the direction towards the point of the horizon where the sun sets; the western part of a country",
+      "source_examples": [
+        "Le soleil se couche à l'ouest.",
+        "Il habite dans l'ouest de la ville."
+      ],
+      "target_examples": [
+        "The sun sets in the west.",
+        "He lives in the west of the city."
+      ],
+      "synonyms": {
+        "source": [
+          "ouest",
+          "couchant"
+        ],
+        "target": [
+          "western side",
+          "occident"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "est"
+        ],
+        "target": [
+          "east"
+        ]
+      },
+      "related_words": [
+        "western",
+        "westward",
+        "occident"
+      ],
+      "frequency": 31846,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "west_1224_02__fr_en",
+      "word_id": "west_1224",
+      "sense_id": "west_1224_02",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "ouest",
+      "target_word": "west",
+      "phonetic": "/wɛst/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Prepositions & Directions",
+      "source_definition": "situé à l'ouest ou vers l'ouest",
+      "target_definition": "located in or towards the west",
+      "source_examples": [
+        "Elle habite sur la côte ouest."
+      ],
+      "target_examples": [
+        "She lives on the west coast."
+      ],
+      "synonyms": {
+        "source": [
+          "occidental"
+        ],
+        "target": [
+          "western"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "est"
+        ],
+        "target": [
+          "east",
+          "eastern"
+        ]
+      },
+      "related_words": [
+        "western",
+        "westward",
+        "occident"
+      ],
+      "frequency": 31846,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "above_1253_01__fr_en",
+      "word_id": "above_1253",
+      "sense_id": "above_1253_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "au-dessus de",
+      "target_word": "above",
+      "phonetic": "/o də.sy də/",
+      "part_of_speech": "preposition",
+      "level": "A1",
+      "topic": "Prepositions & Directions",
+      "source_definition": "plus haut que quelque chose; au-dessus de",
+      "target_definition": "higher than something; over",
+      "source_examples": [
+        "L'horloge est au-dessus de la porte.",
+        "La température est au-dessus de zéro."
+      ],
+      "target_examples": [
+        "The clock is above the door.",
+        "The temperature is above zero."
+      ],
+      "synonyms": {
+        "source": [
+          "au-dessus de",
+          "sur"
+        ],
+        "target": [
+          "over",
+          "on top of"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "en dessous de",
+          "sous"
+        ],
+        "target": [
+          "below",
+          "under"
+        ]
+      },
+      "related_words": [
+        "aboveboard",
+        "above all"
+      ],
+      "frequency": 31249,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "following_1286_01__fr_en",
+      "word_id": "following_1286",
+      "sense_id": "following_1286_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "suivant",
+      "target_word": "following",
+      "phonetic": "/sɥi.vɑ̃/",
+      "part_of_speech": "preposition",
+      "level": "A1",
+      "topic": "Prepositions & Directions",
+      "source_definition": "venant après ou prochain; à la suite de",
+      "target_definition": "coming after or next; as a result of",
+      "source_examples": [
+        "À la suite de la réunion, nous avons déjeuné.",
+        "Le jour suivant était ensoleillé."
+      ],
+      "target_examples": [
+        "Following the meeting, we had lunch.",
+        "The following day was sunny."
+      ],
+      "synonyms": {
+        "source": [
+          "après",
+          "suivant"
+        ],
+        "target": [
+          "after",
+          "next"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "avant",
+          "précédent"
+        ],
+        "target": [
+          "before",
+          "preceding"
+        ]
+      },
+      "related_words": [
+        "follow",
+        "follower",
+        "subsequent"
+      ],
+      "frequency": 30176,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "closer_1294_01__fr_en",
+      "word_id": "closer_1294",
+      "sense_id": "closer_1294_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "plus proche",
+      "target_word": "closer",
+      "phonetic": "/ply pʁɔʃ/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Prepositions & Directions",
+      "source_definition": "comparatif de 'proche' – plus proche en distance ou en temps",
+      "target_definition": "comparative of 'close' – nearer in distance or time",
+      "source_examples": [
+        "La gare est plus proche que je ne le pensais.",
+        "Nous nous sommes rapprochés de la scène."
+      ],
+      "target_examples": [
+        "The station is closer than I thought.",
+        "We moved closer to the stage."
+      ],
+      "synonyms": {
+        "source": [
+          "plus proche",
+          "approchant"
+        ],
+        "target": [
+          "nearer",
+          "approaching"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "plus loin"
+        ],
+        "target": [
+          "farther",
+          "further"
+        ]
+      },
+      "related_words": [
+        "close",
+        "closest",
+        "nearer"
+      ],
+      "frequency": 30040,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "corner_1392_01__fr_en",
+      "word_id": "corner_1392",
+      "sense_id": "corner_1392_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "coin",
+      "target_word": "corner",
+      "phonetic": "/kwɛ̃/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Prepositions & Directions",
+      "source_definition": "l'endroit où deux lignes ou surfaces se rencontrent; un virage dans une route",
+      "target_definition": "the place where two lines or surfaces meet; a bend in a road",
+      "source_examples": [
+        "Le magasin est au coin."
+      ],
+      "target_examples": [
+        "The store is on the corner."
+      ],
+      "synonyms": {
+        "source": [
+          "virage",
+          "intersection"
+        ],
+        "target": [
+          "bend",
+          "intersection"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "tout droit",
+          "milieu"
+        ],
+        "target": [
+          "straight",
+          "middle"
+        ]
+      },
+      "related_words": [
+        "cornerstone",
+        "cornered",
+        "angle"
+      ],
+      "frequency": 27591,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "east_1416_01__fr_en",
+      "word_id": "east_1416",
+      "sense_id": "east_1416_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "est",
+      "target_word": "east",
+      "phonetic": "/ɛst/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Prepositions & Directions",
+      "source_definition": "la direction vers le point de l'horizon où le soleil se lève; la partie orientale d'un pays",
+      "target_definition": "the direction towards the point of the horizon where the sun rises; the eastern part of a country",
+      "source_examples": [
+        "Le soleil se lève à l'est.",
+        "Il habite dans l'est de la ville."
+      ],
+      "target_examples": [
+        "The sun rises in the east.",
+        "He lives in the east of the city."
+      ],
+      "synonyms": {
+        "source": [
+          "est",
+          "orient"
+        ],
+        "target": [
+          "eastern side",
+          "orient"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ouest"
+        ],
+        "target": [
+          "west"
+        ]
+      },
+      "related_words": [
+        "eastern",
+        "eastward",
+        "orient"
+      ],
+      "frequency": 27157,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "east_1416_02__fr_en",
+      "word_id": "east_1416",
+      "sense_id": "east_1416_02",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "est",
+      "target_word": "east",
+      "phonetic": "/ɛst/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Prepositions & Directions",
+      "source_definition": "situé à l'est ou vers l'est",
+      "target_definition": "located in or towards the east",
+      "source_examples": [
+        "Elle habite sur la côte est."
+      ],
+      "target_examples": [
+        "She lives on the east coast."
+      ],
+      "synonyms": {
+        "source": [
+          "oriental"
+        ],
+        "target": [
+          "eastern"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ouest"
+        ],
+        "target": [
+          "west",
+          "western"
+        ]
+      },
+      "related_words": [
+        "eastern",
+        "eastward",
+        "orient"
+      ],
+      "frequency": 27157,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "among_1449_01__fr_en",
+      "word_id": "among_1449",
+      "sense_id": "among_1449_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "parmi",
+      "target_word": "among",
+      "phonetic": "/paʁ.mi/",
+      "part_of_speech": "preposition",
+      "level": "A1",
+      "topic": "Prepositions & Directions",
+      "source_definition": "au milieu de; entouré de; entre un groupe de choses ou de personnes",
+      "target_definition": "in the middle of; surrounded by; between a group of things or people",
+      "source_examples": [
+        "Elle est parmi ses amis.",
+        "Il a trouvé une fleur parmi les mauvaises herbes."
+      ],
+      "target_examples": [
+        "She is among friends.",
+        "He found a flower among the weeds."
+      ],
+      "synonyms": {
+        "source": [
+          "parmi",
+          "au milieu de"
+        ],
+        "target": [
+          "amongst",
+          "between"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "en dehors de",
+          "au-delà de"
+        ],
+        "target": [
+          "outside",
+          "beyond"
+        ]
+      },
+      "related_words": [
+        "amongst",
+        "between",
+        "among us"
+      ],
+      "frequency": 26348,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

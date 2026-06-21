@@ -1,0 +1,1690 @@
+{
+  "box_id": "box_002389",
+  "title": "A2 Part 5",
+  "language_pair": "fr_en",
+  "category": "by_level",
+  "level": "A2",
+  "topic": null,
+  "part_number": 5,
+  "card_count": 31,
+  "created_at": "2026-06-21T10:40:00.423008+00:00",
+  "cards": [
+    {
+      "card_id": "ringing_1352_02__fr_en",
+      "word_id": "ringing_1352",
+      "sense_id": "ringing_1352_02",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "sonnerie",
+      "target_word": "ringing",
+      "phonetic": "/sɔn.ʁi/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "un son de cloche ou un son aigu continu",
+      "target_definition": "a sound like a bell, or a continuous high-pitched sound",
+      "source_examples": [
+        "La sonnerie de la cloche annonçait le début."
+      ],
+      "target_examples": [
+        "The ringing of the bell announced the start."
+      ],
+      "synonyms": {
+        "source": [
+          "carillon",
+          "tintement"
+        ],
+        "target": [
+          "chime",
+          "toll"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "silence"
+        ],
+        "target": [
+          "silence"
+        ]
+      },
+      "related_words": [
+        "ring",
+        "phone",
+        "bell"
+      ],
+      "frequency": 28695,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "skin_1365_02__fr_en",
+      "word_id": "skin_1365",
+      "sense_id": "skin_1365_02",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "écorcher",
+      "target_word": "skin",
+      "phonetic": "/e.kɔʁ.ʃe/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Body & Health",
+      "source_definition": "enlever la peau de quelque chose",
+      "target_definition": "to remove the skin from something",
+      "source_examples": [
+        "Elle a écorché le lapin avant de le cuisiner."
+      ],
+      "target_examples": [
+        "She skinned the rabbit before cooking."
+      ],
+      "synonyms": {
+        "source": [
+          "peler",
+          "dépouiller"
+        ],
+        "target": [
+          "peel",
+          "flay"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "couvrir",
+          "envelopper"
+        ],
+        "target": [
+          "cover",
+          "wrap"
+        ]
+      },
+      "related_words": [
+        "skinny",
+        "epidermis",
+        "leather"
+      ],
+      "frequency": 28459,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "blind_1374_02__fr_en",
+      "word_id": "blind_1374",
+      "sense_id": "blind_1374_02",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "store",
+      "target_word": "blind",
+      "phonetic": "/stɔʁ/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Body & Health",
+      "source_definition": "un store, en particulier un store à enrouleur",
+      "target_definition": "a window covering, especially a roller blind",
+      "source_examples": [
+        "Elle a baissé le store."
+      ],
+      "target_examples": [
+        "She pulled down the blind."
+      ],
+      "synonyms": {
+        "source": [
+          "rideau",
+          "volet"
+        ],
+        "target": [
+          "curtain",
+          "shade"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "fenêtre",
+          "ouverture"
+        ],
+        "target": [
+          "window",
+          "opening"
+        ]
+      },
+      "related_words": [
+        "blindfold",
+        "blinding",
+        "sight"
+      ],
+      "frequency": 28208,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "code_1385_02__fr_en",
+      "word_id": "code_1385",
+      "sense_id": "code_1385_02",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "coder",
+      "target_word": "code",
+      "phonetic": "/kɔ.de/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Technology & Digital",
+      "source_definition": "écrire du code informatique; coder",
+      "target_definition": "to write computer code; to encode",
+      "source_examples": [
+        "Elle code des sites web."
+      ],
+      "target_examples": [
+        "She codes websites."
+      ],
+      "synonyms": {
+        "source": [
+          "programmer",
+          "encoder"
+        ],
+        "target": [
+          "program",
+          "encode"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "décoder",
+          "déchiffrer"
+        ],
+        "target": [
+          "decode",
+          "decrypt"
+        ]
+      },
+      "related_words": [
+        "coder",
+        "programming",
+        "encryption"
+      ],
+      "frequency": 27938,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "main_1386_02__fr_en",
+      "word_id": "main_1386",
+      "sense_id": "main_1386_02",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "conduite principale",
+      "target_word": "main",
+      "phonetic": "/kɔ̃.dɥit pʁɛ̃.si.pal/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Abstract Concepts",
+      "source_definition": "un tuyau ou câble principal transportant l'eau, l'électricité, etc.",
+      "target_definition": "a large pipe or cable carrying water, electricity, etc.",
+      "source_examples": [
+        "La conduite d'eau principale a éclaté."
+      ],
+      "target_examples": [
+        "The water main burst."
+      ],
+      "synonyms": {
+        "source": [
+          "tuyau",
+          "câble"
+        ],
+        "target": [
+          "pipe",
+          "cable"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "branche",
+          "secondaire"
+        ],
+        "target": [
+          "branch",
+          "secondary"
+        ]
+      },
+      "related_words": [
+        "mainly",
+        "primary",
+        "principal"
+      ],
+      "frequency": 27891,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "corner_1392_02__fr_en",
+      "word_id": "corner_1392",
+      "sense_id": "corner_1392_02",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "acculer",
+      "target_word": "corner",
+      "phonetic": "/a.ky.le/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Prepositions & Directions",
+      "source_definition": "forcer quelqu'un dans une position dont il ne peut pas s'échapper",
+      "target_definition": "to force someone into a position from which they cannot escape",
+      "source_examples": [
+        "La police a acculé le voleur."
+      ],
+      "target_examples": [
+        "The police cornered the thief."
+      ],
+      "synonyms": {
+        "source": [
+          "piéger",
+          "encercler"
+        ],
+        "target": [
+          "trap",
+          "besiege"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "libérer",
+          "relâcher"
+        ],
+        "target": [
+          "free",
+          "release"
+        ]
+      },
+      "related_words": [
+        "cornerstone",
+        "cornered",
+        "angle"
+      ],
+      "frequency": 27591,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "due_1401_01__fr_en",
+      "word_id": "due_1401",
+      "sense_id": "due_1401_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "dû",
+      "target_word": "due",
+      "phonetic": "/dy/",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Abstract Concepts",
+      "source_definition": "prévu pour se produire ou arriver à un moment précis",
+      "target_definition": "expected to happen or arrive at a particular time",
+      "source_examples": [
+        "Le train est dû à 10 heures.",
+        "Le bébé est attendu en mars."
+      ],
+      "target_examples": [
+        "The train is due at 10 am.",
+        "The baby is due in March."
+      ],
+      "synonyms": {
+        "source": [
+          "attendu",
+          "prévu"
+        ],
+        "target": [
+          "expected",
+          "scheduled"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "inattendu",
+          "non prévu"
+        ],
+        "target": [
+          "unexpected",
+          "unscheduled"
+        ]
+      },
+      "related_words": [
+        "dues",
+        "undue",
+        "overdue"
+      ],
+      "frequency": 27441,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "hanging_1427_02__fr_en",
+      "word_id": "hanging_1427",
+      "sense_id": "hanging_1427_02",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "tenture",
+      "target_word": "hanging",
+      "phonetic": "/tɑ̃.tyʁ/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "quelque chose qui pend (comme des rideaux ou une décoration)",
+      "target_definition": "something that hangs down (like curtains or a decoration)",
+      "source_examples": [
+        "Les tentures murales sont magnifiques."
+      ],
+      "target_examples": [
+        "The hangings on the walls are beautiful."
+      ],
+      "synonyms": {
+        "source": [
+          "rideau",
+          "tenture"
+        ],
+        "target": [
+          "curtain",
+          "drapery"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "sol",
+          "terre"
+        ],
+        "target": [
+          "floor",
+          "ground"
+        ]
+      },
+      "related_words": [
+        "hang",
+        "suspension",
+        "dangle"
+      ],
+      "frequency": 26874,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "stories_1428_02__fr_en",
+      "word_id": "stories_1428",
+      "sense_id": "stories_1428_02",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "étages",
+      "target_word": "stories",
+      "phonetic": "/e.taʒ/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Communication",
+      "source_definition": "pluriel de 'étage' – niveaux ou étages d'un bâtiment",
+      "target_definition": "plural of 'story' – floors or levels of a building",
+      "source_examples": [
+        "Le bâtiment a cinq étages."
+      ],
+      "target_examples": [
+        "The building has five stories."
+      ],
+      "synonyms": {
+        "source": [
+          "étages",
+          "niveaux"
+        ],
+        "target": [
+          "floors",
+          "levels"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "rez-de-chaussée",
+          "sous-sol"
+        ],
+        "target": [
+          "ground",
+          "basement"
+        ]
+      },
+      "related_words": [
+        "story",
+        "tale",
+        "floor"
+      ],
+      "frequency": 26842,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "beyond_1434_01__fr_en",
+      "word_id": "beyond_1434",
+      "sense_id": "beyond_1434_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "au-delà de",
+      "target_word": "beyond",
+      "phonetic": "/o də.la də/",
+      "part_of_speech": "preposition",
+      "level": "A2",
+      "topic": "Prepositions & Directions",
+      "source_definition": "sur ou vers l'autre côté de; dépassant; plus que",
+      "target_definition": "on or to the further side of; exceeding; more than",
+      "source_examples": [
+        "La maison est juste au-delà de la rivière.",
+        "C'est au-delà de ma compréhension."
+      ],
+      "target_examples": [
+        "The house is just beyond the river.",
+        "This is beyond my understanding."
+      ],
+      "synonyms": {
+        "source": [
+          "au-delà",
+          "par-dessus"
+        ],
+        "target": [
+          "past",
+          "over"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "avant",
+          "dans"
+        ],
+        "target": [
+          "before",
+          "within"
+        ]
+      },
+      "related_words": [
+        "past",
+        "beyond measure",
+        "exceed"
+      ],
+      "frequency": 26760,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "hardly_1436_01__fr_en",
+      "word_id": "hardly_1436",
+      "sense_id": "hardly_1436_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "à peine",
+      "target_word": "hardly",
+      "phonetic": "/a pɛn/",
+      "part_of_speech": "adverb",
+      "level": "A2",
+      "topic": "Grammar & Function Words",
+      "source_definition": "presque pas; à peine; pas tout à fait",
+      "target_definition": "almost not; barely; not quite",
+      "source_examples": [
+        "Je le connais à peine.",
+        "Il reste à peine du sucre."
+      ],
+      "target_examples": [
+        "I hardly know him.",
+        "There is hardly any sugar left."
+      ],
+      "synonyms": {
+        "source": [
+          "à peine",
+          "guère"
+        ],
+        "target": [
+          "barely",
+          "scarcely"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "facilement",
+          "beaucoup"
+        ],
+        "target": [
+          "easily",
+          "plenty"
+        ]
+      },
+      "related_words": [
+        "hard",
+        "barely",
+        "scarcely"
+      ],
+      "frequency": 26714,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "pardon_1437_02__fr_en",
+      "word_id": "pardon_1437",
+      "sense_id": "pardon_1437_02",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "gracier",
+      "target_word": "pardon",
+      "phonetic": "/ɡʁa.sje/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Communication",
+      "source_definition": "pardonner à quelqu'un pour un crime ou une erreur",
+      "target_definition": "to forgive someone for a crime or mistake",
+      "source_examples": [
+        "Le gouverneur a gracié le prisonnier."
+      ],
+      "target_examples": [
+        "The governor pardoned the prisoner."
+      ],
+      "synonyms": {
+        "source": [
+          "pardonner",
+          "excuser"
+        ],
+        "target": [
+          "forgive",
+          "excuse"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "blâmer",
+          "punir"
+        ],
+        "target": [
+          "blame",
+          "punish"
+        ]
+      },
+      "related_words": [
+        "pardonable",
+        "forgiveness",
+        "excuse"
+      ],
+      "frequency": 26682,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "milk_1438_02__fr_en",
+      "word_id": "milk_1438",
+      "sense_id": "milk_1438_02",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "traire",
+      "target_word": "milk",
+      "phonetic": "/tʁɛʁ/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Food & Drink",
+      "source_definition": "traire une vache ou un autre animal",
+      "target_definition": "to take milk from a cow or other animal",
+      "source_examples": [
+        "Le fermier trait les vaches tous les matins."
+      ],
+      "target_examples": [
+        "The farmer milks the cows every morning."
+      ],
+      "synonyms": {
+        "source": [
+          "extraire",
+          "tirer"
+        ],
+        "target": [
+          "extract",
+          "draw"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "pasteuriser",
+          "mettre en bouteille"
+        ],
+        "target": [
+          "pasteurize",
+          "bottle"
+        ]
+      },
+      "related_words": [
+        "milky",
+        "dairy",
+        "cow"
+      ],
+      "frequency": 26678,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "groans_1440_01__fr_en",
+      "word_id": "groans_1440",
+      "sense_id": "groans_1440_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "gémit",
+      "target_word": "groans",
+      "phonetic": "/ʒe.mi/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Communication",
+      "source_definition": "troisième personne du singulier de 'gémit' – émet un son profond exprimant la douleur, l'agacement ou la désapprobation",
+      "target_definition": "third person singular of 'groan' – makes a deep sound expressing pain, annoyance, or disapproval",
+      "source_examples": [
+        "Il gémit de douleur.",
+        "Elle gémit à la mauvaise nouvelle."
+      ],
+      "target_examples": [
+        "He groans in pain.",
+        "She groans at the bad news."
+      ],
+      "synonyms": {
+        "source": [
+          "gémit",
+          "soupire"
+        ],
+        "target": [
+          "moans",
+          "sighs"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "rit",
+          "acclame"
+        ],
+        "target": [
+          "laughs",
+          "cheers"
+        ]
+      },
+      "related_words": [
+        "groan",
+        "moan",
+        "sigh"
+      ],
+      "frequency": 26632,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "groans_1440_02__fr_en",
+      "word_id": "groans_1440",
+      "sense_id": "groans_1440_02",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "gémissements",
+      "target_word": "groans",
+      "phonetic": "/ʒe.mis.mɑ̃/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Communication",
+      "source_definition": "pluriel de 'gémissement' – sons profonds émis en réponse à la douleur ou à la déception",
+      "target_definition": "plural of 'groan' – deep sounds made in response to pain or disappointment",
+      "source_examples": [
+        "Les gémissements des blessés ont été entendus."
+      ],
+      "target_examples": [
+        "The groans of the wounded were heard."
+      ],
+      "synonyms": {
+        "source": [
+          "gémissements",
+          "soupirs"
+        ],
+        "target": [
+          "moans",
+          "sighs"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "rires",
+          "acclamations"
+        ],
+        "target": [
+          "laughs",
+          "cheers"
+        ]
+      },
+      "related_words": [
+        "groan",
+        "moan",
+        "sigh"
+      ],
+      "frequency": 26632,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "gotten_1441_01__fr_en",
+      "word_id": "gotten_1441",
+      "sense_id": "gotten_1441_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "obtenu",
+      "target_word": "gotten",
+      "phonetic": "/ɔp.tə.ny/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "participe passé de 'obtenir' (en anglais américain) – obtenu, reçu ou devenu",
+      "target_definition": "past participle of 'get' (used in American English) – obtained, received, or become",
+      "source_examples": [
+        "Elle a obtenu un nouvel emploi.",
+        "Il est devenu beaucoup mieux."
+      ],
+      "target_examples": [
+        "She has gotten a new job.",
+        "He has gotten much better."
+      ],
+      "synonyms": {
+        "source": [
+          "reçu",
+          "devenu"
+        ],
+        "target": [
+          "received",
+          "become"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "perdu",
+          "donné"
+        ],
+        "target": [
+          "lost",
+          "given"
+        ]
+      },
+      "related_words": [
+        "get",
+        "got",
+        "obtain"
+      ],
+      "frequency": 26623,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "speed_1443_02__fr_en",
+      "word_id": "speed_1443",
+      "sense_id": "speed_1443_02",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "aller vite",
+      "target_word": "speed",
+      "phonetic": "/a.le vit/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Numbers & Measurement",
+      "source_definition": "se déplacer ou voyager rapidement; dépasser la limite de vitesse",
+      "target_definition": "to move or travel quickly; to exceed the speed limit",
+      "source_examples": [
+        "Il a filé sur l'autoroute.",
+        "Elle roulait trop vite et a eu une amende."
+      ],
+      "target_examples": [
+        "He sped down the highway.",
+        "She was speeding and got a ticket."
+      ],
+      "synonyms": {
+        "source": [
+          "foncer",
+          "se dépêcher"
+        ],
+        "target": [
+          "race",
+          "hurry"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ralentir",
+          "rouler au pas"
+        ],
+        "target": [
+          "slow down",
+          "crawl"
+        ]
+      },
+      "related_words": [
+        "speedy",
+        "velocity",
+        "accelerate"
+      ],
+      "frequency": 26548,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "file_1445_02__fr_en",
+      "word_id": "file_1445",
+      "sense_id": "file_1445_02",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "classer",
+      "target_word": "file",
+      "phonetic": "/kla.se/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Materials & Objects",
+      "source_definition": "ranger des documents; soumettre officiellement quelque chose",
+      "target_definition": "to put documents in order; to submit something officially",
+      "source_examples": [
+        "Il a classé les documents par ordre alphabétique.",
+        "Elle a déposé une plainte."
+      ],
+      "target_examples": [
+        "He filed the documents alphabetically.",
+        "She filed a complaint."
+      ],
+      "synonyms": {
+        "source": [
+          "organiser",
+          "soumettre"
+        ],
+        "target": [
+          "organize",
+          "submit"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "disperser",
+          "retirer"
+        ],
+        "target": [
+          "scatter",
+          "withdraw"
+        ]
+      },
+      "related_words": [
+        "filing",
+        "filer",
+        "document"
+      ],
+      "frequency": 26441,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "murdered_1450_01__fr_en",
+      "word_id": "murdered_1450",
+      "sense_id": "murdered_1450_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "a assassiné",
+      "target_word": "murdered",
+      "phonetic": "/a a.sa.si.ne/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "passé de 'assassiner' – a tué intentionnellement quelqu'un",
+      "target_definition": "past tense of 'murder' – killed someone intentionally",
+      "source_examples": [
+        "Il a été assassiné par un tueur inconnu.",
+        "La victime a été assassinée de sang-froid."
+      ],
+      "target_examples": [
+        "He was murdered by an unknown killer.",
+        "The victim was murdered in cold blood."
+      ],
+      "synonyms": {
+        "source": [
+          "assassiné",
+          "tué"
+        ],
+        "target": [
+          "assassinated",
+          "slain"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "sauvé",
+          "secouru"
+        ],
+        "target": [
+          "saved",
+          "rescued"
+        ]
+      },
+      "related_words": [
+        "murder",
+        "killer",
+        "victim"
+      ],
+      "frequency": 26251,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "operation_1504_01__fr_en",
+      "word_id": "operation_1504",
+      "sense_id": "operation_1504_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "opération",
+      "target_word": "operation",
+      "phonetic": "/ɔ.pe.ʁa.sjɔ̃/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Body & Health",
+      "source_definition": "une procédure médicale sur un patient ; le fonctionnement de quelque chose",
+      "target_definition": "a medical procedure on a patient; the way something works",
+      "source_examples": [
+        "Elle a subi une opération au genou.",
+        "Le fonctionnement de la machine est simple."
+      ],
+      "target_examples": [
+        "She had an operation on her knee.",
+        "The operation of the machine is simple."
+      ],
+      "synonyms": {
+        "source": [
+          "chirurgie",
+          "procédure"
+        ],
+        "target": [
+          "surgery",
+          "procedure"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "inaction",
+          "oisiveté"
+        ],
+        "target": [
+          "inaction",
+          "idleness"
+        ]
+      },
+      "related_words": [
+        "operate",
+        "operational",
+        "surgery"
+      ],
+      "frequency": 24967,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "trick_1510_02__fr_en",
+      "word_id": "trick_1510",
+      "sense_id": "trick_1510_02",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "tromper",
+      "target_word": "trick",
+      "phonetic": "/tʁɔ̃.pe/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "tromper ou duper quelqu'un",
+      "target_definition": "to deceive or fool someone",
+      "source_examples": [
+        "Il m'a trompé pour que je lui donne de l'argent."
+      ],
+      "target_examples": [
+        "He tricked me into giving him money."
+      ],
+      "synonyms": {
+        "source": [
+          "duper",
+          "arnaquer"
+        ],
+        "target": [
+          "deceive",
+          "cheat"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "éclairer",
+          "informer"
+        ],
+        "target": [
+          "enlighten",
+          "inform"
+        ]
+      },
+      "related_words": [
+        "tricky",
+        "trickster",
+        "deceive"
+      ],
+      "frequency": 24795,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "target_1524_01__fr_en",
+      "word_id": "target_1524",
+      "sense_id": "target_1524_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "cible",
+      "target_word": "target",
+      "phonetic": "/sibl/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Abstract Concepts",
+      "source_definition": "un but ou un objectif ; une personne ou une chose visée",
+      "target_definition": "a goal or aim; a person or thing aimed at",
+      "source_examples": [
+        "Mon objectif est de finir d'ici vendredi.",
+        "Il a touché la cible avec sa flèche."
+      ],
+      "target_examples": [
+        "My target is to finish by Friday.",
+        "He hit the target with his arrow."
+      ],
+      "synonyms": {
+        "source": [
+          "but",
+          "objectif"
+        ],
+        "target": [
+          "goal",
+          "objective"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "échec",
+          "raté"
+        ],
+        "target": [
+          "miss",
+          "failure"
+        ]
+      },
+      "related_words": [
+        "targeted",
+        "goal",
+        "aim"
+      ],
+      "frequency": 24566,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "remain_1529_01__fr_en",
+      "word_id": "remain_1529",
+      "sense_id": "remain_1529_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "rester",
+      "target_word": "remain",
+      "phonetic": "/ʁɛs.te/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "rester au même endroit ; continuer d'être",
+      "target_definition": "to stay in the same place; to continue to be",
+      "source_examples": [
+        "Nous sommes restés à la maison toute la journée.",
+        "Le problème reste non résolu."
+      ],
+      "target_examples": [
+        "We remained at home all day.",
+        "The problem remains unsolved."
+      ],
+      "synonyms": {
+        "source": [
+          "rester",
+          "demeurer"
+        ],
+        "target": [
+          "stay",
+          "continue"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "partir",
+          "changer"
+        ],
+        "target": [
+          "leave",
+          "change"
+        ]
+      },
+      "related_words": [
+        "remaining",
+        "remains",
+        "stay"
+      ],
+      "frequency": 24501,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "united_1530_01__fr_en",
+      "word_id": "united_1530",
+      "sense_id": "united_1530_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "uni",
+      "target_word": "united",
+      "phonetic": "/y.ni/",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Politics & Society",
+      "source_definition": "réuni en un seul groupe ; d'accord",
+      "target_definition": "joined together as a single group; in agreement",
+      "source_examples": [
+        "Nous sommes unis en équipe.",
+        "Les États-Unis sont un pays d'Amérique du Nord."
+      ],
+      "target_examples": [
+        "We stand united as a team.",
+        "The United States is a country in North America."
+      ],
+      "synonyms": {
+        "source": [
+          "uni",
+          "solidaire"
+        ],
+        "target": [
+          "joined",
+          "combined"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "divisé",
+          "séparé"
+        ],
+        "target": [
+          "divided",
+          "separate"
+        ]
+      },
+      "related_words": [
+        "unite",
+        "unity",
+        "together"
+      ],
+      "frequency": 24432,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "fake_1534_01__fr_en",
+      "word_id": "fake_1534",
+      "sense_id": "fake_1534_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "faux",
+      "target_word": "fake",
+      "phonetic": "/fo/",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Abstract Concepts",
+      "source_definition": "pas réel ; prétendant être ce qu'il n'est pas",
+      "target_definition": "not real; pretending to be something it is not",
+      "source_examples": [
+        "Elle porte une montre contrefaite.",
+        "La nouvelle était fausse."
+      ],
+      "target_examples": [
+        "She is wearing a fake watch.",
+        "The news was fake."
+      ],
+      "synonyms": {
+        "source": [
+          "contrefait",
+          "faux"
+        ],
+        "target": [
+          "counterfeit",
+          "false"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "réel",
+          "authentique"
+        ],
+        "target": [
+          "real",
+          "genuine"
+        ]
+      },
+      "related_words": [
+        "fakery",
+        "counterfeit",
+        "false"
+      ],
+      "frequency": 24304,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "credit_1538_01__fr_en",
+      "word_id": "credit_1538",
+      "sense_id": "credit_1538_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "crédit",
+      "target_word": "credit",
+      "phonetic": "/kʁe.di/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Shopping & Money",
+      "source_definition": "la capacité d'acheter quelque chose et de payer plus tard ; reconnaissance pour quelque chose de bien",
+      "target_definition": "the ability to buy something and pay later; praise for something good",
+      "source_examples": [
+        "J'ai acheté le téléphone à crédit.",
+        "Elle mérite du crédit pour son travail."
+      ],
+      "target_examples": [
+        "I bought the phone on credit.",
+        "She deserves credit for her work."
+      ],
+      "synonyms": {
+        "source": [
+          "reconnaissance",
+          "prêt"
+        ],
+        "target": [
+          "recognition",
+          "loan"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "blâme",
+          "dette"
+        ],
+        "target": [
+          "blame",
+          "debt"
+        ]
+      },
+      "related_words": [
+        "credit card",
+        "credible",
+        "loan"
+      ],
+      "frequency": 24208,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "records_1540_01__fr_en",
+      "word_id": "records_1540",
+      "sense_id": "records_1540_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "archives",
+      "target_word": "records",
+      "phonetic": "/aʁ.ʃiv/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Communication",
+      "source_definition": "pluriel de 'record' – documents ou fichiers stockant des informations ; meilleures réalisations",
+      "target_definition": "plural of 'record' – documents or files storing information; best achievements",
+      "source_examples": [
+        "L'hôpital conserve les dossiers des patients.",
+        "Elle a établi un nouveau record du monde."
+      ],
+      "target_examples": [
+        "The hospital keeps patient records.",
+        "She set a new world record."
+      ],
+      "synonyms": {
+        "source": [
+          "dossiers",
+          "documents"
+        ],
+        "target": [
+          "files",
+          "documents"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "suppression",
+          "effacement"
+        ],
+        "target": [
+          "deletion",
+          "erasure"
+        ]
+      },
+      "related_words": [
+        "record",
+        "recording",
+        "data"
+      ],
+      "frequency": 24205,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "criminal_1544_01__fr_en",
+      "word_id": "criminal_1544",
+      "sense_id": "criminal_1544_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "criminel",
+      "target_word": "criminal",
+      "phonetic": "/kʁi.mi.nɛl/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Politics & Society",
+      "source_definition": "une personne qui a commis un crime",
+      "target_definition": "a person who has committed a crime",
+      "source_examples": [
+        "La police a arrêté le criminel.",
+        "C'est un dangereux criminel."
+      ],
+      "target_examples": [
+        "The police arrested the criminal.",
+        "He is a dangerous criminal."
+      ],
+      "synonyms": {
+        "source": [
+          "délinquant",
+          "hors-la-loi"
+        ],
+        "target": [
+          "offender",
+          "lawbreaker"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "victime",
+          "innocent"
+        ],
+        "target": [
+          "victim",
+          "innocent"
+        ]
+      },
+      "related_words": [
+        "crime",
+        "criminally",
+        "law"
+      ],
+      "frequency": 24129,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "criminal_1544_02__fr_en",
+      "word_id": "criminal_1544",
+      "sense_id": "criminal_1544_02",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "criminel",
+      "target_word": "criminal",
+      "phonetic": "/kʁi.mi.nɛl/",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Politics & Society",
+      "source_definition": "relatif au crime",
+      "target_definition": "relating to crime",
+      "source_examples": [
+        "Il a un casier judiciaire."
+      ],
+      "target_examples": [
+        "He has a criminal record."
+      ],
+      "synonyms": {
+        "source": [
+          "illégal",
+          "illicite"
+        ],
+        "target": [
+          "illegal",
+          "unlawful"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "légal",
+          "licite"
+        ],
+        "target": [
+          "legal",
+          "lawful"
+        ]
+      },
+      "related_words": [
+        "crime",
+        "criminally",
+        "law"
+      ],
+      "frequency": 24129,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "recognize_1546_01__fr_en",
+      "word_id": "recognize_1546",
+      "sense_id": "recognize_1546_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "reconnaître",
+      "target_word": "recognize",
+      "phonetic": "/ʁə.kɔ.nɛtʁ/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "savoir qui est quelqu'un parce qu'on l'a déjà vu",
+      "target_definition": "to know who someone is because you have seen them before",
+      "source_examples": [
+        "Je l'ai reconnu immédiatement.",
+        "Elle ne m'a pas reconnu."
+      ],
+      "target_examples": [
+        "I recognized him immediately.",
+        "She didn't recognize me."
+      ],
+      "synonyms": {
+        "source": [
+          "identifier",
+          "remettre"
+        ],
+        "target": [
+          "identify",
+          "place"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "oublier",
+          "confondre"
+        ],
+        "target": [
+          "forget",
+          "confuse"
+        ]
+      },
+      "related_words": [
+        "recognition",
+        "recognizable",
+        "identify"
+      ],
+      "frequency": 24068,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "original_1549_01__fr_en",
+      "word_id": "original_1549",
+      "sense_id": "original_1549_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "original",
+      "target_word": "original",
+      "phonetic": "/ɔ.ʁi.ʒi.nal/",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Abstract Concepts",
+      "source_definition": "premier ou le plus ancien ; non copié d'autre chose",
+      "target_definition": "first or earliest; not copied from something else",
+      "source_examples": [
+        "C'est le tableau original.",
+        "Elle a des idées très originales."
+      ],
+      "target_examples": [
+        "This is the original painting.",
+        "She has very original ideas."
+      ],
+      "synonyms": {
+        "source": [
+          "initial",
+          "unique"
+        ],
+        "target": [
+          "initial",
+          "unique"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "copié",
+          "faux"
+        ],
+        "target": [
+          "copied",
+          "fake"
+        ]
+      },
+      "related_words": [
+        "origin",
+        "originally",
+        "unique"
+      ],
+      "frequency": 23996,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

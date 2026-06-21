@@ -1,0 +1,786 @@
+{
+  "box_id": "box_000361",
+  "title": "Colors & Shapes A1",
+  "language_pair": "de_fa",
+  "category": "by_topic_level",
+  "level": "A1",
+  "topic": "Colors & Shapes",
+  "part_number": 1,
+  "card_count": 14,
+  "created_at": "2026-06-21T10:39:58.419501+00:00",
+  "cards": [
+    {
+      "card_id": "right_0044_01__de_fa",
+      "word_id": "right_0044",
+      "sense_id": "right_0044_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "richtig",
+      "target_word": "درست",
+      "phonetic": "/ˈrɪçtɪç/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Colors & Shapes",
+      "source_definition": "korrekt; moralisch gut; auch Gegenteil von links",
+      "target_definition": "درست؛ از نظر اخلاقی خوب؛ همچنین مقابل چپ",
+      "source_examples": [
+        "Das ist die richtige Antwort.",
+        "Biegen Sie an der Ecke rechts ab."
+      ],
+      "target_examples": [
+        "این جواب درست است.",
+        "در گوشه به راست بپیچید."
+      ],
+      "synonyms": {
+        "source": [
+          "korrekt",
+          "gerecht",
+          "passend"
+        ],
+        "target": [
+          "صحیح",
+          "مناسب",
+          "عادلانه"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "falsch",
+          "links",
+          "ungerecht"
+        ],
+        "target": [
+          "غلط",
+          "چپ",
+          "ناعادلانه"
+        ]
+      },
+      "related_words": [
+        "rightly",
+        "righteous",
+        "right-handed"
+      ],
+      "frequency": 1974545,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "new_0171_01__de_fa",
+      "word_id": "new_0171",
+      "sense_id": "new_0171_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "neu",
+      "target_word": "جدید",
+      "phonetic": "/nɔʏ/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Colors & Shapes",
+      "source_definition": "vorher nicht existent; kürzlich hergestellt oder erhalten",
+      "target_definition": "قبلاً وجود نداشته؛ به تازگی ساخته یا به دست آمده",
+      "source_examples": [
+        "Ich habe ein neues Telefon gekauft.",
+        "Sie ist eine neue Schülerin."
+      ],
+      "target_examples": [
+        "من یک گوشی جدید خریدم.",
+        "او یک دانش‌آموز جدید است."
+      ],
+      "synonyms": {
+        "source": [
+          "frisch",
+          "neu",
+          "modern"
+        ],
+        "target": [
+          "تازه",
+          "نو",
+          "مدرن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "alt",
+          "gebraucht"
+        ],
+        "target": [
+          "قدیمی",
+          "کهنه"
+        ]
+      },
+      "related_words": [
+        "newly",
+        "news",
+        "renew"
+      ],
+      "frequency": 391948,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "big_0192_01__de_fa",
+      "word_id": "big_0192",
+      "sense_id": "big_0192_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "groß",
+      "target_word": "بزرگ",
+      "phonetic": "/ɡʁoːs/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Colors & Shapes",
+      "source_definition": "von beträchtlicher Größe oder Ausdehnung",
+      "target_definition": "اندازه یا وسعت قابل توجه",
+      "source_examples": [
+        "Das ist ein großes Haus.",
+        "Er hat ein großes Auto."
+      ],
+      "target_examples": [
+        "این یک خانه بزرگ است.",
+        "او یک ماشین بزرگ دارد."
+      ],
+      "synonyms": {
+        "source": [
+          "groß",
+          "riesig",
+          "enorm"
+        ],
+        "target": [
+          "بزرگ",
+          "غول‌پیکر"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "klein",
+          "winzig"
+        ],
+        "target": [
+          "کوچک",
+          "ریز"
+        ]
+      },
+      "related_words": [
+        "bigger",
+        "biggest",
+        "huge"
+      ],
+      "frequency": 323322,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "line_0515_01__de_fa",
+      "word_id": "line_0515",
+      "sense_id": "line_0515_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Linie",
+      "target_word": "خط",
+      "phonetic": "/ˈliːniə/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Colors & Shapes",
+      "source_definition": "eine lange dünne Markierung auf einer Oberfläche; eine Grenze oder Reihe",
+      "target_definition": "یک علامت باریک و بلند روی یک سطح؛ یک مرز یا ردیف",
+      "source_examples": [
+        "Zeichne eine gerade Linie.",
+        "Bitte stellen Sie sich in die Schlange."
+      ],
+      "target_examples": [
+        "یک خط راست بکش.",
+        "لطفاً در صف بایستید."
+      ],
+      "synonyms": {
+        "source": [
+          "Reihe",
+          "Schlange",
+          "Strich"
+        ],
+        "target": [
+          "ردیف",
+          "صف",
+          "علامت"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Kurve",
+          "Kreis"
+        ],
+        "target": [
+          "منحنی",
+          "دایره"
+        ]
+      },
+      "related_words": [
+        "linear",
+        "lineup",
+        "border"
+      ],
+      "frequency": 102053,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "black_0544_01__de_fa",
+      "word_id": "black_0544",
+      "sense_id": "black_0544_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "schwarz",
+      "target_word": "سیاه",
+      "phonetic": "/ʃvaʁts/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Colors & Shapes",
+      "source_definition": "die dunkelste Farbe habend, wie Kohle oder Nacht",
+      "target_definition": "داشتن تاریک‌ترین رنگ، مانند زغال سنگ یا شب",
+      "source_examples": [
+        "Sie hat schwarze Haare.",
+        "Ich habe ein schwarzes Auto gekauft."
+      ],
+      "target_examples": [
+        "او موهای سیاه دارد.",
+        "یک ماشین سیاه خریدم."
+      ],
+      "synonyms": {
+        "source": [
+          "dunkel",
+          "schwarz"
+        ],
+        "target": [
+          "سیاه",
+          "تیره"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "weiß",
+          "hell"
+        ],
+        "target": [
+          "سفید",
+          "روشن"
+        ]
+      },
+      "related_words": [
+        "blacken",
+        "blackness",
+        "dark"
+      ],
+      "frequency": 94187,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "white_0564_01__de_fa",
+      "word_id": "white_0564",
+      "sense_id": "white_0564_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "weiß",
+      "target_word": "سفید",
+      "phonetic": "/vaɪs/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Colors & Shapes",
+      "source_definition": "von der Farbe von Milch oder Schnee",
+      "target_definition": "به رنگ شیر یا برف",
+      "source_examples": [
+        "Das Papier ist weiß.",
+        "Sie hat weiße Zähne."
+      ],
+      "target_examples": [
+        "کاغذ سفید است.",
+        "او دندان‌های سفیدی دارد."
+      ],
+      "synonyms": {
+        "source": [
+          "blass",
+          "farblos"
+        ],
+        "target": [
+          "سفید",
+          "بی‌رنگ"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "schwarz",
+          "dunkel"
+        ],
+        "target": [
+          "سیاه",
+          "تاریک"
+        ]
+      },
+      "related_words": [
+        "whiteness",
+        "whiten",
+        "whitewash"
+      ],
+      "frequency": 87357,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "red_0580_01__de_fa",
+      "word_id": "red_0580",
+      "sense_id": "red_0580_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "rot",
+      "target_word": "قرمز",
+      "phonetic": "/ʁoːt/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Colors & Shapes",
+      "source_definition": "von der Farbe von Blut oder Feuer",
+      "target_definition": "به رنگ خون یا آتش",
+      "source_examples": [
+        "Der Apfel ist rot.",
+        "Ich mag rote Rosen."
+      ],
+      "target_examples": [
+        "سیب قرمز است.",
+        "من گل‌های رز قرمز دوست دارم."
+      ],
+      "synonyms": {
+        "source": [
+          "rot",
+          "karminrot"
+        ],
+        "target": [
+          "قرمز",
+          "سرخ"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "grün",
+          "blau"
+        ],
+        "target": [
+          "سبز",
+          "آبی"
+        ]
+      },
+      "related_words": [
+        "reddish",
+        "redness",
+        "blood-red"
+      ],
+      "frequency": 84035,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "round_0786_01__de_fa",
+      "word_id": "round_0786",
+      "sense_id": "round_0786_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "rund",
+      "target_word": "گرد",
+      "phonetic": "/ʁʊnt/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Colors & Shapes",
+      "source_definition": "wie ein Kreis oder eine Kugel geformt",
+      "target_definition": "به شکل دایره یا توپ",
+      "source_examples": [
+        "Der Tisch ist rund.",
+        "Sie hat runde Augen."
+      ],
+      "target_examples": [
+        "میز گرد است.",
+        "او چشمان گردی دارد."
+      ],
+      "synonyms": {
+        "source": [
+          "rund",
+          "kreisförmig"
+        ],
+        "target": [
+          "مدور",
+          "کروی"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "eckig",
+          "spitz"
+        ],
+        "target": [
+          "چهارگوش",
+          "تیز"
+        ]
+      },
+      "related_words": [
+        "roundabout",
+        "surround",
+        "circular"
+      ],
+      "frequency": 53776,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "round_0786_02__de_fa",
+      "word_id": "round_0786",
+      "sense_id": "round_0786_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "um",
+      "target_word": "دور",
+      "phonetic": "/ʊm/",
+      "part_of_speech": "preposition",
+      "level": "A1",
+      "topic": "Colors & Shapes",
+      "source_definition": "im Kreis herum; überall",
+      "target_definition": "به صورت دایره‌ای دور؛ همه جا",
+      "source_examples": [
+        "Wir gingen um den See herum.",
+        "Zeig mir die Stadt."
+      ],
+      "target_examples": [
+        "ما دور دریاچه قدم زدیم.",
+        "شهر را به من نشان بده."
+      ],
+      "synonyms": {
+        "source": [
+          "um",
+          "herum"
+        ],
+        "target": [
+          "اطراف",
+          "حول"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "geradeaus",
+          "direkt"
+        ],
+        "target": [
+          "مستقیم",
+          "بی‌واسطه"
+        ]
+      },
+      "related_words": [
+        "roundabout",
+        "surround",
+        "circular"
+      ],
+      "frequency": 53776,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "blue_0789_01__de_fa",
+      "word_id": "blue_0789",
+      "sense_id": "blue_0789_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "blau",
+      "target_word": "آبی",
+      "phonetic": "/blaʊ̯/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Colors & Shapes",
+      "source_definition": "von einer Farbe wie der Himmel oder das Meer",
+      "target_definition": "رنگی مانند آسمان یا دریا",
+      "source_examples": [
+        "Der Himmel ist blau.",
+        "Ich habe blaue Augen."
+      ],
+      "target_examples": [
+        "آسمان آبی است.",
+        "من چشم‌های آبی دارم."
+      ],
+      "synonyms": {
+        "source": [
+          "blau",
+          "himmelblau"
+        ],
+        "target": [
+          "نیلی",
+          "آبی آسمانی"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "rot",
+          "gelb"
+        ],
+        "target": [
+          "قرمز",
+          "زرد"
+        ]
+      },
+      "related_words": [
+        "bluish",
+        "bluebird",
+        "sad"
+      ],
+      "frequency": 53435,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "blue_0789_02__de_fa",
+      "word_id": "blue_0789",
+      "sense_id": "blue_0789_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "traurig",
+      "target_word": "غمگین",
+      "phonetic": "/ˈtʁaʊ̯ʁɪç/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Colors & Shapes",
+      "source_definition": "traurig oder deprimiert (informell)",
+      "target_definition": "غمگین یا افسرده (غیررسمی)",
+      "source_examples": [
+        "Sie fühlt sich heute traurig."
+      ],
+      "target_examples": [
+        "او امروز غمگین است."
+      ],
+      "synonyms": {
+        "source": [
+          "traurig",
+          "niedergeschlagen"
+        ],
+        "target": [
+          "غمگین",
+          "افسرده"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "glücklich",
+          "fröhlich"
+        ],
+        "target": [
+          "خوشحال",
+          "شاد"
+        ]
+      },
+      "related_words": [
+        "bluish",
+        "bluebird",
+        "sad"
+      ],
+      "frequency": 53435,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "short_0849_01__de_fa",
+      "word_id": "short_0849",
+      "sense_id": "short_0849_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "kurz",
+      "target_word": "کوتاه",
+      "phonetic": "/kʊʁts/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Colors & Shapes",
+      "source_definition": "klein in Länge, Dauer oder Höhe",
+      "target_definition": "کوتاه در طول، مدت یا ارتفاع",
+      "source_examples": [
+        "Sie hat kurze Haare.",
+        "Der Film ist kurz."
+      ],
+      "target_examples": [
+        "او موهای کوتاهی دارد.",
+        "فیلم کوتاه است."
+      ],
+      "synonyms": {
+        "source": [
+          "kurz",
+          "knapp"
+        ],
+        "target": [
+          "کوتاه",
+          "مختصر"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "lang",
+          "groß"
+        ],
+        "target": [
+          "بلند",
+          "دراز"
+        ]
+      },
+      "related_words": [
+        "shorten",
+        "shortly"
+      ],
+      "frequency": 49630,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "short_0849_02__de_fa",
+      "word_id": "short_0849",
+      "sense_id": "short_0849_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "kurz",
+      "target_word": "ناگهان",
+      "phonetic": "/kʊʁts/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Colors & Shapes",
+      "source_definition": "plötzlich oder abrupt",
+      "target_definition": "به طور ناگهانی یا ناگهانی",
+      "source_examples": [
+        "Er hielt plötzlich an."
+      ],
+      "target_examples": [
+        "او ناگهان ایستاد."
+      ],
+      "synonyms": {
+        "source": [
+          "plötzlich",
+          "abrupt"
+        ],
+        "target": [
+          "ناگهان",
+          "به یکباره"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "allmählich",
+          "langsam"
+        ],
+        "target": [
+          "به تدریج",
+          "آهسته"
+        ]
+      },
+      "related_words": [
+        "shorten",
+        "shortly"
+      ],
+      "frequency": 49630,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "green_1003_01__de_fa",
+      "word_id": "green_1003",
+      "sense_id": "green_1003_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "grün",
+      "target_word": "سبز",
+      "phonetic": "/ɡʁyːn/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Colors & Shapes",
+      "source_definition": "von der Farbe von Gras oder Blättern",
+      "target_definition": "به رنگ علف یا برگ",
+      "source_examples": [
+        "Das Gras ist grün.",
+        "Sie hat grüne Augen."
+      ],
+      "target_examples": [
+        "چمن سبز است.",
+        "او چشم‌های سبز دارد."
+      ],
+      "synonyms": {
+        "source": [
+          "grün",
+          "smaragdgrün"
+        ],
+        "target": [
+          "سبز",
+          "زمرّدی"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "rot",
+          "blau"
+        ],
+        "target": [
+          "قرمز",
+          "آبی"
+        ]
+      },
+      "related_words": [
+        "greenery",
+        "greenish",
+        "greenhouse"
+      ],
+      "frequency": 40940,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

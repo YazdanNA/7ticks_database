@@ -1,0 +1,1384 @@
+{
+  "box_id": "box_002497",
+  "title": "Travel & Transport A1",
+  "language_pair": "fr_en",
+  "category": "by_topic_level",
+  "level": "A1",
+  "topic": "Travel & Transport",
+  "part_number": 1,
+  "card_count": 25,
+  "created_at": "2026-06-21T10:40:00.525905+00:00",
+  "cards": [
+    {
+      "card_id": "car_0241_01__fr_en",
+      "word_id": "car_0241",
+      "sense_id": "car_0241_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "voiture",
+      "target_word": "car",
+      "phonetic": "/vwa.tyʁ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "un véhicule motorisé à quatre roues pour le transport personnel",
+      "target_definition": "a motor vehicle with four wheels for personal transport",
+      "source_examples": [
+        "Je conduis une voiture rouge.",
+        "La voiture est dans le garage."
+      ],
+      "target_examples": [
+        "I drive a red car.",
+        "The car is in the garage."
+      ],
+      "synonyms": {
+        "source": [
+          "automobile",
+          "véhicule"
+        ],
+        "target": [
+          "automobile",
+          "vehicle",
+          "motor"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "vélo",
+          "moto"
+        ],
+        "target": [
+          "bicycle",
+          "motorcycle"
+        ]
+      },
+      "related_words": [
+        "driver",
+        "driving",
+        "automobile"
+      ],
+      "frequency": 258312,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "road_0673_01__fr_en",
+      "word_id": "road_0673",
+      "sense_id": "road_0673_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "route",
+      "target_word": "road",
+      "phonetic": "/ʁut/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "une voie pavée pour les véhicules et les piétons",
+      "target_definition": "a paved way for vehicles and people to travel on",
+      "source_examples": [
+        "La route est fermée à cause de la neige.",
+        "Nous avons roulé sur la route sinueuse."
+      ],
+      "target_examples": [
+        "The road is closed due to snow.",
+        "We drove along the winding road."
+      ],
+      "synonyms": {
+        "source": [
+          "route",
+          "chemin",
+          "rue"
+        ],
+        "target": [
+          "street",
+          "highway",
+          "lane"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "chemin",
+          "sentier"
+        ],
+        "target": [
+          "path",
+          "trail"
+        ]
+      },
+      "related_words": [
+        "roadside",
+        "roadway",
+        "street"
+      ],
+      "frequency": 66885,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "ship_0726_01__fr_en",
+      "word_id": "ship_0726",
+      "sense_id": "ship_0726_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "navire",
+      "target_word": "ship",
+      "phonetic": "/na.viʁ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "un grand bateau utilisé pour transporter des personnes ou des marchandises en mer",
+      "target_definition": "a large boat used for carrying people or goods across the sea",
+      "source_examples": [
+        "Le navire navigue vers l'Amérique.",
+        "Nous avons vu un grand navire dans le port."
+      ],
+      "target_examples": [
+        "The ship is sailing to America.",
+        "We saw a big ship in the harbor."
+      ],
+      "synonyms": {
+        "source": [
+          "bateau",
+          "navire"
+        ],
+        "target": [
+          "vessel",
+          "boat"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "voiture",
+          "avion"
+        ],
+        "target": [
+          "car",
+          "plane"
+        ]
+      },
+      "related_words": [
+        "shipment",
+        "shipping",
+        "shipwreck"
+      ],
+      "frequency": 59648,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "train_0767_01__fr_en",
+      "word_id": "train_0767",
+      "sense_id": "train_0767_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "train",
+      "target_word": "train",
+      "phonetic": "/tʁɛ̃/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "une série de wagons de chemin de fer reliés, tirés par une locomotive",
+      "target_definition": "a series of connected railway carriages moved by a locomotive",
+      "source_examples": [
+        "Je prends le train pour aller au travail.",
+        "Le train est arrivé à l'heure."
+      ],
+      "target_examples": [
+        "I take the train to work.",
+        "The train arrived on time."
+      ],
+      "synonyms": {
+        "source": [
+          "train",
+          "locomotive"
+        ],
+        "target": [
+          "railway",
+          "locomotive"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "bus",
+          "voiture"
+        ],
+        "target": [
+          "bus",
+          "car"
+        ]
+      },
+      "related_words": [
+        "training",
+        "trainer",
+        "railway"
+      ],
+      "frequency": 55828,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "train_0767_02__fr_en",
+      "word_id": "train_0767",
+      "sense_id": "train_0767_02",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "entraîner",
+      "target_word": "train",
+      "phonetic": "/ɑ̃.tʁe.ne/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "enseigner ou pratiquer des compétences pour un sport, un métier, etc.",
+      "target_definition": "to teach or practice skills for a sport, job, etc.",
+      "source_examples": [
+        "Il s'entraîne tous les jours pour la course.",
+        "Elle forme les nouveaux employés."
+      ],
+      "target_examples": [
+        "He trains every day for the race.",
+        "She trains new employees."
+      ],
+      "synonyms": {
+        "source": [
+          "entraîner",
+          "exercer"
+        ],
+        "target": [
+          "coach",
+          "drill"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "négliger",
+          "ignorer"
+        ],
+        "target": [
+          "neglect",
+          "ignore"
+        ]
+      },
+      "related_words": [
+        "training",
+        "trainer",
+        "railway"
+      ],
+      "frequency": 55828,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "hotel_0772_01__fr_en",
+      "word_id": "hotel_0772",
+      "sense_id": "hotel_0772_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "hôtel",
+      "target_word": "hotel",
+      "phonetic": "/o.tɛl/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "un bâtiment où les voyageurs peuvent payer pour un logement et des repas",
+      "target_definition": "a building where travelers can pay for lodging and meals",
+      "source_examples": [
+        "Nous avons séjourné dans un hôtel près de la plage.",
+        "L'hôtel a une piscine."
+      ],
+      "target_examples": [
+        "We stayed in a hotel by the beach.",
+        "The hotel has a swimming pool."
+      ],
+      "synonyms": {
+        "source": [
+          "auberge",
+          "logis"
+        ],
+        "target": [
+          "inn",
+          "lodge"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "chambre d'hôte",
+          "camping"
+        ],
+        "target": [
+          "homestay",
+          "camping"
+        ]
+      },
+      "related_words": [
+        "hotelier",
+        "lodging",
+        "inn"
+      ],
+      "frequency": 55227,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "station_0795_01__fr_en",
+      "word_id": "station_0795",
+      "sense_id": "station_0795_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "gare",
+      "target_word": "station",
+      "phonetic": "/ɡaʁ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "un endroit où les trains, bus ou autres transports s'arrêtent",
+      "target_definition": "a place where trains, buses, or other transport stop",
+      "source_examples": [
+        "La gare est animée.",
+        "Attends-moi à la station de bus."
+      ],
+      "target_examples": [
+        "The train station is busy.",
+        "Wait for me at the bus station."
+      ],
+      "synonyms": {
+        "source": [
+          "gare",
+          "terminus"
+        ],
+        "target": [
+          "depot",
+          "terminal"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "arrêt",
+          "abri"
+        ],
+        "target": [
+          "stop",
+          "shelter"
+        ]
+      },
+      "related_words": [
+        "stationary",
+        "stationmaster",
+        "depot"
+      ],
+      "frequency": 52910,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "boat_0856_01__fr_en",
+      "word_id": "boat_0856",
+      "sense_id": "boat_0856_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "bateau",
+      "target_word": "boat",
+      "phonetic": "/ba.to/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "un petit véhicule utilisé pour voyager sur l'eau",
+      "target_definition": "a small vehicle used for traveling on water",
+      "source_examples": [
+        "Nous sommes allés en bateau à l'île.",
+        "Le bateau est sur le lac."
+      ],
+      "target_examples": [
+        "We went by boat to the island.",
+        "The boat is on the lake."
+      ],
+      "synonyms": {
+        "source": [
+          "bateau",
+          "navire"
+        ],
+        "target": [
+          "ship",
+          "vessel"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "voiture",
+          "avion"
+        ],
+        "target": [
+          "car",
+          "plane"
+        ]
+      },
+      "related_words": [
+        "boating",
+        "boatman",
+        "ship"
+      ],
+      "frequency": 49201,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "trip_0901_01__fr_en",
+      "word_id": "trip_0901",
+      "sense_id": "trip_0901_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "voyage",
+      "target_word": "trip",
+      "phonetic": "/vwa.jaʒ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "un voyage ou une visite à un endroit",
+      "target_definition": "a journey or visit to a place",
+      "source_examples": [
+        "Nous avons fait un voyage à la montagne.",
+        "Elle planifie un voyage en Europe."
+      ],
+      "target_examples": [
+        "We went on a trip to the mountains.",
+        "She is planning a trip to Europe."
+      ],
+      "synonyms": {
+        "source": [
+          "voyage",
+          "excursion"
+        ],
+        "target": [
+          "journey",
+          "excursion"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "séjour",
+          "reste"
+        ],
+        "target": [
+          "stay",
+          "sojourn"
+        ]
+      },
+      "related_words": [
+        "travel",
+        "journey",
+        "tour",
+        "trip up"
+      ],
+      "frequency": 46466,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "visit_0966_01__fr_en",
+      "word_id": "visit_0966",
+      "sense_id": "visit_0966_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "visiter",
+      "target_word": "visit",
+      "phonetic": "/vi.zi.te/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "aller voir et passer du temps avec quelqu'un ou quelque part",
+      "target_definition": "to go to see and spend time with someone or somewhere",
+      "source_examples": [
+        "Je rends visite à ma grand-mère chaque semaine.",
+        "Ils ont visité Paris l'été dernier."
+      ],
+      "target_examples": [
+        "I visit my grandmother every week.",
+        "They visited Paris last summer."
+      ],
+      "synonyms": {
+        "source": [
+          "rendre visite",
+          "explorer"
+        ],
+        "target": [
+          "call on",
+          "tour"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ignorer",
+          "éviter"
+        ],
+        "target": [
+          "ignore",
+          "avoid"
+        ]
+      },
+      "related_words": [
+        "visitor",
+        "visiting"
+      ],
+      "frequency": 43110,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "visit_0966_02__fr_en",
+      "word_id": "visit_0966",
+      "sense_id": "visit_0966_02",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "visite",
+      "target_word": "visit",
+      "phonetic": "/vi.zit/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "un acte de visite; un séjour",
+      "target_definition": "an act of visiting; a stay",
+      "source_examples": [
+        "Nous avons fait une belle visite chez eux.",
+        "Sa visite a duré une semaine."
+      ],
+      "target_examples": [
+        "We had a nice visit with them.",
+        "His visit lasted a week."
+      ],
+      "synonyms": {
+        "source": [
+          "séjour",
+          "visite"
+        ],
+        "target": [
+          "stay",
+          "call"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "départ",
+          "absence"
+        ],
+        "target": [
+          "departure",
+          "absence"
+        ]
+      },
+      "related_words": [
+        "visitor",
+        "visiting"
+      ],
+      "frequency": 43110,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "plane_1039_01__fr_en",
+      "word_id": "plane_1039",
+      "sense_id": "plane_1039_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "avion",
+      "target_word": "plane",
+      "phonetic": "/a.vjɔ̃/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "un aéronef avec des ailes et des moteurs",
+      "target_definition": "an aircraft with wings and engines",
+      "source_examples": [
+        "J'ai voyagé en avion.",
+        "L'avion décolle."
+      ],
+      "target_examples": [
+        "I traveled by plane.",
+        "The plane is taking off."
+      ],
+      "synonyms": {
+        "source": [
+          "avion",
+          "aéronef"
+        ],
+        "target": [
+          "aircraft",
+          "airplane"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "bateau",
+          "voiture"
+        ],
+        "target": [
+          "ship",
+          "car"
+        ]
+      },
+      "related_words": [
+        "airplane",
+        "planar",
+        "aeroplane"
+      ],
+      "frequency": 38874,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "bus_1063_01__fr_en",
+      "word_id": "bus_1063",
+      "sense_id": "bus_1063_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "bus",
+      "target_word": "bus",
+      "phonetic": "/bys/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "un grand véhicule qui transporte des passagers sur un itinéraire fixe",
+      "target_definition": "a large vehicle that carries passengers along a fixed route",
+      "source_examples": [
+        "Je prends le bus pour aller au travail.",
+        "Le bus est en retard aujourd'hui."
+      ],
+      "target_examples": [
+        "I take the bus to work.",
+        "The bus is late today."
+      ],
+      "synonyms": {
+        "source": [
+          "autobus",
+          "car"
+        ],
+        "target": [
+          "coach",
+          "minibus",
+          "van"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "voiture",
+          "vélo"
+        ],
+        "target": [
+          "car",
+          "bicycle"
+        ]
+      },
+      "related_words": [
+        "bus stop",
+        "bus driver",
+        "coach"
+      ],
+      "frequency": 37528,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "truck_1071_01__fr_en",
+      "word_id": "truck_1071",
+      "sense_id": "truck_1071_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "camion",
+      "target_word": "truck",
+      "phonetic": "/ka.mjɔ̃/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "un grand véhicule motorisé lourd pour le transport de marchandises",
+      "target_definition": "a large, heavy motor vehicle used for transporting goods",
+      "source_examples": [
+        "Le camion transporte de la nourriture.",
+        "Il conduit un camion."
+      ],
+      "target_examples": [
+        "The truck is carrying food.",
+        "He drives a truck."
+      ],
+      "synonyms": {
+        "source": [
+          "camion",
+          "poids lourd"
+        ],
+        "target": [
+          "lorry",
+          "van",
+          "pickup"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "voiture",
+          "vélo"
+        ],
+        "target": [
+          "car",
+          "bicycle"
+        ]
+      },
+      "related_words": [
+        "trucker",
+        "truckload",
+        "lorry"
+      ],
+      "frequency": 37301,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "arrived_1156_01__fr_en",
+      "word_id": "arrived_1156",
+      "sense_id": "arrived_1156_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "est arrivé",
+      "target_word": "arrived",
+      "phonetic": "/ɛ a.ʁi.ve/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "passé de 'arriver' – a atteint une destination",
+      "target_definition": "past tense of 'arrive' – reached a destination",
+      "source_examples": [
+        "Nous sommes arrivés à l'aéroport.",
+        "Elle est arrivée en retard."
+      ],
+      "target_examples": [
+        "We arrived at the airport.",
+        "She arrived late."
+      ],
+      "synonyms": {
+        "source": [
+          "arrivé",
+          "parvenu"
+        ],
+        "target": [
+          "reached",
+          "got to"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "parti",
+          "quitté"
+        ],
+        "target": [
+          "departed",
+          "left"
+        ]
+      },
+      "related_words": [
+        "arrive",
+        "arrival",
+        "reach"
+      ],
+      "frequency": 33817,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "track_1263_01__fr_en",
+      "word_id": "track_1263",
+      "sense_id": "track_1263_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "piste",
+      "target_word": "track",
+      "phonetic": "/pist/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "un chemin ou une route; voie ferrée; une piste de course",
+      "target_definition": "a path or route; railway line; a course for racing",
+      "source_examples": [
+        "Nous avons marché sur le sentier à travers la forêt.",
+        "Le train est sur la voie 3."
+      ],
+      "target_examples": [
+        "We walked along the track through the forest.",
+        "The train is on track number 3."
+      ],
+      "synonyms": {
+        "source": [
+          "chemin",
+          "piste"
+        ],
+        "target": [
+          "path",
+          "course"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "route",
+          "hors-piste"
+        ],
+        "target": [
+          "road",
+          "off-track"
+        ]
+      },
+      "related_words": [
+        "tracker",
+        "tracking",
+        "trace"
+      ],
+      "frequency": 30900,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "flight_1282_01__fr_en",
+      "word_id": "flight_1282",
+      "sense_id": "flight_1282_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "vol",
+      "target_word": "flight",
+      "phonetic": "/vɔl/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "l'acte de voler; un voyage en avion",
+      "target_definition": "the act of flying; a journey in an aircraft",
+      "source_examples": [
+        "Nous avons pris un vol pour Paris.",
+        "Le vol a été retardé."
+      ],
+      "target_examples": [
+        "We took a flight to Paris.",
+        "The flight was delayed."
+      ],
+      "synonyms": {
+        "source": [
+          "vol",
+          "voyage aérien"
+        ],
+        "target": [
+          "air travel",
+          "trip"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "voyage terrestre",
+          "atterrissage"
+        ],
+        "target": [
+          "ground travel",
+          "landing"
+        ]
+      },
+      "related_words": [
+        "flight attendant",
+        "airport",
+        "fly"
+      ],
+      "frequency": 30300,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "flight_1282_02__fr_en",
+      "word_id": "flight_1282",
+      "sense_id": "flight_1282_02",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "fuite",
+      "target_word": "flight",
+      "phonetic": "/fɥit/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "l'action de s'enfuir ou de s'échapper",
+      "target_definition": "the act of running away or escaping",
+      "source_examples": [
+        "Le prisonnier a tenté de s'enfuir.",
+        "Ils étaient en fuite devant la police."
+      ],
+      "target_examples": [
+        "The prisoner attempted flight.",
+        "They were in flight from the police."
+      ],
+      "synonyms": {
+        "source": [
+          "fuite",
+          "retraite"
+        ],
+        "target": [
+          "escape",
+          "retreat"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "capture",
+          "reddition"
+        ],
+        "target": [
+          "capture",
+          "surrender"
+        ]
+      },
+      "related_words": [
+        "flight attendant",
+        "airport",
+        "fly"
+      ],
+      "frequency": 30300,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "van_1297_01__fr_en",
+      "word_id": "van_1297",
+      "sense_id": "van_1297_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "fourgonnette",
+      "target_word": "van",
+      "phonetic": "/fuʁ.ɡɔ.nɛt/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "un véhicule motorisé de taille moyenne pour le transport de marchandises ou de personnes",
+      "target_definition": "a medium-sized motor vehicle used for transporting goods or people",
+      "source_examples": [
+        "Nous avons déménagé les meubles dans une fourgonnette.",
+        "Il conduit une camionnette de livraison."
+      ],
+      "target_examples": [
+        "We moved the furniture in a van.",
+        "He drives a delivery van."
+      ],
+      "synonyms": {
+        "source": [
+          "camionnette",
+          "minibus"
+        ],
+        "target": [
+          "minibus",
+          "truck"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "voiture",
+          "vélo"
+        ],
+        "target": [
+          "car",
+          "bicycle"
+        ]
+      },
+      "related_words": [
+        "van driver",
+        "caravan",
+        "delivery"
+      ],
+      "frequency": 30024,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "driver_1321_01__fr_en",
+      "word_id": "driver_1321",
+      "sense_id": "driver_1321_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "conducteur",
+      "target_word": "driver",
+      "phonetic": "/kɔ̃.dyk.tœʁ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "une personne qui conduit un véhicule",
+      "target_definition": "a person who drives a vehicle",
+      "source_examples": [
+        "Le conducteur attend dehors.",
+        "Elle est conductrice de bus."
+      ],
+      "target_examples": [
+        "The driver is waiting outside.",
+        "She is a bus driver."
+      ],
+      "synonyms": {
+        "source": [
+          "automobiliste",
+          "chauffeur"
+        ],
+        "target": [
+          "motorist",
+          "chauffeur"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "passager",
+          "piéton"
+        ],
+        "target": [
+          "passenger",
+          "pedestrian"
+        ]
+      },
+      "related_words": [
+        "drive",
+        "driving",
+        "vehicle"
+      ],
+      "frequency": 29401,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "flying_1375_01__fr_en",
+      "word_id": "flying_1375",
+      "sense_id": "flying_1375_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "volant",
+      "target_word": "flying",
+      "phonetic": "/vɔ.lɑ̃/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "participe présent de 'voler' – se déplacer dans l'air",
+      "target_definition": "present participle of 'fly' – moving through the air",
+      "source_examples": [
+        "Les oiseaux volent vers le sud."
+      ],
+      "target_examples": [
+        "The birds are flying south."
+      ],
+      "synonyms": {
+        "source": [
+          "planant",
+          "voletant"
+        ],
+        "target": [
+          "soaring",
+          "gliding"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "atterrissant",
+          "au sol"
+        ],
+        "target": [
+          "landing",
+          "grounded"
+        ]
+      },
+      "related_words": [
+        "fly",
+        "flight",
+        "airplane"
+      ],
+      "frequency": 28203,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "flying_1375_02__fr_en",
+      "word_id": "flying_1375",
+      "sense_id": "flying_1375_02",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "volant",
+      "target_word": "flying",
+      "phonetic": "/vɔ.lɑ̃/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "capable de voler; se déplaçant rapidement",
+      "target_definition": "able to fly; moving quickly",
+      "source_examples": [
+        "Il a peur des insectes volants."
+      ],
+      "target_examples": [
+        "He has a fear of flying insects."
+      ],
+      "synonyms": {
+        "source": [
+          "ailé",
+          "aérien"
+        ],
+        "target": [
+          "winged",
+          "airborne"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "terrestre",
+          "sans ailes"
+        ],
+        "target": [
+          "grounded",
+          "wingless"
+        ]
+      },
+      "related_words": [
+        "fly",
+        "flight",
+        "airplane"
+      ],
+      "frequency": 28203,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "cars_1394_01__fr_en",
+      "word_id": "cars_1394",
+      "sense_id": "cars_1394_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "voitures",
+      "target_word": "cars",
+      "phonetic": "/vwa.tyʁ/",
+      "part_of_speech": "noun (plural)",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "pluriel de voiture – véhicules motorisés à quatre roues",
+      "target_definition": "plural of car – motor vehicles with four wheels",
+      "source_examples": [
+        "Il y a beaucoup de voitures dans la rue."
+      ],
+      "target_examples": [
+        "There are many cars on the street."
+      ],
+      "synonyms": {
+        "source": [
+          "automobiles",
+          "véhicules"
+        ],
+        "target": [
+          "automobiles",
+          "vehicles"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "vélos",
+          "motos"
+        ],
+        "target": [
+          "bicycles",
+          "motorcycles"
+        ]
+      },
+      "related_words": [
+        "car",
+        "automobile",
+        "driving"
+      ],
+      "frequency": 27568,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "travel_1520_01__fr_en",
+      "word_id": "travel_1520",
+      "sense_id": "travel_1520_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "voyager",
+      "target_word": "travel",
+      "phonetic": "/vwa.ja.ʒe/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "faire un voyage ou se déplacer d'un endroit à un autre",
+      "target_definition": "to go on a journey or move from one place to another",
+      "source_examples": [
+        "J'adore voyager.",
+        "Elle se rend au travail en train."
+      ],
+      "target_examples": [
+        "I love to travel.",
+        "She travels to work by train."
+      ],
+      "synonyms": {
+        "source": [
+          "voyager",
+          "se déplacer"
+        ],
+        "target": [
+          "journey",
+          "tour"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "rester",
+          "demeurer"
+        ],
+        "target": [
+          "stay",
+          "remain"
+        ]
+      },
+      "related_words": [
+        "traveler",
+        "travelling",
+        "journey"
+      ],
+      "frequency": 24674,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "travel_1520_02__fr_en",
+      "word_id": "travel_1520",
+      "sense_id": "travel_1520_02",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "voyage",
+      "target_word": "travel",
+      "phonetic": "/vwa.jaʒ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "l'action de voyager ; les voyages",
+      "target_definition": "the act of traveling; journeys",
+      "source_examples": [
+        "Le voyage ouvre l'esprit."
+      ],
+      "target_examples": [
+        "Travel broadens the mind."
+      ],
+      "synonyms": {
+        "source": [
+          "voyage",
+          "trajet"
+        ],
+        "target": [
+          "journey",
+          "trip"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "maison",
+          "séjour chez soi"
+        ],
+        "target": [
+          "home",
+          "staycation"
+        ]
+      },
+      "related_words": [
+        "traveler",
+        "travelling",
+        "journey"
+      ],
+      "frequency": 24674,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

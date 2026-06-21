@@ -1,0 +1,449 @@
+{
+  "box_id": "box_002283",
+  "title": "Weather & Nature A2",
+  "language_pair": "fr_de",
+  "category": "by_topic_level",
+  "level": "A2",
+  "topic": "Weather & Nature",
+  "part_number": 1,
+  "card_count": 8,
+  "created_at": "2026-06-21T10:40:00.326978+00:00",
+  "cards": [
+    {
+      "card_id": "light_0531_02__fr_de",
+      "word_id": "light_0531",
+      "sense_id": "light_0531_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "léger",
+      "target_word": "leicht",
+      "phonetic": "/le.ʒe/",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Weather & Nature",
+      "source_definition": "pas lourd; de faible poids",
+      "target_definition": "nicht schwer; von geringem Gewicht",
+      "source_examples": [
+        "Ce sac est très léger.",
+        "Elle portait une veste légère."
+      ],
+      "target_examples": [
+        "Diese Tasche ist sehr leicht.",
+        "Sie trug eine leichte Jacke."
+      ],
+      "synonyms": {
+        "source": [
+          "léger",
+          "souple"
+        ],
+        "target": [
+          "leicht",
+          "leichtgewichtig"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "lourd"
+        ],
+        "target": [
+          "schwer"
+        ]
+      },
+      "related_words": [
+        "lighten",
+        "lighting",
+        "bright"
+      ],
+      "frequency": 97870,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "hot_0533_02__fr_de",
+      "word_id": "hot_0533",
+      "sense_id": "hot_0533_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "épicé",
+      "target_word": "scharf",
+      "phonetic": "/e.pi.se/",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Weather & Nature",
+      "source_definition": "épicé; ayant une saveur forte qui provoque une sensation de brûlure",
+      "target_definition": "scharf; einen starken Geschmack habend, der ein brennendes Gefühl verursacht",
+      "source_examples": [
+        "Ce curry est très épicé.",
+        "J'aime la nourriture épicée."
+      ],
+      "target_examples": [
+        "Dieses Curry ist sehr scharf.",
+        "Ich mag scharfes Essen."
+      ],
+      "synonyms": {
+        "source": [
+          "épicé",
+          "piquant"
+        ],
+        "target": [
+          "scharf",
+          "feurig"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "doux",
+          "fade"
+        ],
+        "target": [
+          "mild",
+          "fade"
+        ]
+      },
+      "related_words": [
+        "hotly",
+        "hotness",
+        "heat"
+      ],
+      "frequency": 97339,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "earth_0583_02__fr_de",
+      "word_id": "earth_0583",
+      "sense_id": "earth_0583_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "terre",
+      "target_word": "Erde",
+      "phonetic": "/tɛʁ/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Weather & Nature",
+      "source_definition": "le sol ou la terre",
+      "target_definition": "der Boden oder die Erde",
+      "source_examples": [
+        "Nous devons planter les graines dans la terre.",
+        "La terre est brun foncé."
+      ],
+      "target_examples": [
+        "Wir müssen die Samen in die Erde pflanzen.",
+        "Die Erde ist dunkelbraun."
+      ],
+      "synonyms": {
+        "source": [
+          "sol",
+          "terre"
+        ],
+        "target": [
+          "Boden",
+          "Erde"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "air",
+          "eau"
+        ],
+        "target": [
+          "Luft",
+          "Wasser"
+        ]
+      },
+      "related_words": [
+        "earthly",
+        "earthquake",
+        "earthen"
+      ],
+      "frequency": 83210,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "land_0690_02__fr_de",
+      "word_id": "land_0690",
+      "sense_id": "land_0690_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "atterrir",
+      "target_word": "landen",
+      "phonetic": "/a.tɛ.ʁiʁ/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Weather & Nature",
+      "source_definition": "descendre au sol après avoir volé",
+      "target_definition": "nach dem Fliegen auf den Boden kommen",
+      "source_examples": [
+        "L'avion atterrira à 18h.",
+        "L'oiseau s'est posé sur le toit."
+      ],
+      "target_examples": [
+        "Das Flugzeug wird um 18 Uhr landen.",
+        "Der Vogel landete auf dem Dach."
+      ],
+      "synonyms": {
+        "source": [
+          "atterrir",
+          "se poser"
+        ],
+        "target": [
+          "landen",
+          "aufsetzen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "décoller",
+          "voler"
+        ],
+        "target": [
+          "abheben",
+          "fliegen"
+        ]
+      },
+      "related_words": [
+        "landscape",
+        "landing",
+        "ground"
+      ],
+      "frequency": 63888,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "field_1022_02__fr_de",
+      "word_id": "field_1022",
+      "sense_id": "field_1022_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "domaine",
+      "target_word": "Gebiet",
+      "phonetic": "/dɔ.mɛn/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Weather & Nature",
+      "source_definition": "une branche de la connaissance ou de l'activité",
+      "target_definition": "ein Wissens- oder Tätigkeitsbereich",
+      "source_examples": [
+        "Elle travaille dans le domaine de la médecine."
+      ],
+      "target_examples": [
+        "Sie arbeitet im medizinischen Bereich."
+      ],
+      "synonyms": {
+        "source": [
+          "domaine",
+          "discipline"
+        ],
+        "target": [
+          "Bereich",
+          "Disziplin"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "sans rapport",
+          "hors sujet"
+        ],
+        "target": [
+          "unzusammenhängend",
+          "irrelevant"
+        ]
+      },
+      "related_words": [
+        "fieldwork",
+        "fieldsman",
+        "area"
+      ],
+      "frequency": 39733,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "wind_1089_02__fr_de",
+      "word_id": "wind_1089",
+      "sense_id": "wind_1089_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "tourner",
+      "target_word": "winden",
+      "phonetic": "/tuʁ.ne/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Weather & Nature",
+      "source_definition": "tordre ou tourner quelque chose; faire un chemin qui serpente",
+      "target_definition": "etwas drehen oder wenden; einen Weg machen, der sich schlängelt",
+      "source_examples": [
+        "Le chemin serpente à travers la forêt.",
+        "Elle a enroulé le ruban autour de la boîte."
+      ],
+      "target_examples": [
+        "Der Weg schlängelt sich durch den Wald.",
+        "Sie wickelte das Band um die Schachtel."
+      ],
+      "synonyms": {
+        "source": [
+          "tourner",
+          "serpenter",
+          "enrouler"
+        ],
+        "target": [
+          "winden",
+          "wickeln",
+          "schlängeln"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "redresser",
+          "dérouler"
+        ],
+        "target": [
+          "gerade machen",
+          "abwickeln"
+        ]
+      },
+      "related_words": [
+        "windy",
+        "windmill",
+        "breeze"
+      ],
+      "frequency": 36653,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "ray_1233_01__fr_de",
+      "word_id": "ray_1233",
+      "sense_id": "ray_1233_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "rayon",
+      "target_word": "Strahl",
+      "phonetic": "/ʁɛ.jɔ̃/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Weather & Nature",
+      "source_definition": "un faisceau étroit de lumière, de chaleur ou d'une autre énergie; aussi un prénom masculin",
+      "target_definition": "ein schmaler Strahl von Licht, Wärme oder anderer Energie; auch ein männlicher Vorname",
+      "source_examples": [
+        "Les rayons du soleil réchauffaient la pièce.",
+        "Ray est le prénom de mon frère."
+      ],
+      "target_examples": [
+        "Die Sonnenstrahlen wärmten den Raum.",
+        "Ray ist der Name meines Bruders."
+      ],
+      "synonyms": {
+        "source": [
+          "faisceau",
+          "rayon"
+        ],
+        "target": [
+          "Strahl",
+          "Lichtstrahl"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ombre",
+          "obscurité"
+        ],
+        "target": [
+          "Schatten",
+          "Dunkelheit"
+        ]
+      },
+      "related_words": [
+        "ray of light",
+        "sunray",
+        "X-ray"
+      ],
+      "frequency": 31703,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "warm_1310_02__fr_de",
+      "word_id": "warm_1310",
+      "sense_id": "warm_1310_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "réchauffer",
+      "target_word": "erwärmen",
+      "phonetic": "/ʁe.ʃo.fe/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Weather & Nature",
+      "source_definition": "rendre quelque chose plus chaud",
+      "target_definition": "etwas heißer machen",
+      "source_examples": [
+        "Réchauffe la soupe avant de manger."
+      ],
+      "target_examples": [
+        "Wärme die Suppe vor dem Essen auf."
+      ],
+      "synonyms": {
+        "source": [
+          "chauffer",
+          "réchauffer"
+        ],
+        "target": [
+          "erwärmen",
+          "aufwärmen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "refroidir",
+          "rafraîchir"
+        ],
+        "target": [
+          "kühlen",
+          "abkühlen"
+        ]
+      },
+      "related_words": [
+        "warmth",
+        "warmly",
+        "heated"
+      ],
+      "frequency": 29573,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

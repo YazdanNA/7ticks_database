@@ -1,0 +1,2257 @@
+{
+  "box_id": "box_001500",
+  "title": "Politics & Society",
+  "language_pair": "fa_de",
+  "category": "by_topic",
+  "level": null,
+  "topic": "Politics & Society",
+  "part_number": 1,
+  "card_count": 41,
+  "created_at": "2026-06-21T10:39:59.550176+00:00",
+  "cards": [
+    {
+      "card_id": "police_0346_01__fa_de",
+      "word_id": "police_0346",
+      "sense_id": "police_0346_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "پلیس",
+      "target_word": "Polizei",
+      "phonetic": "/polis/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Politics & Society",
+      "source_definition": "یک نیروی مدنی مسئول حفظ نظم عمومی",
+      "target_definition": "eine zivile Streitmacht zur Aufrechterhaltung der öffentlichen Ordnung",
+      "source_examples": [
+        "پلیس را صدا کن!",
+        "پلیس در حال تحقیق است."
+      ],
+      "target_examples": [
+        "Ruf die Polizei!",
+        "Die Polizei ermittelt."
+      ],
+      "synonyms": {
+        "source": [
+          "نیروی انتظامی",
+          "کلانتری"
+        ],
+        "target": [
+          "Polizei",
+          "Ordnungshüter"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "مجرم",
+          "خاطی"
+        ],
+        "target": [
+          "Verbrecher",
+          "Gesetzesbrecher"
+        ]
+      },
+      "related_words": [
+        "policeman",
+        "police officer",
+        "law"
+      ],
+      "frequency": 169874,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "war_0474_01__fa_de",
+      "word_id": "war_0474",
+      "sense_id": "war_0474_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "جنگ",
+      "target_word": "Krieg",
+      "phonetic": "/dʒæng/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Politics & Society",
+      "source_definition": "درگیری مسلحانه بین ملت‌ها یا گروه‌ها",
+      "target_definition": "bewaffneter Konflikt zwischen Nationen oder Gruppen",
+      "source_examples": [
+        "جنگ پنج سال طول کشید.",
+        "آنها در جنگ جنگیدند."
+      ],
+      "target_examples": [
+        "Der Krieg dauerte fünf Jahre.",
+        "Sie kämpften im Krieg."
+      ],
+      "synonyms": {
+        "source": [
+          "درگیری",
+          "نبرد"
+        ],
+        "target": [
+          "Konflikt",
+          "Schlacht"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "صلح",
+          "آتش‌بس"
+        ],
+        "target": [
+          "Frieden",
+          "Waffenstillstand"
+        ]
+      },
+      "related_words": [
+        "warfare",
+        "warrior",
+        "wartime"
+      ],
+      "frequency": 112177,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "war_0474_02__fa_de",
+      "word_id": "war_0474",
+      "sense_id": "war_0474_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "جنگیدن",
+      "target_word": "kämpfen",
+      "phonetic": "/dʒængidæn/",
+      "part_of_speech": "verb (informal)",
+      "level": "B2",
+      "topic": "Politics & Society",
+      "source_definition": "جنگ کردن (اغلب در عبارت 'to war against')",
+      "target_definition": "Krieg führen (oft in der Redewendung 'to war against')",
+      "source_examples": [
+        "دو کشور بر سر قلمرو جنگیدند."
+      ],
+      "target_examples": [
+        "Die beiden Länder führten Krieg um Gebiet."
+      ],
+      "synonyms": {
+        "source": [
+          "جنگیدن",
+          "نبرد کردن"
+        ],
+        "target": [
+          "kämpfen",
+          "streiten"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "صلح کردن",
+          "آشتی دادن"
+        ],
+        "target": [
+          "Frieden schließen",
+          "versöhnen"
+        ]
+      },
+      "related_words": [
+        "warfare",
+        "warrior",
+        "wartime"
+      ],
+      "frequency": 112177,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "gun_0514_01__fa_de",
+      "word_id": "gun_0514",
+      "sense_id": "gun_0514_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "اسلحه",
+      "target_word": "Pistole",
+      "phonetic": "/æslæhe/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Politics & Society",
+      "source_definition": "یک سلاح با لوله فلزی که از آن گلوله شلیک می‌شود",
+      "target_definition": "eine Waffe mit einem Metallrohr, aus dem Geschosse abgefeuert werden",
+      "source_examples": [
+        "او یک اسلحه حمل می‌کرد.",
+        "اسلحه خطرناک است."
+      ],
+      "target_examples": [
+        "Er trug eine Pistole.",
+        "Waffen sind gefährlich."
+      ],
+      "synonyms": {
+        "source": [
+          "سلاح",
+          "تفنگ"
+        ],
+        "target": [
+          "Feuerwaffe",
+          "Pistole",
+          "Gewehr"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "اسباب‌بازی",
+          "صلح"
+        ],
+        "target": [
+          "Spielzeug",
+          "Frieden"
+        ]
+      },
+      "related_words": [
+        "gunman",
+        "gunfire",
+        "shoot"
+      ],
+      "frequency": 102393,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "lord_0526_01__fa_de",
+      "word_id": "lord_0526",
+      "sense_id": "lord_0526_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "ارباب",
+      "target_word": "Herr",
+      "phonetic": "/ær bɑb/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Politics & Society",
+      "source_definition": "شخصی با رتبه اجتماعی یا اقتدار بالا؛ ارباب",
+      "target_definition": "eine Person mit hohem sozialem Rang oder Autorität; ein Herr",
+      "source_examples": [
+        "ارباب عمارت.",
+        "او مثل یک ارباب رفتار کرد."
+      ],
+      "target_examples": [
+        "Der Herr des Herrenhauses.",
+        "Er benahm sich wie ein Herr."
+      ],
+      "synonyms": {
+        "source": [
+          "نجیب‌زاده",
+          "حاکم"
+        ],
+        "target": [
+          "Edelmann",
+          "Herr",
+          "Herrscher"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "خدمتکار",
+          "رعیت"
+        ],
+        "target": [
+          "Diener",
+          "Untertan"
+        ]
+      },
+      "related_words": [
+        "lordly",
+        "lordship",
+        "landlord"
+      ],
+      "frequency": 99419,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "lord_0526_02__fa_de",
+      "word_id": "lord_0526",
+      "sense_id": "lord_0526_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "پروردگار",
+      "target_word": "Herr",
+      "phonetic": "/parværdeɡɑr/",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Politics & Society",
+      "source_definition": "خداوند (اغلب به عنوان 'پروردگار' در متون مذهبی)",
+      "target_definition": "Gott (oft als 'der Herr' verwendet) in religiösen Kontexten",
+      "source_examples": [
+        "پروردگار را ستایش کن!",
+        "ما به پروردگار اعتماد داریم."
+      ],
+      "target_examples": [
+        "Lobet den Herrn!",
+        "Wir vertrauen auf den Herrn."
+      ],
+      "synonyms": {
+        "source": [
+          "خدا",
+          "خداوند"
+        ],
+        "target": [
+          "Gott",
+          "Allmächtiger",
+          "Schöpfer"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "شیطان",
+          "اهریمن"
+        ],
+        "target": [
+          "Teufel",
+          "Satan"
+        ]
+      },
+      "related_words": [
+        "lordly",
+        "lordship",
+        "landlord"
+      ],
+      "frequency": 99419,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "murder_0622_01__fa_de",
+      "word_id": "murder_0622",
+      "sense_id": "murder_0622_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "قتل",
+      "target_word": "Mord",
+      "phonetic": "/ɣætl/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Politics & Society",
+      "source_definition": "کشتار عمدی یک شخص دیگر",
+      "target_definition": "die absichtliche Tötung eines anderen Menschen",
+      "source_examples": [
+        "پلیس در حال بررسی یک قتل است.",
+        "او به جرم قتل محکوم شد."
+      ],
+      "target_examples": [
+        "Die Polizei untersucht einen Mord.",
+        "Er wurde wegen Mordes verurteilt."
+      ],
+      "synonyms": {
+        "source": [
+          "کشتار",
+          "ترور"
+        ],
+        "target": [
+          "Tötung",
+          "Mord",
+          "Ermordung"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "دفاع مشروع",
+          "تصادف"
+        ],
+        "target": [
+          "Selbstverteidigung",
+          "Unfall"
+        ]
+      },
+      "related_words": [
+        "murderer",
+        "murderous",
+        "kill"
+      ],
+      "frequency": 75724,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "murder_0622_02__fa_de",
+      "word_id": "murder_0622",
+      "sense_id": "murder_0622_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "قتل کردن",
+      "target_word": "ermorden",
+      "phonetic": "/ɣætl kærdæn/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Politics & Society",
+      "source_definition": "کسی را عمداً کشتن",
+      "target_definition": "jemanden absichtlich töten",
+      "source_examples": [
+        "او توسط برادر خود کشته شد.",
+        "قاتل قربانی خود را کشت."
+      ],
+      "target_examples": [
+        "Er wurde von seinem eigenen Bruder ermordet.",
+        "Der Mörder tötete sein Opfer."
+      ],
+      "synonyms": {
+        "source": [
+          "کشتن",
+          "ترور کردن"
+        ],
+        "target": [
+          "töten",
+          "ermorden",
+          "umbringen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "نجات دادن",
+          "محافظت کردن"
+        ],
+        "target": [
+          "retten",
+          "schützen"
+        ]
+      },
+      "related_words": [
+        "murderer",
+        "murderous",
+        "kill"
+      ],
+      "frequency": 75724,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "president_0697_01__fa_de",
+      "word_id": "president_0697",
+      "sense_id": "president_0697_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "رئیس‌جمهور",
+      "target_word": "Präsident",
+      "phonetic": "/rejis dʒomhur/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Politics & Society",
+      "source_definition": "رهبر منتخب یک جمهوری یا سازمان",
+      "target_definition": "der gewählte Führer einer Republik oder Organisation",
+      "source_examples": [
+        "رئیس‌جمهور سخنرانی کرد.",
+        "او می‌خواهد یک روز رئیس‌جمهور شود."
+      ],
+      "target_examples": [
+        "Der Präsident hielt eine Rede.",
+        "Er möchte eines Tages Präsident werden."
+      ],
+      "synonyms": {
+        "source": [
+          "رئیس",
+          "رهبر"
+        ],
+        "target": [
+          "Präsident",
+          "Vorsitzender",
+          "Führer"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "شهروند",
+          "پیرو"
+        ],
+        "target": [
+          "Bürger",
+          "Anhänger"
+        ]
+      },
+      "related_words": [
+        "presidential",
+        "presidency",
+        "leader"
+      ],
+      "frequency": 63295,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "state_0704_01__fa_de",
+      "word_id": "state_0704",
+      "sense_id": "state_0704_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "دولت",
+      "target_word": "Staat",
+      "phonetic": "/dovlæt/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Politics & Society",
+      "source_definition": "یک ملت یا قلمرو که به عنوان یک جامعه سیاسی سازمان‌یافته در نظر گرفته می‌شود",
+      "target_definition": "eine Nation oder ein Territorium, das als organisierte politische Gemeinschaft betrachtet wird",
+      "source_examples": [
+        "ایالات متحده یک کشور بزرگ است.",
+        "دولت آموزش ارائه می‌دهد."
+      ],
+      "target_examples": [
+        "Die Vereinigten Staaten sind ein großes Land.",
+        "Der Staat bietet Bildung an."
+      ],
+      "synonyms": {
+        "source": [
+          "کشور",
+          "ملت"
+        ],
+        "target": [
+          "Land",
+          "Nation"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "شهر",
+          "منطقه"
+        ],
+        "target": [
+          "Stadt",
+          "Region"
+        ]
+      },
+      "related_words": [
+        "statement",
+        "statesman",
+        "stater"
+      ],
+      "frequency": 62264,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "state_0704_02__fa_de",
+      "word_id": "state_0704",
+      "sense_id": "state_0704_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "حالت",
+      "target_word": "Zustand",
+      "phonetic": "/hɑlæt/, /væz'ijæt/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Politics & Society",
+      "source_definition": "وضعیت چیزی در یک زمان خاص",
+      "target_definition": "der Zustand von etwas zu einem bestimmten Zeitpunkt",
+      "source_examples": [
+        "خانه در وضعیت بدی است.",
+        "او در حالت شوک است."
+      ],
+      "target_examples": [
+        "Das Haus ist in einem schlechten Zustand.",
+        "Er ist in einem Schockzustand."
+      ],
+      "synonyms": {
+        "source": [
+          "وضعیت",
+          "شرایط"
+        ],
+        "target": [
+          "Zustand",
+          "Lage"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "آشفتگی",
+          "بی‌نظمی"
+        ],
+        "target": [
+          "Chaos",
+          "Unordnung"
+        ]
+      },
+      "related_words": [
+        "statement",
+        "statesman",
+        "stater"
+      ],
+      "frequency": 62264,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "state_0704_03__fa_de",
+      "word_id": "state_0704",
+      "sense_id": "state_0704_03",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "بیان کردن",
+      "target_word": "erklären",
+      "phonetic": "/bæjɑn kærdæn/",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Politics & Society",
+      "source_definition": "چیزی را به وضوح در گفتار یا نوشتار بیان کردن",
+      "target_definition": "etwas in Wort oder Schrift deutlich ausdrücken",
+      "source_examples": [
+        "او نظر خود را به وضوح بیان کرد."
+      ],
+      "target_examples": [
+        "Sie äußerte ihre Meinung klar."
+      ],
+      "synonyms": {
+        "source": [
+          "اظهار کردن",
+          "گفتن"
+        ],
+        "target": [
+          "erklären",
+          "sagen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "پنهان کردن",
+          "امتناع از گفتن"
+        ],
+        "target": [
+          "verheimlichen",
+          "zurückhalten"
+        ]
+      },
+      "related_words": [
+        "statement",
+        "statesman",
+        "stater"
+      ],
+      "frequency": 62264,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "law_0714_01__fa_de",
+      "word_id": "law_0714",
+      "sense_id": "law_0714_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "قانون",
+      "target_word": "Gesetz",
+      "phonetic": "/ɣɑnun/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Politics & Society",
+      "source_definition": "سیستم قوانینی که یک کشور یا جامعه به عنوان تنظیم‌کننده اعضای خود می‌شناسد",
+      "target_definition": "das System von Regeln, das ein Land oder eine Gemeinschaft als verbindlich für seine Mitglieder anerkennt",
+      "source_examples": [
+        "دزدی خلاف قانون است.",
+        "او در دانشگاه حقوق می‌خواند."
+      ],
+      "target_examples": [
+        "Es ist gegen das Gesetz zu stehlen.",
+        "Sie studiert Jura an der Universität."
+      ],
+      "synonyms": {
+        "source": [
+          "قانون",
+          "مقررات"
+        ],
+        "target": [
+          "Gesetz",
+          "Regel"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "هرج و مرج",
+          "بی‌قانونی"
+        ],
+        "target": [
+          "Anarchie",
+          "Chaos"
+        ]
+      },
+      "related_words": [
+        "lawful",
+        "lawyer",
+        "legal"
+      ],
+      "frequency": 61017,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "security_0774_01__fa_de",
+      "word_id": "security_0774",
+      "sense_id": "security_0774_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "امنیت",
+      "target_word": "Sicherheit",
+      "phonetic": "/æmniæt/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Politics & Society",
+      "source_definition": "وضعیت ایمن و محافظت شده بودن",
+      "target_definition": "der Zustand der Sicherheit und des Schutzes",
+      "source_examples": [
+        "ما به امنیت بهتری در ساختمانمان نیاز داریم.",
+        "او به عنوان نگهبان امنیت کار می‌کند."
+      ],
+      "target_examples": [
+        "Wir brauchen bessere Sicherheit in unserem Gebäude.",
+        "Sie arbeitet als Sicherheitsbeamte."
+      ],
+      "synonyms": {
+        "source": [
+          "ایمنی",
+          "محافظت"
+        ],
+        "target": [
+          "Sicherheit",
+          "Geborgenheit"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "خطر",
+          "آسیب‌پذیری"
+        ],
+        "target": [
+          "Gefahr",
+          "Verletzlichkeit"
+        ]
+      },
+      "related_words": [
+        "secure",
+        "safety",
+        "protection"
+      ],
+      "frequency": 55163,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "army_0811_01__fa_de",
+      "word_id": "army_0811",
+      "sense_id": "army_0811_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "ارتش",
+      "target_word": "Armee",
+      "phonetic": "/ærteʃ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Politics & Society",
+      "source_definition": "یک گروه بزرگ سازمان‌یافته از سربازان آموزش‌دیده برای جنگ",
+      "target_definition": "eine große organisierte Gruppe von Soldaten, die für den Krieg ausgebildet ist",
+      "source_examples": [
+        "او به ارتش پیوست.",
+        "ارتش از مرز دفاع می‌کند."
+      ],
+      "target_examples": [
+        "Er trat der Armee bei.",
+        "Die Armee verteidigt die Grenze."
+      ],
+      "synonyms": {
+        "source": [
+          "نظامی",
+          "نیروهای مسلح"
+        ],
+        "target": [
+          "Militär",
+          "Streitkräfte"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "غیرنظامی",
+          "پلیس"
+        ],
+        "target": [
+          "Zivilist",
+          "Polizei"
+        ]
+      },
+      "related_words": [
+        "army officer",
+        "military"
+      ],
+      "frequency": 51696,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "crime_0859_01__fa_de",
+      "word_id": "crime_0859",
+      "sense_id": "crime_0859_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "جنایت",
+      "target_word": "Verbrechen",
+      "phonetic": "/jenɑjæt/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Politics & Society",
+      "source_definition": "یک فعالیت یا عمل غیرقانونی که مجازات قانونی دارد",
+      "target_definition": "eine illegale Handlung oder Tat, die gesetzlich bestraft wird",
+      "source_examples": [
+        "او به دلیل یک جنایت دستگیر شد.",
+        "نرخ جنایت در حال افزایش است."
+      ],
+      "target_examples": [
+        "Er wurde wegen eines Verbrechens verhaftet.",
+        "Die Kriminalitätsrate steigt."
+      ],
+      "synonyms": {
+        "source": [
+          "جرم",
+          "تخلف"
+        ],
+        "target": [
+          "Straftat",
+          "Übertretung"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "فضیلت",
+          "کار نیک"
+        ],
+        "target": [
+          "Tugend",
+          "gute Tat"
+        ]
+      },
+      "related_words": [
+        "criminal",
+        "criminally",
+        "offense"
+      ],
+      "frequency": 49076,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "government_0880_01__fa_de",
+      "word_id": "government_0880",
+      "sense_id": "government_0880_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "دولت",
+      "target_word": "Regierung",
+      "phonetic": "/dolæt/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Politics & Society",
+      "source_definition": "گروهی از مردم که یک کشور یا ایالت را کنترل می‌کنند",
+      "target_definition": "die Gruppe von Menschen, die ein Land oder einen Staat kontrollieren",
+      "source_examples": [
+        "دولت یک قانون جدید تصویب کرد.",
+        "او برای دولت کار می‌کند."
+      ],
+      "target_examples": [
+        "Die Regierung hat ein neues Gesetz erlassen.",
+        "Sie arbeitet für die Regierung."
+      ],
+      "synonyms": {
+        "source": [
+          "حکومت",
+          "نظام"
+        ],
+        "target": [
+          "Regierung",
+          "Verwaltung"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "اپوزیسیون",
+          "هرج و مرج"
+        ],
+        "target": [
+          "Opposition",
+          "Anarchie"
+        ]
+      },
+      "related_words": [
+        "governmental",
+        "govern",
+        "state"
+      ],
+      "frequency": 47416,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "prison_0910_01__fa_de",
+      "word_id": "prison_0910",
+      "sense_id": "prison_0910_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "زندان",
+      "target_word": "Gefängnis",
+      "phonetic": "/zendɑn/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Politics & Society",
+      "source_definition": "محلی که مجرمان به عنوان مجازات نگهداری می‌شوند",
+      "target_definition": "ein Ort, an dem Kriminelle als Strafe festgehalten werden",
+      "source_examples": [
+        "او پنج سال در زندان بود.",
+        "زندانی از زندان فرار کرد."
+      ],
+      "target_examples": [
+        "Er verbrachte fünf Jahre im Gefängnis.",
+        "Der Gefangene floh aus dem Gefängnis."
+      ],
+      "synonyms": {
+        "source": [
+          "زندان",
+          "حبس"
+        ],
+        "target": [
+          "Gefängnis",
+          "Haftanstalt"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "آزادی",
+          "رهایی"
+        ],
+        "target": [
+          "Freiheit",
+          "Freilassung"
+        ]
+      },
+      "related_words": [
+        "prisoner",
+        "jail",
+        "captivity",
+        "jailbreak"
+      ],
+      "frequency": 46131,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "public_0926_01__fa_de",
+      "word_id": "public_0926",
+      "sense_id": "public_0926_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "عمومی",
+      "target_word": "öffentlich",
+      "phonetic": "/omumi/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Politics & Society",
+      "source_definition": "مربوط به یا در دسترس برای همه مردم",
+      "target_definition": "die Allgemeinheit betreffend oder für alle zugänglich",
+      "source_examples": [
+        "این یک پارک عمومی است.",
+        "حمل و نقل عمومی بسیار کارآمد است."
+      ],
+      "target_examples": [
+        "Das ist ein öffentlicher Park.",
+        "Die öffentlichen Verkehrsmittel sind sehr effizient."
+      ],
+      "synonyms": {
+        "source": [
+          "همگانی",
+          "عمومی"
+        ],
+        "target": [
+          "öffentlich",
+          "allgemein"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "خصوصی",
+          "محدود"
+        ],
+        "target": [
+          "privat",
+          "eingeschränkt"
+        ]
+      },
+      "related_words": [
+        "publicity",
+        "publicly",
+        "common",
+        "civil"
+      ],
+      "frequency": 45291,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "public_0926_02__fa_de",
+      "word_id": "public_0926",
+      "sense_id": "public_0926_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "عموم",
+      "target_word": "Öffentlichkeit",
+      "phonetic": "/omum/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Politics & Society",
+      "source_definition": "عموم مردم",
+      "target_definition": "die Allgemeinheit",
+      "source_examples": [
+        "عموم مردم به این رویداد دعوت شده‌اند."
+      ],
+      "target_examples": [
+        "Die Öffentlichkeit ist zur Veranstaltung eingeladen."
+      ],
+      "synonyms": {
+        "source": [
+          "مردم",
+          "جامعه"
+        ],
+        "target": [
+          "Bevölkerung",
+          "Gesellschaft"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "فرد",
+          "شخص"
+        ],
+        "target": [
+          "Einzelperson",
+          "Privatperson"
+        ]
+      },
+      "related_words": [
+        "publicity",
+        "publicly",
+        "common",
+        "civil"
+      ],
+      "frequency": 45291,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "judge_0979_01__fa_de",
+      "word_id": "judge_0979",
+      "sense_id": "judge_0979_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "قاضی",
+      "target_word": "Richter",
+      "phonetic": "/ɣɑzi/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Politics & Society",
+      "source_definition": "فردی که نتیجه را در دادگاه یا مسابقه تعیین می‌کند",
+      "target_definition": "eine Person, die das Ergebnis in einem Gericht oder Wettbewerb entscheidet",
+      "source_examples": [
+        "قاضی او را به زندان محکوم کرد.",
+        "او داور مسابقه بود."
+      ],
+      "target_examples": [
+        "Der Richter verurteilte ihn zu einer Haftstrafe.",
+        "Sie war eine Jurorin bei dem Wettbewerb."
+      ],
+      "synonyms": {
+        "source": [
+          "داور",
+          "منصف"
+        ],
+        "target": [
+          "Richter",
+          "Schiedsrichter"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "متهم",
+          "مدعی"
+        ],
+        "target": [
+          "Angeklagter",
+          "Beklagter"
+        ]
+      },
+      "related_words": [
+        "judgment",
+        "judicial"
+      ],
+      "frequency": 42135,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "judge_0979_02__fa_de",
+      "word_id": "judge_0979",
+      "sense_id": "judge_0979_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "قضاوت کردن",
+      "target_word": "beurteilen",
+      "phonetic": "/ɣæzɑvæt kærdæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Politics & Society",
+      "source_definition": "نظر دادن در مورد چیزی یا کسی",
+      "target_definition": "eine Meinung über etwas oder jemanden bilden",
+      "source_examples": [
+        "آدم‌ها را بر اساس ظاهرشان قضاوت نکن.",
+        "تخمین فاصله سخت است."
+      ],
+      "target_examples": [
+        "Beurteile Menschen nicht nach ihrem Aussehen.",
+        "Es ist schwer, die Entfernung zu schätzen."
+      ],
+      "synonyms": {
+        "source": [
+          "ارزیابی کردن",
+          "سنجیدن"
+        ],
+        "target": [
+          "einschätzen",
+          "bewerten"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "حدس زدن",
+          "شک کردن"
+        ],
+        "target": [
+          "raten",
+          "zweifeln"
+        ]
+      },
+      "related_words": [
+        "judgment",
+        "judicial"
+      ],
+      "frequency": 42135,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "jail_1016_01__fa_de",
+      "word_id": "jail_1016",
+      "sense_id": "jail_1016_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "زندان",
+      "target_word": "Gefängnis",
+      "phonetic": "/zendɑn/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Politics & Society",
+      "source_definition": "محلی که مجرمان به عنوان مجازات یا در انتظار محاکمه نگهداری می‌شوند",
+      "target_definition": "ein Ort, an dem Kriminelle als Strafe oder während des Verfahrens aufbewahrt werden",
+      "source_examples": [
+        "او به خاطر دزدی به زندان فرستاده شد.",
+        "زندان بیش از حد شلوغ است."
+      ],
+      "target_examples": [
+        "Er wurde wegen Diebstahls ins Gefängnis geschickt.",
+        "Das Gefängnis ist überfüllt."
+      ],
+      "synonyms": {
+        "source": [
+          "زندان",
+          "حبس"
+        ],
+        "target": [
+          "Gefängnis",
+          "Justizvollzugsanstalt"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "آزادی",
+          "رهایی"
+        ],
+        "target": [
+          "Freiheit",
+          "Freilassung"
+        ]
+      },
+      "related_words": [
+        "jailer",
+        "jailbreak",
+        "prison"
+      ],
+      "frequency": 40107,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "jail_1016_02__fa_de",
+      "word_id": "jail_1016",
+      "sense_id": "jail_1016_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "زندانی کردن",
+      "target_word": "einsperren",
+      "phonetic": "/zendɑni kærdæn/",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Politics & Society",
+      "source_definition": "کسی را در زندان گذاشتن",
+      "target_definition": "jemanden ins Gefängnis stecken",
+      "source_examples": [
+        "پلیس مظنون را زندانی کرد."
+      ],
+      "target_examples": [
+        "Die Polizei sperrte den Verdächtigen ein."
+      ],
+      "synonyms": {
+        "source": [
+          "زندانی کردن",
+          "حبس کردن"
+        ],
+        "target": [
+          "inhaftieren",
+          "einsperren"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "آزاد کردن",
+          "رها کردن"
+        ],
+        "target": [
+          "befreien",
+          "freilassen"
+        ]
+      },
+      "related_words": [
+        "jailer",
+        "jailbreak",
+        "prison"
+      ],
+      "frequency": 40107,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "victim_1068_01__fa_de",
+      "word_id": "victim_1068",
+      "sense_id": "victim_1068_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "قربانی",
+      "target_word": "Opfer",
+      "phonetic": "/ɣorbɑni/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Politics & Society",
+      "source_definition": "شخصی که در نتیجه جرم، تصادف یا رویداد دیگر آسیب دیده، مجروح یا کشته شده است",
+      "target_definition": "eine Person, die infolge eines Verbrechens, Unfalls oder anderen Ereignisses geschädigt, verletzt oder getötet wurde",
+      "source_examples": [
+        "پلیس به قربانی کمک کرد.",
+        "او قربانی تصادف بود."
+      ],
+      "target_examples": [
+        "Die Polizei half dem Opfer.",
+        "Er war ein Opfer des Unfalls."
+      ],
+      "synonyms": {
+        "source": [
+          "قربانی",
+          "متضرر"
+        ],
+        "target": [
+          "Opfer",
+          "Geschädigter",
+          "Verletzter"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "مجرم",
+          "بزهکار"
+        ],
+        "target": [
+          "Täter",
+          "Schuldiger"
+        ]
+      },
+      "related_words": [
+        "victimize",
+        "victimhood",
+        "casualty"
+      ],
+      "frequency": 37430,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "arrest_1090_01__fa_de",
+      "word_id": "arrest_1090",
+      "sense_id": "arrest_1090_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "دستگیر کردن",
+      "target_word": "verhaften",
+      "phonetic": "/dæstɡir kærdæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Politics & Society",
+      "source_definition": "کسی را به جرم جرم بازداشت کردن",
+      "target_definition": "jemanden wegen eines Verbrechens in Gewahrsam nehmen",
+      "source_examples": [
+        "پلیس مظنون را دستگیر کرد.",
+        "او به جرم سرقت دستگیر شد."
+      ],
+      "target_examples": [
+        "Die Polizei verhaftete den Verdächtigen.",
+        "Er wurde wegen Diebstahls verhaftet."
+      ],
+      "synonyms": {
+        "source": [
+          "بازداشت کردن",
+          "توقیف کردن"
+        ],
+        "target": [
+          "verhaften",
+          "festnehmen",
+          "inhaftieren"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "آزاد کردن",
+          "رها کردن"
+        ],
+        "target": [
+          "freilassen",
+          "entlassen"
+        ]
+      },
+      "related_words": [
+        "arresting",
+        "arrestee",
+        "detain"
+      ],
+      "frequency": 36522,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "arrest_1090_02__fa_de",
+      "word_id": "arrest_1090",
+      "sense_id": "arrest_1090_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "دستگیری",
+      "target_word": "Verhaftung",
+      "phonetic": "/dæstɡiri/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Politics & Society",
+      "source_definition": "عمل دستگیری کسی",
+      "target_definition": "der Akt des Ingewahrsamnehmens",
+      "source_examples": [
+        "دستگیری در سپیده‌دم انجام شد."
+      ],
+      "target_examples": [
+        "Die Festnahme erfolgte im Morgengrauen."
+      ],
+      "synonyms": {
+        "source": [
+          "بازداشت",
+          "توقیف"
+        ],
+        "target": [
+          "Verhaftung",
+          "Festnahme",
+          "Inhaftierung"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "آزادی",
+          "رهایی"
+        ],
+        "target": [
+          "Freilassung",
+          "Freiheit"
+        ]
+      },
+      "related_words": [
+        "arresting",
+        "arrestee",
+        "detain"
+      ],
+      "frequency": 36522,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "weapon_1242_01__fa_de",
+      "word_id": "weapon_1242",
+      "sense_id": "weapon_1242_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "سلاح",
+      "target_word": "Waffe",
+      "phonetic": "/selɑh/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Politics & Society",
+      "source_definition": "ابزاری برای حمله یا دفاع",
+      "target_definition": "ein Instrument oder Gerät, das zum Angriff oder zur Verteidigung verwendet wird",
+      "source_examples": [
+        "پلیس یک سلاح در محل حادثه پیدا کرد.",
+        "او یک سلاح خطرناک حمل می‌کرد."
+      ],
+      "target_examples": [
+        "Die Polizei fand eine Waffe am Tatort.",
+        "Er trug eine gefährliche Waffe."
+      ],
+      "synonyms": {
+        "source": [
+          "سلاح",
+          "اسلحه"
+        ],
+        "target": [
+          "Waffe",
+          "Schusswaffe"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ابزار",
+          "اسباب‌بازی"
+        ],
+        "target": [
+          "Werkzeug",
+          "Spielzeug"
+        ]
+      },
+      "related_words": [
+        "weaponry",
+        "armament",
+        "gun"
+      ],
+      "frequency": 31517,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "witness_1273_01__fa_de",
+      "word_id": "witness_1273",
+      "sense_id": "witness_1273_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "شاهد",
+      "target_word": "Zeuge",
+      "phonetic": "/ʃɑhed/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Politics & Society",
+      "source_definition": "شخصی که یک رویداد را می‌بیند، به ویژه یک جرم یا تصادف",
+      "target_definition": "eine Person, die ein Ereignis sieht, besonders ein Verbrechen oder einen Unfall",
+      "source_examples": [
+        "شاهد سرقت را دید.",
+        "او یک شاهد کلیدی در دادگاه است."
+      ],
+      "target_examples": [
+        "Der Zeuge sah den Raubüberfall.",
+        "Er ist ein Schlüsselzeuge im Prozess."
+      ],
+      "synonyms": {
+        "source": [
+          "ناظر",
+          "شاهد عینی"
+        ],
+        "target": [
+          "Beobachter",
+          "Augenzeuge"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "مجرم",
+          "مرتکب"
+        ],
+        "target": [
+          "Täter",
+          "Täter"
+        ]
+      },
+      "related_words": [
+        "witness box",
+        "eyewitness"
+      ],
+      "frequency": 30628,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "witness_1273_02__fa_de",
+      "word_id": "witness_1273",
+      "sense_id": "witness_1273_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "شاهد بودن",
+      "target_word": "bezeugen",
+      "phonetic": "/ʃɑhed budæn/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Politics & Society",
+      "source_definition": "چیزی را در حال وقوع دیدن؛ مشاهده کردن",
+      "target_definition": "etwas geschehen sehen; beobachten",
+      "source_examples": [
+        "ما شاهد تصادف بودیم.",
+        "شهر تغییرات زیادی را به خود دیده است."
+      ],
+      "target_examples": [
+        "Wir sahen den Unfall mit an.",
+        "Die Stadt hat viele Veränderungen erlebt."
+      ],
+      "synonyms": {
+        "source": [
+          "مشاهده کردن",
+          "دیدن"
+        ],
+        "target": [
+          "beobachten",
+          "sehen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "از دست دادن",
+          "نادیده گرفتن"
+        ],
+        "target": [
+          "verpassen",
+          "ignorieren"
+        ]
+      },
+      "related_words": [
+        "witness box",
+        "eyewitness"
+      ],
+      "frequency": 30628,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "bomb_1280_01__fa_de",
+      "word_id": "bomb_1280",
+      "sense_id": "bomb_1280_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "بمب",
+      "target_word": "Bombe",
+      "phonetic": "/bomb/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Politics & Society",
+      "source_definition": "یک سلاح که منفجر می‌شود و آسیب ایجاد می‌کند",
+      "target_definition": "eine Waffe, die explodiert und Schaden verursacht",
+      "source_examples": [
+        "بمب در مرکز شهر منفجر شد.",
+        "پلیس یک بمب زیر ماشین پیدا کرد."
+      ],
+      "target_examples": [
+        "Die Bombe explodierte im Stadtzentrum.",
+        "Die Polizei fand eine Bombe unter dem Auto."
+      ],
+      "synonyms": {
+        "source": [
+          "ماده منفجره",
+          "موشک"
+        ],
+        "target": [
+          "Sprengstoff",
+          "Granate"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "صلح",
+          "آرامش"
+        ],
+        "target": [
+          "Frieden",
+          "Ruhe"
+        ]
+      },
+      "related_words": [
+        "bomber",
+        "bombing",
+        "explosive"
+      ],
+      "frequency": 30420,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "bomb_1280_02__fa_de",
+      "word_id": "bomb_1280",
+      "sense_id": "bomb_1280_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "بمب‌باران کردن",
+      "target_word": "bomben",
+      "phonetic": "/bomb bɑrɑn kærdæn/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Politics & Society",
+      "source_definition": "با بمب حمله کردن؛ به شدت شکست خوردن (عامیانه)",
+      "target_definition": "mit Bomben angreifen; schlecht abschneiden (informell)",
+      "source_examples": [
+        "شهر در طول جنگ بمب‌باران شد.",
+        "او در آزمون شکست خورد."
+      ],
+      "target_examples": [
+        "Die Stadt wurde während des Krieges bombardiert.",
+        "Er ist bei dem Test durchgefallen."
+      ],
+      "synonyms": {
+        "source": [
+          "منفجر کردن",
+          "شکست خوردن"
+        ],
+        "target": [
+          "bombardieren",
+          "versagen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "محافظت کردن",
+          "موفق شدن"
+        ],
+        "target": [
+          "schützen",
+          "erfolgreich sein"
+        ]
+      },
+      "related_words": [
+        "bomber",
+        "bombing",
+        "explosive"
+      ],
+      "frequency": 30420,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "guns_1316_01__fa_de",
+      "word_id": "guns_1316",
+      "sense_id": "guns_1316_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "اسلحه‌ها",
+      "target_word": "Waffen",
+      "phonetic": "/æslæhehɑ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Politics & Society",
+      "source_definition": "جمع 'اسلحه' – سلاح‌هایی که گلوله شلیک می‌کنند",
+      "target_definition": "Plural von 'Gewehr' – Waffen, die Geschosse abfeuern",
+      "source_examples": [
+        "سربازان اسلحه حمل می‌کردند.",
+        "اسلحه خطرناک است."
+      ],
+      "target_examples": [
+        "Die Soldaten trugen Waffen.",
+        "Waffen sind gefährlich."
+      ],
+      "synonyms": {
+        "source": [
+          "سلاح‌های گرم",
+          "تفنگ‌ها"
+        ],
+        "target": [
+          "Feuerwaffen",
+          "Schusswaffen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "اسباب‌بازی",
+          "ابزار"
+        ],
+        "target": [
+          "Spielzeug",
+          "Werkzeuge"
+        ]
+      },
+      "related_words": [
+        "gun",
+        "firearm",
+        "weapon"
+      ],
+      "frequency": 29501,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "military_1363_01__fa_de",
+      "word_id": "military_1363",
+      "sense_id": "military_1363_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "ارتش",
+      "target_word": "Militär",
+      "phonetic": "/ærteʃ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Politics & Society",
+      "source_definition": "نیروهای مسلح یک کشور",
+      "target_definition": "die Streitkräfte eines Landes",
+      "source_examples": [
+        "او به ارتش پیوست."
+      ],
+      "target_examples": [
+        "Er trat dem Militär bei."
+      ],
+      "synonyms": {
+        "source": [
+          "نیروهای مسلح",
+          "قشون"
+        ],
+        "target": [
+          "Armee",
+          "Streitkräfte"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "غیرنظامی",
+          "ملکی"
+        ],
+        "target": [
+          "Zivilist",
+          "zivil"
+        ]
+      },
+      "related_words": [
+        "soldier",
+        "army",
+        "navy"
+      ],
+      "frequency": 28494,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "military_1363_02__fa_de",
+      "word_id": "military_1363",
+      "sense_id": "military_1363_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "نظامی",
+      "target_word": "militärisch",
+      "phonetic": "/nezɒmi/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Politics & Society",
+      "source_definition": "مربوط به نیروهای مسلح یا جنگ",
+      "target_definition": "die Streitkräfte oder den Krieg betreffend",
+      "source_examples": [
+        "این کشور نیروی نظامی قدرتمندی دارد."
+      ],
+      "target_examples": [
+        "Das Land hat eine starke militärische Macht."
+      ],
+      "synonyms": {
+        "source": [
+          "نظامی",
+          "جنگی"
+        ],
+        "target": [
+          "militärisch",
+          "kriegsmäßig"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "غیرنظامی",
+          "مدنی"
+        ],
+        "target": [
+          "zivil",
+          "nichtmilitärisch"
+        ]
+      },
+      "related_words": [
+        "soldier",
+        "army",
+        "navy"
+      ],
+      "frequency": 28494,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "justice_1400_01__fa_de",
+      "word_id": "justice_1400",
+      "sense_id": "justice_1400_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "عدالت",
+      "target_word": "Justiz",
+      "phonetic": "/edɑlæt/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Politics & Society",
+      "source_definition": "عدالت و درستی اخلاقی؛ سیستم قضایی",
+      "target_definition": "Fairness und moralische Richtigkeit; das Rechtssystem",
+      "source_examples": [
+        "همه سزاوار عدالت هستند."
+      ],
+      "target_examples": [
+        "Jeder verdient Gerechtigkeit."
+      ],
+      "synonyms": {
+        "source": [
+          "انصاف",
+          "حق"
+        ],
+        "target": [
+          "Gerechtigkeit",
+          "Billigkeit"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بی‌عدالتی",
+          "ظلم"
+        ],
+        "target": [
+          "Ungerechtigkeit",
+          "Unbilligkeit"
+        ]
+      },
+      "related_words": [
+        "just",
+        "judge",
+        "fairness"
+      ],
+      "frequency": 27455,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "weapons_1415_01__fa_de",
+      "word_id": "weapons_1415",
+      "sense_id": "weapons_1415_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "سلاح‌ها",
+      "target_word": "Waffen",
+      "phonetic": "/selɑh hɑ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Politics & Society",
+      "source_definition": "جمع 'سلاح' – ابزارهای مورد استفاده برای جنگیدن یا دفاع",
+      "target_definition": "Plural von 'Waffe' – Werkzeuge zum Kämpfen oder Verteidigen",
+      "source_examples": [
+        "سربازان سلاح حمل می‌کردند.",
+        "آنها با سلاح‌های غیرقانونی پیدا شدند."
+      ],
+      "target_examples": [
+        "Die Soldaten trugen Waffen.",
+        "Sie wurden mit illegalen Waffen gefunden."
+      ],
+      "synonyms": {
+        "source": [
+          "سلاح‌ها",
+          "تسلیحات"
+        ],
+        "target": [
+          "Waffen",
+          "Schusswaffen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "صلح",
+          "ابزار"
+        ],
+        "target": [
+          "Frieden",
+          "Werkzeuge"
+        ]
+      },
+      "related_words": [
+        "weaponry",
+        "armory",
+        "gun"
+      ],
+      "frequency": 27187,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "united_1530_01__fa_de",
+      "word_id": "united_1530",
+      "sense_id": "united_1530_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "متحد",
+      "target_word": "vereint",
+      "phonetic": "/motehæd/",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Politics & Society",
+      "source_definition": "به عنوان یک گروه واحد متحد شده؛ موافق",
+      "target_definition": "als eine einzige Gruppe zusammengeschlossen; einig",
+      "source_examples": [
+        "ما به عنوان یک تیم متحد هستیم.",
+        "ایالات متحده یک کشور در آمریکای شمالی است."
+      ],
+      "target_examples": [
+        "Wir stehen als Team vereint.",
+        "Die Vereinigten Staaten sind ein Land in Nordamerika."
+      ],
+      "synonyms": {
+        "source": [
+          "یکپارچه",
+          "متحد"
+        ],
+        "target": [
+          "verbündet",
+          "vereinigt"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "تقسیم شده",
+          "جدا"
+        ],
+        "target": [
+          "geteilt",
+          "getrennt"
+        ]
+      },
+      "related_words": [
+        "unite",
+        "unity",
+        "together"
+      ],
+      "frequency": 24432,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "investigation_1541_01__fa_de",
+      "word_id": "investigation_1541",
+      "sense_id": "investigation_1541_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "تحقیق",
+      "target_word": "Untersuchung",
+      "phonetic": "/tæhɣiɣ/",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Politics & Society",
+      "source_definition": "یک تحقیق یا بررسی رسمی برای یافتن حقیقت",
+      "target_definition": "eine formelle Untersuchung oder Prüfung, um die Wahrheit herauszufinden",
+      "source_examples": [
+        "پلیس یک تحقیق آغاز کرد.",
+        "تحقیق چند ماه طول کشید."
+      ],
+      "target_examples": [
+        "Die Polizei leitete eine Untersuchung ein.",
+        "Die Untersuchung dauerte mehrere Monate."
+      ],
+      "synonyms": {
+        "source": [
+          "بررسی",
+          "پژوهش"
+        ],
+        "target": [
+          "Ermittlung",
+          "Prüfung"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "غفلت",
+          "نادانی"
+        ],
+        "target": [
+          "Vernachlässigung",
+          "Unwissenheit"
+        ]
+      },
+      "related_words": [
+        "investigate",
+        "investigator",
+        "inquiry"
+      ],
+      "frequency": 24184,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "criminal_1544_01__fa_de",
+      "word_id": "criminal_1544",
+      "sense_id": "criminal_1544_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "مجرم",
+      "target_word": "Krimineller",
+      "phonetic": "/mojærem/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Politics & Society",
+      "source_definition": "شخصی که مرتکب جرم شده است",
+      "target_definition": "eine Person, die ein Verbrechen begangen hat",
+      "source_examples": [
+        "پلیس مجرم را دستگیر کرد.",
+        "او یک مجرم خطرناک است."
+      ],
+      "target_examples": [
+        "Die Polizei verhaftete den Kriminellen.",
+        "Er ist ein gefährlicher Krimineller."
+      ],
+      "synonyms": {
+        "source": [
+          "تخلف‌کننده",
+          "قانون‌شکن"
+        ],
+        "target": [
+          "Täter",
+          "Gesetzesbrecher"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "قربانی",
+          "بی‌گناه"
+        ],
+        "target": [
+          "Opfer",
+          "Unschuldiger"
+        ]
+      },
+      "related_words": [
+        "crime",
+        "criminally",
+        "law"
+      ],
+      "frequency": 24129,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "criminal_1544_02__fa_de",
+      "word_id": "criminal_1544",
+      "sense_id": "criminal_1544_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "جنایی",
+      "target_word": "kriminell",
+      "phonetic": "/jenɑji/",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Politics & Society",
+      "source_definition": "مربوط به جرم",
+      "target_definition": "in Bezug auf Verbrechen",
+      "source_examples": [
+        "او سابقه جنایی دارد."
+      ],
+      "target_examples": [
+        "Er hat eine kriminelle Vorgeschichte."
+      ],
+      "synonyms": {
+        "source": [
+          "غیرقانونی",
+          "ممنوع"
+        ],
+        "target": [
+          "illegal",
+          "gesetzwidrig"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "قانونی",
+          "مجاز"
+        ],
+        "target": [
+          "legal",
+          "rechtmäßig"
+        ]
+      },
+      "related_words": [
+        "crime",
+        "criminally",
+        "law"
+      ],
+      "frequency": 24129,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

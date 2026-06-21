@@ -1,0 +1,775 @@
+{
+  "box_id": "box_002752",
+  "title": "Animals & Environment A1",
+  "language_pair": "fr_fa",
+  "category": "by_topic_level",
+  "level": "A1",
+  "topic": "Animals & Environment",
+  "part_number": 1,
+  "card_count": 14,
+  "created_at": "2026-06-21T10:40:00.769618+00:00",
+  "cards": [
+    {
+      "card_id": "dog_0528_01__fr_fa",
+      "word_id": "dog_0528",
+      "sense_id": "dog_0528_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "chien",
+      "target_word": "سگ",
+      "phonetic": "/ʃjɛ̃/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Animals & Environment",
+      "source_definition": "un animal à quatre pattes souvent gardé comme animal de compagnie",
+      "target_definition": "یک حیوان چهارپا که اغلب به عنوان حیوان خانگی نگهداری می‌شود",
+      "source_examples": [
+        "Le chien aboie.",
+        "J'ai un chien à la maison."
+      ],
+      "target_examples": [
+        "سگ پارس می‌کند.",
+        "من یک سگ در خانه دارم."
+      ],
+      "synonyms": {
+        "source": [
+          "chien",
+          "canidé"
+        ],
+        "target": [
+          "سگ",
+          "کلب"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "chat",
+          "animal sauvage"
+        ],
+        "target": [
+          "گربه",
+          "حیوان وحشی"
+        ]
+      },
+      "related_words": [
+        "doggy",
+        "doghouse",
+        "puppy"
+      ],
+      "frequency": 98545,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "horse_0862_01__fr_fa",
+      "word_id": "horse_0862",
+      "sense_id": "horse_0862_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "cheval",
+      "target_word": "اسب",
+      "phonetic": "/ʃə.val/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Animals & Environment",
+      "source_definition": "un grand animal utilisé pour l'équitation et le transport",
+      "target_definition": "یک حیوان بزرگ که برای سواری و حمل بار استفاده می‌شود",
+      "source_examples": [
+        "Elle sait monter à cheval.",
+        "Le cheval est dans le champ."
+      ],
+      "target_examples": [
+        "او می‌تواند اسب سوار شود.",
+        "اسب در مزرعه است."
+      ],
+      "synonyms": {
+        "source": [
+          "cheval",
+          "coursier"
+        ],
+        "target": [
+          "اسب",
+          "یک‌سوار"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "vache",
+          "âne"
+        ],
+        "target": [
+          "گاو",
+          "الاغ"
+        ]
+      },
+      "related_words": [
+        "horseback",
+        "horseman",
+        "pony"
+      ],
+      "frequency": 48627,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "fish_0876_01__fr_fa",
+      "word_id": "fish_0876",
+      "sense_id": "fish_0876_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "poisson",
+      "target_word": "ماهی",
+      "phonetic": "/pwa.sɔ̃/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Animals & Environment",
+      "source_definition": "une créature qui vit dans l'eau et nage; sa chair utilisée comme aliment",
+      "target_definition": "جانوری که در آب زندگی می‌کند و شنا می‌کند؛ گوشت آن به عنوان غذا",
+      "source_examples": [
+        "Il y a beaucoup de poissons dans la mer.",
+        "Je mange du poisson le vendredi."
+      ],
+      "target_examples": [
+        "ماهی‌های زیادی در دریا هستند.",
+        "من جمعه‌ها ماهی می‌خورم."
+      ],
+      "synonyms": {
+        "source": [
+          "poisson",
+          "fruit de mer"
+        ],
+        "target": [
+          "ماهی",
+          "غذای دریایی"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "viande",
+          "oiseau"
+        ],
+        "target": [
+          "گوشت",
+          "پرنده"
+        ]
+      },
+      "related_words": [
+        "fisherman",
+        "fishing",
+        "seafood"
+      ],
+      "frequency": 47758,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "fish_0876_02__fr_fa",
+      "word_id": "fish_0876",
+      "sense_id": "fish_0876_02",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "pêcher",
+      "target_word": "ماهی گرفتن",
+      "phonetic": "/pɛ.ʃe/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Animals & Environment",
+      "source_definition": "essayer d'attraper du poisson",
+      "target_definition": "سعی در گرفتن ماهی",
+      "source_examples": [
+        "Il pêche dans la rivière."
+      ],
+      "target_examples": [
+        "او در رودخانه ماهی می‌گیرد."
+      ],
+      "synonyms": {
+        "source": [
+          "pêcher",
+          "attraper"
+        ],
+        "target": [
+          "صید کردن",
+          "گرفتن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "relâcher",
+          "libérer"
+        ],
+        "target": [
+          "رها کردن",
+          "آزاد کردن"
+        ]
+      },
+      "related_words": [
+        "fisherman",
+        "fishing",
+        "seafood"
+      ],
+      "frequency": 47758,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "fly_0940_01__fr_fa",
+      "word_id": "fly_0940",
+      "sense_id": "fly_0940_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "voler",
+      "target_word": "پرواز کردن",
+      "phonetic": "/vɔ.le/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Animals & Environment",
+      "source_definition": "se déplacer dans l'air avec des ailes ou un avion",
+      "target_definition": "با بال یا با هواپیما در هوا حرکت کردن",
+      "source_examples": [
+        "Les oiseaux volent dans le ciel.",
+        "Je vole à Paris la semaine prochaine."
+      ],
+      "target_examples": [
+        "پرندگان در آسمان پرواز می‌کنند.",
+        "من هفته آینده به پاریس پرواز می‌کنم."
+      ],
+      "synonyms": {
+        "source": [
+          "voler",
+          "planer"
+        ],
+        "target": [
+          "پرواز کردن",
+          "اوج گرفتن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "atterrir",
+          "tomber"
+        ],
+        "target": [
+          "فرود آمدن",
+          "افتادن"
+        ]
+      },
+      "related_words": [
+        "flight",
+        "flying",
+        "airplane",
+        "insect"
+      ],
+      "frequency": 44620,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "fly_0940_02__fr_fa",
+      "word_id": "fly_0940",
+      "sense_id": "fly_0940_02",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "mouche",
+      "target_word": "مگس",
+      "phonetic": "/muʃ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Animals & Environment",
+      "source_definition": "un petit insecte volant",
+      "target_definition": "یک حشره کوچک پرنده",
+      "source_examples": [
+        "La mouche s'est posée sur la table."
+      ],
+      "target_examples": [
+        "مگس روی میز نشست."
+      ],
+      "synonyms": {
+        "source": [
+          "insecte"
+        ],
+        "target": [
+          "حشره"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "araignée",
+          "fourmi"
+        ],
+        "target": [
+          "عنکبوت",
+          "مورچه"
+        ]
+      },
+      "related_words": [
+        "flight",
+        "flying",
+        "airplane",
+        "insect"
+      ],
+      "frequency": 44620,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "cat_1042_01__fr_fa",
+      "word_id": "cat_1042",
+      "sense_id": "cat_1042_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "chat",
+      "target_word": "گربه",
+      "phonetic": "/ʃa/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Animals & Environment",
+      "source_definition": "un petit animal domestique à fourrure douce, souvent gardé comme animal de compagnie",
+      "target_definition": "یک حیوان اهلی کوچک با خز نرم، اغلب به عنوان حیوان خانگی نگهداری می‌شود",
+      "source_examples": [
+        "J'ai un chat noir.",
+        "Le chat dort sur le canapé."
+      ],
+      "target_examples": [
+        "من یک گربه سیاه دارم.",
+        "گربه روی مبل خوابیده است."
+      ],
+      "synonyms": {
+        "source": [
+          "chat",
+          "minet"
+        ],
+        "target": [
+          "گربه",
+          "بچه گربه"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "chien",
+          "souris"
+        ],
+        "target": [
+          "سگ",
+          "موش"
+        ]
+      },
+      "related_words": [
+        "catlike",
+        "catty",
+        "kitten"
+      ],
+      "frequency": 38839,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "bear_1058_01__fr_fa",
+      "word_id": "bear_1058",
+      "sense_id": "bear_1058_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "ours",
+      "target_word": "خرس",
+      "phonetic": "/uʁs/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Animals & Environment",
+      "source_definition": "un grand animal lourd avec une épaisse fourrure et une courte queue",
+      "target_definition": "یک حیوان بزرگ و سنگین با خز ضخیم و دم کوتاه",
+      "source_examples": [
+        "Un ours vit dans la forêt.",
+        "L'ours dort."
+      ],
+      "target_examples": [
+        "یک خرس در جنگل زندگی می‌کند.",
+        "خرس در حال خواب است."
+      ],
+      "synonyms": {
+        "source": [
+          "ours"
+        ],
+        "target": [
+          "خرس"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "taureau",
+          "loup"
+        ],
+        "target": [
+          "گاو نر",
+          "گرگ"
+        ]
+      },
+      "related_words": [
+        "bearable",
+        "bearer",
+        "carry"
+      ],
+      "frequency": 37762,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "chicken_1198_01__fr_fa",
+      "word_id": "chicken_1198",
+      "sense_id": "chicken_1198_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "poulet",
+      "target_word": "مرغ",
+      "phonetic": "/pu.lɛ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Animals & Environment",
+      "source_definition": "un oiseau domestique; aussi sa viande comme aliment",
+      "target_definition": "یک پرنده اهلی؛ همچنین گوشت آن به عنوان غذا",
+      "source_examples": [
+        "Nous avons des poulets à la ferme.",
+        "J'aime manger du poulet."
+      ],
+      "target_examples": [
+        "ما در مزرعه مرغ داریم.",
+        "من مرغ دوست دارم."
+      ],
+      "synonyms": {
+        "source": [
+          "volaille",
+          "poulet"
+        ],
+        "target": [
+          "ماکیان",
+          "مرغ"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "vache",
+          "cochon"
+        ],
+        "target": [
+          "گاو",
+          "خوک"
+        ]
+      },
+      "related_words": [
+        "poultry",
+        "hen",
+        "coward"
+      ],
+      "frequency": 32622,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "dogs_1288_01__fr_fa",
+      "word_id": "dogs_1288",
+      "sense_id": "dogs_1288_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "chiens",
+      "target_word": "سگ‌ها",
+      "phonetic": "/ʃjɛ̃/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Animals & Environment",
+      "source_definition": "pluriel de 'chien' – animaux à quatre pattes souvent gardés comme animaux de compagnie",
+      "target_definition": "جمع 'سگ' – حیوانات چهارپا که اغلب به عنوان حیوان خانگی نگهداری می‌شوند",
+      "source_examples": [
+        "Les chiens sont des animaux amicaux.",
+        "Nous avons deux chiens à la maison."
+      ],
+      "target_examples": [
+        "سگ‌ها حیوانات مهربانی هستند.",
+        "ما دو تا سگ در خانه داریم."
+      ],
+      "synonyms": {
+        "source": [
+          "chiens",
+          "toutous"
+        ],
+        "target": [
+          "سگ‌ها",
+          "توله‌سگ‌ها"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "chats",
+          "animaux sauvages"
+        ],
+        "target": [
+          "گربه‌ها",
+          "حیوانات وحشی"
+        ]
+      },
+      "related_words": [
+        "dog",
+        "puppy",
+        "canine"
+      ],
+      "frequency": 30145,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "bird_1323_01__fr_fa",
+      "word_id": "bird_1323",
+      "sense_id": "bird_1323_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "oiseau",
+      "target_word": "پرنده",
+      "phonetic": "/wa.zo/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Animals & Environment",
+      "source_definition": "un animal à sang chaud avec des plumes, des ailes et un bec, généralement capable de voler",
+      "target_definition": "یک حیوان خونگرم با پر، بال و منقار که معمولاً می‌تواند پرواز کند",
+      "source_examples": [
+        "L'oiseau chante dans l'arbre.",
+        "Les oiseaux volent vers le sud en hiver."
+      ],
+      "target_examples": [
+        "پرنده در درخت آواز می‌خواند.",
+        "پرندگان در زمستان به جنوب پرواز می‌کنند."
+      ],
+      "synonyms": {
+        "source": [
+          "oiseau",
+          "volatile"
+        ],
+        "target": [
+          "پرنده",
+          "مرغ"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "poisson",
+          "mammifère"
+        ],
+        "target": [
+          "ماهی",
+          "پستاندار"
+        ]
+      },
+      "related_words": [
+        "birdwatching",
+        "birdhouse",
+        "feather"
+      ],
+      "frequency": 29288,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "animals_1336_01__fr_fa",
+      "word_id": "animals_1336",
+      "sense_id": "animals_1336_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "animaux",
+      "target_word": "حیوانات",
+      "phonetic": "/a.ni.mo/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Animals & Environment",
+      "source_definition": "pluriel de 'animal' – êtres vivants qui ne sont pas des plantes, comprenant souvent des mammifères, des oiseaux, des poissons, etc.",
+      "target_definition": "جمع 'حیوان' – موجودات زنده که گیاه نیستند، اغلب شامل پستانداران، پرندگان، ماهی‌ها و غیره",
+      "source_examples": [
+        "Il y a beaucoup d'animaux au zoo.",
+        "J'aime les animaux."
+      ],
+      "target_examples": [
+        "حیوانات زیادی در باغ وحش وجود دارند.",
+        "من حیوانات را دوست دارم."
+      ],
+      "synonyms": {
+        "source": [
+          "créatures",
+          "faune"
+        ],
+        "target": [
+          "موجودات",
+          "جانوران"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "plantes",
+          "humains"
+        ],
+        "target": [
+          "گیاهان",
+          "انسان‌ها"
+        ]
+      },
+      "related_words": [
+        "animal",
+        "wildlife",
+        "fauna"
+      ],
+      "frequency": 29061,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "wild_1338_01__fr_fa",
+      "word_id": "wild_1338",
+      "sense_id": "wild_1338_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "sauvage",
+      "target_word": "وحشی",
+      "phonetic": "/so.vaʒ/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Animals & Environment",
+      "source_definition": "vivant dans la nature, non apprivoisé ; incontrôlé ; excitant",
+      "target_definition": "زندگی در طبیعت، نه رام؛ کنترل نشده؛ هیجان‌انگیز",
+      "source_examples": [
+        "Les animaux sauvages vivent dans la forêt.",
+        "La fête était folle."
+      ],
+      "target_examples": [
+        "حیوانات وحشی در جنگل زندگی می‌کنند.",
+        "مهمانی وحشی بود."
+      ],
+      "synonyms": {
+        "source": [
+          "indompté",
+          "féroce"
+        ],
+        "target": [
+          "رام نشده",
+          "تند"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "domestique",
+          "calme"
+        ],
+        "target": [
+          "رام",
+          "آرام"
+        ]
+      },
+      "related_words": [
+        "wildlife",
+        "wilderness",
+        "untamed"
+      ],
+      "frequency": 29018,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "animal_1353_01__fr_fa",
+      "word_id": "animal_1353",
+      "sense_id": "animal_1353_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "animal",
+      "target_word": "حیوان",
+      "phonetic": "/a.ni.mal/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Animals & Environment",
+      "source_definition": "une créature vivante qui n'est ni une plante ni un humain",
+      "target_definition": "یک موجود زنده که گیاه یا انسان نیست",
+      "source_examples": [
+        "Les chiens sont des animaux."
+      ],
+      "target_examples": [
+        "سگ‌ها حیوان هستند."
+      ],
+      "synonyms": {
+        "source": [
+          "créature",
+          "bête"
+        ],
+        "target": [
+          "موجود",
+          "جانور"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "plante",
+          "humain"
+        ],
+        "target": [
+          "گیاه",
+          "انسان"
+        ]
+      },
+      "related_words": [
+        "animal rights",
+        "wildlife",
+        "pet"
+      ],
+      "frequency": 28686,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

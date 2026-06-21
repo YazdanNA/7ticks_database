@@ -1,0 +1,1747 @@
+{
+  "box_id": "box_001474",
+  "title": "Education & Learning",
+  "language_pair": "fa_de",
+  "category": "by_topic",
+  "level": null,
+  "topic": "Education & Learning",
+  "part_number": 1,
+  "card_count": 32,
+  "created_at": "2026-06-21T10:39:59.517718+00:00",
+  "cards": [
+    {
+      "card_id": "know_0029_01__fa_de",
+      "word_id": "know_0029",
+      "sense_id": "know_0029_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "دانستن",
+      "target_word": "wissen",
+      "phonetic": "/dɑnæstæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Education & Learning",
+      "source_definition": "اطلاعات داشتن یا با کسی یا چیزی آشنا بودن",
+      "target_definition": "Informationen haben oder mit jemandem oder etwas vertraut sein",
+      "source_examples": [
+        "من جواب را می‌دانم.",
+        "آیا او را می‌شناسی؟"
+      ],
+      "target_examples": [
+        "Ich weiß die Antwort.",
+        "Kennst du ihn?"
+      ],
+      "synonyms": {
+        "source": [
+          "فهمیدن",
+          "شناختن",
+          "درک کردن"
+        ],
+        "target": [
+          "verstehen",
+          "erkennen",
+          "begreifen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "نادیده گرفتن",
+          "فراموش کردن",
+          "اشتباه فهمیدن"
+        ],
+        "target": [
+          "ignorieren",
+          "vergessen",
+          "missverstehen"
+        ]
+      },
+      "related_words": [
+        "knowledge",
+        "known",
+        "unknown",
+        "knowing"
+      ],
+      "frequency": 3010563,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "course_0216_01__fa_de",
+      "word_id": "course_0216",
+      "sense_id": "course_0216_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "دوره",
+      "target_word": "Kurs",
+      "phonetic": "/dure/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Education & Learning",
+      "source_definition": "یک سری درس یا کلاس در یک موضوع",
+      "target_definition": "eine Reihe von Unterrichtsstunden oder Kursen zu einem Thema",
+      "source_examples": [
+        "من یک دوره فرانسه می‌گذرانم.",
+        "او یک دوره آشپزی تدریس می‌کند."
+      ],
+      "target_examples": [
+        "Ich nehme einen Französischkurs.",
+        "Sie unterrichtet einen Kochkurs."
+      ],
+      "synonyms": {
+        "source": [
+          "برنامه",
+          "کلاس"
+        ],
+        "target": [
+          "Kurs",
+          "Lehrgang",
+          "Unterricht"
+        ]
+      },
+      "antonyms": {
+        "source": [],
+        "target": []
+      },
+      "related_words": [
+        "coursework",
+        "of course",
+        "route"
+      ],
+      "frequency": 292055,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "course_0216_02__fa_de",
+      "word_id": "course_0216",
+      "sense_id": "course_0216_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "مسیر",
+      "target_word": "Verlauf",
+      "phonetic": "/mæsir/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Education & Learning",
+      "source_definition": "جهت یا مسیر طی شده توسط چیزی",
+      "target_definition": "die Richtung oder der Weg von etwas",
+      "source_examples": [
+        "رودخانه مسیر خود را تغییر داد.",
+        "ما در مسیر درست هستیم."
+      ],
+      "target_examples": [
+        "Der Fluss änderte seinen Lauf.",
+        "Wir sind auf dem richtigen Weg."
+      ],
+      "synonyms": {
+        "source": [
+          "مسیر",
+          "جهت"
+        ],
+        "target": [
+          "Richtung",
+          "Weg",
+          "Pfad"
+        ]
+      },
+      "antonyms": {
+        "source": [],
+        "target": []
+      },
+      "related_words": [
+        "coursework",
+        "of course",
+        "route"
+      ],
+      "frequency": 292055,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "school_0317_01__fa_de",
+      "word_id": "school_0317",
+      "sense_id": "school_0317_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "مدرسه",
+      "target_word": "Schule",
+      "phonetic": "/mædrese/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Education & Learning",
+      "source_definition": "یک موسسه آموزشی برای کودکان",
+      "target_definition": "eine Bildungseinrichtung für Kinder",
+      "source_examples": [
+        "هر روز به مدرسه می‌روم.",
+        "او معلم مدرسه است."
+      ],
+      "target_examples": [
+        "Ich gehe jeden Tag zur Schule.",
+        "Sie ist eine Schullehrerin."
+      ],
+      "synonyms": {
+        "source": [
+          "مدرسه",
+          "آموزشگاه"
+        ],
+        "target": [
+          "Schule",
+          "Akademie"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "خانه",
+          "کار"
+        ],
+        "target": [
+          "Zuhause",
+          "Arbeit"
+        ]
+      },
+      "related_words": [
+        "schooling",
+        "scholar",
+        "classroom"
+      ],
+      "frequency": 187749,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "read_0451_01__fa_de",
+      "word_id": "read_0451",
+      "sense_id": "read_0451_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "خواندن",
+      "target_word": "lesen",
+      "phonetic": "/xɑndæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Education & Learning",
+      "source_definition": "نگاه کردن و فهمیدن کلمات نوشته شده",
+      "target_definition": "geschriebene Wörter ansehen und verstehen",
+      "source_examples": [
+        "هر روز یک کتاب می‌خوانم.",
+        "او روزنامه می‌خواند."
+      ],
+      "target_examples": [
+        "Ich lese jeden Tag ein Buch.",
+        "Sie liest eine Zeitung."
+      ],
+      "synonyms": {
+        "source": [
+          "مرور کردن",
+          "واژه‌خوانی"
+        ],
+        "target": [
+          "lesen",
+          "überfliegen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "نوشتن",
+          "نادیده گرفتن"
+        ],
+        "target": [
+          "schreiben",
+          "ignorieren"
+        ]
+      },
+      "related_words": [
+        "reading",
+        "reader",
+        "readable"
+      ],
+      "frequency": 122095,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "read_0451_02__fa_de",
+      "word_id": "read_0451",
+      "sense_id": "read_0451_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "مطالعه",
+      "target_word": "Lektüre",
+      "phonetic": "/motɑle'e/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Education & Learning",
+      "source_definition": "یک کتاب یا نوشته‌ی خوب",
+      "target_definition": "ein gutes Buch oder ein guter Text",
+      "source_examples": [
+        "این کتاب مطالعه‌ای عالی است."
+      ],
+      "target_examples": [
+        "Dieses Buch ist eine großartige Lektüre."
+      ],
+      "synonyms": {
+        "source": [
+          "کتاب",
+          "نوشته"
+        ],
+        "target": [
+          "Buch",
+          "Schrift"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "صفحه خالی"
+        ],
+        "target": [
+          "leere Seite"
+        ]
+      },
+      "related_words": [
+        "reading",
+        "reader",
+        "readable"
+      ],
+      "frequency": 122095,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "book_0559_01__fa_de",
+      "word_id": "book_0559",
+      "sense_id": "book_0559_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "کتاب",
+      "target_word": "Buch",
+      "phonetic": "/ketɑb/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Education & Learning",
+      "source_definition": "مجموعه‌ای از صفحات نوشته شده که برای خواندن صحافی شده است",
+      "target_definition": "ein Satz von geschriebenen Seiten, die zum Lesen gebunden sind",
+      "source_examples": [
+        "هر هفته یک کتاب می‌خوانم.",
+        "او کتاب‌های زیادی در کتابخانه‌اش دارد."
+      ],
+      "target_examples": [
+        "Ich lese jede Woche ein Buch.",
+        "Sie hat viele Bücher in ihrer Bibliothek."
+      ],
+      "synonyms": {
+        "source": [
+          "جلد",
+          "مجلد"
+        ],
+        "target": [
+          "Band",
+          "Schrift"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "فایل دیجیتال",
+          "کتاب الکترونیک"
+        ],
+        "target": [
+          "E-Book",
+          "Datei"
+        ]
+      },
+      "related_words": [
+        "bookish",
+        "bookstore",
+        "booking"
+      ],
+      "frequency": 88364,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "book_0559_02__fa_de",
+      "word_id": "book_0559",
+      "sense_id": "book_0559_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "رزرو کردن",
+      "target_word": "buchen",
+      "phonetic": "/rezerv kærdæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Education & Learning",
+      "source_definition": "رزرو کردن یا ترتیب دادن چیزی از قبل",
+      "target_definition": "etwas im Voraus reservieren oder arrangieren",
+      "source_examples": [
+        "باید اتاق هتل رزرو کنیم.",
+        "من یک میز برای دو نفر رزرو کردم."
+      ],
+      "target_examples": [
+        "Wir müssen ein Hotelzimmer buchen.",
+        "Ich habe einen Tisch für zwei reserviert."
+      ],
+      "synonyms": {
+        "source": [
+          "رزرو کردن",
+          "ثبت کردن"
+        ],
+        "target": [
+          "reservieren",
+          "buchen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "لغو کردن",
+          "آزاد کردن"
+        ],
+        "target": [
+          "stornieren",
+          "freigeben"
+        ]
+      },
+      "related_words": [
+        "bookish",
+        "bookstore",
+        "booking"
+      ],
+      "frequency": 88364,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "write_0627_01__fa_de",
+      "word_id": "write_0627",
+      "sense_id": "write_0627_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "نوشتن",
+      "target_word": "schreiben",
+      "phonetic": "/neveʃtæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Education & Learning",
+      "source_definition": "تشکیل حروف یا کلمات روی یک سطح",
+      "target_definition": "Buchstaben oder Wörter auf einer Oberfläche bilden",
+      "source_examples": [
+        "لطفاً اسم خود را اینجا بنویسید.",
+        "او هر روز دفتر خاطرات می‌نویسد."
+      ],
+      "target_examples": [
+        "Bitte schreiben Sie hier Ihren Namen.",
+        "Er schreibt jeden Tag ein Tagebuch."
+      ],
+      "synonyms": {
+        "source": [
+          "نوشتن",
+          "تحریر کردن"
+        ],
+        "target": [
+          "schreiben",
+          "aufschreiben",
+          "verfassen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "پاک کردن",
+          "خواندن"
+        ],
+        "target": [
+          "löschen",
+          "lesen"
+        ]
+      },
+      "related_words": [
+        "writer",
+        "writing",
+        "author"
+      ],
+      "frequency": 74905,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "learn_0674_01__fa_de",
+      "word_id": "learn_0674",
+      "sense_id": "learn_0674_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "یاد گرفتن",
+      "target_word": "lernen",
+      "phonetic": "/jɑd ɡereftæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Education & Learning",
+      "source_definition": "به دست آوردن دانش یا مهارت از طریق مطالعه، تجربه یا آموزش",
+      "target_definition": "durch Lernen, Erfahrung oder Unterricht Wissen oder Fähigkeiten erwerben",
+      "source_examples": [
+        "من می‌خواهم انگلیسی یاد بگیرم.",
+        "او پیانو نواختن را یاد گرفت."
+      ],
+      "target_examples": [
+        "Ich möchte Englisch lernen.",
+        "Sie lernte Klavier spielen."
+      ],
+      "synonyms": {
+        "source": [
+          "یاد گرفتن",
+          "آموختن"
+        ],
+        "target": [
+          "lernen",
+          "erlernen",
+          "studieren"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "فراموش کردن",
+          "نادیده گرفتن"
+        ],
+        "target": [
+          "vergessen",
+          "ignorieren"
+        ]
+      },
+      "related_words": [
+        "learner",
+        "learning",
+        "study"
+      ],
+      "frequency": 66803,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "class_0729_01__fa_de",
+      "word_id": "class_0729",
+      "sense_id": "class_0729_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "کلاس",
+      "target_word": "Klasse",
+      "phonetic": "/kelɑs/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Education & Learning",
+      "source_definition": "گروهی از دانش‌آموزان که با هم تدریس می‌شوند",
+      "target_definition": "eine Gruppe von Schülern, die zusammen unterrichtet werden",
+      "source_examples": [
+        "من در کلاس ۳ هستم.",
+        "امروز کلاس ریاضی داریم."
+      ],
+      "target_examples": [
+        "Ich bin in der 3. Klasse.",
+        "Wir haben heute Mathematikunterricht."
+      ],
+      "synonyms": {
+        "source": [
+          "درس",
+          "کلاس درس"
+        ],
+        "target": [
+          "Unterricht",
+          "Kurs"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "خصوصی",
+          "تک‌نفره"
+        ],
+        "target": [
+          "Einzelunterricht",
+          "privat"
+        ]
+      },
+      "related_words": [
+        "classic",
+        "classify",
+        "classroom"
+      ],
+      "frequency": 59200,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "class_0729_02__fa_de",
+      "word_id": "class_0729",
+      "sense_id": "class_0729_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "طبقه",
+      "target_word": "Klasse",
+      "phonetic": "/tæbaqe/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Education & Learning",
+      "source_definition": "یک رتبه یا تقسیم اجتماعی در جامعه",
+      "target_definition": "eine gesellschaftliche Rangstufe oder Einteilung",
+      "source_examples": [
+        "او از خانواده طبقه کارگر است."
+      ],
+      "target_examples": [
+        "Er stammt aus einer Arbeiterfamilie."
+      ],
+      "synonyms": {
+        "source": [
+          "پایگاه اجتماعی",
+          "طبقه"
+        ],
+        "target": [
+          "Stand",
+          "Schicht"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "برابری",
+          "مساوات"
+        ],
+        "target": [
+          "Gleichheit",
+          "Egalitarismus"
+        ]
+      },
+      "related_words": [
+        "classic",
+        "classify",
+        "classroom"
+      ],
+      "frequency": 59200,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "history_0799_01__fa_de",
+      "word_id": "history_0799",
+      "sense_id": "history_0799_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "تاریخ",
+      "target_word": "Geschichte",
+      "phonetic": "/tɑrix/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Education & Learning",
+      "source_definition": "مطالعه رویدادهای گذشته",
+      "target_definition": "das Studium vergangener Ereignisse",
+      "source_examples": [
+        "ما در مدرسه تاریخ می‌خوانیم.",
+        "این یک کتاب تاریخ است."
+      ],
+      "target_examples": [
+        "Wir lernen Geschichte in der Schule.",
+        "Das ist ein Geschichtsbuch."
+      ],
+      "synonyms": {
+        "source": [
+          "گذشته",
+          "وقایع"
+        ],
+        "target": [
+          "Vergangenheit",
+          "Chronik"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "آینده",
+          "داستان"
+        ],
+        "target": [
+          "Zukunft",
+          "Fiktion"
+        ]
+      },
+      "related_words": [
+        "historical",
+        "historic",
+        "past"
+      ],
+      "frequency": 52471,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "test_0835_01__fa_de",
+      "word_id": "test_0835",
+      "sense_id": "test_0835_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "آزمون",
+      "target_word": "Test",
+      "phonetic": "/ɑzmun/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Education & Learning",
+      "source_definition": "یک روش برای سنجش دانش یا توانایی",
+      "target_definition": "ein Verfahren zur Bewertung von Wissen oder Fähigkeiten",
+      "source_examples": [
+        "ما فردا آزمون ریاضی داریم.",
+        "او آزمون را با موفقیت قبول شد."
+      ],
+      "target_examples": [
+        "Wir haben morgen einen Mathetest.",
+        "Sie bestand den Test mit Bravour."
+      ],
+      "synonyms": {
+        "source": [
+          "امتحان",
+          "ارزیابی"
+        ],
+        "target": [
+          "Prüfung",
+          "Klausur"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "پاسخنامه"
+        ],
+        "target": [
+          "Lösung"
+        ]
+      },
+      "related_words": [
+        "testing",
+        "test-taker"
+      ],
+      "frequency": 50487,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "test_0835_02__fa_de",
+      "word_id": "test_0835",
+      "sense_id": "test_0835_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "آزمایش کردن",
+      "target_word": "testen",
+      "phonetic": "/ɑzmɑjeʃ kærdæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Education & Learning",
+      "source_definition": "بررسی چیزی برای تعیین کیفیت یا عملکرد آن",
+      "target_definition": "etwas untersuchen, um seine Qualität oder Funktion zu bestimmen",
+      "source_examples": [
+        "پزشک خونم را آزمایش کرد.",
+        "ما باید سیستم را قبل از راه‌اندازی آزمایش کنیم."
+      ],
+      "target_examples": [
+        "Der Arzt testete mein Blut.",
+        "Wir müssen das System vor dem Start testen."
+      ],
+      "synonyms": {
+        "source": [
+          "بررسی کردن",
+          "ارزیابی کردن"
+        ],
+        "target": [
+          "prüfen",
+          "überprüfen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "نادیده گرفتن",
+          "غفلت"
+        ],
+        "target": [
+          "ignorieren",
+          "vernachlässigen"
+        ]
+      },
+      "related_words": [
+        "testing",
+        "test-taker"
+      ],
+      "frequency": 50487,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "mark_0905_01__fa_de",
+      "word_id": "mark_0905",
+      "sense_id": "mark_0905_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "نشان",
+      "target_word": "Zeichen",
+      "phonetic": "/neʃɑn/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Education & Learning",
+      "source_definition": "یک اثر قابل مشاهده یا نشانه؛ نمره یا امتیاز",
+      "target_definition": "ein sichtbarer Abdruck oder Zeichen; eine Note oder Punktzahl",
+      "source_examples": [
+        "او روی دیوار یک نشان گذاشت.",
+        "او در امتحاناتش نمرات خوبی گرفت."
+      ],
+      "target_examples": [
+        "Er machte ein Zeichen an der Wand.",
+        "Sie hat gute Noten in ihren Prüfungen bekommen."
+      ],
+      "synonyms": {
+        "source": [
+          "نشان",
+          "لکه",
+          "نمره"
+        ],
+        "target": [
+          "Zeichen",
+          "Fleck",
+          "Note"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "خالی",
+          "تمیز"
+        ],
+        "target": [
+          "leer",
+          "sauber"
+        ]
+      },
+      "related_words": [
+        "marker",
+        "remark",
+        "grade",
+        "indicate"
+      ],
+      "frequency": 46290,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "mark_0905_02__fa_de",
+      "word_id": "mark_0905",
+      "sense_id": "mark_0905_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "نشان گذاشتن",
+      "target_word": "markieren",
+      "phonetic": "/neʃɑn ɡozɑʃtæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Education & Learning",
+      "source_definition": "یک اثر قابل مشاهده یا نشانه روی چیزی گذاشتن",
+      "target_definition": "einen sichtbaren Abdruck oder ein Zeichen auf etwas machen",
+      "source_examples": [
+        "او صفحه را با نشانک علامت گذاری کرد."
+      ],
+      "target_examples": [
+        "Sie markierte die Seite mit einem Lesezeichen."
+      ],
+      "synonyms": {
+        "source": [
+          "نشان دادن",
+          "علامت گذاشتن"
+        ],
+        "target": [
+          "markieren",
+          "kennzeichnen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "پاک کردن",
+          "مخفی کردن"
+        ],
+        "target": [
+          "löschen",
+          "verbergen"
+        ]
+      },
+      "related_words": [
+        "marker",
+        "remark",
+        "grade",
+        "indicate"
+      ],
+      "frequency": 46290,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "english_0945_01__fa_de",
+      "word_id": "english_0945",
+      "sense_id": "english_0945_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "انگلیسی",
+      "target_word": "Englisch",
+      "phonetic": "/engelisi/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Education & Learning",
+      "source_definition": "زبانی که در بریتانیا، ایالات متحده و غیره صحبت می‌شود",
+      "target_definition": "die Sprache, die im Vereinigten Königreich, den USA usw. gesprochen wird",
+      "source_examples": [
+        "من در مدرسه انگلیسی می‌خوانم.",
+        "او به روانی انگلیسی صحبت می‌کند."
+      ],
+      "target_examples": [
+        "Ich lerne Englisch in der Schule.",
+        "Sie spricht fließend Englisch."
+      ],
+      "synonyms": {
+        "source": [
+          "زبان انگلیسی"
+        ],
+        "target": [
+          "Englisch"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "اسپانیایی",
+          "فرانسوی"
+        ],
+        "target": [
+          "Spanisch",
+          "Französisch"
+        ]
+      },
+      "related_words": [
+        "English-speaking",
+        "language",
+        "British",
+        "UK"
+      ],
+      "frequency": 44191,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "english_0945_02__fa_de",
+      "word_id": "english_0945",
+      "sense_id": "english_0945_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "انگلیسی",
+      "target_word": "englisch",
+      "phonetic": "/engelisi/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Education & Learning",
+      "source_definition": "مربوط به انگلستان یا مردم آن",
+      "target_definition": "sich auf England oder seine Bevölkerung beziehend",
+      "source_examples": [
+        "او انگلیسی است."
+      ],
+      "target_examples": [
+        "Er ist Engländer."
+      ],
+      "synonyms": {
+        "source": [
+          "بریتانیایی"
+        ],
+        "target": [
+          "britisch"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "اسکاتلندی",
+          "ایرلندی"
+        ],
+        "target": [
+          "schottisch",
+          "irisch"
+        ]
+      },
+      "related_words": [
+        "English-speaking",
+        "language",
+        "British",
+        "UK"
+      ],
+      "frequency": 44191,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "teacher_0970_01__fa_de",
+      "word_id": "teacher_0970",
+      "sense_id": "teacher_0970_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "معلم",
+      "target_word": "Lehrer",
+      "phonetic": "/mo'ællem/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Education & Learning",
+      "source_definition": "فردی که در مدرسه یا مؤسسه دیگر به دانش‌آموزان آموزش می‌دهد",
+      "target_definition": "eine Person, die Schüler in einer Schule oder anderen Einrichtung unterrichtet",
+      "source_examples": [
+        "معلم من خیلی مهربان است.",
+        "او معلم علوم است."
+      ],
+      "target_examples": [
+        "Mein Lehrer ist sehr nett.",
+        "Sie ist eine Naturwissenschaftslehrerin."
+      ],
+      "synonyms": {
+        "source": [
+          "آموزگار",
+          "مربی"
+        ],
+        "target": [
+          "Lehrer",
+          "Ausbilder"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "دانش‌آموز",
+          "دانشجو"
+        ],
+        "target": [
+          "Schüler",
+          "Student"
+        ]
+      },
+      "related_words": [
+        "teaching",
+        "teach"
+      ],
+      "frequency": 42565,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "college_0978_01__fa_de",
+      "word_id": "college_0978",
+      "sense_id": "college_0978_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "کالج",
+      "target_word": "College",
+      "phonetic": "/kɑledʒ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Education & Learning",
+      "source_definition": "یک مؤسسه آموزشی برای آموزش عالی",
+      "target_definition": "eine Bildungseinrichtung für höhere Bildung",
+      "source_examples": [
+        "او در یک کالج تحصیل می‌کند.",
+        "او می‌خواهد به کالج برود."
+      ],
+      "target_examples": [
+        "Sie studiert an einem College.",
+        "Er möchte aufs College gehen."
+      ],
+      "synonyms": {
+        "source": [
+          "دانشگاه",
+          "مؤسسه"
+        ],
+        "target": [
+          "Universität",
+          "Hochschule"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "دبیرستان",
+          "مهدکودک"
+        ],
+        "target": [
+          "Gymnasium",
+          "Kindergarten"
+        ]
+      },
+      "related_words": [
+        "collegiate",
+        "campus"
+      ],
+      "frequency": 42149,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "teach_0986_01__fa_de",
+      "word_id": "teach_0986",
+      "sense_id": "teach_0986_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "آموزش دادن",
+      "target_word": "lehren",
+      "phonetic": "/ɑmuzeʃ dɑdæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Education & Learning",
+      "source_definition": "به کسی کمک کردن تا چیزی را با آموزش یاد بگیرد",
+      "target_definition": "jemandem helfen, etwas zu lernen, indem man Anweisungen gibt",
+      "source_examples": [
+        "او زبان انگلیسی تدریس می‌کند.",
+        "می‌توانی شنا کردن را به من یاد بدهی؟"
+      ],
+      "target_examples": [
+        "Sie unterrichtet Englisch.",
+        "Kannst du mir schwimmen beibringen?"
+      ],
+      "synonyms": {
+        "source": [
+          "یاد دادن",
+          "آموختن"
+        ],
+        "target": [
+          "unterrichten",
+          "beibringen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "یاد گرفتن",
+          "تحصیل کردن"
+        ],
+        "target": [
+          "lernen",
+          "studieren"
+        ]
+      },
+      "related_words": [
+        "teacher",
+        "teaching"
+      ],
+      "frequency": 41926,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "books_1138_01__fa_de",
+      "word_id": "books_1138",
+      "sense_id": "books_1138_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "کتاب‌ها",
+      "target_word": "Bücher",
+      "phonetic": "/ketɑb hɑ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Education & Learning",
+      "source_definition": "جمع 'کتاب' – آثار نوشته شده؛ حساب‌ها",
+      "target_definition": "Plural von 'Buch' – schriftliche Werke; Konten",
+      "source_examples": [
+        "من عاشق خواندن کتاب هستم.",
+        "حسابدار کتاب‌ها را نگهداری می‌کند."
+      ],
+      "target_examples": [
+        "Ich liebe es, Bücher zu lesen.",
+        "Der Buchhalter führt die Bücher."
+      ],
+      "synonyms": {
+        "source": [
+          "کتاب‌ها",
+          "جلدها"
+        ],
+        "target": [
+          "Bücher",
+          "Bände"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "کتاب‌های الکترونیک",
+          "دیجیتال"
+        ],
+        "target": [
+          "E-Books",
+          "digital"
+        ]
+      },
+      "related_words": [
+        "book",
+        "reading",
+        "library"
+      ],
+      "frequency": 34474,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "learned_1169_01__fa_de",
+      "word_id": "learned_1169",
+      "sense_id": "learned_1169_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "یاد گرفت",
+      "target_word": "lernte",
+      "phonetic": "/jɒd ɡereft/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Education & Learning",
+      "source_definition": "گذشتهٔ 'یاد گرفتن' – دانش یا مهارت کسب کرد",
+      "target_definition": "Vergangenheit von 'lernen' – Wissen oder Fähigkeit erworben",
+      "source_examples": [
+        "من در مدرسه خیلی یاد گرفتم.",
+        "او یاد گرفت که پیانو بنوازد."
+      ],
+      "target_examples": [
+        "Ich habe viel in der Schule gelernt.",
+        "Sie lernte Klavier spielen."
+      ],
+      "synonyms": {
+        "source": [
+          "به دست آورد",
+          "مسلط شد"
+        ],
+        "target": [
+          "erlernt",
+          "angeeignet"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "فراموش کرد",
+          "نادیده گرفت"
+        ],
+        "target": [
+          "vergessen",
+          "ignoriert"
+        ]
+      },
+      "related_words": [
+        "learn",
+        "learning",
+        "knowledge"
+      ],
+      "frequency": 33468,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "study_1227_01__fa_de",
+      "word_id": "study_1227",
+      "sense_id": "study_1227_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "مطالعه کردن",
+      "target_word": "studieren",
+      "phonetic": "/motɑle'e kærdæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Education & Learning",
+      "source_definition": "یادگیری یک موضوع از طریق خواندن، شرکت در کلاس‌ها و غیره",
+      "target_definition": "ein Fach durch Lesen, Besuch von Kursen usw. lernen",
+      "source_examples": [
+        "من هر روز انگلیسی مطالعه می‌کنم.",
+        "او برای امتحان سخت مطالعه کرد."
+      ],
+      "target_examples": [
+        "Ich lerne jeden Tag Englisch.",
+        "Sie hat hart für die Prüfung gelernt."
+      ],
+      "synonyms": {
+        "source": [
+          "یاد گرفتن",
+          "مرور کردن"
+        ],
+        "target": [
+          "lernen",
+          "pauken"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "نادیده گرفتن",
+          "غفلت کردن"
+        ],
+        "target": [
+          "ignorieren",
+          "vernachlässigen"
+        ]
+      },
+      "related_words": [
+        "student",
+        "studious",
+        "research"
+      ],
+      "frequency": 31781,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "study_1227_02__fa_de",
+      "word_id": "study_1227",
+      "sense_id": "study_1227_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "اتاق مطالعه",
+      "target_word": "Studierzimmer",
+      "phonetic": "/otɑɣ e motɑle'e/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Education & Learning",
+      "source_definition": "یک اتاق برای خواندن، نوشتن یا مطالعه؛ فعالیت مطالعه",
+      "target_definition": "ein Raum zum Lesen, Schreiben oder Lernen; die Tätigkeit des Studierens",
+      "source_examples": [
+        "او در اتاق مطالعه‌اش در حال خواندن است.",
+        "او تحصیلات خود را در دانشگاه انجام می‌دهد."
+      ],
+      "target_examples": [
+        "Er ist in seinem Arbeitszimmer und liest.",
+        "Sie absolviert ihr Studium an der Universität."
+      ],
+      "synonyms": {
+        "source": [
+          "دفتر کار",
+          "اتاق کار"
+        ],
+        "target": [
+          "Arbeitszimmer",
+          "Büro"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "اتاق نشیمن",
+          "بازی"
+        ],
+        "target": [
+          "Wohnzimmer",
+          "Spiel"
+        ]
+      },
+      "related_words": [
+        "student",
+        "studious",
+        "research"
+      ],
+      "frequency": 31781,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "reading_1266_01__fa_de",
+      "word_id": "reading_1266",
+      "sense_id": "reading_1266_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "خواندن (حال)",
+      "target_word": "lesend",
+      "phonetic": "/xɑndæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Education & Learning",
+      "source_definition": "حال استمراری 'خواندن' – نگاه کردن و درک کلمات نوشته شده",
+      "target_definition": "Partizip Präsens von 'lesen' – geschriebene Wörter anschauen und verstehen",
+      "source_examples": [
+        "او در حال خواندن کتاب است.",
+        "من روزنامه می‌خوانم."
+      ],
+      "target_examples": [
+        "Sie liest ein Buch.",
+        "Ich lese die Zeitung."
+      ],
+      "synonyms": {
+        "source": [
+          "خواندن",
+          "مطالعه کردن"
+        ],
+        "target": [
+          "lesend",
+          "studierend"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "نوشتن",
+          "نادیده گرفتن"
+        ],
+        "target": [
+          "schreibend",
+          "ignorierend"
+        ]
+      },
+      "related_words": [
+        "read",
+        "reader",
+        "readable"
+      ],
+      "frequency": 30818,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "reading_1266_02__fa_de",
+      "word_id": "reading_1266",
+      "sense_id": "reading_1266_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "خواندن",
+      "target_word": "Lesen",
+      "phonetic": "/xɑndæn/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Education & Learning",
+      "source_definition": "عمل یا فعالیت خواندن",
+      "target_definition": "die Handlung oder Tätigkeit des Lesens",
+      "source_examples": [
+        "خواندن سرگرمی مورد علاقه من است.",
+        "خواندن دو ساعت طول کشید."
+      ],
+      "target_examples": [
+        "Lesen ist mein Lieblingshobby.",
+        "Die Lesung dauerte zwei Stunden."
+      ],
+      "synonyms": {
+        "source": [
+          "مطالعه",
+          "خواندن"
+        ],
+        "target": [
+          "Lesen",
+          "Lektüre"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "نوشتن",
+          "صحبت کردن"
+        ],
+        "target": [
+          "Schreiben",
+          "Sprechen"
+        ]
+      },
+      "related_words": [
+        "read",
+        "reader",
+        "readable"
+      ],
+      "frequency": 30818,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "german_1376_01__fa_de",
+      "word_id": "german_1376",
+      "sense_id": "german_1376_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "آلمانی",
+      "target_word": "Deutsch",
+      "phonetic": "/ɒlmɒni/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Education & Learning",
+      "source_definition": "زبان آلمان، اتریش و بخش‌هایی از سوئیس",
+      "target_definition": "die Sprache Deutschlands, Österreichs und Teilen der Schweiz",
+      "source_examples": [
+        "او به روانی آلمانی صحبت می‌کند."
+      ],
+      "target_examples": [
+        "Sie spricht fließend Deutsch."
+      ],
+      "synonyms": {
+        "source": [
+          "زبان آلمانی"
+        ],
+        "target": [
+          "Deutsch"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "انگلیسی",
+          "فرانسوی"
+        ],
+        "target": [
+          "Englisch",
+          "Französisch"
+        ]
+      },
+      "related_words": [
+        "Germany",
+        "Deutschland",
+        "Germanic"
+      ],
+      "frequency": 28200,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "german_1376_02__fa_de",
+      "word_id": "german_1376",
+      "sense_id": "german_1376_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "آلمانی",
+      "target_word": "deutsch",
+      "phonetic": "/ɒlmɒni/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Education & Learning",
+      "source_definition": "مربوط به آلمان، مردم یا زبان آن",
+      "target_definition": "sich auf Deutschland, seine Bevölkerung oder seine Sprache beziehend",
+      "source_examples": [
+        "من یک دوست آلمانی دارم."
+      ],
+      "target_examples": [
+        "Ich habe einen deutschen Freund."
+      ],
+      "synonyms": {
+        "source": [
+          "آلمانی"
+        ],
+        "target": [
+          "deutsch"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "انگلیسی",
+          "فرانسوی"
+        ],
+        "target": [
+          "englisch",
+          "französisch"
+        ]
+      },
+      "related_words": [
+        "Germany",
+        "Deutschland",
+        "Germanic"
+      ],
+      "frequency": 28200,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "taught_1448_01__fa_de",
+      "word_id": "taught_1448",
+      "sense_id": "taught_1448_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "آموزش داد (گذشته)",
+      "target_word": "lehrt",
+      "phonetic": "/ɑmuzeʃ dɑd/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Education & Learning",
+      "source_definition": "گذشتهٔ 'آموزش دادن' – به کسی دانش یا آموزش داد",
+      "target_definition": "Vergangenheit von 'lehren' – jemandem Wissen oder Anweisungen gegeben",
+      "source_examples": [
+        "او به من آشپزی یاد داد.",
+        "او ۲۰ سال انگلیسی تدریس کرد."
+      ],
+      "target_examples": [
+        "Sie lehrte mich, wie man kocht.",
+        "Er lehrte 20 Jahre lang Englisch."
+      ],
+      "synonyms": {
+        "source": [
+          "آموزش داد",
+          "درس داد"
+        ],
+        "target": [
+          "unterrichtete",
+          "bildete"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "یاد گرفت",
+          "مطالعه کرد"
+        ],
+        "target": [
+          "lernte",
+          "studierte"
+        ]
+      },
+      "related_words": [
+        "teach",
+        "teacher",
+        "lesson"
+      ],
+      "frequency": 26366,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "science_1526_01__fa_de",
+      "word_id": "science_1526",
+      "sense_id": "science_1526_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "علم",
+      "target_word": "Wissenschaft",
+      "phonetic": "/ælm/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Education & Learning",
+      "source_definition": "مطالعه سیستماتیک جهان فیزیکی و طبیعی از طریق مشاهده و آزمایش",
+      "target_definition": "die systematische Untersuchung der physischen und natürlichen Welt durch Beobachtung und Experiment",
+      "source_examples": [
+        "علم موضوع مورد علاقه من در مدرسه است.",
+        "او می‌خواهد در دانشگاه علم بخواند."
+      ],
+      "target_examples": [
+        "Wissenschaft ist mein Lieblingsfach in der Schule.",
+        "Sie möchte an der Universität Naturwissenschaften studieren."
+      ],
+      "synonyms": {
+        "source": [
+          "دانش",
+          "پژوهش"
+        ],
+        "target": [
+          "Wissen",
+          "Forschung"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "هنر",
+          "داستان"
+        ],
+        "target": [
+          "Kunst",
+          "Fiktion"
+        ]
+      },
+      "related_words": [
+        "scientific",
+        "scientist",
+        "research"
+      ],
+      "frequency": 24531,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

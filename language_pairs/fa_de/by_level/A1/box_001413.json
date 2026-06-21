@@ -1,0 +1,2839 @@
+{
+  "box_id": "box_001413",
+  "title": "A1 Part 3",
+  "language_pair": "fa_de",
+  "category": "by_level",
+  "level": "A1",
+  "topic": null,
+  "part_number": 3,
+  "card_count": 50,
+  "created_at": "2026-06-21T10:39:59.455989+00:00",
+  "cards": [
+    {
+      "card_id": "has_0101_01__fa_de",
+      "word_id": "has_0101",
+      "sense_id": "has_0101_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "دارد",
+      "target_word": "hat",
+      "phonetic": "/dɑræd/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "سوم شخص مفرد 'داشتن' – مالک یا دارا بودن",
+      "target_definition": "dritte Person Singular von 'haben' – besitzen oder gehören",
+      "source_examples": [
+        "او یک گربه دارد.",
+        "او یک ماشین دارد."
+      ],
+      "target_examples": [
+        "Sie hat eine Katze.",
+        "Er hat ein Auto."
+      ],
+      "synonyms": {
+        "source": [
+          "مالک است",
+          "در اختیار دارد"
+        ],
+        "target": [
+          "besitzt",
+          "hält"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ندارد",
+          "نیاز دارد"
+        ],
+        "target": [
+          "fehlt",
+          "braucht"
+        ]
+      },
+      "related_words": [
+        "have",
+        "had",
+        "having",
+        "possession",
+        "possess"
+      ],
+      "frequency": 803111,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "has_0101_02__fa_de",
+      "word_id": "has_0101",
+      "sense_id": "has_0101_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "است (برای فعل کمکی)",
+      "target_word": "hat",
+      "phonetic": "/æst/",
+      "part_of_speech": "verb (auxiliary)",
+      "level": "A1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "سوم شخص مفرد 'داشتن' – برای ساختن زمان‌های کامل استفاده می‌شود",
+      "target_definition": "dritte Person Singular von 'haben' – verwendet zur Bildung der Perfekt-Zeiten",
+      "source_examples": [
+        "او تکالیفش را تمام کرده است.",
+        "او به مدرسه رفته است."
+      ],
+      "target_examples": [
+        "Sie hat ihre Hausaufgaben beendet.",
+        "Er ist zur Schule gegangen."
+      ],
+      "synonyms": {
+        "source": [
+          "کرده است"
+        ],
+        "target": [
+          "hat"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "نکرده است"
+        ],
+        "target": [
+          "hat nicht"
+        ]
+      },
+      "related_words": [
+        "have",
+        "had",
+        "having",
+        "possession",
+        "possess"
+      ],
+      "frequency": 803111,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "something_0102_01__fa_de",
+      "word_id": "something_0102",
+      "sense_id": "something_0102_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "چیزی",
+      "target_word": "etwas",
+      "phonetic": "/tʃizi/",
+      "part_of_speech": "pronoun",
+      "level": "A1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "یک چیز نامشخص یا ناشناخته",
+      "target_definition": "eine unbestimmte oder unbekannte Sache",
+      "source_examples": [
+        "من می‌خواهم چیزی بخورم.",
+        "چیزی در جعبه است."
+      ],
+      "target_examples": [
+        "Ich möchte etwas essen.",
+        "Da ist etwas in der Box."
+      ],
+      "synonyms": {
+        "source": [
+          "هر چیزی",
+          "یک چیز"
+        ],
+        "target": [
+          "irgendetwas",
+          "ein Ding"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "هیچ"
+        ],
+        "target": [
+          "nichts"
+        ]
+      },
+      "related_words": [
+        "anything",
+        "nothing",
+        "somebody"
+      ],
+      "frequency": 802331,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "too_0103_01__fa_de",
+      "word_id": "too_0103",
+      "sense_id": "too_0103_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "زیادی",
+      "target_word": "zu",
+      "phonetic": "/zijɑdi/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "به درجه‌ای بیشتر از حد مطلوب؛ بیش از حد",
+      "target_definition": "in einem höheren Maße als erwünscht; übermäßig",
+      "source_examples": [
+        "امروز زیادی گرم است.",
+        "قهوه زیادی قوی است."
+      ],
+      "target_examples": [
+        "Es ist zu heiß heute.",
+        "Der Kaffee ist zu stark."
+      ],
+      "synonyms": {
+        "source": [
+          "بیش از حد",
+          "افراطی"
+        ],
+        "target": [
+          "übermäßig",
+          "allzu"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "به سختی",
+          "کافی نیست"
+        ],
+        "target": [
+          "kaum",
+          "nicht genug"
+        ]
+      },
+      "related_words": [
+        "also",
+        "as well",
+        "excessively",
+        "overly"
+      ],
+      "frequency": 800203,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "too_0103_02__fa_de",
+      "word_id": "too_0103",
+      "sense_id": "too_0103_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "هم",
+      "target_word": "auch",
+      "phonetic": "/hæm/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "همچنین؛ به علاوه",
+      "target_definition": "auch; zusätzlich",
+      "source_examples": [
+        "من هم می‌خواهم بروم.",
+        "من هم می‌توانم بیایم؟"
+      ],
+      "target_examples": [
+        "Ich möchte auch gehen.",
+        "Kann ich auch kommen?"
+      ],
+      "synonyms": {
+        "source": [
+          "همچنین",
+          "نیز"
+        ],
+        "target": [
+          "auch",
+          "ebenfalls",
+          "desgleichen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "نه همچنین"
+        ],
+        "target": [
+          "auch nicht",
+          "nicht"
+        ]
+      },
+      "related_words": [
+        "also",
+        "as well",
+        "excessively",
+        "overly"
+      ],
+      "frequency": 800203,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "need_0104_01__fa_de",
+      "word_id": "need_0104",
+      "sense_id": "need_0104_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "نیاز داشتن",
+      "target_word": "brauchen",
+      "phonetic": "/niɑz dɑʃtæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "چیزی را نیاز داشتن چون ضروری یا مهم است",
+      "target_definition": "etwas benötigen, weil es wesentlich oder wichtig ist",
+      "source_examples": [
+        "من به آب نیاز دارم.",
+        "او به کمک نیاز دارد."
+      ],
+      "target_examples": [
+        "Ich brauche Wasser.",
+        "Sie braucht Hilfe."
+      ],
+      "synonyms": {
+        "source": [
+          "نیاز داشتن",
+          "خواستن"
+        ],
+        "target": [
+          "benötigen",
+          "wünschen",
+          "entbehren"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "داشتن",
+          "مالک بودن"
+        ],
+        "target": [
+          "haben",
+          "besitzen"
+        ]
+      },
+      "related_words": [
+        "needed",
+        "needful",
+        "requirement",
+        "necessity"
+      ],
+      "frequency": 796316,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "more_0105_01__fa_de",
+      "word_id": "more_0105",
+      "sense_id": "more_0105_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "بیشتر",
+      "target_word": "mehr",
+      "phonetic": "/biʃtær/",
+      "part_of_speech": "determiner",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "مقدار یا تعداد بیشتر از چیزی",
+      "target_definition": "eine größere Menge oder Anzahl von etwas",
+      "source_examples": [
+        "من به زمان بیشتری نیاز دارم.",
+        "او آب بیشتری می‌خواهد."
+      ],
+      "target_examples": [
+        "Ich brauche mehr Zeit.",
+        "Sie will mehr Wasser."
+      ],
+      "synonyms": {
+        "source": [
+          "اضافی",
+          "بیشتر",
+          "افزایش"
+        ],
+        "target": [
+          "zusätzlich",
+          "extra",
+          "größer"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "کمتر"
+        ],
+        "target": [
+          "weniger"
+        ]
+      },
+      "related_words": [
+        "most",
+        "moreover",
+        "additional",
+        "extra"
+      ],
+      "frequency": 780363,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "more_0105_02__fa_de",
+      "word_id": "more_0105",
+      "sense_id": "more_0105_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "تر",
+      "target_word": "mehr",
+      "phonetic": "/tær/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "برای ساختن صفت و قید تفضیلی استفاده می‌شود",
+      "target_definition": "wird verwendet, um den Komparativ von Adjektiven und Adverbien zu bilden",
+      "source_examples": [
+        "او از خواهرش زیباتر است.",
+        "او الان سریع‌تر می‌دود."
+      ],
+      "target_examples": [
+        "Sie ist schöner als ihre Schwester.",
+        "Er läuft jetzt schneller."
+      ],
+      "synonyms": {
+        "source": [
+          "به طور مقایسه‌ای",
+          "به درجه بیشتر"
+        ],
+        "target": [
+          "vergleichend",
+          "in höherem Maße"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "کمتر",
+          "کمترین"
+        ],
+        "target": [
+          "weniger",
+          "am wenigsten"
+        ]
+      },
+      "related_words": [
+        "most",
+        "moreover",
+        "additional",
+        "extra"
+      ],
+      "frequency": 780363,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "way_0106_01__fa_de",
+      "word_id": "way_0106",
+      "sense_id": "way_0106_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "راه",
+      "target_word": "Weg",
+      "phonetic": "/rɑh/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "مسیر یا جهت برای رسیدن به یک مکان",
+      "target_definition": "eine Route oder Richtung, um einen Ort zu erreichen",
+      "source_examples": [
+        "ایستگاه از کدام راه است؟",
+        "او راه را گم کرد."
+      ],
+      "target_examples": [
+        "Welchen Weg geht es zum Bahnhof?",
+        "Sie verirrte sich."
+      ],
+      "synonyms": {
+        "source": [
+          "مسیر",
+          "جهت"
+        ],
+        "target": [
+          "Route",
+          "Pfad",
+          "Richtung"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "راه اشتباه"
+        ],
+        "target": [
+          "Falschweg",
+          "falsche Richtung"
+        ]
+      },
+      "related_words": [
+        "pathway",
+        "method",
+        "direction",
+        "manner"
+      ],
+      "frequency": 768867,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "way_0106_02__fa_de",
+      "word_id": "way_0106",
+      "sense_id": "way_0106_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "روش",
+      "target_word": "Art",
+      "phonetic": "/roʃ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "روش یا شیوه انجام کاری",
+      "target_definition": "eine Methode oder Art, etwas zu tun",
+      "source_examples": [
+        "این کار را به این روش انجام بده.",
+        "راه‌های زیادی برای حل این مشکل وجود دارد."
+      ],
+      "target_examples": [
+        "Mach es auf diese Weise.",
+        "Es gibt viele Wege, dieses Problem zu lösen."
+      ],
+      "synonyms": {
+        "source": [
+          "روش",
+          "شیوه",
+          "طریقه"
+        ],
+        "target": [
+          "Methode",
+          "Verfahren",
+          "Mittel"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بی‌روشی"
+        ],
+        "target": [
+          "Unsinn",
+          "Unzulänglichkeit"
+        ]
+      },
+      "related_words": [
+        "pathway",
+        "method",
+        "direction",
+        "manner"
+      ],
+      "frequency": 768867,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "down_0107_01__fa_de",
+      "word_id": "down_0107",
+      "sense_id": "down_0107_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "پایین",
+      "target_word": "hinunter",
+      "phonetic": "/pɑjin/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Prepositions & Directions",
+      "source_definition": "به موقعیت پایین‌تر؛ در جهت پایین",
+      "target_definition": "in eine niedrigere Position; in eine Abwärtsrichtung",
+      "source_examples": [
+        "لطفاً بنشین.",
+        "گربه پایین پرید."
+      ],
+      "target_examples": [
+        "Setzen Sie sich bitte.",
+        "Die Katze sprang hinunter."
+      ],
+      "synonyms": {
+        "source": [
+          "پایین‌تر",
+          "زیر"
+        ],
+        "target": [
+          "abwärts",
+          "unten"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بالا",
+          "بالاتر"
+        ],
+        "target": [
+          "auf",
+          "aufwärts"
+        ]
+      },
+      "related_words": [
+        "downward",
+        "downstairs",
+        "below",
+        "downhill"
+      ],
+      "frequency": 761224,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "down_0107_02__fa_de",
+      "word_id": "down_0107",
+      "sense_id": "down_0107_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "پایین",
+      "target_word": "hinunter",
+      "phonetic": "/pɑjin/",
+      "part_of_speech": "preposition",
+      "level": "A1",
+      "topic": "Prepositions & Directions",
+      "source_definition": "حرکت از موقعیت بالاتر به پایین‌تر در طول یا از طریق",
+      "target_definition": "sich von einer höheren zu einer niedrigeren Position entlang oder durch",
+      "source_examples": [
+        "او خیابان را پایین رفت.",
+        "او از پله‌ها پایین افتاد."
+      ],
+      "target_examples": [
+        "Sie ging die Straße hinunter.",
+        "Er fiel die Treppe hinunter."
+      ],
+      "synonyms": {
+        "source": [
+          "در طول",
+          "از طریق"
+        ],
+        "target": [
+          "entlang",
+          "durch"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بالا"
+        ],
+        "target": [
+          "aufwärts"
+        ]
+      },
+      "related_words": [
+        "downward",
+        "downstairs",
+        "below",
+        "downhill"
+      ],
+      "frequency": 761224,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "make_0108_01__fa_de",
+      "word_id": "make_0108",
+      "sense_id": "make_0108_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "ساختن",
+      "target_word": "machen",
+      "phonetic": "/sɑxtæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Actions & Processes",
+      "source_definition": "چیزی را خلق کردن، ساختن یا تولید کردن",
+      "target_definition": "etwas erschaffen, konstruieren oder herstellen",
+      "source_examples": [
+        "هر روز صبحانه درست می‌کنم.",
+        "او نقاشی‌های زیبایی می‌کشد."
+      ],
+      "target_examples": [
+        "Ich mache jeden Tag Frühstück.",
+        "Sie macht schöne Gemälde."
+      ],
+      "synonyms": {
+        "source": [
+          "خلق کردن",
+          "ساختن",
+          "تولید کردن"
+        ],
+        "target": [
+          "erschaffen",
+          "bauen",
+          "herstellen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "شکستن",
+          "خراب کردن"
+        ],
+        "target": [
+          "zerbrechen",
+          "zerstören"
+        ]
+      },
+      "related_words": [
+        "maker",
+        "making",
+        "creation",
+        "producer"
+      ],
+      "frequency": 745120,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "make_0108_02__fa_de",
+      "word_id": "make_0108",
+      "sense_id": "make_0108_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "باعث شدن",
+      "target_word": "machen",
+      "phonetic": "/bɑ'es ʃodæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Actions & Processes",
+      "source_definition": "باعث شدن چیزی یا مجبور کردن کسی به انجام کاری",
+      "target_definition": "etwas veranlassen oder jemanden zwingen, etwas zu tun",
+      "source_examples": [
+        "این خبر مرا خوشحال می‌کند.",
+        "او او را مجبور کرد اتاق را تمیز کند."
+      ],
+      "target_examples": [
+        "Diese Nachricht macht mich glücklich.",
+        "Sie zwang ihn, das Zimmer zu putzen."
+      ],
+      "synonyms": {
+        "source": [
+          "باعث شدن",
+          "وادار کردن"
+        ],
+        "target": [
+          "veranlassen",
+          "zwingen",
+          "nötigen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "مانع شدن",
+          "متوقف کردن"
+        ],
+        "target": [
+          "verhindern",
+          "aufhalten"
+        ]
+      },
+      "related_words": [
+        "maker",
+        "making",
+        "creation",
+        "producer"
+      ],
+      "frequency": 745120,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "never_0109_01__fa_de",
+      "word_id": "never_0109",
+      "sense_id": "never_0109_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "هرگز",
+      "target_word": "nie",
+      "phonetic": "/hærɡæz/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "در هیچ زمانی؛ هرگز",
+      "target_definition": "zu keiner Zeit; niemals",
+      "source_examples": [
+        "من هرگز به فرانسه نرفته‌ام.",
+        "هرگز تسلیم نشو."
+      ],
+      "target_examples": [
+        "Ich war nie in Frankreich.",
+        "Gib niemals auf."
+      ],
+      "synonyms": {
+        "source": [
+          "هیچ‌وقت",
+          "نه هرگز"
+        ],
+        "target": [
+          "nie",
+          "niemals"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "همیشه",
+          "برای همیشه"
+        ],
+        "target": [
+          "immer",
+          "ewig"
+        ]
+      },
+      "related_words": [
+        "nevermore",
+        "nevertheless",
+        "ever",
+        "not ever"
+      ],
+      "frequency": 728075,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "very_0110_01__fa_de",
+      "word_id": "very_0110",
+      "sense_id": "very_0110_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "بسیار",
+      "target_word": "sehr",
+      "phonetic": "/besjɑr/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "به درجه زیاد؛ برای تأکید استفاده می‌شود",
+      "target_definition": "in hohem Maße; zur Betonung verwendet",
+      "source_examples": [
+        "امروز بسیار سرد است.",
+        "او بسیار دوستانه است."
+      ],
+      "target_examples": [
+        "Es ist sehr kalt heute.",
+        "Sie ist sehr freundlich."
+      ],
+      "synonyms": {
+        "source": [
+          "بسیار",
+          "خیلی",
+          "کاملاً"
+        ],
+        "target": [
+          "äußerst",
+          "hoch",
+          "ziemlich"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "کمی",
+          "به سختی"
+        ],
+        "target": [
+          "kaum",
+          "leicht"
+        ]
+      },
+      "related_words": [
+        "very much",
+        "extremely",
+        "exact",
+        "precise"
+      ],
+      "frequency": 726857,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "only_0111_01__fa_de",
+      "word_id": "only_0111",
+      "sense_id": "only_0111_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "فقط",
+      "target_word": "nur",
+      "phonetic": "/fæqt/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "بیشتر از این نه؛ فقط؛ منحصراً",
+      "target_definition": "nicht mehr als; nur; ausschließlich",
+      "source_examples": [
+        "من فقط یک برادر دارم.",
+        "او فقط سبزیجات می‌خورد."
+      ],
+      "target_examples": [
+        "Ich habe nur einen Bruder.",
+        "Sie isst nur Gemüse."
+      ],
+      "synonyms": {
+        "source": [
+          "فقط",
+          "تنها",
+          "صرفاً"
+        ],
+        "target": [
+          "nur",
+          "bloß",
+          "ausschließlich"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "چندین",
+          "بسیاری"
+        ],
+        "target": [
+          "viele",
+          "mehrere"
+        ]
+      },
+      "related_words": [
+        "only just",
+        "solely",
+        "exclusively",
+        "unique"
+      ],
+      "frequency": 691912,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "over_0112_01__fa_de",
+      "word_id": "over_0112",
+      "sense_id": "over_0112_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "روی",
+      "target_word": "über",
+      "phonetic": "/ruje/",
+      "part_of_speech": "preposition",
+      "level": "A1",
+      "topic": "Prepositions & Directions",
+      "source_definition": "بالا در موقعیت؛ در عرض؛ بیشتر از",
+      "target_definition": "über; quer; mehr als",
+      "source_examples": [
+        "ساعت بالای در است.",
+        "او بیش از ۲۰ سال دارد.",
+        "از روی حصار بپر."
+      ],
+      "target_examples": [
+        "Die Uhr hängt über der Tür.",
+        "Sie ist über 20 Jahre alt.",
+        "Spring über den Zaun."
+      ],
+      "synonyms": {
+        "source": [
+          "بالای",
+          "فراتر",
+          "بیشتر از"
+        ],
+        "target": [
+          "über",
+          "hinüber",
+          "jenseits"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "زیر",
+          "پایین‌تر"
+        ],
+        "target": [
+          "unter",
+          "unterhalb"
+        ]
+      },
+      "related_words": [
+        "overall",
+        "overcome",
+        "over here",
+        "across",
+        "above"
+      ],
+      "frequency": 681599,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "over_0112_02__fa_de",
+      "word_id": "over_0112",
+      "sense_id": "over_0112_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "به این طرف",
+      "target_word": "herüber",
+      "phonetic": "/be in tæɾæf/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Prepositions & Directions",
+      "source_definition": "به خانه یا محل فرد؛ تمام شده",
+      "target_definition": "zu jemandem nach Hause oder an seinen Ort; beendet",
+      "source_examples": [
+        "به خانه من بیا.",
+        "فیلم تمام شد."
+      ],
+      "target_examples": [
+        "Komm zu mir nach Hause.",
+        "Der Film ist vorbei."
+      ],
+      "synonyms": {
+        "source": [
+          "تمام",
+          "به پایان"
+        ],
+        "target": [
+          "herüber",
+          "vorbei",
+          "beendet"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "زیر",
+          "شروع"
+        ],
+        "target": [
+          "unter",
+          "Anfang"
+        ]
+      },
+      "related_words": [
+        "overall",
+        "overcome",
+        "over here",
+        "across",
+        "above"
+      ],
+      "frequency": 681599,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "people_0113_01__fa_de",
+      "word_id": "people_0113",
+      "sense_id": "people_0113_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "مردم",
+      "target_word": "Leute",
+      "phonetic": "/mærdom/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "انسان‌ها به طور کلی؛ افراد",
+      "target_definition": "Menschen im Allgemeinen; Personen",
+      "source_examples": [
+        "مردم به غذا و آب نیاز دارند.",
+        "بسیاری از مردم در این شهر زندگی می‌کنند."
+      ],
+      "target_examples": [
+        "Menschen brauchen Nahrung und Wasser.",
+        "Viele Menschen leben in dieser Stadt."
+      ],
+      "synonyms": {
+        "source": [
+          "انسان‌ها",
+          "جمعیت"
+        ],
+        "target": [
+          "Menschen",
+          "Bevölkerung"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "حیوانات",
+          "اشیاء"
+        ],
+        "target": [
+          "Tiere",
+          "Objekte"
+        ]
+      },
+      "related_words": [
+        "person",
+        "population",
+        "community",
+        "nation"
+      ],
+      "frequency": 679620,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "because_0114_01__fa_de",
+      "word_id": "because_0114",
+      "sense_id": "because_0114_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "چون",
+      "target_word": "weil",
+      "phonetic": "/tʃun/",
+      "part_of_speech": "conjunction",
+      "level": "A1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "برای توضیح دلیل یا علت استفاده می‌شود",
+      "target_definition": "wird verwendet, um einen Grund oder eine Ursache zu erklären",
+      "source_examples": [
+        "من خوشحالم چون هوا آفتابی است.",
+        "او گریه کرد چون غمگین بود."
+      ],
+      "target_examples": [
+        "Ich bin glücklich, weil es sonnig ist.",
+        "Sie weinte, weil sie traurig war."
+      ],
+      "synonyms": {
+        "source": [
+          "از آنجا که",
+          "چرا که"
+        ],
+        "target": [
+          "da",
+          "weil"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "اگرچه",
+          "با وجود"
+        ],
+        "target": [
+          "obwohl",
+          "trotz"
+        ]
+      },
+      "related_words": [
+        "since",
+        "therefore",
+        "reason",
+        "because of"
+      ],
+      "frequency": 674954,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "little_0115_01__fa_de",
+      "word_id": "little_0115",
+      "sense_id": "little_0115_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "کوچک",
+      "target_word": "klein",
+      "phonetic": "/kuʧæk/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "کوچک در اندازه یا مقدار؛ جوان",
+      "target_definition": "klein in Größe oder Menge; jung",
+      "source_examples": [
+        "من یک سگ کوچک دارم.",
+        "آب کمی باقی مانده است."
+      ],
+      "target_examples": [
+        "Ich habe einen kleinen Hund.",
+        "Es ist wenig Wasser übrig."
+      ],
+      "synonyms": {
+        "source": [
+          "کوچک",
+          "ریز",
+          "جوان"
+        ],
+        "target": [
+          "klein",
+          "winzig",
+          "jung"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بزرگ",
+          "بسیار"
+        ],
+        "target": [
+          "groß",
+          "viel"
+        ]
+      },
+      "related_words": [
+        "small",
+        "tiny",
+        "slight",
+        "bit"
+      ],
+      "frequency": 665616,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "little_0115_02__fa_de",
+      "word_id": "little_0115",
+      "sense_id": "little_0115_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "کمی",
+      "target_word": "wenig",
+      "phonetic": "/kæmi/",
+      "part_of_speech": "determiner",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "مقدار کمی از چیزی (با اسم‌های ناشمردنی)",
+      "target_definition": "eine kleine Menge von etwas (mit unzählbaren Nomen)",
+      "source_examples": [
+        "من پول کمی دارم.",
+        "او غذای کمی می‌خورد."
+      ],
+      "target_examples": [
+        "Ich habe wenig Geld.",
+        "Sie isst wenig Essen."
+      ],
+      "synonyms": {
+        "source": [
+          "چند",
+          "کمی"
+        ],
+        "target": [
+          "etwas",
+          "ein bisschen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بسیار",
+          "مقدار زیادی"
+        ],
+        "target": [
+          "viel",
+          "eine Menge"
+        ]
+      },
+      "related_words": [
+        "small",
+        "tiny",
+        "slight",
+        "bit"
+      ],
+      "frequency": 665616,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "please_0116_01__fa_de",
+      "word_id": "please_0116",
+      "sense_id": "please_0116_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "لطفاً",
+      "target_word": "bitte",
+      "phonetic": "/lotfæn/",
+      "part_of_speech": "interjection",
+      "level": "A1",
+      "topic": "Communication",
+      "source_definition": "برای درخواست مؤدبانه یا پرسیدن چیزی استفاده می‌شود",
+      "target_definition": "wird verwendet, um eine höfliche Bitte zu stellen oder um etwas zu fragen",
+      "source_examples": [
+        "لطفاً به من کمک کن.",
+        "لطفاً بنشینید."
+      ],
+      "target_examples": [
+        "Bitte hilf mir.",
+        "Setzen Sie sich bitte."
+      ],
+      "synonyms": {
+        "source": [
+          "مهربانانه",
+          "اگر ممکن است"
+        ],
+        "target": [
+          "bitte",
+          "freundlicherweise"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "دستور دادن",
+          "خواستن"
+        ],
+        "target": [
+          "fordern",
+          "befehlen"
+        ]
+      },
+      "related_words": [
+        "pleasure",
+        "pleasant",
+        "kindly",
+        "satisfy"
+      ],
+      "frequency": 657147,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "love_0117_01__fa_de",
+      "word_id": "love_0117",
+      "sense_id": "love_0117_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "عاشق بودن",
+      "target_word": "lieben",
+      "phonetic": "/ɑʃeɣ budæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "احساس محبت یا علاقه عمیق به کسی یا چیزی",
+      "target_definition": "eine tiefe Zuneigung oder Vorliebe für jemanden oder etwas empfinden",
+      "source_examples": [
+        "من خانواده‌ام را دوست دارم.",
+        "او شکلات را دوست دارد."
+      ],
+      "target_examples": [
+        "Ich liebe meine Familie.",
+        "Sie liebt Schokolade."
+      ],
+      "synonyms": {
+        "source": [
+          "محبت داشتن",
+          "دوست داشتن"
+        ],
+        "target": [
+          "lieben",
+          "vergöttern",
+          "mögen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بیزار بودن",
+          "نفرت داشتن"
+        ],
+        "target": [
+          "hassen",
+          "verabscheuen"
+        ]
+      },
+      "related_words": [
+        "lover",
+        "lovely",
+        "beloved",
+        "affection"
+      ],
+      "frequency": 654135,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "love_0117_02__fa_de",
+      "word_id": "love_0117",
+      "sense_id": "love_0117_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "عشق",
+      "target_word": "Liebe",
+      "phonetic": "/eʃɣ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "احساس قوی محبت؛ علاقه یا لذت زیاد",
+      "target_definition": "ein starkes Gefühl der Zuneigung; großes Interesse oder Vergnügen",
+      "source_examples": [
+        "عشق در زندگی مهم است.",
+        "او عشق زیادی به موسیقی دارد."
+      ],
+      "target_examples": [
+        "Liebe ist wichtig im Leben.",
+        "Sie hat eine große Liebe zur Musik."
+      ],
+      "synonyms": {
+        "source": [
+          "محبت",
+          "علاقه",
+          "شیفتگی"
+        ],
+        "target": [
+          "Zuneigung",
+          "Hingabe",
+          "Leidenschaft"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "نفرت"
+        ],
+        "target": [
+          "Hass"
+        ]
+      },
+      "related_words": [
+        "lover",
+        "lovely",
+        "beloved",
+        "affection"
+      ],
+      "frequency": 654135,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "give_0118_01__fa_de",
+      "word_id": "give_0118",
+      "sense_id": "give_0118_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "بخشیدن",
+      "target_word": "geben",
+      "phonetic": "/bæxʃidæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Actions & Processes",
+      "source_definition": "مالکیت چیزی را به کسی منتقل کردن",
+      "target_definition": "den Besitz von etwas an jemanden übertragen",
+      "source_examples": [
+        "لطفاً کتاب را به من بده.",
+        "او به او هدیه داد."
+      ],
+      "target_examples": [
+        "Gib mir bitte das Buch.",
+        "Sie gab ihm ein Geschenk."
+      ],
+      "synonyms": {
+        "source": [
+          "بخشیدن",
+          "پیشنهاد دادن",
+          "تحویل دادن"
+        ],
+        "target": [
+          "schenken",
+          "anbieten",
+          "überreichen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "گرفتن",
+          "دریافت کردن",
+          "نگه داشتن"
+        ],
+        "target": [
+          "nehmen",
+          "erhalten",
+          "behalten"
+        ]
+      },
+      "related_words": [
+        "given",
+        "giver",
+        "donation",
+        "provide"
+      ],
+      "frequency": 642152,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "should_0119_01__fa_de",
+      "word_id": "should_0119",
+      "sense_id": "should_0119_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "باید (توصیه)",
+      "target_word": "sollte",
+      "phonetic": "/bɑjæd/",
+      "part_of_speech": "modal verb",
+      "level": "A1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "برای توصیه کردن یا بیان الزام استفاده می‌شود",
+      "target_definition": "wird verwendet, um Ratschläge zu geben oder eine Verpflichtung auszudrücken",
+      "source_examples": [
+        "تو باید بیشتر سبزیجات بخوری.",
+        "من باید الان بروم."
+      ],
+      "target_examples": [
+        "Du solltest mehr Gemüse essen.",
+        "Ich sollte jetzt gehen."
+      ],
+      "synonyms": {
+        "source": [
+          "باید",
+          "می‌بایست"
+        ],
+        "target": [
+          "sollte",
+          "muss"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "نباید"
+        ],
+        "target": [
+          "sollte nicht"
+        ]
+      },
+      "related_words": [
+        "shouldn't",
+        "ought",
+        "must",
+        "advice"
+      ],
+      "frequency": 639866,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "sorry_0120_01__fa_de",
+      "word_id": "sorry_0120",
+      "sense_id": "sorry_0120_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "متاسف",
+      "target_word": "leid",
+      "phonetic": "/motææsefe/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "احساس پشیمانی یا همدردی؛ برای عذرخواهی استفاده می‌شود",
+      "target_definition": "Bedauern oder Mitgefühl empfinden; als Entschuldigung verwendet",
+      "source_examples": [
+        "متاسفم که دیر آمدم.",
+        "برای او متاسفم."
+      ],
+      "target_examples": [
+        "Es tut mir leid, dass ich zu spät komme.",
+        "Er tut mir leid."
+      ],
+      "synonyms": {
+        "source": [
+          "پشیمان",
+          "متاسف"
+        ],
+        "target": [
+          "entschuldigend",
+          "reumütig"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بی‌پشیمانی",
+          "مغرور"
+        ],
+        "target": [
+          "unentschuldigend",
+          "stolz"
+        ]
+      },
+      "related_words": [
+        "sorry to",
+        "apology",
+        "regret",
+        "sympathy"
+      ],
+      "frequency": 634261,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "said_0121_01__fa_de",
+      "word_id": "said_0121",
+      "sense_id": "said_0121_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "گفت (گذشته)",
+      "target_word": "sagte",
+      "phonetic": "/ɡoft/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Communication",
+      "source_definition": "گذشتهٔ 'گفتن' – در کلمات بیان شده",
+      "target_definition": "Vergangenheit von 'sagen' – in Worten ausgedrückt",
+      "source_examples": [
+        "او سلام کرد.",
+        "او گفت خسته است."
+      ],
+      "target_examples": [
+        "Er sagte hallo.",
+        "Sie sagte, sie sei müde."
+      ],
+      "synonyms": {
+        "source": [
+          "بیان کرد",
+          "گفت"
+        ],
+        "target": [
+          "sagte",
+          "äußerte",
+          "erklärte"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "پنهان کرد",
+          "نگفت"
+        ],
+        "target": [
+          "verschwieg",
+          "unterdrückte"
+        ]
+      },
+      "related_words": [
+        "say",
+        "saying",
+        "speech",
+        "utter"
+      ],
+      "frequency": 632949,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "mean_0122_01__fa_de",
+      "word_id": "mean_0122",
+      "sense_id": "mean_0122_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "معنی دادن",
+      "target_word": "bedeuten",
+      "phonetic": "/mæ'ni dɑdæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Communication",
+      "source_definition": "معنی دادن یا قصد داشتن؛ انتقال معنا",
+      "target_definition": "bedeuten oder beabsichtigen; eine Bedeutung vermitteln",
+      "source_examples": [
+        "این کلمه چه معنی دارد؟",
+        "من قصد نداشتم به تو صدمه بزنم."
+      ],
+      "target_examples": [
+        "Was bedeutet dieses Wort?",
+        "Ich wollte dich nicht verletzen."
+      ],
+      "synonyms": {
+        "source": [
+          "معنی دادن",
+          "قصد داشتن"
+        ],
+        "target": [
+          "bedeuten",
+          "beabsichtigen",
+          "meinen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "اشتباه فهمیدن",
+          "گیج کردن"
+        ],
+        "target": [
+          "missverstehen",
+          "verwechseln"
+        ]
+      },
+      "related_words": [
+        "meaning",
+        "means",
+        "meant",
+        "signify",
+        "intend"
+      ],
+      "frequency": 626131,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "off_0123_01__fa_de",
+      "word_id": "off_0123",
+      "sense_id": "off_0123_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "از روی",
+      "target_word": "von",
+      "phonetic": "/æz ruje/",
+      "part_of_speech": "preposition",
+      "level": "A1",
+      "topic": "Prepositions & Directions",
+      "source_definition": "دور از یک مکان؛ از روی سطح برداشته شده؛ روشن نبودن",
+      "target_definition": "weg von einem Ort; von einer Oberfläche entfernt; nicht in Betrieb",
+      "source_examples": [
+        "پاهایت را از روی میز بردار.",
+        "چراغ را خاموش کن.",
+        "ما تعطیل هستیم."
+      ],
+      "target_examples": [
+        "Nimm deine Füße vom Tisch.",
+        "Mach das Licht aus.",
+        "Wir haben Dienstschluss."
+      ],
+      "synonyms": {
+        "source": [
+          "دور",
+          "خاموش",
+          "غیرفعال"
+        ],
+        "target": [
+          "weg",
+          "aus",
+          "außer Betrieb"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "روی",
+          "روشن",
+          "فعال"
+        ],
+        "target": [
+          "auf",
+          "an",
+          "in Betrieb"
+        ]
+      },
+      "related_words": [
+        "offside",
+        "offline",
+        "turn off",
+        "away"
+      ],
+      "frequency": 623312,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "am_0124_01__fa_de",
+      "word_id": "am_0124",
+      "sense_id": "am_0124_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "هستم",
+      "target_word": "bin",
+      "phonetic": "/hæstæm/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "اول شخص مفرد حال از 'بودن' – وجود داشتن یا دارای کیفیت بودن",
+      "target_definition": "erste Person Singular Präsens von 'sein' – existieren oder eine Eigenschaft haben",
+      "source_examples": [
+        "من یک دانشجو هستم.",
+        "من خوشحال هستم."
+      ],
+      "target_examples": [
+        "Ich bin ein Student.",
+        "Ich bin glücklich."
+      ],
+      "synonyms": {
+        "source": [
+          "وجود دارم",
+          "زندگی می‌کنم"
+        ],
+        "target": [
+          "existieren",
+          "leben"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "نیستم"
+        ],
+        "target": [
+          "bin nicht",
+          "sind nicht"
+        ]
+      },
+      "related_words": [
+        "be",
+        "is",
+        "are",
+        "was",
+        "were"
+      ],
+      "frequency": 619201,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "any_0125_01__fa_de",
+      "word_id": "any_0125",
+      "sense_id": "any_0125_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "هر",
+      "target_word": "irgendein",
+      "phonetic": "/hær/",
+      "part_of_speech": "determiner",
+      "level": "A1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "یک، چند یا هر مقدار؛ در سوالات و جملات منفی استفاده می‌شود",
+      "target_definition": "eins, einige oder jede Menge; in Fragen und Verneinungen verwendet",
+      "source_examples": [
+        "آیا پولی داری؟",
+        "من هیچ دوستی ندارم."
+      ],
+      "target_examples": [
+        "Hast du irgendwelches Geld?",
+        "Ich habe keine Freunde."
+      ],
+      "synonyms": {
+        "source": [
+          "چند",
+          "هر"
+        ],
+        "target": [
+          "einige",
+          "irgendein"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "هیچ",
+          "هیچ‌کدام"
+        ],
+        "target": [
+          "keine",
+          "kein"
+        ]
+      },
+      "related_words": [
+        "anything",
+        "anyone",
+        "anywhere",
+        "some"
+      ],
+      "frequency": 594507,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "two_0126_01__fa_de",
+      "word_id": "two_0126",
+      "sense_id": "two_0126_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "دو",
+      "target_word": "zwei",
+      "phonetic": "/do/",
+      "part_of_speech": "number",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "عدد ۲؛ یک بیشتر از یک",
+      "target_definition": "die Zahl 2; eins mehr als eins",
+      "source_examples": [
+        "من دو برادر دارم.",
+        "دو سیب کافی است."
+      ],
+      "target_examples": [
+        "Ich habe zwei Brüder.",
+        "Zwei Äpfel reichen."
+      ],
+      "synonyms": {
+        "source": [
+          "جفت",
+          "دو تا"
+        ],
+        "target": [
+          "Paar",
+          "zwei"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "هیچ",
+          "یک"
+        ],
+        "target": [
+          "keins",
+          "eins"
+        ]
+      },
+      "related_words": [
+        "twice",
+        "second",
+        "twofold",
+        "pair"
+      ],
+      "frequency": 594409,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "thank_0127_01__fa_de",
+      "word_id": "thank_0127",
+      "sense_id": "thank_0127_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "تشکر کردن",
+      "target_word": "danken",
+      "phonetic": "/tæʃækker kærdæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Communication",
+      "source_definition": "سپاسگزاری کردن از کسی",
+      "target_definition": "jemandem Dank ausdrücken",
+      "source_examples": [
+        "از کمک شما متشکرم.",
+        "او از او تشکر کرد."
+      ],
+      "target_examples": [
+        "Danke für deine Hilfe.",
+        "Sie dankte ihm."
+      ],
+      "synonyms": {
+        "source": [
+          "قدردانی کردن",
+          "سپاسگزاری"
+        ],
+        "target": [
+          "danken",
+          "anerkennen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "نادیده گرفتن",
+          "بی‌توجهی"
+        ],
+        "target": [
+          "ignorieren",
+          "missachten"
+        ]
+      },
+      "related_words": [
+        "thanks",
+        "thankful",
+        "appreciation",
+        "gratitude"
+      ],
+      "frequency": 590296,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "even_0128_01__fa_de",
+      "word_id": "even_0128",
+      "sense_id": "even_0128_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "حتی",
+      "target_word": "sogar",
+      "phonetic": "/hætti/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "برای تأکید بر چیزی شگفت‌انگیز یا افراطی استفاده می‌شود",
+      "target_definition": "wird verwendet, um etwas Überraschendes oder Extremes zu betonen",
+      "source_examples": [
+        "او حتی می‌تواند پنج زبان صحبت کند.",
+        "حتی بچه‌ها کمک کردند."
+      ],
+      "target_examples": [
+        "Sie kann sogar fünf Sprachen sprechen.",
+        "Sogar die Kinder halfen."
+      ],
+      "synonyms": {
+        "source": [
+          "همچنین",
+          "حتی"
+        ],
+        "target": [
+          "auch",
+          "inklusive",
+          "selbst"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "اگرچه",
+          "با وجود"
+        ],
+        "target": [
+          "obwohl",
+          "trotz"
+        ]
+      },
+      "related_words": [
+        "even if",
+        "even though",
+        "evenly",
+        "level",
+        "equal"
+      ],
+      "frequency": 576222,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "much_0129_01__fa_de",
+      "word_id": "much_0129",
+      "sense_id": "much_0129_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "بسیار",
+      "target_word": "viel",
+      "phonetic": "/besjɑr/",
+      "part_of_speech": "determiner",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "مقدار زیادی از چیزی (با اسم‌های ناشمردنی)",
+      "target_definition": "eine große Menge von etwas (mit unzählbaren Nomen)",
+      "source_examples": [
+        "من وقت زیادی ندارم.",
+        "چقدر هزینه دارد؟"
+      ],
+      "target_examples": [
+        "Ich habe nicht viel Zeit.",
+        "Wie viel kostet es?"
+      ],
+      "synonyms": {
+        "source": [
+          "بسیار",
+          "مقدار زیاد"
+        ],
+        "target": [
+          "viel",
+          "eine Menge"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "کم",
+          "چند"
+        ],
+        "target": [
+          "wenig",
+          "wenige"
+        ]
+      },
+      "related_words": [
+        "much better",
+        "so much",
+        "too much",
+        "a lot"
+      ],
+      "frequency": 569337,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "much_0129_02__fa_de",
+      "word_id": "much_0129",
+      "sense_id": "much_0129_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "خیلی",
+      "target_word": "sehr",
+      "phonetic": "/xeyli/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "به درجه یا میزان زیاد",
+      "target_definition": "in hohem Maße oder Umfang",
+      "source_examples": [
+        "خیلی ممنون.",
+        "من آن را خیلی دوست ندارم."
+      ],
+      "target_examples": [
+        "Vielen Dank.",
+        "Ich mag es nicht sehr."
+      ],
+      "synonyms": {
+        "source": [
+          "بسیار"
+        ],
+        "target": [
+          "sehr",
+          "äußerst"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "کم",
+          "اندکی"
+        ],
+        "target": [
+          "wenig",
+          "leicht"
+        ]
+      },
+      "related_words": [
+        "much better",
+        "so much",
+        "too much",
+        "a lot"
+      ],
+      "frequency": 569337,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "doing_0130_01__fa_de",
+      "word_id": "doing_0130",
+      "sense_id": "doing_0130_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "انجام دادن (حال)",
+      "target_word": "machend",
+      "phonetic": "/ændʒɑm dɑdæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Actions & Processes",
+      "source_definition": "حال استمراری 'انجام دادن' – انجام یک عمل",
+      "target_definition": "Partizip Präsens von 'tun/machen' – eine Handlung ausführen",
+      "source_examples": [
+        "چه کار می‌کنی؟",
+        "او در حال انجام تکالیفش است."
+      ],
+      "target_examples": [
+        "Was machst du?",
+        "Sie macht ihre Hausaufgaben."
+      ],
+      "synonyms": {
+        "source": [
+          "انجام‌دهنده",
+          "در حال اجرا"
+        ],
+        "target": [
+          "ausführend",
+          "erledigend"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بیکار",
+          "متوقف"
+        ],
+        "target": [
+          "untätig",
+          "gestoppt"
+        ]
+      },
+      "related_words": [
+        "do",
+        "does",
+        "did",
+        "done",
+        "perform"
+      ],
+      "frequency": 568193,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "sure_0131_01__fa_de",
+      "word_id": "sure_0131",
+      "sense_id": "sure_0131_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "مطمئن",
+      "target_word": "sicher",
+      "phonetic": "/motmæen/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "با اعتماد به نفس و مطمئن درباره چیزی",
+      "target_definition": "zuversichtlich und sicher in Bezug auf etwas",
+      "source_examples": [
+        "مطمئنم که او درست می‌گوید.",
+        "آیا مطمئنی؟"
+      ],
+      "target_examples": [
+        "Ich bin sicher, dass er recht hat.",
+        "Bist du sicher?"
+      ],
+      "synonyms": {
+        "source": [
+          "معین",
+          "مطمئن"
+        ],
+        "target": [
+          "gewiss",
+          "zuversichtlich",
+          "sicher"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "نامطمئن",
+          "مشکوک"
+        ],
+        "target": [
+          "unsicher",
+          "zweifelhaft"
+        ]
+      },
+      "related_words": [
+        "surely",
+        "sure thing",
+        "assurance",
+        "certain"
+      ],
+      "frequency": 546535,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "thing_0132_01__fa_de",
+      "word_id": "thing_0132",
+      "sense_id": "thing_0132_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "چیز",
+      "target_word": "Ding",
+      "phonetic": "/tʃiz/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Materials & Objects",
+      "source_definition": "یک شیء، مورد یا مفهوم؛ یک مسئله",
+      "target_definition": "ein Gegenstand, ein Objekt oder ein Konzept; eine Angelegenheit",
+      "source_examples": [
+        "آن چیز چیست؟",
+        "کارهای زیادی برای انجام دادن دارم."
+      ],
+      "target_examples": [
+        "Was ist das für ein Ding?",
+        "Ich habe viele Dinge zu tun."
+      ],
+      "synonyms": {
+        "source": [
+          "شیء",
+          "مورد",
+          "موضوع"
+        ],
+        "target": [
+          "Objekt",
+          "Gegenstand",
+          "Angelegenheit"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "هیچ",
+          "عدم"
+        ],
+        "target": [
+          "nichts",
+          "Abwesenheit"
+        ]
+      },
+      "related_words": [
+        "anything",
+        "something",
+        "nothing",
+        "object"
+      ],
+      "frequency": 535354,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "these_0133_01__fa_de",
+      "word_id": "these_0133",
+      "sense_id": "these_0133_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "این‌ها",
+      "target_word": "diese",
+      "phonetic": "/inhɑ/",
+      "part_of_speech": "determiner",
+      "level": "A1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "جمع 'این' – اشاره به چیزهای خاص نزدیک گوینده",
+      "target_definition": "Plural von 'dieser' – bezieht sich auf bestimmte Dinge in der Nähe des Sprechers",
+      "source_examples": [
+        "این کتاب‌ها مال من هستند.",
+        "من این گل‌ها را دوست دارم."
+      ],
+      "target_examples": [
+        "Diese Bücher gehören mir.",
+        "Ich mag diese Blumen."
+      ],
+      "synonyms": {
+        "source": [
+          "این‌ها"
+        ],
+        "target": [
+          "die hier"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "آن‌ها"
+        ],
+        "target": [
+          "jene"
+        ]
+      },
+      "related_words": [
+        "this",
+        "these",
+        "those",
+        "here"
+      ],
+      "frequency": 524478,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "help_0134_01__fa_de",
+      "word_id": "help_0134",
+      "sense_id": "help_0134_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "کمک کردن",
+      "target_word": "helfen",
+      "phonetic": "/komæk kærdæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Actions & Processes",
+      "source_definition": "به کسی کمک یا پشتیبانی کردن",
+      "target_definition": "jemandem Hilfe oder Unterstützung geben",
+      "source_examples": [
+        "می‌توانی به من کمک کنی؟",
+        "ما به هم کمک می‌کنیم."
+      ],
+      "target_examples": [
+        "Kannst du mir helfen?",
+        "Wir helfen einander."
+      ],
+      "synonyms": {
+        "source": [
+          "یاری کردن",
+          "پشتیبانی کردن"
+        ],
+        "target": [
+          "unterstützen",
+          "behilflich sein"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "مانع شدن",
+          "مزاحمت ایجاد کردن"
+        ],
+        "target": [
+          "behindern",
+          "verhindern"
+        ]
+      },
+      "related_words": [
+        "helpful",
+        "helpless",
+        "assistance",
+        "support"
+      ],
+      "frequency": 518511,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "help_0134_02__fa_de",
+      "word_id": "help_0134",
+      "sense_id": "help_0134_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "کمک",
+      "target_word": "Hilfe",
+      "phonetic": "/komæk/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Actions & Processes",
+      "source_definition": "عمل کمک یا یاری",
+      "target_definition": "die Handlung des Helfens oder Unterstützung",
+      "source_examples": [
+        "من به کمک نیاز دارم.",
+        "از کمک شما متشکرم."
+      ],
+      "target_examples": [
+        "Ich brauche Hilfe.",
+        "Danke für deine Hilfe."
+      ],
+      "synonyms": {
+        "source": [
+          "کمک",
+          "یاری"
+        ],
+        "target": [
+          "Hilfe",
+          "Unterstützung"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "مانع",
+          "مزاحمت"
+        ],
+        "target": [
+          "Hindernis",
+          "Behinderung"
+        ]
+      },
+      "related_words": [
+        "helpful",
+        "helpless",
+        "assistance",
+        "support"
+      ],
+      "frequency": 518511,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "first_0135_01__fa_de",
+      "word_id": "first_0135",
+      "sense_id": "first_0135_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "اول",
+      "target_word": "erste",
+      "phonetic": "/ævæl/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "قبل از همه‌ی دیگران؛ ابتدایی",
+      "target_definition": "vor allen anderen kommend; anfänglich",
+      "source_examples": [
+        "ژانویه اولین ماه است.",
+        "او را برای اولین بار دیدم."
+      ],
+      "target_examples": [
+        "Der Januar ist der erste Monat.",
+        "Ich traf sie zum ersten Mal."
+      ],
+      "synonyms": {
+        "source": [
+          "ابتدا",
+          "اصلی",
+          "نخستین"
+        ],
+        "target": [
+          "anfänglich",
+          "primär",
+          "vorderste"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "آخرین",
+          "پایانی"
+        ],
+        "target": [
+          "letzte",
+          "endgültig"
+        ]
+      },
+      "related_words": [
+        "firstly",
+        "firstborn",
+        "first class",
+        "initial"
+      ],
+      "frequency": 506597,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "first_0135_02__fa_de",
+      "word_id": "first_0135",
+      "sense_id": "first_0135_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "اول",
+      "target_word": "zuerst",
+      "phonetic": "/ævæl/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "قبل از هر چیز دیگر؛ برای اولین بار",
+      "target_definition": "vor allem anderen; zum ersten Mal",
+      "source_examples": [
+        "اول، به چپ بپیچ.",
+        "اولین بار او را در پاریس دیدم."
+      ],
+      "target_examples": [
+        "Zuerst links abbiegen.",
+        "Ich traf ihn erstmals in Paris."
+      ],
+      "synonyms": {
+        "source": [
+          "ابتدا",
+          "در ابتدا"
+        ],
+        "target": [
+          "zuerst",
+          "anfangs"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "در پایان",
+          "نهایتاً"
+        ],
+        "target": [
+          "zuletzt",
+          "schließlich"
+        ]
+      },
+      "related_words": [
+        "firstly",
+        "firstborn",
+        "first class",
+        "initial"
+      ],
+      "frequency": 506597,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "into_0136_01__fa_de",
+      "word_id": "into_0136",
+      "sense_id": "into_0136_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "به درون",
+      "target_word": "in (hinein)",
+      "phonetic": "/be derun/",
+      "part_of_speech": "preposition",
+      "level": "A1",
+      "topic": "Prepositions & Directions",
+      "source_definition": "بیانگر حرکت به داخل چیزی",
+      "target_definition": "zeigt Bewegung ins Innere von etwas an",
+      "source_examples": [
+        "او به اتاق رفت.",
+        "او پول را در جیبش گذاشت."
+      ],
+      "target_examples": [
+        "Sie ging in den Raum hinein.",
+        "Er steckte das Geld in die Tasche."
+      ],
+      "synonyms": {
+        "source": [
+          "داخل",
+          "به درون"
+        ],
+        "target": [
+          "in",
+          "innerhalb"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بیرون از",
+          "خارج از"
+        ],
+        "target": [
+          "aus",
+          "außerhalb"
+        ]
+      },
+      "related_words": [
+        "inside",
+        "within",
+        "into place",
+        "toward"
+      ],
+      "frequency": 499706,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "anything_0137_01__fa_de",
+      "word_id": "anything_0137",
+      "sense_id": "anything_0137_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "هر چیزی",
+      "target_word": "irgendetwas",
+      "phonetic": "/hær tʃizi/",
+      "part_of_speech": "pronoun",
+      "level": "A1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "هر چیزی؛ در سوالات و جملات منفی استفاده می‌شود",
+      "target_definition": "irgendeine Sache; in Fragen und Verneinungen verwendet",
+      "source_examples": [
+        "آیا چیزی خریدی؟",
+        "من هیچ چیزی نمی‌دانم."
+      ],
+      "target_examples": [
+        "Hast du etwas gekauft?",
+        "Ich weiß nichts."
+      ],
+      "synonyms": {
+        "source": [
+          "هر چیز",
+          "هرچه"
+        ],
+        "target": [
+          "irgendetwas",
+          "was auch immer"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "هیچ"
+        ],
+        "target": [
+          "nichts"
+        ]
+      },
+      "related_words": [
+        "anything else",
+        "everything",
+        "nothing",
+        "whatever"
+      ],
+      "frequency": 497858,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "still_0138_01__fa_de",
+      "word_id": "still_0138",
+      "sense_id": "still_0138_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "هنوز",
+      "target_word": "noch",
+      "phonetic": "/hænuz/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "تا به حال؛ با این وجود",
+      "target_definition": "bis einschließlich der gegenwärtigen Zeit; dennoch",
+      "source_examples": [
+        "هنوز منتظر هستم.",
+        "هنوز باران می‌بارد."
+      ],
+      "target_examples": [
+        "Ich warte immer noch.",
+        "Es regnet immer noch."
+      ],
+      "synonyms": {
+        "source": [
+          "هنوز",
+          "با این حال",
+          "با وجود"
+        ],
+        "target": [
+          "noch",
+          "dennoch",
+          "allerdings"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "قبلاً",
+          "دیگر نه"
+        ],
+        "target": [
+          "bereits",
+          "nicht mehr"
+        ]
+      },
+      "related_words": [
+        "still yet",
+        "nevertheless",
+        "yet",
+        "motionless"
+      ],
+      "frequency": 495161,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

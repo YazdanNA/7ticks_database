@@ -1,0 +1,172 @@
+{
+  "box_id": "box_000802",
+  "title": "Sports",
+  "language_pair": "en_de",
+  "category": "by_topic",
+  "level": null,
+  "topic": "Sports",
+  "part_number": 1,
+  "card_count": 3,
+  "created_at": "2026-06-21T10:39:58.855853+00:00",
+  "cards": [
+    {
+      "card_id": "race_1174_01__en_de",
+      "word_id": "race_1174",
+      "sense_id": "race_1174_01",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "race",
+      "target_word": "Rennen",
+      "phonetic": "/reɪs/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Sports",
+      "source_definition": "a competition of speed",
+      "target_definition": "ein Wettbewerb der Geschwindigkeit",
+      "source_examples": [
+        "He won the race."
+      ],
+      "target_examples": [
+        "Er gewann das Rennen."
+      ],
+      "synonyms": {
+        "source": [
+          "contest",
+          "competition"
+        ],
+        "target": [
+          "Wettkampf",
+          "Wettrennen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "walk",
+          "stroll"
+        ],
+        "target": [
+          "Spaziergang",
+          "Gehen"
+        ]
+      },
+      "related_words": [
+        "racer",
+        "racing",
+        "competition"
+      ],
+      "frequency": 33324,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "race_1174_02__en_de",
+      "word_id": "race_1174",
+      "sense_id": "race_1174_02",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "race",
+      "target_word": "Rasse",
+      "phonetic": "/reɪs/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Sports",
+      "source_definition": "a group of people sharing common physical characteristics (ethnicity)",
+      "target_definition": "eine Gruppe von Menschen mit gemeinsamen körperlichen Merkmalen (Ethnie)",
+      "source_examples": [
+        "People of all races are welcome."
+      ],
+      "target_examples": [
+        "Menschen aller Rassen sind willkommen."
+      ],
+      "synonyms": {
+        "source": [
+          "ethnicity",
+          "origin"
+        ],
+        "target": [
+          "Ethnie",
+          "Herkunft"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "individual",
+          "person"
+        ],
+        "target": [
+          "Einzelperson",
+          "Mensch"
+        ]
+      },
+      "related_words": [
+        "racer",
+        "racing",
+        "competition"
+      ],
+      "frequency": 33324,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "race_1174_03__en_de",
+      "word_id": "race_1174",
+      "sense_id": "race_1174_03",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "race",
+      "target_word": "rennen",
+      "phonetic": "/reɪs/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Sports",
+      "source_definition": "to compete in a race; to move swiftly",
+      "target_definition": "an einem Rennen teilnehmen; sich schnell bewegen",
+      "source_examples": [
+        "They raced to the finish line."
+      ],
+      "target_examples": [
+        "Sie rannten zur Ziellinie."
+      ],
+      "synonyms": {
+        "source": [
+          "compete",
+          "hurry"
+        ],
+        "target": [
+          "wetteifern",
+          "eilen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "walk",
+          "amble"
+        ],
+        "target": [
+          "gehen",
+          "schlendern"
+        ]
+      },
+      "related_words": [
+        "racer",
+        "racing",
+        "competition"
+      ],
+      "frequency": 33324,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

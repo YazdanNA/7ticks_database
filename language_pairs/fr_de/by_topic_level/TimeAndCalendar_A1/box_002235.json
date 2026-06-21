@@ -1,0 +1,2737 @@
+{
+  "box_id": "box_002235",
+  "title": "Time & Calendar A1 Part 1",
+  "language_pair": "fr_de",
+  "category": "by_topic_level",
+  "level": "A1",
+  "topic": "Time & Calendar",
+  "part_number": 1,
+  "card_count": 50,
+  "created_at": "2026-06-21T10:40:00.284256+00:00",
+  "cards": [
+    {
+      "card_id": "just_0035_01__fr_de",
+      "word_id": "just_0035",
+      "sense_id": "just_0035_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "juste",
+      "target_word": "gerade (eben)",
+      "phonetic": "/ʒyst/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "seulement; très récemment; exactement; simplement",
+      "target_definition": "nur; vor kurzem; genau; einfach",
+      "source_examples": [
+        "Je viens d'arriver.",
+        "Fais-le simplement."
+      ],
+      "target_examples": [
+        "Ich bin gerade angekommen.",
+        "Mach es einfach."
+      ],
+      "synonyms": {
+        "source": [
+          "seulement",
+          "récemment",
+          "exactement",
+          "simplement"
+        ],
+        "target": [
+          "nur",
+          "kürzlich",
+          "genau",
+          "einfach"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "injuste",
+          "injustement"
+        ],
+        "target": [
+          "ungerecht",
+          "unfair"
+        ]
+      },
+      "related_words": [
+        "justly",
+        "justice",
+        "adjust"
+      ],
+      "frequency": 2538768,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "now_0050_01__fr_de",
+      "word_id": "now_0050",
+      "sense_id": "now_0050_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "maintenant",
+      "target_word": "jetzt",
+      "phonetic": "/mɛ̃.tə.nɑ̃/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "au moment présent; immédiatement",
+      "target_definition": "im gegenwärtigen Moment; sofort",
+      "source_examples": [
+        "Je suis occupé maintenant.",
+        "Fais-le maintenant !"
+      ],
+      "target_examples": [
+        "Ich bin jetzt beschäftigt.",
+        "Mach es jetzt!"
+      ],
+      "synonyms": {
+        "source": [
+          "actuellement",
+          "immédiatement",
+          "présentement"
+        ],
+        "target": [
+          "gegenwärtig",
+          "sofort",
+          "eben"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "plus tard",
+          "alors"
+        ],
+        "target": [
+          "später",
+          "dann"
+        ]
+      },
+      "related_words": [
+        "nowadays",
+        "right now",
+        "just now"
+      ],
+      "frequency": 1768245,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "when_0072_01__fr_de",
+      "word_id": "when_0072",
+      "sense_id": "when_0072_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "quand",
+      "target_word": "wann",
+      "phonetic": "/kɑ̃/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "à quel moment; utilisé dans les questions et les propositions relatives",
+      "target_definition": "zu welcher Zeit; in Fragen und Relativsätzen verwendet",
+      "source_examples": [
+        "Quand est ton anniversaire ?",
+        "Je me souviens quand nous nous sommes rencontrés."
+      ],
+      "target_examples": [
+        "Wann hast du Geburtstag?",
+        "Ich erinnere mich, wann wir uns trafen."
+      ],
+      "synonyms": {
+        "source": [
+          "à quel moment",
+          "quand"
+        ],
+        "target": [
+          "zu welcher Zeit",
+          "sobald"
+        ]
+      },
+      "antonyms": {
+        "source": [],
+        "target": []
+      },
+      "related_words": [
+        "whenever",
+        "since",
+        "then"
+      ],
+      "frequency": 1184778,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "time_0076_01__fr_de",
+      "word_id": "time_0076",
+      "sense_id": "time_0076_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "temps",
+      "target_word": "Zeit",
+      "phonetic": "/tɑ̃/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "la durée mesurée des événements; un moment précis",
+      "target_definition": "die gemessene Dauer von Ereignissen; ein bestimmter Moment",
+      "source_examples": [
+        "Quelle heure est-il ?",
+        "Je n'ai pas le temps."
+      ],
+      "target_examples": [
+        "Wie spät ist es?",
+        "Ich habe keine Zeit."
+      ],
+      "synonyms": {
+        "source": [
+          "moment",
+          "période",
+          "ère"
+        ],
+        "target": [
+          "Moment",
+          "Zeitraum",
+          "Ära"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "intemporalité"
+        ],
+        "target": [
+          "Zeitlosigkeit"
+        ]
+      },
+      "related_words": [
+        "timely",
+        "timeout",
+        "today"
+      ],
+      "frequency": 1117449,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "then_0086_01__fr_de",
+      "word_id": "then_0086",
+      "sense_id": "then_0086_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "puis",
+      "target_word": "dann",
+      "phonetic": "/pɥi/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "à ce moment-là; ensuite; par conséquent",
+      "target_definition": "zu dieser Zeit; dann; folglich",
+      "source_examples": [
+        "J'ai dîné, puis j'ai regardé la télé.",
+        "Si tu es fatigué, alors repose-toi."
+      ],
+      "target_examples": [
+        "Ich aß zu Abend, dann sah ich fern.",
+        "Wenn du müde bist, dann ruhe dich aus."
+      ],
+      "synonyms": {
+        "source": [
+          "ensuite",
+          "après",
+          "donc"
+        ],
+        "target": [
+          "danach",
+          "als nächstes",
+          "also"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "maintenant",
+          "avant"
+        ],
+        "target": [
+          "jetzt",
+          "vorher"
+        ]
+      },
+      "related_words": [
+        "thence",
+        "after",
+        "since"
+      ],
+      "frequency": 985863,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "never_0109_01__fr_de",
+      "word_id": "never_0109",
+      "sense_id": "never_0109_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "jamais",
+      "target_word": "nie",
+      "phonetic": "/ʒa.mɛ/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "à aucun moment; jamais",
+      "target_definition": "zu keiner Zeit; niemals",
+      "source_examples": [
+        "Je ne suis jamais allé en France.",
+        "N'abandonne jamais."
+      ],
+      "target_examples": [
+        "Ich war nie in Frankreich.",
+        "Gib niemals auf."
+      ],
+      "synonyms": {
+        "source": [
+          "jamais",
+          "aucunement"
+        ],
+        "target": [
+          "nie",
+          "niemals"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "toujours",
+          "pour toujours"
+        ],
+        "target": [
+          "immer",
+          "ewig"
+        ]
+      },
+      "related_words": [
+        "nevermore",
+        "nevertheless",
+        "ever",
+        "not ever"
+      ],
+      "frequency": 728075,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "still_0138_01__fr_de",
+      "word_id": "still_0138",
+      "sense_id": "still_0138_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "encore",
+      "target_word": "noch",
+      "phonetic": "/ɑ̃.kɔʁ/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "jusqu'à maintenant; néanmoins",
+      "target_definition": "bis einschließlich der gegenwärtigen Zeit; dennoch",
+      "source_examples": [
+        "J'attends encore.",
+        "Il pleut encore."
+      ],
+      "target_examples": [
+        "Ich warte immer noch.",
+        "Es regnet immer noch."
+      ],
+      "synonyms": {
+        "source": [
+          "encore",
+          "cependant",
+          "toujours"
+        ],
+        "target": [
+          "noch",
+          "dennoch",
+          "allerdings"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "déjà",
+          "ne ... plus"
+        ],
+        "target": [
+          "bereits",
+          "nicht mehr"
+        ]
+      },
+      "related_words": [
+        "still yet",
+        "nevertheless",
+        "yet",
+        "motionless"
+      ],
+      "frequency": 495161,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "day_0144_01__fr_de",
+      "word_id": "day_0144",
+      "sense_id": "day_0144_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "jour",
+      "target_word": "Tag",
+      "phonetic": "/ʒuʁ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "une période de 24 heures; aussi la journée",
+      "target_definition": "ein Zeitraum von 24 Stunden; auch Tagsüber",
+      "source_examples": [
+        "Je le vois tous les jours.",
+        "C'est une belle journée."
+      ],
+      "target_examples": [
+        "Ich sehe ihn jeden Tag.",
+        "Es ist ein schöner Tag."
+      ],
+      "synonyms": {
+        "source": [
+          "journée",
+          "date"
+        ],
+        "target": [
+          "Tag",
+          "Tageszeit"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "nuit"
+        ],
+        "target": [
+          "Nacht"
+        ]
+      },
+      "related_words": [
+        "daily",
+        "daylight",
+        "today",
+        "date"
+      ],
+      "frequency": 478964,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "again_0146_01__fr_de",
+      "word_id": "again_0146",
+      "sense_id": "again_0146_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "encore",
+      "target_word": "wieder",
+      "phonetic": "/ɑ̃.kɔʁ/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "une fois de plus; une autre fois",
+      "target_definition": "noch einmal; ein weiteres Mal",
+      "source_examples": [
+        "Répète, s'il te plaît.",
+        "Je reviendrai demain."
+      ],
+      "target_examples": [
+        "Bitte sag es noch einmal.",
+        "Ich werde morgen wiederkommen."
+      ],
+      "synonyms": {
+        "source": [
+          "encore une fois",
+          "à nouveau"
+        ],
+        "target": [
+          "noch einmal",
+          "erneut"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "jamais",
+          "une fois"
+        ],
+        "target": [
+          "nie",
+          "einmal"
+        ]
+      },
+      "related_words": [
+        "again and again",
+        "repeatedly",
+        "once more",
+        "anew"
+      ],
+      "frequency": 461474,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "night_0159_01__fr_de",
+      "word_id": "night_0159",
+      "sense_id": "night_0159_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "nuit",
+      "target_word": "Nacht",
+      "phonetic": "/nɥi/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "la période d'obscurité entre le coucher et le lever du soleil",
+      "target_definition": "die Zeit der Dunkelheit zwischen Sonnenuntergang und Sonnenaufgang",
+      "source_examples": [
+        "Je dors la nuit.",
+        "C'était une nuit sombre."
+      ],
+      "target_examples": [
+        "Ich schlafe nachts.",
+        "Es war eine dunkle Nacht."
+      ],
+      "synonyms": {
+        "source": [
+          "nuit",
+          "obscurité"
+        ],
+        "target": [
+          "Nachtzeit",
+          "Dunkelheit"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "jour",
+          "lumière"
+        ],
+        "target": [
+          "Tag",
+          "Tageslicht"
+        ]
+      },
+      "related_words": [
+        "nightly",
+        "tonight",
+        "midnight"
+      ],
+      "frequency": 435343,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "last_0166_01__fr_de",
+      "word_id": "last_0166",
+      "sense_id": "last_0166_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "dernier",
+      "target_word": "letzte",
+      "phonetic": "/dɛʁ.nje/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "venant après tous les autres; final; le plus récent",
+      "target_definition": "nach allen anderen kommend; letzter; jüngst",
+      "source_examples": [
+        "C'est le dernier jour d'école.",
+        "Je l'ai vu la semaine dernière."
+      ],
+      "target_examples": [
+        "Das ist der letzte Schultag.",
+        "Ich habe ihn letzte Woche gesehen."
+      ],
+      "synonyms": {
+        "source": [
+          "final",
+          "ultime",
+          "dernier"
+        ],
+        "target": [
+          "letzte",
+          "endgültig",
+          "aktuellste"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "premier",
+          "initial"
+        ],
+        "target": [
+          "erste",
+          "anfänglich"
+        ]
+      },
+      "related_words": [
+        "lastly",
+        "last but not least"
+      ],
+      "frequency": 409312,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "always_0172_01__fr_de",
+      "word_id": "always_0172",
+      "sense_id": "always_0172_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "toujours",
+      "target_word": "immer",
+      "phonetic": "/tu.ʒuʁ/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "à tout moment; pour toujours",
+      "target_definition": "zu allen Zeiten; für immer",
+      "source_examples": [
+        "Je me réveille toujours tôt.",
+        "Elle m'aide toujours."
+      ],
+      "target_examples": [
+        "Ich wache immer früh auf.",
+        "Sie hilft mir immer."
+      ],
+      "synonyms": {
+        "source": [
+          "pour toujours",
+          "chaque fois",
+          "constamment"
+        ],
+        "target": [
+          "für immer",
+          "jedes Mal",
+          "ständig"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "jamais",
+          "parfois",
+          "rarement"
+        ],
+        "target": [
+          "nie",
+          "manchmal",
+          "selten"
+        ]
+      },
+      "related_words": [
+        "always-on",
+        "everlasting",
+        "permanent"
+      ],
+      "frequency": 391777,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "years_0177_01__fr_de",
+      "word_id": "years_0177",
+      "sense_id": "years_0177_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "ans",
+      "target_word": "Jahre",
+      "phonetic": "/ɑ̃/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "pluriel de an – périodes de 365 jours",
+      "target_definition": "Plural von Jahr – Zeiträume von 365 Tagen",
+      "source_examples": [
+        "J'ai 20 ans.",
+        "Nous y avons vécu pendant de nombreuses années."
+      ],
+      "target_examples": [
+        "Ich bin 20 Jahre alt.",
+        "Wir haben dort viele Jahre gelebt."
+      ],
+      "synonyms": {
+        "source": [
+          "ans",
+          "années"
+        ],
+        "target": [
+          "Jahre",
+          "Jahreszeiten"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "mois",
+          "jours"
+        ],
+        "target": [
+          "Monate",
+          "Tage"
+        ]
+      },
+      "related_words": [
+        "year",
+        "yearly",
+        "anniversary"
+      ],
+      "frequency": 373813,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "ever_0187_01__fr_de",
+      "word_id": "ever_0187",
+      "sense_id": "ever_0187_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "jamais (dans le sens 'déjà')",
+      "target_word": "jemals",
+      "phonetic": "/ʒa.mɛ/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "à tout moment; utilisé dans les questions et négations",
+      "target_definition": "zu irgendeiner Zeit; in Fragen und Verneinungen verwendet",
+      "source_examples": [
+        "Es-tu jamais allé à Londres ?",
+        "Je ne pense pas que j'oublierai jamais."
+      ],
+      "target_examples": [
+        "Warst du jemals in London?",
+        "Ich denke nicht, dass ich es jemals vergessen werde."
+      ],
+      "synonyms": {
+        "source": [
+          "jamais",
+          "en tout cas"
+        ],
+        "target": [
+          "jemals",
+          "in jedem Fall"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "jamais (sens négatif)"
+        ],
+        "target": [
+          "nie"
+        ]
+      },
+      "related_words": [
+        "forever",
+        "however",
+        "whenever"
+      ],
+      "frequency": 342727,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "today_0225_01__fr_de",
+      "word_id": "today_0225",
+      "sense_id": "today_0225_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "aujourd'hui",
+      "target_word": "heute",
+      "phonetic": "/o.ʒuʁ.dɥi/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "ce jour même",
+      "target_definition": "am heutigen Tag",
+      "source_examples": [
+        "J'ai une réunion aujourd'hui.",
+        "Aujourd'hui est un bon jour."
+      ],
+      "target_examples": [
+        "Ich habe heute ein Meeting.",
+        "Heute ist ein guter Tag."
+      ],
+      "synonyms": {
+        "source": [
+          "aujourd'hui",
+          "ce jour"
+        ],
+        "target": [
+          "heute",
+          "dieser Tag"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "hier",
+          "demain"
+        ],
+        "target": [
+          "gestern",
+          "morgen"
+        ]
+      },
+      "related_words": [
+        "today's",
+        "now",
+        "present"
+      ],
+      "frequency": 285406,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "next_0242_01__fr_de",
+      "word_id": "next_0242",
+      "sense_id": "next_0242_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "prochain",
+      "target_word": "nächste",
+      "phonetic": "/pʁɔ.ʃɛ̃/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "venant immédiatement après; le plus proche dans le temps ou l'ordre",
+      "target_definition": "unmittelbar folgend; am nächsten in Zeit oder Reihenfolge",
+      "source_examples": [
+        "Je te verrai la semaine prochaine.",
+        "Prends le prochain tournant."
+      ],
+      "target_examples": [
+        "Ich sehe dich nächste Woche.",
+        "Nimm die nächste Abzweigung."
+      ],
+      "synonyms": {
+        "source": [
+          "prochain",
+          "suivant"
+        ],
+        "target": [
+          "folgend",
+          "danach",
+          "nächste"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "précédent",
+          "dernier"
+        ],
+        "target": [
+          "vorherige",
+          "letzte"
+        ]
+      },
+      "related_words": [
+        "next to",
+        "near",
+        "following"
+      ],
+      "frequency": 257757,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "morning_0259_01__fr_de",
+      "word_id": "morning_0259",
+      "sense_id": "morning_0259_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "matin",
+      "target_word": "Morgen",
+      "phonetic": "/ma.tɛ̃/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "la première partie de la journée du lever du soleil à midi",
+      "target_definition": "der frühe Teil des Tages von Sonnenaufgang bis Mittag",
+      "source_examples": [
+        "Je bois du café tous les matins.",
+        "Bonjour !"
+      ],
+      "target_examples": [
+        "Ich trinke jeden Morgen Kaffee.",
+        "Guten Morgen!"
+      ],
+      "synonyms": {
+        "source": [
+          "matinée",
+          "avant-midi"
+        ],
+        "target": [
+          "Vormittag",
+          "Morgenstunde"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "soir",
+          "nuit"
+        ],
+        "target": [
+          "Abend",
+          "Nacht"
+        ]
+      },
+      "related_words": [
+        "morning",
+        "good morning",
+        "early"
+      ],
+      "frequency": 234014,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "already_0270_01__fr_de",
+      "word_id": "already_0270",
+      "sense_id": "already_0270_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "déjà",
+      "target_word": "schon",
+      "phonetic": "/de.ʒa/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "avant maintenant ou avant un moment précis",
+      "target_definition": "vor jetzt oder vor einer bestimmten Zeit",
+      "source_examples": [
+        "J'ai déjà mangé.",
+        "Elle est déjà là."
+      ],
+      "target_examples": [
+        "Ich habe schon gegessen.",
+        "Sie ist schon hier."
+      ],
+      "synonyms": {
+        "source": [
+          "précédemment",
+          "auparavant"
+        ],
+        "target": [
+          "vorher",
+          "zuvor"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "pas encore",
+          "plus tard"
+        ],
+        "target": [
+          "noch nicht",
+          "später"
+        ]
+      },
+      "related_words": [
+        "already",
+        "yet",
+        "previously"
+      ],
+      "frequency": 223003,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "once_0278_01__fr_de",
+      "word_id": "once_0278",
+      "sense_id": "once_0278_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "une fois",
+      "target_word": "einmal",
+      "phonetic": "/yn fwa/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "une fois; à un moment dans le passé",
+      "target_definition": "ein Mal; irgendwann in der Vergangenheit",
+      "source_examples": [
+        "Je suis allé à Paris une fois.",
+        "Il a vécu en Allemagne une fois."
+      ],
+      "target_examples": [
+        "Ich war einmal in Paris.",
+        "Er lebte einmal in Deutschland."
+      ],
+      "synonyms": {
+        "source": [
+          "une fois",
+          "autrefois"
+        ],
+        "target": [
+          "ein Mal",
+          "früher"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "jamais",
+          "plusieurs fois"
+        ],
+        "target": [
+          "nie",
+          "mehrmals"
+        ]
+      },
+      "related_words": [
+        "once more",
+        "one time",
+        "formerly"
+      ],
+      "frequency": 209308,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "yet_0295_01__fr_de",
+      "word_id": "yet_0295",
+      "sense_id": "yet_0295_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "encore",
+      "target_word": "noch",
+      "phonetic": "/ɑ̃.kɔʁ/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "jusqu'à maintenant; néanmoins",
+      "target_definition": "bis jetzt; dennoch",
+      "source_examples": [
+        "Je n'ai pas encore fini.",
+        "Elle est jeune, mais très intelligente."
+      ],
+      "target_examples": [
+        "Ich habe noch nicht fertig.",
+        "Sie ist jung, doch sehr klug."
+      ],
+      "synonyms": {
+        "source": [
+          "encore",
+          "cependant"
+        ],
+        "target": [
+          "noch",
+          "jedoch"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "déjà",
+          "alors"
+        ],
+        "target": [
+          "schon",
+          "dann"
+        ]
+      },
+      "related_words": [
+        "yet to",
+        "still",
+        "nevertheless"
+      ],
+      "frequency": 200667,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "days_0300_01__fr_de",
+      "word_id": "days_0300",
+      "sense_id": "days_0300_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "jours",
+      "target_word": "Tage",
+      "phonetic": "/ʒuʁ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "pluriel de jour – périodes de 24 heures",
+      "target_definition": "Plural von Tag – Zeiträume von 24 Stunden",
+      "source_examples": [
+        "Je travaille cinq jours par semaine.",
+        "Les jours s'allongent."
+      ],
+      "target_examples": [
+        "Ich arbeite fünf Tage die Woche.",
+        "Die Tage werden länger."
+      ],
+      "synonyms": {
+        "source": [
+          "jours",
+          "périodes"
+        ],
+        "target": [
+          "Tage",
+          "Zeit"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "nuits",
+          "semaines"
+        ],
+        "target": [
+          "Nächte",
+          "Wochen"
+        ]
+      },
+      "related_words": [
+        "day",
+        "daily",
+        "today"
+      ],
+      "frequency": 197960,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "while_0302_01__fr_de",
+      "word_id": "while_0302",
+      "sense_id": "while_0302_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "pendant que",
+      "target_word": "während",
+      "phonetic": "/pɑ̃.dɑ̃ kə/",
+      "part_of_speech": "conjunction",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "pendant le temps que",
+      "target_definition": "während der Zeit, in der",
+      "source_examples": [
+        "Je lisais pendant qu'elle cuisinait.",
+        "Nous avons parlé en marchant."
+      ],
+      "target_examples": [
+        "Ich las, während sie kochte.",
+        "Wir redeten beim Gehen."
+      ],
+      "synonyms": {
+        "source": [
+          "pendant que",
+          "tandis que"
+        ],
+        "target": [
+          "während",
+          "als"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "après",
+          "avant"
+        ],
+        "target": [
+          "nach",
+          "vor"
+        ]
+      },
+      "related_words": [
+        "whilst",
+        "worthwhile"
+      ],
+      "frequency": 197116,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "while_0302_02__fr_de",
+      "word_id": "while_0302",
+      "sense_id": "while_0302_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "moment",
+      "target_word": "Weile",
+      "phonetic": "/mɔ.mɑ̃/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "une période de temps",
+      "target_definition": "eine Zeitspanne",
+      "source_examples": [
+        "Attends un moment.",
+        "Je ne l'ai pas vu depuis un moment."
+      ],
+      "target_examples": [
+        "Warte eine Weile.",
+        "Ich habe ihn seit einer Weile nicht gesehen."
+      ],
+      "synonyms": {
+        "source": [
+          "temps",
+          "instant"
+        ],
+        "target": [
+          "Zeit",
+          "Weile"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "instant",
+          "moment"
+        ],
+        "target": [
+          "Moment",
+          "Augenblick"
+        ]
+      },
+      "related_words": [
+        "whilst",
+        "worthwhile"
+      ],
+      "frequency": 197116,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "tomorrow_0304_01__fr_de",
+      "word_id": "tomorrow_0304",
+      "sense_id": "tomorrow_0304_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "demain",
+      "target_word": "morgen",
+      "phonetic": "/də.mɛ̃/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "le jour après aujourd'hui",
+      "target_definition": "am Tag nach heute",
+      "source_examples": [
+        "Je te verrai demain.",
+        "Demain est mon anniversaire."
+      ],
+      "target_examples": [
+        "Ich sehe dich morgen.",
+        "Morgen ist mein Geburtstag."
+      ],
+      "synonyms": {
+        "source": [
+          "le lendemain"
+        ],
+        "target": [
+          "der nächste Tag"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "hier"
+        ],
+        "target": [
+          "gestern"
+        ]
+      },
+      "related_words": [
+        "today",
+        "tonight",
+        "yesterday"
+      ],
+      "frequency": 196855,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "tomorrow_0304_02__fr_de",
+      "word_id": "tomorrow_0304",
+      "sense_id": "tomorrow_0304_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "demain",
+      "target_word": "Morgen",
+      "phonetic": "/də.mɛ̃/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "le jour après aujourd'hui",
+      "target_definition": "der Tag nach heute",
+      "source_examples": [
+        "Demain sera ensoleillé."
+      ],
+      "target_examples": [
+        "Morgen wird sonnig."
+      ],
+      "synonyms": {
+        "source": [
+          "le lendemain"
+        ],
+        "target": [
+          "der nächste Tag"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "hier"
+        ],
+        "target": [
+          "gestern"
+        ]
+      },
+      "related_words": [
+        "today",
+        "tonight",
+        "yesterday"
+      ],
+      "frequency": 196855,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "tonight_0312_01__fr_de",
+      "word_id": "tonight_0312",
+      "sense_id": "tonight_0312_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "ce soir",
+      "target_word": "heute Abend",
+      "phonetic": "/sə swaʁ/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "ce soir ou cette nuit",
+      "target_definition": "am heutigen Abend oder in der heutigen Nacht",
+      "source_examples": [
+        "Sortons ce soir.",
+        "Ce soir, c'est le concert."
+      ],
+      "target_examples": [
+        "Lass uns heute Abend ausgehen.",
+        "Heute Abend ist das Konzert."
+      ],
+      "synonyms": {
+        "source": [
+          "ce soir"
+        ],
+        "target": [
+          "heute Abend"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "demain soir"
+        ],
+        "target": [
+          "morgen Abend"
+        ]
+      },
+      "related_words": [
+        "today",
+        "tonight's",
+        "evening"
+      ],
+      "frequency": 191971,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "tonight_0312_02__fr_de",
+      "word_id": "tonight_0312",
+      "sense_id": "tonight_0312_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "ce soir",
+      "target_word": "heute Abend",
+      "phonetic": "/sə swaʁ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "le soir ou la nuit d'aujourd'hui",
+      "target_definition": "der heutige Abend oder die heutige Nacht",
+      "source_examples": [
+        "Ce soir sera amusant."
+      ],
+      "target_examples": [
+        "Heute Abend wird es lustig."
+      ],
+      "synonyms": {
+        "source": [
+          "ce soir"
+        ],
+        "target": [
+          "heute Abend"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "demain soir"
+        ],
+        "target": [
+          "morgen Abend"
+        ]
+      },
+      "related_words": [
+        "today",
+        "tonight's",
+        "evening"
+      ],
+      "frequency": 191971,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "end_0324_01__fr_de",
+      "word_id": "end_0324",
+      "sense_id": "end_0324_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "fin",
+      "target_word": "Ende",
+      "phonetic": "/fɛ̃/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "la dernière partie de quelque chose",
+      "target_definition": "der letzte Teil von etwas",
+      "source_examples": [
+        "Le film a une fin heureuse.",
+        "Nous sommes au bout de la rue."
+      ],
+      "target_examples": [
+        "Der Film hat ein glückliches Ende.",
+        "Wir sind am Ende der Straße."
+      ],
+      "synonyms": {
+        "source": [
+          "fin",
+          "conclusion"
+        ],
+        "target": [
+          "Abschluss",
+          "Schluss"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "début",
+          "commencement"
+        ],
+        "target": [
+          "Anfang",
+          "Beginn"
+        ]
+      },
+      "related_words": [
+        "ending",
+        "endless",
+        "final"
+      ],
+      "frequency": 182462,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "end_0324_02__fr_de",
+      "word_id": "end_0324",
+      "sense_id": "end_0324_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "finir",
+      "target_word": "beenden",
+      "phonetic": "/fi.niʁ/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "finir ou arriver à une fin",
+      "target_definition": "zu einem Abschluss bringen oder kommen",
+      "source_examples": [
+        "La fête s'est terminée tard.",
+        "Termine la discussion."
+      ],
+      "target_examples": [
+        "Die Party endete spät.",
+        "Beende die Diskussion."
+      ],
+      "synonyms": {
+        "source": [
+          "finir",
+          "cesser"
+        ],
+        "target": [
+          "beenden",
+          "aufhören"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "commencer",
+          "débuter"
+        ],
+        "target": [
+          "anfangen",
+          "beginnen"
+        ]
+      },
+      "related_words": [
+        "ending",
+        "endless",
+        "final"
+      ],
+      "frequency": 182462,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "ago_0330_01__fr_de",
+      "word_id": "ago_0330",
+      "sense_id": "ago_0330_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "il y a",
+      "target_word": "vor",
+      "phonetic": "/il j a/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "avant le moment présent; plus tôt",
+      "target_definition": "vor der gegenwärtigen Zeit; früher",
+      "source_examples": [
+        "Je l'ai vu il y a deux jours.",
+        "Nous avons déménagé ici il y a un an."
+      ],
+      "target_examples": [
+        "Ich sah ihn vor zwei Tagen.",
+        "Wir sind vor einem Jahr hierher gezogen."
+      ],
+      "synonyms": {
+        "source": [
+          "avant",
+          "plus tôt"
+        ],
+        "target": [
+          "vorher",
+          "früher"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "plus tard",
+          "après"
+        ],
+        "target": [
+          "später",
+          "nach"
+        ]
+      },
+      "related_words": [
+        "past",
+        "before",
+        "since"
+      ],
+      "frequency": 178965,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "until_0343_01__fr_de",
+      "word_id": "until_0343",
+      "sense_id": "until_0343_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "jusqu'à",
+      "target_word": "bis",
+      "phonetic": "/ʒys.kɑ/",
+      "part_of_speech": "preposition",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "jusqu'à un moment précis",
+      "target_definition": "bis zu einem bestimmten Zeitpunkt",
+      "source_examples": [
+        "Je travaille jusqu'à 17h.",
+        "Attends que je revienne."
+      ],
+      "target_examples": [
+        "Ich arbeite bis 17 Uhr.",
+        "Warte, bis ich zurückkomme."
+      ],
+      "synonyms": {
+        "source": [
+          "jusqu'à",
+          "tant que"
+        ],
+        "target": [
+          "bis",
+          "bis zu"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "après",
+          "depuis"
+        ],
+        "target": [
+          "nach",
+          "seit"
+        ]
+      },
+      "related_words": [
+        "till",
+        "up to",
+        "before"
+      ],
+      "frequency": 171928,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "until_0343_02__fr_de",
+      "word_id": "until_0343",
+      "sense_id": "until_0343_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "jusqu'à ce que",
+      "target_word": "bis",
+      "phonetic": "/ʒys.k‿a sə kə/",
+      "part_of_speech": "conjunction",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "jusqu'à ce que",
+      "target_definition": "bis zu dem Zeitpunkt, als",
+      "source_examples": [
+        "Je suis resté jusqu'à ce qu'elle arrive.",
+        "Ne bouge pas jusqu'à ce que je le dise."
+      ],
+      "target_examples": [
+        "Ich blieb, bis sie ankam.",
+        "Beweg dich nicht, bis ich es sage."
+      ],
+      "synonyms": {
+        "source": [
+          "jusqu'à ce que",
+          "avant que"
+        ],
+        "target": [
+          "bis",
+          "bevor"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "après que"
+        ],
+        "target": [
+          "nachdem"
+        ]
+      },
+      "related_words": [
+        "till",
+        "up to",
+        "before"
+      ],
+      "frequency": 171928,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "soon_0352_01__fr_de",
+      "word_id": "soon_0352",
+      "sense_id": "soon_0352_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "bientôt",
+      "target_word": "bald",
+      "phonetic": "/bjɛ̃.to/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "dans un proche avenir; bientôt",
+      "target_definition": "in naher Zukunft; bald",
+      "source_examples": [
+        "Je te verrai bientôt.",
+        "Le train arrive bientôt."
+      ],
+      "target_examples": [
+        "Ich sehe dich bald.",
+        "Der Zug kommt bald an."
+      ],
+      "synonyms": {
+        "source": [
+          "bientôt",
+          "prochainement"
+        ],
+        "target": [
+          "bald",
+          "demnächst"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "plus tard",
+          "jamais"
+        ],
+        "target": [
+          "später",
+          "nie"
+        ]
+      },
+      "related_words": [
+        "sooner",
+        "soonest",
+        "shortly"
+      ],
+      "frequency": 165829,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "later_0355_01__fr_de",
+      "word_id": "later_0355",
+      "sense_id": "later_0355_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "plus tard",
+      "target_word": "später",
+      "phonetic": "/ply taʁ/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "après le moment présent; dans le futur",
+      "target_definition": "nach der gegenwärtigen Zeit; in der Zukunft",
+      "source_examples": [
+        "Je t'appellerai plus tard.",
+        "À plus tard !"
+      ],
+      "target_examples": [
+        "Ich rufe dich später an.",
+        "Bis später!"
+      ],
+      "synonyms": {
+        "source": [
+          "plus tard",
+          "ensuite"
+        ],
+        "target": [
+          "später",
+          "demnächst"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "plus tôt",
+          "maintenant"
+        ],
+        "target": [
+          "früher",
+          "jetzt"
+        ]
+      },
+      "related_words": [
+        "late",
+        "lately",
+        "after"
+      ],
+      "frequency": 164215,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "year_0358_01__fr_de",
+      "word_id": "year_0358",
+      "sense_id": "year_0358_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "an",
+      "target_word": "Jahr",
+      "phonetic": "/ɑ̃/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "une période de 365 jours (ou 366 lors d'une année bissextile)",
+      "target_definition": "ein Zeitraum von 365 Tagen (oder 366 in einem Schaltjahr)",
+      "source_examples": [
+        "Nous nous connaissons depuis un an.",
+        "Elle a 25 ans."
+      ],
+      "target_examples": [
+        "Wir kennen uns seit einem Jahr.",
+        "Sie ist 25 Jahre alt."
+      ],
+      "synonyms": {
+        "source": [
+          "année",
+          "ans"
+        ],
+        "target": [
+          "Jahr",
+          "Kalenderjahr"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "mois",
+          "jour"
+        ],
+        "target": [
+          "Monat",
+          "Tag"
+        ]
+      },
+      "related_words": [
+        "yearly",
+        "annual",
+        "anniversary"
+      ],
+      "frequency": 161555,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "late_0367_01__fr_de",
+      "word_id": "late_0367",
+      "sense_id": "late_0367_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "tard",
+      "target_word": "spät",
+      "phonetic": "/taʁ/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "après le moment attendu ou habituel; vers la fin",
+      "target_definition": "nach der erwarteten oder üblichen Zeit; gegen Ende",
+      "source_examples": [
+        "J'étais en retard pour le travail.",
+        "Il se fait tard."
+      ],
+      "target_examples": [
+        "Ich bin zu spät zur Arbeit gekommen.",
+        "Es wird spät."
+      ],
+      "synonyms": {
+        "source": [
+          "en retard",
+          "tardif"
+        ],
+        "target": [
+          "verspätet",
+          "spät"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "tôt",
+          "ponctuel"
+        ],
+        "target": [
+          "früh",
+          "pünktlich"
+        ]
+      },
+      "related_words": [
+        "later",
+        "lately",
+        "tardy"
+      ],
+      "frequency": 151455,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "second_0370_01__fr_de",
+      "word_id": "second_0370",
+      "sense_id": "second_0370_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "seconde",
+      "target_word": "Sekunde",
+      "phonetic": "/sə.ɡɔ̃d/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "une unité de temps égale à 1/60 de minute",
+      "target_definition": "eine Zeiteinheit, die 1/60 einer Minute entspricht",
+      "source_examples": [
+        "Attends une seconde !"
+      ],
+      "target_examples": [
+        "Warte eine Sekunde!"
+      ],
+      "synonyms": {
+        "source": [
+          "instant",
+          "moment"
+        ],
+        "target": [
+          "Moment",
+          "Augenblick"
+        ]
+      },
+      "antonyms": {
+        "source": [],
+        "target": []
+      },
+      "related_words": [
+        "secondary",
+        "secondly",
+        "minute"
+      ],
+      "frequency": 149931,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "second_0370_02__fr_de",
+      "word_id": "second_0370",
+      "sense_id": "second_0370_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "deuxième",
+      "target_word": "zweite",
+      "phonetic": "/dø.zjɛm/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "numéro deux dans l'ordre; après le premier",
+      "target_definition": "die Nummer zwei in der Reihenfolge; nach dem ersten",
+      "source_examples": [
+        "Elle habite au deuxième étage."
+      ],
+      "target_examples": [
+        "Sie wohnt im zweiten Stock."
+      ],
+      "synonyms": {
+        "source": [
+          "deuxième",
+          "suivant"
+        ],
+        "target": [
+          "zweite",
+          "nächst"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "premier",
+          "principal"
+        ],
+        "target": [
+          "erste",
+          "primär"
+        ]
+      },
+      "related_words": [
+        "secondary",
+        "secondly",
+        "minute"
+      ],
+      "frequency": 149931,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "minute_0380_01__fr_de",
+      "word_id": "minute_0380",
+      "sense_id": "minute_0380_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "minute",
+      "target_word": "Minute",
+      "phonetic": "/mi.nyt/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "une unité de temps égale à 60 secondes",
+      "target_definition": "eine Zeiteinheit, die 60 Sekunden entspricht",
+      "source_examples": [
+        "J'ai attendu dix minutes.",
+        "Une minute, s'il vous plaît."
+      ],
+      "target_examples": [
+        "Ich habe zehn Minuten gewartet.",
+        "Einen Moment bitte."
+      ],
+      "synonyms": {
+        "source": [
+          "moment",
+          "instant"
+        ],
+        "target": [
+          "Moment",
+          "Augenblick"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "heure",
+          "seconde"
+        ],
+        "target": [
+          "Stunde",
+          "Sekunde"
+        ]
+      },
+      "related_words": [
+        "hour",
+        "second",
+        "time"
+      ],
+      "frequency": 146345,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "minutes_0404_01__fr_de",
+      "word_id": "minutes_0404",
+      "sense_id": "minutes_0404_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "minutes",
+      "target_word": "Minuten",
+      "phonetic": "/mi.nyt/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "pluriel de minute – périodes de temps égales à 60 secondes",
+      "target_definition": "Plural von Minute – Zeiträume von 60 Sekunden",
+      "source_examples": [
+        "J'ai attendu dix minutes.",
+        "La réunion a duré 30 minutes."
+      ],
+      "target_examples": [
+        "Ich habe zehn Minuten gewartet.",
+        "Das Meeting dauerte 30 Minuten."
+      ],
+      "synonyms": {
+        "source": [
+          "instants",
+          "secondes"
+        ],
+        "target": [
+          "Momente",
+          "Sekunden"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "heures",
+          "jours"
+        ],
+        "target": [
+          "Stunden",
+          "Tage"
+        ]
+      },
+      "related_words": [
+        "minute",
+        "hour",
+        "second"
+      ],
+      "frequency": 136080,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "moment_0449_01__fr_de",
+      "word_id": "moment_0449",
+      "sense_id": "moment_0449_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "moment",
+      "target_word": "Moment",
+      "phonetic": "/mɔ.mɑ̃/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "une très courte période de temps",
+      "target_definition": "eine sehr kurze Zeitspanne",
+      "source_examples": [
+        "Un instant, s'il vous plaît.",
+        "Je n'oublierai jamais ce moment."
+      ],
+      "target_examples": [
+        "Einen Moment bitte.",
+        "Ich werde diesen Moment nie vergessen."
+      ],
+      "synonyms": {
+        "source": [
+          "instant",
+          "seconde"
+        ],
+        "target": [
+          "Augenblick",
+          "Sekunde"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "éternité",
+          "pour toujours"
+        ],
+        "target": [
+          "Ewigkeit",
+          "für immer"
+        ]
+      },
+      "related_words": [
+        "momentary",
+        "momentum",
+        "instant"
+      ],
+      "frequency": 123055,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "week_0450_01__fr_de",
+      "word_id": "week_0450",
+      "sense_id": "week_0450_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "semaine",
+      "target_word": "Woche",
+      "phonetic": "/sə.mɛn/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "une période de sept jours",
+      "target_definition": "ein Zeitraum von sieben Tagen",
+      "source_examples": [
+        "Je travaille cinq jours par semaine.",
+        "À la semaine prochaine."
+      ],
+      "target_examples": [
+        "Ich arbeite fünf Tage die Woche.",
+        "Bis nächste Woche."
+      ],
+      "synonyms": {
+        "source": [
+          "sept jours"
+        ],
+        "target": [
+          "sieben Tage"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "mois",
+          "an"
+        ],
+        "target": [
+          "Monat",
+          "Jahr"
+        ]
+      },
+      "related_words": [
+        "weekly",
+        "weekend",
+        "calendar"
+      ],
+      "frequency": 122947,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "hours_0463_01__fr_de",
+      "word_id": "hours_0463",
+      "sense_id": "hours_0463_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "heures",
+      "target_word": "Stunden",
+      "phonetic": "/œʁ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "pluriel de heure – unités de temps de 60 minutes",
+      "target_definition": "Plural von Stunde – Zeiteinheiten von 60 Minuten",
+      "source_examples": [
+        "J'ai travaillé trois heures.",
+        "Le magasin est ouvert 24 heures."
+      ],
+      "target_examples": [
+        "Ich habe drei Stunden gearbeitet.",
+        "Der Laden ist 24 Stunden geöffnet."
+      ],
+      "synonyms": {
+        "source": [
+          "60 minutes"
+        ],
+        "target": [
+          "60 Minuten"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "secondes",
+          "minutes"
+        ],
+        "target": [
+          "Sekunden",
+          "Minuten"
+        ]
+      },
+      "related_words": [
+        "hour",
+        "hourly",
+        "time"
+      ],
+      "frequency": 116778,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "months_0518_01__fr_de",
+      "word_id": "months_0518",
+      "sense_id": "months_0518_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "mois",
+      "target_word": "Monate",
+      "phonetic": "/mwa/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "pluriel de 'mois' – périodes de temps d'environ 30 jours",
+      "target_definition": "Plural von 'Monat' – Zeiträume von etwa 30 Tagen",
+      "source_examples": [
+        "Il a fallu trois mois pour finir.",
+        "Nous voyagerons pendant six mois."
+      ],
+      "target_examples": [
+        "Es dauerte drei Monate, um fertig zu werden.",
+        "Wir werden sechs Monate reisen."
+      ],
+      "synonyms": {
+        "source": [
+          "mois"
+        ],
+        "target": [
+          "Monate"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "années",
+          "semaines"
+        ],
+        "target": [
+          "Jahre",
+          "Wochen"
+        ]
+      },
+      "related_words": [
+        "month",
+        "monthly",
+        "calendar"
+      ],
+      "frequency": 101166,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "sometimes_0523_01__fr_de",
+      "word_id": "sometimes_0523",
+      "sense_id": "sometimes_0523_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "parfois",
+      "target_word": "manchmal",
+      "phonetic": "/paʁ.fwa/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "parfois; de temps en temps, pas toujours",
+      "target_definition": "gelegentlich; hin und wieder, nicht immer",
+      "source_examples": [
+        "Parfois, je vais me promener.",
+        "Nous mangeons parfois au restaurant."
+      ],
+      "target_examples": [
+        "Manchmal gehe ich spazieren.",
+        "Wir essen manchmal auswärts."
+      ],
+      "synonyms": {
+        "source": [
+          "parfois",
+          "de temps en temps",
+          "occasionnellement"
+        ],
+        "target": [
+          "gelegentlich",
+          "mitunter",
+          "ab und zu"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "jamais",
+          "toujours"
+        ],
+        "target": [
+          "nie",
+          "immer"
+        ]
+      },
+      "related_words": [
+        "some time",
+        "occasional",
+        "frequency"
+      ],
+      "frequency": 100158,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "hour_0563_01__fr_de",
+      "word_id": "hour_0563",
+      "sense_id": "hour_0563_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "heure",
+      "target_word": "Stunde",
+      "phonetic": "/œʁ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "une période de 60 minutes",
+      "target_definition": "ein Zeitraum von 60 Minuten",
+      "source_examples": [
+        "Nous avons attendu une heure.",
+        "Je travaille huit heures par jour."
+      ],
+      "target_examples": [
+        "Wir warteten eine Stunde.",
+        "Ich arbeite acht Stunden am Tag."
+      ],
+      "synonyms": {
+        "source": [
+          "60 minutes"
+        ],
+        "target": [
+          "60 Minuten"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "seconde",
+          "minute"
+        ],
+        "target": [
+          "Sekunde",
+          "Minute"
+        ]
+      },
+      "related_words": [
+        "hourly",
+        "hourglass",
+        "time"
+      ],
+      "frequency": 87671,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "past_0587_01__fr_de",
+      "word_id": "past_0587",
+      "sense_id": "past_0587_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "passé",
+      "target_word": "Vergangenheit",
+      "phonetic": "/pa.se/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "le temps avant le présent",
+      "target_definition": "die Zeit vor der Gegenwart",
+      "source_examples": [
+        "Nous apprenons du passé.",
+        "Dans le passé, les gens vivaient différemment."
+      ],
+      "target_examples": [
+        "Wir lernen aus der Vergangenheit.",
+        "In der Vergangenheit lebten die Menschen anders."
+      ],
+      "synonyms": {
+        "source": [
+          "histoire",
+          "temps anciens"
+        ],
+        "target": [
+          "Geschichte",
+          "vergangene Zeiten"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "futur",
+          "présent"
+        ],
+        "target": [
+          "Zukunft",
+          "Gegenwart"
+        ]
+      },
+      "related_words": [
+        "pastime",
+        "pastoral",
+        "historical"
+      ],
+      "frequency": 81831,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "past_0587_02__fr_de",
+      "word_id": "past_0587",
+      "sense_id": "past_0587_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "après",
+      "target_word": "vorbei",
+      "phonetic": "/a.pʁɛ/, /o dɛ.la də/",
+      "part_of_speech": "preposition",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "au-delà en lieu ou en temps",
+      "target_definition": "jenseits in Ort oder Zeit",
+      "source_examples": [
+        "Il est deux heures et demie.",
+        "Il est passé devant moi."
+      ],
+      "target_examples": [
+        "Es ist halb drei.",
+        "Er ging an mir vorbei."
+      ],
+      "synonyms": {
+        "source": [
+          "au-delà",
+          "devant"
+        ],
+        "target": [
+          "vorbei",
+          "über"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "avant",
+          "devant"
+        ],
+        "target": [
+          "vor",
+          "voraus"
+        ]
+      },
+      "related_words": [
+        "pastime",
+        "pastoral",
+        "historical"
+      ],
+      "frequency": 81831,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "finally_0623_01__fr_de",
+      "word_id": "finally_0623",
+      "sense_id": "finally_0623_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "finalement",
+      "target_word": "endlich",
+      "phonetic": "/fi.nal.mɑ̃/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "après un long moment; finalement",
+      "target_definition": "nach langer Zeit; endlich",
+      "source_examples": [
+        "Nous sommes finalement arrivés.",
+        "Finalement, j'ai obtenu le travail."
+      ],
+      "target_examples": [
+        "Wir kamen endlich an.",
+        "Endlich bekam ich den Job."
+      ],
+      "synonyms": {
+        "source": [
+          "enfin",
+          "au bout du compte",
+          "en définitive"
+        ],
+        "target": [
+          "letztendlich",
+          "schließlich",
+          "am Ende"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "au début",
+          "initialement",
+          "jamais"
+        ],
+        "target": [
+          "anfangs",
+          "zuerst",
+          "nie"
+        ]
+      },
+      "related_words": [
+        "final",
+        "finalize",
+        "last"
+      ],
+      "frequency": 75533,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "evening_0628_01__fr_de",
+      "word_id": "evening_0628",
+      "sense_id": "evening_0628_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "soirée",
+      "target_word": "Abend",
+      "phonetic": "/swa.ʁe/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "la période de la fin de la journée, entre l'après-midi et la nuit",
+      "target_definition": "der Zeitabschnitt am Ende des Tages, zwischen Nachmittag und Nacht",
+      "source_examples": [
+        "Nous dînons le soir.",
+        "Elle se promène tous les soirs."
+      ],
+      "target_examples": [
+        "Wir essen abends.",
+        "Sie geht jeden Abend spazieren."
+      ],
+      "synonyms": {
+        "source": [
+          "soir",
+          "crépuscule"
+        ],
+        "target": [
+          "Abend",
+          "Dämmerung"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "matin",
+          "aube"
+        ],
+        "target": [
+          "Morgen",
+          "Tagesanbruch"
+        ]
+      },
+      "related_words": [
+        "evenings",
+        "night",
+        "day"
+      ],
+      "frequency": 74866,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

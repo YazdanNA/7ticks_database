@@ -1,0 +1,130 @@
+==============================================================================
+WORDDATAMANAGER - SCHEMA REFERENCE
+(auto-generated from the built-in data model + schema.json)
+==============================================================================
+
+BUILT-IN FIELDS
+------------------------------------------------------------------------------
+Field: id
+Type: string
+Level: word
+Required: yes
+Description: Unique identifier for the word entry.
+Example: dinner_0551
+
+Field: base_word
+Type: string
+Level: word
+Required: yes
+Description: The dictionary headword.
+Example: dinner
+
+Field: topic
+Type: list
+Level: word
+Required: no
+Description: One or more topical categories used for box generation.
+Example: ["Food & Drink"]
+
+Field: frequency
+Type: number
+Level: word
+Required: no
+Description: Corpus frequency rank/count, used for sorting and learning paths.
+Example: 91754
+
+Field: part_of_speech_main
+Type: string
+Level: word
+Required: yes
+Description: Primary part of speech for the word.
+Example: noun
+
+Field: senses
+Type: list
+Level: word
+Required: yes
+Description: List of sense objects, one per distinct meaning.
+Example: [ {...} ]
+
+Field: related_words
+Type: list
+Level: word
+Required: no
+Description: Morphologically or semantically related words.
+Example: ["dine", "diner"]
+
+Field: metadata
+Type: object
+Level: word
+Required: no
+Description: Free-form metadata, including languages_supported.
+Example: {"languages_supported": ["en","fa"]}
+
+Field: sense_id
+Type: string
+Level: sense
+Required: yes
+Description: Unique identifier for the sense.
+Example: dinner_0551_01
+
+Field: meaning_number
+Type: number
+Level: sense
+Required: yes
+Description: 1-based ordinal of this meaning within the word.
+Example: 1
+
+Field: part_of_speech
+Type: string
+Level: sense
+Required: yes
+Description: Part of speech specific to this sense.
+Example: noun
+
+Field: cefr
+Type: object
+Level: sense
+Required: no
+Description: Per-language CEFR difficulty level.
+Example: {"en": "A1"}
+
+Field: definition
+Type: object
+Level: sense
+Required: yes
+Description: Per-language definition text.
+Example: {"en": "the main meal of the day"}
+
+Field: forms
+Type: object
+Level: sense
+Required: yes
+Description: Per-language word forms, phonetics, and inflections.
+Example: {"en": {"word": ["dinner"]}}
+
+Field: examples
+Type: list
+Level: sense
+Required: no
+Description: Example sentences keyed by language.
+Example: [{"en": "We have dinner at 7pm."}]
+
+Field: synonyms
+Type: object
+Level: sense
+Required: no
+Description: Per-language synonym lists.
+Example: {"en": ["supper"]}
+
+Field: antonyms
+Type: object
+Level: sense
+Required: no
+Description: Per-language antonym lists.
+Example: {"en": ["breakfast"]}
+
+CUSTOM / SCHEMA-EVOLVED FIELDS (from schema.json)
+------------------------------------------------------------------------------
+(none registered yet - use Field Management > Create Field)
+==============================================================================

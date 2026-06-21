@@ -1,0 +1,997 @@
+{
+  "box_id": "box_001545",
+  "title": "Feelings & Opinions A2",
+  "language_pair": "fa_de",
+  "category": "by_topic_level",
+  "level": "A2",
+  "topic": "Feelings & Opinions",
+  "part_number": 1,
+  "card_count": 18,
+  "created_at": "2026-06-21T10:39:59.609551+00:00",
+  "cards": [
+    {
+      "card_id": "need_0104_02__fa_de",
+      "word_id": "need_0104",
+      "sense_id": "need_0104_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "نیاز",
+      "target_word": "Bedarf",
+      "phonetic": "/niɑz/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Feelings & Opinions",
+      "source_definition": "چیزی که لازم یا ضروری است",
+      "target_definition": "etwas, das benötigt oder notwendig ist",
+      "source_examples": [
+        "ما باید نیازهای اولیه خود را برآورده کنیم.",
+        "غذا و آب نیازهای اساسی هستند."
+      ],
+      "target_examples": [
+        "Wir müssen unsere Grundbedürfnisse befriedigen.",
+        "Essen und Wasser sind Grundbedürfnisse."
+      ],
+      "synonyms": {
+        "source": [
+          "نیاز",
+          "ضرورت"
+        ],
+        "target": [
+          "Erfordernis",
+          "Notwendigkeit"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "تجمل",
+          "اضافی"
+        ],
+        "target": [
+          "Luxus",
+          "Extra"
+        ]
+      },
+      "related_words": [
+        "needed",
+        "needful",
+        "requirement",
+        "necessity"
+      ],
+      "frequency": 796316,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "trust_0484_01__fa_de",
+      "word_id": "trust_0484",
+      "sense_id": "trust_0484_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "اعتماد کردن",
+      "target_word": "vertrauen",
+      "phonetic": "/e'temɑd kærdæn/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Feelings & Opinions",
+      "source_definition": "باور کردن که کسی صادق و قابل اعتماد است",
+      "target_definition": "glauben, dass jemand ehrlich und zuverlässig ist",
+      "source_examples": [
+        "من به دوستانم اعتماد دارم.",
+        "تو می‌توانی به او اعتماد کنی."
+      ],
+      "target_examples": [
+        "Ich vertraue meinen Freunden.",
+        "Du kannst ihr vertrauen."
+      ],
+      "synonyms": {
+        "source": [
+          "اعتماد کردن",
+          "باور کردن"
+        ],
+        "target": [
+          "vertrauen",
+          "glauben an"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بی‌اعتماد شدن",
+          "شک کردن"
+        ],
+        "target": [
+          "misstrauen",
+          "zweifeln"
+        ]
+      },
+      "related_words": [
+        "trustful",
+        "trustworthy",
+        "trustee"
+      ],
+      "frequency": 109349,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "hate_0522_02__fa_de",
+      "word_id": "hate_0522",
+      "sense_id": "hate_0522_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "تنفر",
+      "target_word": "Hass",
+      "phonetic": "/tænæfær/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Feelings & Opinions",
+      "source_definition": "یک احساس قوی بیزاری",
+      "target_definition": "ein starkes Gefühl der Abneigung",
+      "source_examples": [
+        "او پر از نفرت است.",
+        "ما باید بر نفرت غلبه کنیم."
+      ],
+      "target_examples": [
+        "Er ist voller Hass.",
+        "Wir müssen Hass überwinden."
+      ],
+      "synonyms": {
+        "source": [
+          "کینه",
+          "دشمنی"
+        ],
+        "target": [
+          "Hass",
+          "Feindschaft",
+          "Antipathie"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "عشق",
+          "محبت"
+        ],
+        "target": [
+          "Liebe",
+          "Zuneigung"
+        ]
+      },
+      "related_words": [
+        "hateful",
+        "hatred",
+        "loath"
+      ],
+      "frequency": 100170,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "mad_0670_02__fa_de",
+      "word_id": "mad_0670",
+      "sense_id": "mad_0670_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "دیوانه",
+      "target_word": "verrückt",
+      "phonetic": "/divɑne/",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Feelings & Opinions",
+      "source_definition": "بیمار روانی؛ (عامیانه) دیوانه",
+      "target_definition": "psychisch krank; (informell) verrückt",
+      "source_examples": [
+        "او از قدرت دیوانه شد.",
+        "این یک ایده دیوانه‌وار است!"
+      ],
+      "target_examples": [
+        "Er wurde wahnsinnig vor Macht.",
+        "Das ist eine verrückte Idee!"
+      ],
+      "synonyms": {
+        "source": [
+          "دیوانه",
+          "مجنون"
+        ],
+        "target": [
+          "verrückt",
+          "irre",
+          "wild"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "عاقل",
+          "معقول"
+        ],
+        "target": [
+          "vernünftig",
+          "gesund"
+        ]
+      },
+      "related_words": [
+        "madness",
+        "madly",
+        "angry"
+      ],
+      "frequency": 67005,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "wonder_0692_02__fa_de",
+      "word_id": "wonder_0692",
+      "sense_id": "wonder_0692_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "شگفتی",
+      "target_word": "Wunder",
+      "phonetic": "/ʃeɡæfti/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Feelings & Opinions",
+      "source_definition": "احساس شگفتی یا تحسین",
+      "target_definition": "ein Gefühl der Überraschung oder Bewunderung",
+      "source_examples": [
+        "منظره آنها را پر از شگفتی کرد.",
+        "او با حیرت به آن خیره شد."
+      ],
+      "target_examples": [
+        "Die Aussicht erfüllte sie mit Staunen.",
+        "Er starrte es staunend an."
+      ],
+      "synonyms": {
+        "source": [
+          "شگفتی",
+          "حیرت"
+        ],
+        "target": [
+          "Staunen",
+          "Verwunderung",
+          "Erstaunen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بی‌تفاوتی",
+          "کسالت"
+        ],
+        "target": [
+          "Gleichgültigkeit",
+          "Langeweile"
+        ]
+      },
+      "related_words": [
+        "wonderful",
+        "wondering",
+        "marvel"
+      ],
+      "frequency": 63824,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "forgive_0742_01__fa_de",
+      "word_id": "forgive_0742",
+      "sense_id": "forgive_0742_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "بخشیدن",
+      "target_word": "vergeben",
+      "phonetic": "/bæxʃidæn/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Feelings & Opinions",
+      "source_definition": "دست از عصبانیت نسبت به کسی برای کاری که اشتباه انجام داده بردارد",
+      "target_definition": "aufhören, auf jemanden wegen eines Fehlers wütend zu sein",
+      "source_examples": [
+        "او اشتباهش را بخشید.",
+        "لطفاً مرا ببخش."
+      ],
+      "target_examples": [
+        "Sie verzieh ihm seinen Fehler.",
+        "Bitte verzeihen Sie mir."
+      ],
+      "synonyms": {
+        "source": [
+          "بخشیدن",
+          "معاف کردن"
+        ],
+        "target": [
+          "verzeihen",
+          "entschuldigen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "سرزنش کردن",
+          "کینه به دل گرفتن"
+        ],
+        "target": [
+          "beschuldigen",
+          "übelnehmen"
+        ]
+      },
+      "related_words": [
+        "forgiveness",
+        "forgiving",
+        "pardon"
+      ],
+      "frequency": 58021,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "smart_0904_02__fa_de",
+      "word_id": "smart_0904",
+      "sense_id": "smart_0904_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "شیک",
+      "target_word": "schick",
+      "phonetic": "/ʃik/",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Feelings & Opinions",
+      "source_definition": "مرتب و خوش‌پوش؛ شیک",
+      "target_definition": "gepflegt und gut gekleidet; schick",
+      "source_examples": [
+        "او با کت و شلوارش شیک به نظر می‌رسید."
+      ],
+      "target_examples": [
+        "Er sah in seinem Anzug schick aus."
+      ],
+      "synonyms": {
+        "source": [
+          "شیک",
+          "خوش‌پوش"
+        ],
+        "target": [
+          "schick",
+          "elegant"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "نامرتب",
+          "ولگرد"
+        ],
+        "target": [
+          "unordentlich",
+          "schäbig"
+        ]
+      },
+      "related_words": [
+        "intelligent",
+        "clever",
+        "wise",
+        "stylish"
+      ],
+      "frequency": 46349,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "respect_0925_02__fa_de",
+      "word_id": "respect_0925",
+      "sense_id": "respect_0925_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "احترام گذاشتن",
+      "target_word": "respektieren",
+      "phonetic": "/ehterɒm ɡozɑʃtæn/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Feelings & Opinions",
+      "source_definition": "تحسین کردن یا رعایت کسی یا چیزی",
+      "target_definition": "jemanden oder etwas bewundern oder Rücksicht nehmen",
+      "source_examples": [
+        "ما باید قوانین را رعایت کنیم."
+      ],
+      "target_examples": [
+        "Wir müssen die Regeln respektieren."
+      ],
+      "synonyms": {
+        "source": [
+          "تحسین کردن",
+          "احترام قائل شدن"
+        ],
+        "target": [
+          "bewundern",
+          "ehren"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بی‌احترامی کردن",
+          "توهین کردن"
+        ],
+        "target": [
+          "missachten",
+          "beleidigen"
+        ]
+      },
+      "related_words": [
+        "respectful",
+        "respectable",
+        "honor",
+        "consideration"
+      ],
+      "frequency": 45339,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "upset_1011_02__fa_de",
+      "word_id": "upset_1011",
+      "sense_id": "upset_1011_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "ناراحت کردن",
+      "target_word": "aufregen",
+      "phonetic": "/nɑrɑhæt kærdæn/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Feelings & Opinions",
+      "source_definition": "کسی را نگران، ناراحت یا عصبانی کردن",
+      "target_definition": "jemanden besorgt, unglücklich oder wütend machen",
+      "source_examples": [
+        "مادرت را ناراحت نکن."
+      ],
+      "target_examples": [
+        "Reg deine Mutter nicht auf."
+      ],
+      "synonyms": {
+        "source": [
+          "ناراحت کردن",
+          "آشفته کردن"
+        ],
+        "target": [
+          "aufregen",
+          "beunruhigen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "آرام کردن",
+          "دلداری دادن"
+        ],
+        "target": [
+          "beruhigen",
+          "trösten"
+        ]
+      },
+      "related_words": [
+        "upsetting",
+        "upsetness",
+        "distress"
+      ],
+      "frequency": 40509,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "likes_1017_02__fa_de",
+      "word_id": "likes_1017",
+      "sense_id": "likes_1017_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "علایق",
+      "target_word": "Vorlieben",
+      "phonetic": "/ælɑjeɣ/",
+      "part_of_speech": "noun (plural)",
+      "level": "A2",
+      "topic": "Feelings & Opinions",
+      "source_definition": "چیزهایی که از آن لذت می‌برید یا ترجیح می‌دهید",
+      "target_definition": "Dinge, die du genießt oder bevorzugst",
+      "source_examples": [
+        "ما علایق و عدم علاقه‌های متفاوتی داریم."
+      ],
+      "target_examples": [
+        "Wir haben verschiedene Vorlieben und Abneigungen."
+      ],
+      "synonyms": {
+        "source": [
+          "ترجیحات",
+          "سلیقه‌ها"
+        ],
+        "target": [
+          "Vorlieben",
+          "Geschmäcker"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ناپسندی‌ها",
+          "بی‌علاقگی‌ها"
+        ],
+        "target": [
+          "Abneigungen",
+          "Aversionen"
+        ]
+      },
+      "related_words": [
+        "like",
+        "liking",
+        "preference"
+      ],
+      "frequency": 40099,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "appreciate_1035_01__fa_de",
+      "word_id": "appreciate_1035",
+      "sense_id": "appreciate_1035_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "قدردانی کردن",
+      "target_word": "schätzen",
+      "phonetic": "/ɣædærdɑni kærdæn/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Feelings & Opinions",
+      "source_definition": "سپاسگزار بودن برای چیزی؛ ارزش چیزی را تشخیص دادن",
+      "target_definition": "für etwas dankbar sein; den Wert von etwas erkennen",
+      "source_examples": [
+        "از کمک شما قدردانی می‌کنم.",
+        "ما هنر را قدردانی می‌کنیم."
+      ],
+      "target_examples": [
+        "Ich schätze deine Hilfe.",
+        "Wir schätzen Kunst."
+      ],
+      "synonyms": {
+        "source": [
+          "ارزش قائل شدن",
+          "تحسین کردن"
+        ],
+        "target": [
+          "würdigen",
+          "bewundern"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "کم‌ارزش شمردن",
+          "انتقاد کردن"
+        ],
+        "target": [
+          "unterschätzen",
+          "kritisieren"
+        ]
+      },
+      "related_words": [
+        "appreciation",
+        "appreciative",
+        "grateful"
+      ],
+      "frequency": 39195,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "guilty_1214_01__fa_de",
+      "word_id": "guilty_1214",
+      "sense_id": "guilty_1214_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "گناهکار",
+      "target_word": "schuldig",
+      "phonetic": "/ɡonɑhkɑr/",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Feelings & Opinions",
+      "source_definition": "احساس پشیمانی یا سرزنش؛ مسئول یک جرم یا خطا",
+      "target_definition": "Schuld oder Reue fühlend; verantwortlich für ein Verbrechen oder Fehlverhalten",
+      "source_examples": [
+        "او به خاطر دروغ گفتن احساس گناه می‌کرد.",
+        "هیئت منصفه او را گناهکار یافت."
+      ],
+      "target_examples": [
+        "Sie fühlte sich schuldig, weil sie gelogen hatte.",
+        "Die Geschworenen befanden ihn für schuldig."
+      ],
+      "synonyms": {
+        "source": [
+          "گناهکار",
+          "پشیمان"
+        ],
+        "target": [
+          "schuldig",
+          "reumütig"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بی‌گناه",
+          "معصوم"
+        ],
+        "target": [
+          "unschuldig",
+          "schuldlos"
+        ]
+      },
+      "related_words": [
+        "guilt",
+        "guiltily",
+        "innocent"
+      ],
+      "frequency": 32166,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "favorite_1268_02__fa_de",
+      "word_id": "favorite_1268",
+      "sense_id": "favorite_1268_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "محبوب",
+      "target_word": "Liebling",
+      "phonetic": "/mæhbub/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Feelings & Opinions",
+      "source_definition": "یک شخص یا چیزی که بیشتر از همه دوست داشته می‌شود",
+      "target_definition": "eine Person oder Sache, die am meisten gemocht wird",
+      "source_examples": [
+        "او محبوب برای برنده شدن است."
+      ],
+      "target_examples": [
+        "Er ist der Favorit auf den Sieg."
+      ],
+      "synonyms": {
+        "source": [
+          "برگزیده",
+          "انتخاب"
+        ],
+        "target": [
+          "Favorit",
+          "Wahl"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ضعیف‌تر"
+        ],
+        "target": [
+          "Außenseiter"
+        ]
+      },
+      "related_words": [
+        "favor",
+        "favorable",
+        "unfavorite"
+      ],
+      "frequency": 30719,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "interest_1283_02__fa_de",
+      "word_id": "interest_1283",
+      "sense_id": "interest_1283_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "سود",
+      "target_word": "Zins",
+      "phonetic": "/sud/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Feelings & Opinions",
+      "source_definition": "پولی که به طور منظم برای استفاده از پول قرض‌داده شده پرداخت می‌شود",
+      "target_definition": "regelmäßig gezahltes Geld für die Nutzung geliehenen Geldes",
+      "source_examples": [
+        "بانک ۵ درصد سود دریافت می‌کند.",
+        "او برای وام خود سود می‌پردازد."
+      ],
+      "target_examples": [
+        "Die Bank berechnet 5% Zinsen.",
+        "Er zahlt Zinsen für seinen Kredit."
+      ],
+      "synonyms": {
+        "source": [
+          "سود",
+          "بازده"
+        ],
+        "target": [
+          "Dividende",
+          "Ertrag"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "اصل پول",
+          "سرمایه"
+        ],
+        "target": [
+          "Kapital",
+          "Hauptbetrag"
+        ]
+      },
+      "related_words": [
+        "interesting",
+        "interested",
+        "interestingly"
+      ],
+      "frequency": 30254,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "asshole_1295_01__fa_de",
+      "word_id": "asshole_1295",
+      "sense_id": "asshole_1295_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "آدم کثیف",
+      "target_word": "Arschloch",
+      "phonetic": "/ɑdæm kæsif/",
+      "part_of_speech": "noun (vulgar)",
+      "level": "A2",
+      "topic": "Feelings & Opinions",
+      "source_definition": "یک فرد احمق یا ناخوشایند (مبتذل)",
+      "target_definition": "eine dumme oder unangenehme Person (vulgär)",
+      "source_examples": [
+        "او خیلی آدم کثیفی است.",
+        "دست از این رفتار کثیف بردار."
+      ],
+      "target_examples": [
+        "Er ist so ein Arschloch.",
+        "Hör auf, dich wie ein Arschloch zu benehmen."
+      ],
+      "synonyms": {
+        "source": [
+          "آدم بد",
+          "حرامزاده"
+        ],
+        "target": [
+          "Arschloch",
+          "Mistkerl"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "آدم محترم",
+          "فرشته"
+        ],
+        "target": [
+          "Gentleman",
+          "Heiliger"
+        ]
+      },
+      "related_words": [
+        "ass",
+        "hole",
+        "bastard"
+      ],
+      "frequency": 30040,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "ridiculous_1307_01__fa_de",
+      "word_id": "ridiculous_1307",
+      "sense_id": "ridiculous_1307_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "مسخره",
+      "target_word": "lächerlich",
+      "phonetic": "/mæsxære/",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Feelings & Opinions",
+      "source_definition": "بسیار احمقانه یا غیرمنطقی؛ خنده‌دار",
+      "target_definition": "sehr albern oder unvernünftig; lächerlich",
+      "source_examples": [
+        "این یک ایده مسخره است!",
+        "او با آن کلاه مسخره به نظر می‌رسد."
+      ],
+      "target_examples": [
+        "Das ist eine lächerliche Idee!",
+        "Er sieht lächerlich aus in diesem Hut."
+      ],
+      "synonyms": {
+        "source": [
+          "پوچ",
+          "احمقانه"
+        ],
+        "target": [
+          "absurd",
+          "albern"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "معقول",
+          "منطقی"
+        ],
+        "target": [
+          "vernünftig",
+          "sinnvoll"
+        ]
+      },
+      "related_words": [
+        "ridiculously",
+        "ridicule",
+        "absurd"
+      ],
+      "frequency": 29686,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "shame_1320_01__fa_de",
+      "word_id": "shame_1320",
+      "sense_id": "shame_1320_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "شرم",
+      "target_word": "Scham",
+      "phonetic": "/ʃærm/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Feelings & Opinions",
+      "source_definition": "احساس گناه یا خجالت؛ یک موقعیت تأسف‌بار",
+      "target_definition": "ein Gefühl der Schuld oder Verlegenheit; eine bedauerliche Situation",
+      "source_examples": [
+        "او از کارهای خود شرمنده بود.",
+        "چه حیف!"
+      ],
+      "target_examples": [
+        "Er schämte sich für seine Taten.",
+        "Was für eine Schande!"
+      ],
+      "synonyms": {
+        "source": [
+          "خجالت",
+          "رسوایی"
+        ],
+        "target": [
+          "Peinlichkeit",
+          "Schande"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "افتخار",
+          "غرور"
+        ],
+        "target": [
+          "Stolz",
+          "Ehre"
+        ]
+      },
+      "related_words": [
+        "ashamed",
+        "shameful",
+        "humiliation"
+      ],
+      "frequency": 29428,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "deserve_1343_01__fa_de",
+      "word_id": "deserve_1343",
+      "sense_id": "deserve_1343_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "سزاوار بودن",
+      "target_word": "verdienen",
+      "phonetic": "/sæzɑvɑr budæn/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Feelings & Opinions",
+      "source_definition": "به دلیل اعمال یا ویژگی‌هایتان شایسته چیزی بودن",
+      "target_definition": "etwas aufgrund Ihrer Handlungen oder Eigenschaften würdig sein",
+      "source_examples": [
+        "او سزاوار ترفیع است.",
+        "تو سزاوار خوشبختی هستی."
+      ],
+      "target_examples": [
+        "Sie verdient eine Beförderung.",
+        "Du verdienst glücklich zu sein."
+      ],
+      "synonyms": {
+        "source": [
+          "شایسته بودن",
+          "مستحق بودن"
+        ],
+        "target": [
+          "verdienen",
+          "würdig sein"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ناشایست",
+          "از دست دادن"
+        ],
+        "target": [
+          "unverdient",
+          "verwirken"
+        ]
+      },
+      "related_words": [
+        "deserved",
+        "deserving",
+        "merit"
+      ],
+      "frequency": 28899,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

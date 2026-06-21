@@ -1,0 +1,2777 @@
+{
+  "box_id": "box_001370",
+  "title": "Beginner Part 1",
+  "language_pair": "en_fr",
+  "category": "by_learning_path",
+  "level": null,
+  "topic": null,
+  "part_number": 1,
+  "card_count": 50,
+  "created_at": "2026-06-21T10:39:59.412678+00:00",
+  "cards": [
+    {
+      "card_id": "you_0001_01__en_fr",
+      "word_id": "you_0001",
+      "sense_id": "you_0001_01",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "you",
+      "target_word": "tu (singulier informel)",
+      "phonetic": "/juː/",
+      "part_of_speech": "pronoun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "used to refer to the person or people being spoken to",
+      "target_definition": "utilisé pour désigner la personne ou les personnes à qui l'on parle",
+      "source_examples": [
+        "You are my best friend.",
+        "Can you help me?"
+      ],
+      "target_examples": [
+        "Tu es mon meilleur ami.",
+        "Peux-tu m'aider ?"
+      ],
+      "synonyms": {
+        "source": [
+          "thou (archaic)",
+          "ye (archaic)"
+        ],
+        "target": [
+          "toi (familier)",
+          "vous autres (familier)"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "I",
+          "me"
+        ],
+        "target": [
+          "je",
+          "moi"
+        ]
+      },
+      "related_words": [
+        "your",
+        "yours",
+        "yourself"
+      ],
+      "frequency": 22484400,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "i_0002_01__en_fr",
+      "word_id": "i_0002",
+      "sense_id": "i_0002_01",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "I",
+      "target_word": "je",
+      "phonetic": "/aɪ/",
+      "part_of_speech": "pronoun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "used by a speaker to refer to themselves",
+      "target_definition": "utilisé par le locuteur pour se désigner lui-même",
+      "source_examples": [
+        "I am a student.",
+        "I like coffee."
+      ],
+      "target_examples": [
+        "Je suis étudiant.",
+        "J'aime le café."
+      ],
+      "synonyms": {
+        "source": [
+          "me",
+          "myself"
+        ],
+        "target": [
+          "moi",
+          "moi-même"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "you",
+          "they"
+        ],
+        "target": [
+          "tu",
+          "ils"
+        ]
+      },
+      "related_words": [
+        "my",
+        "mine",
+        "me",
+        "myself"
+      ],
+      "frequency": 19975318,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "the_0003_01__en_fr",
+      "word_id": "the_0003",
+      "sense_id": "the_0003_01",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "the",
+      "target_word": "le",
+      "phonetic": "/ðə/ (before consonant)",
+      "part_of_speech": "determiner",
+      "level": "A1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "used to refer to a specific person or thing known to the listener",
+      "target_definition": "utilisé pour désigner une personne ou une chose spécifique connue de l'auditeur",
+      "source_examples": [
+        "The sun is shining.",
+        "I read the book you gave me."
+      ],
+      "target_examples": [
+        "Le soleil brille.",
+        "J'ai lu le livre que tu m'as donné."
+      ],
+      "synonyms": {
+        "source": [],
+        "target": []
+      },
+      "antonyms": {
+        "source": [
+          "a",
+          "an"
+        ],
+        "target": [
+          "un",
+          "une"
+        ]
+      },
+      "related_words": [
+        "this",
+        "that",
+        "these",
+        "those"
+      ],
+      "frequency": 17594291,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "to_0004_01__en_fr",
+      "word_id": "to_0004",
+      "sense_id": "to_0004_01",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "to",
+      "target_word": "à",
+      "phonetic": "/tuː/ (before consonant)",
+      "part_of_speech": "preposition",
+      "level": "A1",
+      "topic": "Prepositions & Directions",
+      "source_definition": "expressing direction or movement towards a place",
+      "target_definition": "exprime une direction ou un mouvement vers un lieu",
+      "source_examples": [
+        "I go to school every day.",
+        "Give the book to me."
+      ],
+      "target_examples": [
+        "Je vais à l'école tous les jours.",
+        "Donne-moi le livre."
+      ],
+      "synonyms": {
+        "source": [
+          "toward",
+          "for"
+        ],
+        "target": [
+          "vers",
+          "pour"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "from"
+        ],
+        "target": [
+          "de"
+        ]
+      },
+      "related_words": [
+        "toward",
+        "for"
+      ],
+      "frequency": 13200962,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "a_0005_01__en_fr",
+      "word_id": "a_0005",
+      "sense_id": "a_0005_01",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "a",
+      "target_word": "un",
+      "phonetic": "/eɪ/ (before consonant)",
+      "part_of_speech": "determiner",
+      "level": "A1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "used to refer to a non‑specific person or thing",
+      "target_definition": "utilisé pour désigner une personne ou une chose non spécifique",
+      "source_examples": [
+        "I have a car.",
+        "She is a doctor."
+      ],
+      "target_examples": [
+        "J'ai une voiture.",
+        "Elle est médecin."
+      ],
+      "synonyms": {
+        "source": [
+          "one",
+          "some"
+        ],
+        "target": [
+          "un",
+          "quelque"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "the"
+        ],
+        "target": [
+          "le",
+          "la",
+          "les"
+        ]
+      },
+      "related_words": [
+        "an",
+        "some",
+        "any"
+      ],
+      "frequency": 11230036,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "it_0006_01__en_fr",
+      "word_id": "it_0006",
+      "sense_id": "it_0006_01",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "it",
+      "target_word": "il",
+      "phonetic": "/ɪt/",
+      "part_of_speech": "pronoun",
+      "level": "A1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "used to refer to a thing, animal, or situation previously mentioned",
+      "target_definition": "utilisé pour désigner une chose, un animal ou une situation déjà mentionné(e)",
+      "source_examples": [
+        "The book is on the table. It is mine.",
+        "It is raining."
+      ],
+      "target_examples": [
+        "Le livre est sur la table. Il est à moi.",
+        "Il pleut."
+      ],
+      "synonyms": {
+        "source": [
+          "this",
+          "that"
+        ],
+        "target": [
+          "ceci",
+          "cela"
+        ]
+      },
+      "antonyms": {
+        "source": [],
+        "target": []
+      },
+      "related_words": [
+        "its",
+        "itself"
+      ],
+      "frequency": 10556589,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "and_0007_01__en_fr",
+      "word_id": "and_0007",
+      "sense_id": "and_0007_01",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "and",
+      "target_word": "et",
+      "phonetic": "/ænd/",
+      "part_of_speech": "conjunction",
+      "level": "A1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "used to connect words, phrases, or clauses",
+      "target_definition": "utilisé pour relier des mots, des phrases ou des propositions",
+      "source_examples": [
+        "I like bread and butter.",
+        "She sings and dances."
+      ],
+      "target_examples": [
+        "J'aime le pain et le beurre.",
+        "Elle chante et danse."
+      ],
+      "synonyms": {
+        "source": [
+          "as well as",
+          "plus"
+        ],
+        "target": [
+          "ainsi que",
+          "plus"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "or",
+          "nor"
+        ],
+        "target": [
+          "ou",
+          "ni"
+        ]
+      },
+      "related_words": [
+        "also",
+        "too"
+      ],
+      "frequency": 8092405,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "that_0008_01__en_fr",
+      "word_id": "that_0008",
+      "sense_id": "that_0008_01",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "that",
+      "target_word": "ce",
+      "phonetic": "/ðæt/",
+      "part_of_speech": "determiner",
+      "level": "A1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "used to refer to a specific thing or person distant from the speaker",
+      "target_definition": "utilisé pour désigner une chose ou une personne éloignée du locuteur",
+      "source_examples": [
+        "That car is expensive.",
+        "Look at that bird!"
+      ],
+      "target_examples": [
+        "Cette voiture est chère.",
+        "Regarde cet oiseau !"
+      ],
+      "synonyms": {
+        "source": [
+          "which",
+          "who"
+        ],
+        "target": [
+          "qui",
+          "que",
+          "lequel"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "this"
+        ],
+        "target": [
+          "ceci"
+        ]
+      },
+      "related_words": [
+        "this",
+        "these",
+        "those"
+      ],
+      "frequency": 7789269,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "of_0009_01__en_fr",
+      "word_id": "of_0009",
+      "sense_id": "of_0009_01",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "of",
+      "target_word": "de",
+      "phonetic": "/ʌv/",
+      "part_of_speech": "preposition",
+      "level": "A1",
+      "topic": "Prepositions & Directions",
+      "source_definition": "indicating belonging, origin, or connection",
+      "target_definition": "indiquant l'appartenance, l'origine ou le lien",
+      "source_examples": [
+        "The color of the sky is blue.",
+        "She is a friend of mine."
+      ],
+      "target_examples": [
+        "La couleur du ciel est bleue.",
+        "Elle est une amie à moi."
+      ],
+      "synonyms": {
+        "source": [
+          "belonging to",
+          "from"
+        ],
+        "target": [
+          "appartenant à",
+          "en provenance de"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "without"
+        ],
+        "target": [
+          "sans"
+        ]
+      },
+      "related_words": [
+        "from",
+        "belonging"
+      ],
+      "frequency": 6839325,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "is_0010_01__en_fr",
+      "word_id": "is_0010",
+      "sense_id": "is_0010_01",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "is",
+      "target_word": "est",
+      "phonetic": "/ɪz/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "third person singular present of 'be' – used to indicate existence, identity, or state",
+      "target_definition": "troisième personne du singulier du présent de 'être' – utilisé pour indiquer l'existence, l'identité ou l'état",
+      "source_examples": [
+        "He is a teacher.",
+        "The cat is on the roof."
+      ],
+      "target_examples": [
+        "Il est enseignant.",
+        "Le chat est sur le toit."
+      ],
+      "synonyms": {
+        "source": [
+          "exists",
+          "equals"
+        ],
+        "target": [
+          "existe",
+          "équivaut à"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "is not",
+          "isn't"
+        ],
+        "target": [
+          "n'est pas"
+        ]
+      },
+      "related_words": [
+        "be",
+        "am",
+        "are",
+        "was",
+        "were",
+        "been"
+      ],
+      "frequency": 5713829,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "in_0011_01__en_fr",
+      "word_id": "in_0011",
+      "sense_id": "in_0011_01",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "in",
+      "target_word": "dans",
+      "phonetic": "/ɪn/",
+      "part_of_speech": "preposition",
+      "level": "A1",
+      "topic": "Prepositions & Directions",
+      "source_definition": "indicating location inside something; also time or manner",
+      "target_definition": "indiquant un emplacement à l'intérieur de quelque chose; aussi le temps ou la manière",
+      "source_examples": [
+        "The keys are in my bag.",
+        "I will finish in an hour."
+      ],
+      "target_examples": [
+        "Les clés sont dans mon sac.",
+        "Je finirai dans une heure."
+      ],
+      "synonyms": {
+        "source": [
+          "inside",
+          "within"
+        ],
+        "target": [
+          "à l'intérieur de",
+          "en"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "out",
+          "outside"
+        ],
+        "target": [
+          "hors de",
+          "à l'extérieur de"
+        ]
+      },
+      "related_words": [
+        "inside",
+        "within"
+      ],
+      "frequency": 5649786,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "what_0012_01__en_fr",
+      "word_id": "what_0012",
+      "sense_id": "what_0012_01",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "what",
+      "target_word": "que",
+      "phonetic": "/wɒt/",
+      "part_of_speech": "pronoun",
+      "level": "A1",
+      "topic": "Communication",
+      "source_definition": "used to ask for information or to refer to something",
+      "target_definition": "utilisé pour demander des informations ou pour désigner quelque chose",
+      "source_examples": [
+        "What is your name?",
+        "I know what you mean."
+      ],
+      "target_examples": [
+        "Quel est votre nom ?",
+        "Je sais ce que tu veux dire."
+      ],
+      "synonyms": {
+        "source": [
+          "which",
+          "that"
+        ],
+        "target": [
+          "quel",
+          "que"
+        ]
+      },
+      "antonyms": {
+        "source": [],
+        "target": []
+      },
+      "related_words": [
+        "whatever",
+        "which"
+      ],
+      "frequency": 5391571,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "we_0013_01__en_fr",
+      "word_id": "we_0013",
+      "sense_id": "we_0013_01",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "we",
+      "target_word": "nous",
+      "phonetic": "/wiː/",
+      "part_of_speech": "pronoun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "used by a speaker to refer to themselves and one or more other people",
+      "target_definition": "utilisé par le locuteur pour se désigner lui-même et une ou plusieurs autres personnes",
+      "source_examples": [
+        "We are going to the cinema.",
+        "We love music."
+      ],
+      "target_examples": [
+        "Nous allons au cinéma.",
+        "Nous aimons la musique."
+      ],
+      "synonyms": {
+        "source": [
+          "us",
+          "ourselves"
+        ],
+        "target": [
+          "nous",
+          "nous-mêmes"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "they",
+          "you"
+        ],
+        "target": [
+          "ils",
+          "vous"
+        ]
+      },
+      "related_words": [
+        "our",
+        "ours",
+        "us",
+        "ourselves"
+      ],
+      "frequency": 5206831,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "me_0014_01__en_fr",
+      "word_id": "me_0014",
+      "sense_id": "me_0014_01",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "me",
+      "target_word": "me",
+      "phonetic": "/miː/",
+      "part_of_speech": "pronoun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "used as the object of a verb or preposition to refer to the speaker",
+      "target_definition": "utilisé comme objet d'un verbe ou d'une préposition pour désigner le locuteur",
+      "source_examples": [
+        "She gave me a gift.",
+        "Come with me."
+      ],
+      "target_examples": [
+        "Elle m'a donné un cadeau.",
+        "Viens avec moi."
+      ],
+      "synonyms": {
+        "source": [
+          "myself"
+        ],
+        "target": [
+          "moi-même"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "you",
+          "him",
+          "her"
+        ],
+        "target": [
+          "toi",
+          "lui",
+          "elle"
+        ]
+      },
+      "related_words": [
+        "I",
+        "my",
+        "mine",
+        "myself"
+      ],
+      "frequency": 5075554,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "this_0015_01__en_fr",
+      "word_id": "this_0015",
+      "sense_id": "this_0015_01",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "this",
+      "target_word": "ce",
+      "phonetic": "/ðɪs/",
+      "part_of_speech": "determiner",
+      "level": "A1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "used to refer to a specific person or thing near the speaker",
+      "target_definition": "utilisé pour désigner une personne ou une chose spécifique proche du locuteur",
+      "source_examples": [
+        "This book is very interesting.",
+        "This is my house."
+      ],
+      "target_examples": [
+        "Ce livre est très intéressant.",
+        "Ceci est ma maison."
+      ],
+      "synonyms": {
+        "source": [
+          "this one"
+        ],
+        "target": [
+          "celui-ci"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "that"
+        ],
+        "target": [
+          "cela"
+        ]
+      },
+      "related_words": [
+        "these",
+        "that",
+        "those"
+      ],
+      "frequency": 4419586,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "he_0016_01__en_fr",
+      "word_id": "he_0016",
+      "sense_id": "he_0016_01",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "he",
+      "target_word": "il",
+      "phonetic": "/hiː/",
+      "part_of_speech": "pronoun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "used to refer to a male person or animal previously mentioned",
+      "target_definition": "utilisé pour désigner une personne ou un animal mâle déjà mentionné",
+      "source_examples": [
+        "He is my brother.",
+        "I saw him yesterday."
+      ],
+      "target_examples": [
+        "Il est mon frère.",
+        "Je l'ai vu hier."
+      ],
+      "synonyms": {
+        "source": [
+          "him",
+          "his"
+        ],
+        "target": [
+          "lui",
+          "son"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "she",
+          "her"
+        ],
+        "target": [
+          "elle"
+        ]
+      },
+      "related_words": [
+        "him",
+        "his",
+        "himself"
+      ],
+      "frequency": 4295049,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "for_0017_01__en_fr",
+      "word_id": "for_0017",
+      "sense_id": "for_0017_01",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "for",
+      "target_word": "pour",
+      "phonetic": "/fɔːr/",
+      "part_of_speech": "preposition",
+      "level": "A1",
+      "topic": "Prepositions & Directions",
+      "source_definition": "indicating purpose, recipient, or duration",
+      "target_definition": "indiquant le but, le destinataire ou la durée",
+      "source_examples": [
+        "This gift is for you.",
+        "I worked for two hours."
+      ],
+      "target_examples": [
+        "Ce cadeau est pour toi.",
+        "J'ai travaillé pendant deux heures."
+      ],
+      "synonyms": {
+        "source": [
+          "intended for",
+          "during"
+        ],
+        "target": [
+          "destiné à",
+          "pendant"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "against"
+        ],
+        "target": [
+          "contre"
+        ]
+      },
+      "related_words": [
+        "because",
+        "since"
+      ],
+      "frequency": 4002824,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "my_0018_01__en_fr",
+      "word_id": "my_0018",
+      "sense_id": "my_0018_01",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "my",
+      "target_word": "mon",
+      "phonetic": "/maɪ/",
+      "part_of_speech": "determiner",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "belonging to or associated with the speaker",
+      "target_definition": "appartenant ou associé au locuteur",
+      "source_examples": [
+        "This is my car.",
+        "My mother is a nurse."
+      ],
+      "target_examples": [
+        "C'est ma voiture.",
+        "Ma mère est infirmière."
+      ],
+      "synonyms": {
+        "source": [
+          "mine",
+          "of mine"
+        ],
+        "target": [
+          "à moi",
+          "le mien"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "your",
+          "his",
+          "her",
+          "their"
+        ],
+        "target": [
+          "ton",
+          "son",
+          "leur"
+        ]
+      },
+      "related_words": [
+        "I",
+        "me",
+        "mine",
+        "myself"
+      ],
+      "frequency": 3855861,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "on_0019_01__en_fr",
+      "word_id": "on_0019",
+      "sense_id": "on_0019_01",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "on",
+      "target_word": "sur",
+      "phonetic": "/ɒn/",
+      "part_of_speech": "preposition",
+      "level": "A1",
+      "topic": "Prepositions & Directions",
+      "source_definition": "indicating position above and in contact with a surface",
+      "target_definition": "indiquant une position au-dessus et en contact avec une surface",
+      "source_examples": [
+        "The book is on the table.",
+        "I live on this street."
+      ],
+      "target_examples": [
+        "Le livre est sur la table.",
+        "J'habite dans cette rue."
+      ],
+      "synonyms": {
+        "source": [
+          "upon",
+          "atop"
+        ],
+        "target": [
+          "dessus",
+          "sur"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "under",
+          "below"
+        ],
+        "target": [
+          "sous"
+        ]
+      },
+      "related_words": [
+        "upon",
+        "onto"
+      ],
+      "frequency": 3731903,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "have_0020_01__en_fr",
+      "word_id": "have_0020",
+      "sense_id": "have_0020_01",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "have",
+      "target_word": "avoir",
+      "phonetic": "/hæv/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Actions & Processes",
+      "source_definition": "to possess, own, or hold",
+      "target_definition": "posséder, avoir, détenir",
+      "source_examples": [
+        "I have a new phone.",
+        "She has a cat."
+      ],
+      "target_examples": [
+        "J'ai un nouveau téléphone.",
+        "Elle a un chat."
+      ],
+      "synonyms": {
+        "source": [
+          "possess",
+          "own",
+          "hold"
+        ],
+        "target": [
+          "posséder",
+          "détenir"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "lack",
+          "need"
+        ],
+        "target": [
+          "manquer de",
+          "avoir besoin de"
+        ]
+      },
+      "related_words": [
+        "has",
+        "had",
+        "having",
+        "possession"
+      ],
+      "frequency": 3705127,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "your_0021_01__en_fr",
+      "word_id": "your_0021",
+      "sense_id": "your_0021_01",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "your",
+      "target_word": "ton (singulier informel)",
+      "phonetic": "/jɔːr/",
+      "part_of_speech": "determiner",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "belonging to or associated with the person or people being spoken to",
+      "target_definition": "appartenant ou associé à la personne ou aux personnes à qui l'on parle",
+      "source_examples": [
+        "Is this your pen?",
+        "Your house is beautiful."
+      ],
+      "target_examples": [
+        "Est-ce ton stylo ?",
+        "Ta maison est belle."
+      ],
+      "synonyms": {
+        "source": [
+          "yours",
+          "of yours"
+        ],
+        "target": [
+          "à toi",
+          "à vous"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "my",
+          "his",
+          "her",
+          "their"
+        ],
+        "target": [
+          "mon",
+          "son",
+          "leur"
+        ]
+      },
+      "related_words": [
+        "you",
+        "yours",
+        "yourself"
+      ],
+      "frequency": 3611383,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "do_0022_01__en_fr",
+      "word_id": "do_0022",
+      "sense_id": "do_0022_01",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "do",
+      "target_word": "faire",
+      "phonetic": "/duː/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Actions & Processes",
+      "source_definition": "to perform an action or activity",
+      "target_definition": "effectuer une action ou une activité",
+      "source_examples": [
+        "What are you doing?",
+        "I do my homework every day."
+      ],
+      "target_examples": [
+        "Que fais-tu ?",
+        "Je fais mes devoirs tous les jours."
+      ],
+      "synonyms": {
+        "source": [
+          "perform",
+          "execute",
+          "carry out"
+        ],
+        "target": [
+          "effectuer",
+          "exécuter",
+          "réaliser"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "undo",
+          "neglect"
+        ],
+        "target": [
+          "défaire",
+          "négliger"
+        ]
+      },
+      "related_words": [
+        "does",
+        "did",
+        "done",
+        "doing",
+        "action"
+      ],
+      "frequency": 3437767,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "no_0023_01__en_fr",
+      "word_id": "no_0023",
+      "sense_id": "no_0023_01",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "no",
+      "target_word": "aucun",
+      "phonetic": "/nəʊ/",
+      "part_of_speech": "determiner",
+      "level": "A1",
+      "topic": "Communication",
+      "source_definition": "not any; not one",
+      "target_definition": "pas un; aucun",
+      "source_examples": [
+        "There is no milk in the fridge.",
+        "I have no idea."
+      ],
+      "target_examples": [
+        "Il n'y a pas de lait dans le frigo.",
+        "Je n'ai aucune idée."
+      ],
+      "synonyms": {
+        "source": [
+          "not any",
+          "none"
+        ],
+        "target": [
+          "aucun",
+          "nul"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "some",
+          "any"
+        ],
+        "target": [
+          "quelque",
+          "des"
+        ]
+      },
+      "related_words": [
+        "none",
+        "nor",
+        "not"
+      ],
+      "frequency": 3403577,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "was_0024_01__en_fr",
+      "word_id": "was_0024",
+      "sense_id": "was_0024_01",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "was",
+      "target_word": "était",
+      "phonetic": "/wɒz/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "past tense of 'be' (first and third person singular)",
+      "target_definition": "passé de 'être' (première et troisième personne du singulier)",
+      "source_examples": [
+        "I was at home yesterday.",
+        "She was happy."
+      ],
+      "target_examples": [
+        "J'étais à la maison hier.",
+        "Elle était heureuse."
+      ],
+      "synonyms": {
+        "source": [
+          "existed",
+          "occurred"
+        ],
+        "target": [
+          "existait",
+          "se produisait"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "wasn't",
+          "was not"
+        ],
+        "target": [
+          "n'était pas"
+        ]
+      },
+      "related_words": [
+        "were",
+        "been",
+        "being",
+        "am",
+        "are"
+      ],
+      "frequency": 3368812,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "not_0025_01__en_fr",
+      "word_id": "not_0025",
+      "sense_id": "not_0025_01",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "not",
+      "target_word": "ne ... pas",
+      "phonetic": "/nɒt/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "used to negate a verb or statement",
+      "target_definition": "utilisé pour nier un verbe ou une déclaration",
+      "source_examples": [
+        "I am not tired.",
+        "He did not come."
+      ],
+      "target_examples": [
+        "Je ne suis pas fatigué.",
+        "Il n'est pas venu."
+      ],
+      "synonyms": {
+        "source": [
+          "never",
+          "no"
+        ],
+        "target": [
+          "jamais",
+          "non"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "so",
+          "very"
+        ],
+        "target": [
+          "très",
+          "si"
+        ]
+      },
+      "related_words": [
+        "never",
+        "no",
+        "nor"
+      ],
+      "frequency": 3319097,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "are_0026_01__en_fr",
+      "word_id": "are_0026",
+      "sense_id": "are_0026_01",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "are",
+      "target_word": "sont",
+      "phonetic": "/ɑːr/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "second person singular/plural and first/third person plural present of 'be'",
+      "target_definition": "deuxième personne du singulier/pluriel et première/troisième personne du pluriel du présent de 'être'",
+      "source_examples": [
+        "You are right.",
+        "We are students."
+      ],
+      "target_examples": [
+        "Tu as raison.",
+        "Nous sommes étudiants."
+      ],
+      "synonyms": {
+        "source": [
+          "exist",
+          "live"
+        ],
+        "target": [
+          "existent",
+          "vivent"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "aren't",
+          "are not"
+        ],
+        "target": [
+          "ne sont pas"
+        ]
+      },
+      "related_words": [
+        "am",
+        "is",
+        "was",
+        "were",
+        "been"
+      ],
+      "frequency": 3290764,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "dont_0027_01__en_fr",
+      "word_id": "dont_0027",
+      "sense_id": "dont_0027_01",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "don't",
+      "target_word": "ne ... pas (pour 'do not')",
+      "phonetic": "/dəʊnt/",
+      "part_of_speech": "verb (contraction)",
+      "level": "A1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "contraction of 'do not' – used to form negative statements",
+      "target_definition": "contraction de 'do not' – utilisée pour former des phrases négatives",
+      "source_examples": [
+        "I don't like coffee.",
+        "Don't go there."
+      ],
+      "target_examples": [
+        "Je n'aime pas le café.",
+        "N'y va pas."
+      ],
+      "synonyms": {
+        "source": [
+          "do not"
+        ],
+        "target": [
+          "ne ... pas"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "do",
+          "does"
+        ],
+        "target": [
+          "faire"
+        ]
+      },
+      "related_words": [
+        "do",
+        "does",
+        "did",
+        "doesn't",
+        "didn't"
+      ],
+      "frequency": 3269470,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "be_0028_01__en_fr",
+      "word_id": "be_0028",
+      "sense_id": "be_0028_01",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "be",
+      "target_word": "être",
+      "phonetic": "/biː/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "to exist; to have a quality or state; to occupy a position",
+      "target_definition": "exister; avoir une qualité ou un état; occuper une position",
+      "source_examples": [
+        "I want to be a doctor.",
+        "Be quiet, please."
+      ],
+      "target_examples": [
+        "Je veux être médecin.",
+        "Tais-toi, s'il te plaît."
+      ],
+      "synonyms": {
+        "source": [
+          "exist",
+          "live",
+          "stay"
+        ],
+        "target": [
+          "exister",
+          "vivre",
+          "rester"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "die",
+          "disappear"
+        ],
+        "target": [
+          "mourir",
+          "disparaître"
+        ]
+      },
+      "related_words": [
+        "am",
+        "is",
+        "are",
+        "was",
+        "were",
+        "been",
+        "being"
+      ],
+      "frequency": 3258954,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "know_0029_01__en_fr",
+      "word_id": "know_0029",
+      "sense_id": "know_0029_01",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "know",
+      "target_word": "savoir",
+      "phonetic": "/nəʊ/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Education & Learning",
+      "source_definition": "to have information or be familiar with someone or something",
+      "target_definition": "avoir des informations ou être familier avec quelqu'un ou quelque chose",
+      "source_examples": [
+        "I know the answer.",
+        "Do you know him?"
+      ],
+      "target_examples": [
+        "Je sais la réponse.",
+        "Est-ce que tu le connais ?"
+      ],
+      "synonyms": {
+        "source": [
+          "understand",
+          "recognize",
+          "comprehend"
+        ],
+        "target": [
+          "comprendre",
+          "reconnaître",
+          "saisir"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ignore",
+          "forget",
+          "misunderstand"
+        ],
+        "target": [
+          "ignorer",
+          "oublier",
+          "mécomprendre"
+        ]
+      },
+      "related_words": [
+        "knowledge",
+        "known",
+        "unknown",
+        "knowing"
+      ],
+      "frequency": 3010563,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "can_0030_01__en_fr",
+      "word_id": "can_0030",
+      "sense_id": "can_0030_01",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "can",
+      "target_word": "pouvoir",
+      "phonetic": "/kæn/",
+      "part_of_speech": "modal verb",
+      "level": "A1",
+      "topic": "Actions & Processes",
+      "source_definition": "to be able to; to have the ability or permission to do something",
+      "target_definition": "être capable de; avoir la capacité ou la permission de faire quelque chose",
+      "source_examples": [
+        "I can swim.",
+        "Can you help me?"
+      ],
+      "target_examples": [
+        "Je peux nager.",
+        "Peux-tu m'aider ?"
+      ],
+      "synonyms": {
+        "source": [
+          "be able to",
+          "may"
+        ],
+        "target": [
+          "être capable de",
+          "avoir le droit de"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "cannot",
+          "may not"
+        ],
+        "target": [
+          "ne pas pouvoir",
+          "ne pas avoir le droit de"
+        ]
+      },
+      "related_words": [
+        "could",
+        "able",
+        "ability"
+      ],
+      "frequency": 2974080,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "with_0031_01__en_fr",
+      "word_id": "with_0031",
+      "sense_id": "with_0031_01",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "with",
+      "target_word": "avec",
+      "phonetic": "/wɪð/",
+      "part_of_speech": "preposition",
+      "level": "A1",
+      "topic": "Prepositions & Directions",
+      "source_definition": "accompanied by; in the company of; using or by means of",
+      "target_definition": "accompagné de; en compagnie de; en utilisant",
+      "source_examples": [
+        "I came with my friend.",
+        "Cut it with a knife."
+      ],
+      "target_examples": [
+        "Je suis venu avec mon ami.",
+        "Coupe-le avec un couteau."
+      ],
+      "synonyms": {
+        "source": [
+          "along with",
+          "together with",
+          "by"
+        ],
+        "target": [
+          "en compagnie de",
+          "au moyen de"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "without"
+        ],
+        "target": [
+          "sans"
+        ]
+      },
+      "related_words": [
+        "without",
+        "together"
+      ],
+      "frequency": 2955209,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "but_0032_01__en_fr",
+      "word_id": "but_0032",
+      "sense_id": "but_0032_01",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "but",
+      "target_word": "mais",
+      "phonetic": "/bʌt/",
+      "part_of_speech": "conjunction",
+      "level": "A1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "used to introduce a contrast or exception",
+      "target_definition": "utilisé pour introduire une opposition ou une exception",
+      "source_examples": [
+        "I am tired, but I will finish.",
+        "Everyone came but him."
+      ],
+      "target_examples": [
+        "Je suis fatigué, mais je finirai.",
+        "Tout le monde est venu sauf lui."
+      ],
+      "synonyms": {
+        "source": [
+          "however",
+          "yet",
+          "except"
+        ],
+        "target": [
+          "cependant",
+          "toutefois",
+          "sauf"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "and",
+          "so"
+        ],
+        "target": [
+          "et",
+          "donc"
+        ]
+      },
+      "related_words": [
+        "however",
+        "nevertheless"
+      ],
+      "frequency": 2794737,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "all_0033_01__en_fr",
+      "word_id": "all_0033",
+      "sense_id": "all_0033_01",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "all",
+      "target_word": "tout",
+      "phonetic": "/ɔːl/",
+      "part_of_speech": "determiner",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "the whole quantity or extent of something",
+      "target_definition": "la totalité ou l'étendue de quelque chose",
+      "source_examples": [
+        "All students must attend.",
+        "I have done all my work."
+      ],
+      "target_examples": [
+        "Tous les étudiants doivent assister.",
+        "J'ai fait tout mon travail."
+      ],
+      "synonyms": {
+        "source": [
+          "every",
+          "whole",
+          "entire"
+        ],
+        "target": [
+          "chaque",
+          "entier",
+          "total"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "none",
+          "no",
+          "some"
+        ],
+        "target": [
+          "aucun",
+          "quelque"
+        ]
+      },
+      "related_words": [
+        "every",
+        "each",
+        "total"
+      ],
+      "frequency": 2726999,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "so_0034_01__en_fr",
+      "word_id": "so_0034",
+      "sense_id": "so_0034_01",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "so",
+      "target_word": "si",
+      "phonetic": "/səʊ/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "to such a degree; therefore; used for emphasis",
+      "target_definition": "à un tel degré; donc; utilisé pour souligner",
+      "source_examples": [
+        "It is so hot today.",
+        "I was tired, so I slept."
+      ],
+      "target_examples": [
+        "Il fait si chaud aujourd'hui.",
+        "J'étais fatigué, alors j'ai dormi."
+      ],
+      "synonyms": {
+        "source": [
+          "very",
+          "therefore",
+          "thus"
+        ],
+        "target": [
+          "très",
+          "donc",
+          "ainsi"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "not",
+          "barely"
+        ],
+        "target": [
+          "pas",
+          "à peine"
+        ]
+      },
+      "related_words": [
+        "very",
+        "therefore",
+        "thus"
+      ],
+      "frequency": 2627759,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "just_0035_01__en_fr",
+      "word_id": "just_0035",
+      "sense_id": "just_0035_01",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "just",
+      "target_word": "juste",
+      "phonetic": "/dʒʌst/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "only; very recently; exactly; simply",
+      "target_definition": "seulement; très récemment; exactement; simplement",
+      "source_examples": [
+        "I just arrived.",
+        "Just do it."
+      ],
+      "target_examples": [
+        "Je viens d'arriver.",
+        "Fais-le simplement."
+      ],
+      "synonyms": {
+        "source": [
+          "only",
+          "recently",
+          "exactly",
+          "simply"
+        ],
+        "target": [
+          "seulement",
+          "récemment",
+          "exactement",
+          "simplement"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "unjust",
+          "unfairly"
+        ],
+        "target": [
+          "injuste",
+          "injustement"
+        ]
+      },
+      "related_words": [
+        "justly",
+        "justice",
+        "adjust"
+      ],
+      "frequency": 2538768,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "here_0036_01__en_fr",
+      "word_id": "here_0036",
+      "sense_id": "here_0036_01",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "here",
+      "target_word": "ici",
+      "phonetic": "/hɪər/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "in or at this place",
+      "target_definition": "dans ou à cet endroit",
+      "source_examples": [
+        "I live here.",
+        "Come here, please."
+      ],
+      "target_examples": [
+        "J'habite ici.",
+        "Viens ici, s'il te plaît."
+      ],
+      "synonyms": {
+        "source": [
+          "in this place",
+          "at this point"
+        ],
+        "target": [
+          "dans ce lieu",
+          "à cet endroit"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "there"
+        ],
+        "target": [
+          "là"
+        ]
+      },
+      "related_words": [
+        "hereby",
+        "herein",
+        "herewith"
+      ],
+      "frequency": 2448203,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "there_0037_01__en_fr",
+      "word_id": "there_0037",
+      "sense_id": "there_0037_01",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "there",
+      "target_word": "là",
+      "phonetic": "/ðeər/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "in or at that place",
+      "target_definition": "dans ou à cet endroit-là",
+      "source_examples": [
+        "Put the book there.",
+        "There is a cat on the roof."
+      ],
+      "target_examples": [
+        "Mets le livre là.",
+        "Il y a un chat sur le toit."
+      ],
+      "synonyms": {
+        "source": [
+          "at that place",
+          "yonder"
+        ],
+        "target": [
+          "à cet endroit",
+          "là-bas"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "here"
+        ],
+        "target": [
+          "ici"
+        ]
+      },
+      "related_words": [
+        "thereby",
+        "therefore",
+        "therein"
+      ],
+      "frequency": 2435611,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "they_0038_01__en_fr",
+      "word_id": "they_0038",
+      "sense_id": "they_0038_01",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "they",
+      "target_word": "ils",
+      "phonetic": "/ðeɪ/",
+      "part_of_speech": "pronoun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "used to refer to two or more people or things previously mentioned",
+      "target_definition": "utilisé pour désigner deux ou plusieurs personnes ou choses déjà mentionnées",
+      "source_examples": [
+        "They are my friends.",
+        "I like the cookies. They are delicious."
+      ],
+      "target_examples": [
+        "Ce sont mes amis.",
+        "J'aime les biscuits. Ils sont délicieux."
+      ],
+      "synonyms": {
+        "source": [
+          "those",
+          "these"
+        ],
+        "target": [
+          "ceux-ci",
+          "celles-là"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "we",
+          "you"
+        ],
+        "target": [
+          "nous",
+          "vous"
+        ]
+      },
+      "related_words": [
+        "them",
+        "their",
+        "theirs",
+        "themselves"
+      ],
+      "frequency": 2366899,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "like_0039_01__en_fr",
+      "word_id": "like_0039",
+      "sense_id": "like_0039_01",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "like",
+      "target_word": "aimer",
+      "phonetic": "/laɪk/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "to find something pleasant or to enjoy",
+      "target_definition": "trouver quelque chose d'agréable ou apprécier",
+      "source_examples": [
+        "I like chocolate.",
+        "She likes to read."
+      ],
+      "target_examples": [
+        "J'aime le chocolat.",
+        "Elle aime lire."
+      ],
+      "synonyms": {
+        "source": [
+          "enjoy",
+          "love",
+          "prefer"
+        ],
+        "target": [
+          "apprécier",
+          "adorer",
+          "préférer"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "dislike",
+          "hate"
+        ],
+        "target": [
+          "ne pas aimer",
+          "détester"
+        ]
+      },
+      "related_words": [
+        "dislike",
+        "liking",
+        "unlike",
+        "likely"
+      ],
+      "frequency": 2286933,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "like_0039_02__en_fr",
+      "word_id": "like_0039",
+      "sense_id": "like_0039_02",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "like",
+      "target_word": "comme",
+      "phonetic": "/laɪk/",
+      "part_of_speech": "preposition",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "similar to; in the same way as",
+      "target_definition": "semblable à; de la même manière que",
+      "source_examples": [
+        "She is like her mother.",
+        "It looks like rain."
+      ],
+      "target_examples": [
+        "Elle est comme sa mère.",
+        "On dirait qu'il va pleuvoir."
+      ],
+      "synonyms": {
+        "source": [
+          "similar to",
+          "as"
+        ],
+        "target": [
+          "semblable à",
+          "comme"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "unlike",
+          "different from"
+        ],
+        "target": [
+          "différent de",
+          "contrairement à"
+        ]
+      },
+      "related_words": [
+        "dislike",
+        "liking",
+        "unlike",
+        "likely"
+      ],
+      "frequency": 2286933,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "get_0040_01__en_fr",
+      "word_id": "get_0040",
+      "sense_id": "get_0040_01",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "get",
+      "target_word": "obtenir",
+      "phonetic": "/ɡet/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Actions & Processes",
+      "source_definition": "to obtain, receive, or acquire something",
+      "target_definition": "obtenir, recevoir ou acquérir quelque chose",
+      "source_examples": [
+        "I got a present.",
+        "Can you get the book for me?"
+      ],
+      "target_examples": [
+        "J'ai reçu un cadeau.",
+        "Peux-tu me chercher le livre ?"
+      ],
+      "synonyms": {
+        "source": [
+          "obtain",
+          "receive",
+          "acquire",
+          "fetch"
+        ],
+        "target": [
+          "obtenir",
+          "recevoir",
+          "acquérir",
+          "chercher"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "give",
+          "lose",
+          "forfeit"
+        ],
+        "target": [
+          "donner",
+          "perdre"
+        ]
+      },
+      "related_words": [
+        "got",
+        "gotten",
+        "getting",
+        "obtain"
+      ],
+      "frequency": 2238814,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "she_0041_01__en_fr",
+      "word_id": "she_0041",
+      "sense_id": "she_0041_01",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "she",
+      "target_word": "elle",
+      "phonetic": "/ʃiː/",
+      "part_of_speech": "pronoun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "used to refer to a female person or animal previously mentioned",
+      "target_definition": "utilisé pour désigner une personne ou un animal féminin déjà mentionné",
+      "source_examples": [
+        "She is my sister.",
+        "She sings beautifully."
+      ],
+      "target_examples": [
+        "Elle est ma sœur.",
+        "Elle chante magnifiquement."
+      ],
+      "synonyms": {
+        "source": [
+          "her",
+          "hers"
+        ],
+        "target": [
+          "elle",
+          "sienne"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "he",
+          "him"
+        ],
+        "target": [
+          "il"
+        ]
+      },
+      "related_words": [
+        "her",
+        "hers",
+        "herself"
+      ],
+      "frequency": 2158362,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "go_0042_01__en_fr",
+      "word_id": "go_0042",
+      "sense_id": "go_0042_01",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "go",
+      "target_word": "aller",
+      "phonetic": "/ɡəʊ/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Actions & Processes",
+      "source_definition": "to move from one place to another; to leave",
+      "target_definition": "se déplacer d'un endroit à un autre; quitter",
+      "source_examples": [
+        "I go to school by bus.",
+        "Let's go!"
+      ],
+      "target_examples": [
+        "Je vais à l'école en bus.",
+        "Allons-y !"
+      ],
+      "synonyms": {
+        "source": [
+          "leave",
+          "depart",
+          "move"
+        ],
+        "target": [
+          "partir",
+          "quitter",
+          "se déplacer"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "come",
+          "stay",
+          "stop"
+        ],
+        "target": [
+          "venir",
+          "rester",
+          "s'arrêter"
+        ]
+      },
+      "related_words": [
+        "went",
+        "gone",
+        "going",
+        "goes"
+      ],
+      "frequency": 2153280,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "if_0043_01__en_fr",
+      "word_id": "if_0043",
+      "sense_id": "if_0043_01",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "if",
+      "target_word": "si",
+      "phonetic": "/ɪf/",
+      "part_of_speech": "conjunction",
+      "level": "A1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "used to introduce a condition or supposition",
+      "target_definition": "utilisé pour introduire une condition ou une supposition",
+      "source_examples": [
+        "If it rains, I will stay home.",
+        "I wonder if she is coming."
+      ],
+      "target_examples": [
+        "S'il pleut, je resterai à la maison.",
+        "Je me demande si elle vient."
+      ],
+      "synonyms": {
+        "source": [
+          "whether",
+          "in case"
+        ],
+        "target": [
+          "si",
+          "au cas où"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "unless"
+        ],
+        "target": [
+          "à moins que"
+        ]
+      },
+      "related_words": [
+        "whether",
+        "unless",
+        "else"
+      ],
+      "frequency": 2041724,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "right_0044_01__en_fr",
+      "word_id": "right_0044",
+      "sense_id": "right_0044_01",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "right",
+      "target_word": "juste",
+      "phonetic": "/raɪt/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Colors & Shapes",
+      "source_definition": "correct; morally good; also the opposite of left",
+      "target_definition": "correct; moralement bon; aussi l'opposé de gauche",
+      "source_examples": [
+        "That's the right answer.",
+        "Turn right at the corner."
+      ],
+      "target_examples": [
+        "C'est la bonne réponse.",
+        "Tournez à droite au coin."
+      ],
+      "synonyms": {
+        "source": [
+          "correct",
+          "proper",
+          "just"
+        ],
+        "target": [
+          "correct",
+          "convenable",
+          "juste"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "wrong",
+          "left",
+          "unfair"
+        ],
+        "target": [
+          "faux",
+          "gauche",
+          "injuste"
+        ]
+      },
+      "related_words": [
+        "rightly",
+        "righteous",
+        "right-handed"
+      ],
+      "frequency": 1974545,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "out_0045_01__en_fr",
+      "word_id": "out_0045",
+      "sense_id": "out_0045_01",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "out",
+      "target_word": "hors",
+      "phonetic": "/aʊt/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Prepositions & Directions",
+      "source_definition": "from inside to outside; not in; away from",
+      "target_definition": "de l'intérieur vers l'extérieur; pas à l'intérieur; éloigné de",
+      "source_examples": [
+        "Go out of the room.",
+        "The light is out."
+      ],
+      "target_examples": [
+        "Sors de la pièce.",
+        "La lumière est éteinte."
+      ],
+      "synonyms": {
+        "source": [
+          "outside",
+          "without",
+          "away"
+        ],
+        "target": [
+          "à l'extérieur",
+          "dehors"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "in",
+          "inside"
+        ],
+        "target": [
+          "dans",
+          "à l'intérieur"
+        ]
+      },
+      "related_words": [
+        "outside",
+        "outer",
+        "outdoor"
+      ],
+      "frequency": 1937990,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "up_0047_01__en_fr",
+      "word_id": "up_0047",
+      "sense_id": "up_0047_01",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "up",
+      "target_word": "en haut",
+      "phonetic": "/ʌp/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Prepositions & Directions",
+      "source_definition": "toward a higher position; to an upright position",
+      "target_definition": "vers une position plus haute; en position verticale",
+      "source_examples": [
+        "Stand up, please.",
+        "The sun is up."
+      ],
+      "target_examples": [
+        "Levez-vous, s'il vous plaît.",
+        "Le soleil est levé."
+      ],
+      "synonyms": {
+        "source": [
+          "upward",
+          "above",
+          "raised"
+        ],
+        "target": [
+          "vers le haut",
+          "au-dessus"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "down"
+        ],
+        "target": [
+          "en bas"
+        ]
+      },
+      "related_words": [
+        "upper",
+        "upward",
+        "upon"
+      ],
+      "frequency": 1910433,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "him_0048_01__en_fr",
+      "word_id": "him_0048",
+      "sense_id": "him_0048_01",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "him",
+      "target_word": "le",
+      "phonetic": "/hɪm/",
+      "part_of_speech": "pronoun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "used as object of a verb or preposition to refer to a male",
+      "target_definition": "utilisé comme objet d'un verbe ou d'une préposition pour désigner un homme",
+      "source_examples": [
+        "I saw him yesterday.",
+        "Give it to him."
+      ],
+      "target_examples": [
+        "Je l'ai vu hier.",
+        "Donne-le-lui."
+      ],
+      "synonyms": {
+        "source": [
+          "himself"
+        ],
+        "target": [
+          "lui-même"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "her",
+          "me",
+          "us"
+        ],
+        "target": [
+          "elle",
+          "moi",
+          "nous"
+        ]
+      },
+      "related_words": [
+        "he",
+        "his",
+        "himself"
+      ],
+      "frequency": 1904981,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "at_0049_01__en_fr",
+      "word_id": "at_0049",
+      "sense_id": "at_0049_01",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "at",
+      "target_word": "à",
+      "phonetic": "/æt/",
+      "part_of_speech": "preposition",
+      "level": "A1",
+      "topic": "Prepositions & Directions",
+      "source_definition": "indicating a location, time, or point in space",
+      "target_definition": "indiquant un lieu, une heure ou un point dans l'espace",
+      "source_examples": [
+        "I am at school.",
+        "We meet at 5 pm."
+      ],
+      "target_examples": [
+        "Je suis à l'école.",
+        "Nous nous retrouvons à 17h."
+      ],
+      "synonyms": {
+        "source": [
+          "by",
+          "near",
+          "in"
+        ],
+        "target": [
+          "près de",
+          "vers"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "away from"
+        ],
+        "target": [
+          "loin de"
+        ]
+      },
+      "related_words": [
+        "near",
+        "by",
+        "around"
+      ],
+      "frequency": 1879311,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "now_0050_01__en_fr",
+      "word_id": "now_0050",
+      "sense_id": "now_0050_01",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "now",
+      "target_word": "maintenant",
+      "phonetic": "/naʊ/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "at the present moment; immediately",
+      "target_definition": "au moment présent; immédiatement",
+      "source_examples": [
+        "I am busy now.",
+        "Do it now!"
+      ],
+      "target_examples": [
+        "Je suis occupé maintenant.",
+        "Fais-le maintenant !"
+      ],
+      "synonyms": {
+        "source": [
+          "currently",
+          "immediately",
+          "presently"
+        ],
+        "target": [
+          "actuellement",
+          "immédiatement",
+          "présentement"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "later",
+          "then"
+        ],
+        "target": [
+          "plus tard",
+          "alors"
+        ]
+      },
+      "related_words": [
+        "nowadays",
+        "right now",
+        "just now"
+      ],
+      "frequency": 1768245,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

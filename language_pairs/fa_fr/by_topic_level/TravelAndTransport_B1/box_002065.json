@@ -1,0 +1,66 @@
+{
+  "box_id": "box_002065",
+  "title": "Travel & Transport B1",
+  "language_pair": "fa_fr",
+  "category": "by_topic_level",
+  "level": "B1",
+  "topic": "Travel & Transport",
+  "part_number": 1,
+  "card_count": 1,
+  "created_at": "2026-06-21T10:40:00.121014+00:00",
+  "cards": [
+    {
+      "card_id": "plane_1039_02__fa_fr",
+      "word_id": "plane_1039",
+      "sense_id": "plane_1039_02",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "صفحه",
+      "target_word": "plan",
+      "phonetic": "/sæfe/",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Travel & Transport",
+      "source_definition": "یک سطح صاف، به ویژه در ریاضیات",
+      "target_definition": "une surface plane, surtout en mathématiques",
+      "source_examples": [
+        "یک خط روی یک صفحه قرار دارد."
+      ],
+      "target_examples": [
+        "Une ligne se trouve sur un plan."
+      ],
+      "synonyms": {
+        "source": [
+          "سطح",
+          "مسطح"
+        ],
+        "target": [
+          "surface",
+          "niveau"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "منحنی",
+          "خمیده"
+        ],
+        "target": [
+          "courbe",
+          "tordu"
+        ]
+      },
+      "related_words": [
+        "airplane",
+        "planar",
+        "aeroplane"
+      ],
+      "frequency": 38874,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

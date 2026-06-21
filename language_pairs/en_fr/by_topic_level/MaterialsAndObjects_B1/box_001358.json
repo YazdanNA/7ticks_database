@@ -1,0 +1,174 @@
+{
+  "box_id": "box_001358",
+  "title": "Materials & Objects B1",
+  "language_pair": "en_fr",
+  "category": "by_topic_level",
+  "level": "B1",
+  "topic": "Materials & Objects",
+  "part_number": 1,
+  "card_count": 3,
+  "created_at": "2026-06-21T10:39:59.403117+00:00",
+  "cards": [
+    {
+      "card_id": "key_0860_02__en_fr",
+      "word_id": "key_0860",
+      "sense_id": "key_0860_02",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "key",
+      "target_word": "clé",
+      "phonetic": "/kiː/",
+      "part_of_speech": "adjective",
+      "level": "B1",
+      "topic": "Materials & Objects",
+      "source_definition": "very important or necessary",
+      "target_definition": "très important ou nécessaire",
+      "source_examples": [
+        "He is a key player.",
+        "This is a key issue."
+      ],
+      "target_examples": [
+        "Il est un joueur clé.",
+        "C'est une question clé."
+      ],
+      "synonyms": {
+        "source": [
+          "crucial",
+          "essential"
+        ],
+        "target": [
+          "crucial",
+          "essentiel"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "minor",
+          "unimportant"
+        ],
+        "target": [
+          "mineur",
+          "insignifiant"
+        ]
+      },
+      "related_words": [
+        "keyboard",
+        "keychain",
+        "essential"
+      ],
+      "frequency": 48732,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "stone_1360_02__en_fr",
+      "word_id": "stone_1360",
+      "sense_id": "stone_1360_02",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "stone",
+      "target_word": "lapider",
+      "phonetic": "/stəʊn/",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Materials & Objects",
+      "source_definition": "to throw stones at someone or something",
+      "target_definition": "lancer des pierres sur quelqu'un ou quelque chose",
+      "source_examples": [
+        "They stoned the statue."
+      ],
+      "target_examples": [
+        "Ils ont lapidé la statue."
+      ],
+      "synonyms": {
+        "source": [
+          "pelt",
+          "hurl"
+        ],
+        "target": [
+          "lapider",
+          "jeter"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "protect",
+          "shelter"
+        ],
+        "target": [
+          "protéger",
+          "abriter"
+        ]
+      },
+      "related_words": [
+        "stone wall",
+        "gemstone",
+        "rock"
+      ],
+      "frequency": 28548,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "knife_1366_02__en_fr",
+      "word_id": "knife_1366",
+      "sense_id": "knife_1366_02",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "knife",
+      "target_word": "poignarder",
+      "phonetic": "/naɪf/",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Materials & Objects",
+      "source_definition": "to stab or cut someone with a knife",
+      "target_definition": "poignarder ou couper quelqu'un avec un couteau",
+      "source_examples": [
+        "He was knifed in the street."
+      ],
+      "target_examples": [
+        "Il a été poignardé dans la rue."
+      ],
+      "synonyms": {
+        "source": [
+          "stab",
+          "cut"
+        ],
+        "target": [
+          "poignarder",
+          "taillader"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "bandage",
+          "heal"
+        ],
+        "target": [
+          "bander",
+          "guérir"
+        ]
+      },
+      "related_words": [
+        "knives",
+        "cut",
+        "blade"
+      ],
+      "frequency": 28455,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

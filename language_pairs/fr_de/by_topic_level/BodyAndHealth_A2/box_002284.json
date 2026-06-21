@@ -1,0 +1,556 @@
+{
+  "box_id": "box_002284",
+  "title": "Body & Health A2",
+  "language_pair": "fr_de",
+  "category": "by_topic_level",
+  "level": "A2",
+  "topic": "Body & Health",
+  "part_number": 1,
+  "card_count": 10,
+  "created_at": "2026-06-21T10:40:00.327983+00:00",
+  "cards": [
+    {
+      "card_id": "living_0546_02__fr_de",
+      "word_id": "living_0546",
+      "sense_id": "living_0546_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "vie",
+      "target_word": "Lebensunterhalt",
+      "phonetic": "/vi/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Body & Health",
+      "source_definition": "un moyen de gagner de l'argent; une vie",
+      "target_definition": "eine Art, Geld zu verdienen; der Lebensunterhalt",
+      "source_examples": [
+        "Il gagne sa vie comme enseignant.",
+        "Qu'est-ce que vous faites dans la vie ?"
+      ],
+      "target_examples": [
+        "Er verdient seinen Lebensunterhalt als Lehrer.",
+        "Was machst du beruflich?"
+      ],
+      "synonyms": {
+        "source": [
+          "gagne-pain",
+          "métier"
+        ],
+        "target": [
+          "Lebensunterhalt",
+          "Einkommen",
+          "Arbeit"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "chômage",
+          "mort"
+        ],
+        "target": [
+          "Arbeitslosigkeit",
+          "Tod"
+        ]
+      },
+      "related_words": [
+        "live",
+        "life",
+        "survive"
+      ],
+      "frequency": 93864,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "sick_0567_02__fr_de",
+      "word_id": "sick_0567",
+      "sense_id": "sick_0567_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "lassé",
+      "target_word": "leid",
+      "phonetic": "/la.se/, /e.kœ.ʁe/",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Body & Health",
+      "source_definition": "fatigué de quelque chose ; ressentir une forte aversion",
+      "target_definition": "etwas leid sein; starke Abneigung empfinden",
+      "source_examples": [
+        "J'en ai assez de ce temps.",
+        "Il est écœuré de manger la même chose."
+      ],
+      "target_examples": [
+        "Ich habe dieses Wetter satt.",
+        "Er hat es satt, dasselbe Essen zu essen."
+      ],
+      "synonyms": {
+        "source": [
+          "lassé",
+          "dégoûté"
+        ],
+        "target": [
+          "leid",
+          "überdrüssig"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "enthousiaste",
+          "amoureux"
+        ],
+        "target": [
+          "begeistert",
+          "liebend"
+        ]
+      },
+      "related_words": [
+        "sickness",
+        "sickly",
+        "sickening"
+      ],
+      "frequency": 86304,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "sense_0632_02__fr_de",
+      "word_id": "sense_0632",
+      "sense_id": "sense_0632_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "sens",
+      "target_word": "Gefühl",
+      "phonetic": "/sɑ̃s/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Body & Health",
+      "source_definition": "un sentiment ou une compréhension de quelque chose",
+      "target_definition": "ein Gefühl oder Verständnis für etwas",
+      "source_examples": [
+        "J'ai un sentiment de perte.",
+        "Il n'a pas le sens de l'orientation."
+      ],
+      "target_examples": [
+        "Ich habe ein Gefühl des Verlustes.",
+        "Er hat keinen Orientierungssinn."
+      ],
+      "synonyms": {
+        "source": [
+          "sentiment",
+          "impression",
+          "notion"
+        ],
+        "target": [
+          "Gefühl",
+          "Eindruck",
+          "Ahnung"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "non-sens",
+          "confusion"
+        ],
+        "target": [
+          "Unsinn",
+          "Verwirrung"
+        ]
+      },
+      "related_words": [
+        "sensible",
+        "sensitive",
+        "sensory"
+      ],
+      "frequency": 73637,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "tired_0718_02__fr_de",
+      "word_id": "tired_0718",
+      "sense_id": "tired_0718_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "lassé",
+      "target_word": "überdrüssig",
+      "phonetic": "/la.se/, /de.ɡu.te/",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Body & Health",
+      "source_definition": "lassé de quelque chose ; avoir perdu l'intérêt",
+      "target_definition": "etwas leid sein; das Interesse verloren haben",
+      "source_examples": [
+        "Je suis las de manger la même chose."
+      ],
+      "target_examples": [
+        "Ich habe es satt, das gleiche Essen zu essen."
+      ],
+      "synonyms": {
+        "source": [
+          "ennuyé",
+          "écœuré"
+        ],
+        "target": [
+          "gelangweilt",
+          "satt"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "intéressé",
+          "enthousiaste"
+        ],
+        "target": [
+          "interessiert",
+          "begeistert"
+        ]
+      },
+      "related_words": [
+        "tire",
+        "tiresome",
+        "tiring"
+      ],
+      "frequency": 60654,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "pain_0719_02__fr_de",
+      "word_id": "pain_0719",
+      "sense_id": "pain_0719_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "peine",
+      "target_word": "Kummer",
+      "phonetic": "/pɛn/, /ʃa.ɡʁɛ̃/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Body & Health",
+      "source_definition": "souffrance mentale ou émotionnelle",
+      "target_definition": "seelisches oder emotionales Leiden",
+      "source_examples": [
+        "La douleur de perdre un être cher est dure."
+      ],
+      "target_examples": [
+        "Der Schmerz, einen geliebten Menschen zu verlieren, ist hart."
+      ],
+      "synonyms": {
+        "source": [
+          "chagrin",
+          "tristesse"
+        ],
+        "target": [
+          "Trauer",
+          "Leid"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "joie",
+          "bonheur"
+        ],
+        "target": [
+          "Freude",
+          "Glück"
+        ]
+      },
+      "related_words": [
+        "painful",
+        "painless",
+        "pained"
+      ],
+      "frequency": 60448,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "sleeping_1018_02__fr_de",
+      "word_id": "sleeping_1018",
+      "sense_id": "sleeping_1018_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "de sommeil",
+      "target_word": "Schlaf-",
+      "phonetic": "/də sɔ.mɛj/",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Body & Health",
+      "source_definition": "destiné ou utilisé pour dormir",
+      "target_definition": "zum Schlafen bestimmt oder verwendet",
+      "source_examples": [
+        "Elle a acheté un sac de couchage."
+      ],
+      "target_examples": [
+        "Sie kaufte einen Schlafsack."
+      ],
+      "synonyms": {
+        "source": [
+          "de nuit",
+          "de repos"
+        ],
+        "target": [
+          "Ruhe-",
+          "Nacht-"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "éveillé",
+          "actif"
+        ],
+        "target": [
+          "wach",
+          "aktiv"
+        ]
+      },
+      "related_words": [
+        "sleep",
+        "sleeper",
+        "sleepy"
+      ],
+      "frequency": 40063,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "arms_1101_02__fr_de",
+      "word_id": "arms_1101",
+      "sense_id": "arms_1101_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "armes",
+      "target_word": "Waffen",
+      "phonetic": "/aʁm/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Body & Health",
+      "source_definition": "armes, en particulier les armes à feu",
+      "target_definition": "Waffen, besonders Schusswaffen",
+      "source_examples": [
+        "Les soldats portaient des armes.",
+        "Ils ont été trouvés avec des armes illégales."
+      ],
+      "target_examples": [
+        "Die Soldaten trugen Waffen.",
+        "Sie wurden mit illegalen Waffen gefunden."
+      ],
+      "synonyms": {
+        "source": [
+          "armes",
+          "armes à feu"
+        ],
+        "target": [
+          "Waffen",
+          "Schusswaffen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "paix",
+          "désarmement"
+        ],
+        "target": [
+          "Frieden",
+          "Abrüstung"
+        ]
+      },
+      "related_words": [
+        "arm",
+        "armpit",
+        "weapon"
+      ],
+      "frequency": 35862,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "skin_1365_02__fr_de",
+      "word_id": "skin_1365",
+      "sense_id": "skin_1365_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "écorcher",
+      "target_word": "häuten",
+      "phonetic": "/e.kɔʁ.ʃe/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Body & Health",
+      "source_definition": "enlever la peau de quelque chose",
+      "target_definition": "die Haut von etwas entfernen",
+      "source_examples": [
+        "Elle a écorché le lapin avant de le cuisiner."
+      ],
+      "target_examples": [
+        "Sie häutete das Kaninchen vor dem Kochen."
+      ],
+      "synonyms": {
+        "source": [
+          "peler",
+          "dépouiller"
+        ],
+        "target": [
+          "schälen",
+          "häuten"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "couvrir",
+          "envelopper"
+        ],
+        "target": [
+          "bedecken",
+          "einwickeln"
+        ]
+      },
+      "related_words": [
+        "skinny",
+        "epidermis",
+        "leather"
+      ],
+      "frequency": 28459,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "blind_1374_02__fr_de",
+      "word_id": "blind_1374",
+      "sense_id": "blind_1374_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "store",
+      "target_word": "Rollo",
+      "phonetic": "/stɔʁ/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Body & Health",
+      "source_definition": "un store, en particulier un store à enrouleur",
+      "target_definition": "eine Fensterabdeckung, insbesondere ein Rollo",
+      "source_examples": [
+        "Elle a baissé le store."
+      ],
+      "target_examples": [
+        "Sie zog das Rollo herunter."
+      ],
+      "synonyms": {
+        "source": [
+          "rideau",
+          "volet"
+        ],
+        "target": [
+          "Vorhang",
+          "Jalousie"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "fenêtre",
+          "ouverture"
+        ],
+        "target": [
+          "Fenster",
+          "Öffnung"
+        ]
+      },
+      "related_words": [
+        "blindfold",
+        "blinding",
+        "sight"
+      ],
+      "frequency": 28208,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "operation_1504_01__fr_de",
+      "word_id": "operation_1504",
+      "sense_id": "operation_1504_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "opération",
+      "target_word": "Operation",
+      "phonetic": "/ɔ.pe.ʁa.sjɔ̃/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Body & Health",
+      "source_definition": "une procédure médicale sur un patient ; le fonctionnement de quelque chose",
+      "target_definition": "ein medizinischer Eingriff bei einem Patienten; die Art und Weise, wie etwas funktioniert",
+      "source_examples": [
+        "Elle a subi une opération au genou.",
+        "Le fonctionnement de la machine est simple."
+      ],
+      "target_examples": [
+        "Sie hatte eine Operation am Knie.",
+        "Die Bedienung der Maschine ist einfach."
+      ],
+      "synonyms": {
+        "source": [
+          "chirurgie",
+          "procédure"
+        ],
+        "target": [
+          "Eingriff",
+          "Verfahren"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "inaction",
+          "oisiveté"
+        ],
+        "target": [
+          "Untätigkeit",
+          "Ruhe"
+        ]
+      },
+      "related_words": [
+        "operate",
+        "operational",
+        "surgery"
+      ],
+      "frequency": 24967,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

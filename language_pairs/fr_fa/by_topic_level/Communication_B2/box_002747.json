@@ -1,0 +1,121 @@
+{
+  "box_id": "box_002747",
+  "title": "Communication B2",
+  "language_pair": "fr_fa",
+  "category": "by_topic_level",
+  "level": "B2",
+  "topic": "Communication",
+  "part_number": 1,
+  "card_count": 2,
+  "created_at": "2026-06-21T10:40:00.766659+00:00",
+  "cards": [
+    {
+      "card_id": "telling_0500_02__fr_fa",
+      "word_id": "telling_0500",
+      "sense_id": "telling_0500_02",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "révélateur",
+      "target_word": "گويا",
+      "phonetic": "/ʁe.ve.la.tœʁ/, /si.ɲi.fi.ka.tif/",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "Communication",
+      "source_definition": "ayant un effet frappant ou révélateur",
+      "target_definition": "دارای تأثیر قابل توجه یا آشکارکننده",
+      "source_examples": [
+        "Le silence était révélateur.",
+        "Sa réaction était très significative."
+      ],
+      "target_examples": [
+        "سکوت گویا بود.",
+        "واکنش او بسیار گویا بود."
+      ],
+      "synonyms": {
+        "source": [
+          "révélateur",
+          "significatif"
+        ],
+        "target": [
+          "آشکارکننده",
+          "پر معنی"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "trompeur",
+          "peu révélateur"
+        ],
+        "target": [
+          "گمراه‌کننده",
+          "بی‌معنی"
+        ]
+      },
+      "related_words": [
+        "tell",
+        "told",
+        "tellingly"
+      ],
+      "frequency": 105128,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "bullshit_1391_02__fr_fa",
+      "word_id": "bullshit_1391",
+      "sense_id": "bullshit_1391_02",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "dire des conneries",
+      "target_word": "چرت گفتن",
+      "phonetic": "/diʁ de kɔn.ʁi/",
+      "part_of_speech": "verb (informal, offensive)",
+      "level": "B2",
+      "topic": "Communication",
+      "source_definition": "dire des bêtises ou tromper",
+      "target_definition": "چرت گفتن یا فریب دادن",
+      "source_examples": [
+        "Il raconte juste des conneries."
+      ],
+      "target_examples": [
+        "او فقط چرت می‌گوید."
+      ],
+      "synonyms": {
+        "source": [
+          "mentir",
+          "inventer"
+        ],
+        "target": [
+          "دروغ گفتن",
+          "جعلی گفتن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "dire la vérité",
+          "être honnête"
+        ],
+        "target": [
+          "راست گفتن",
+          "صادق بودن"
+        ]
+      },
+      "related_words": [
+        "bull",
+        "nonsense",
+        "lie"
+      ],
+      "frequency": 27636,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

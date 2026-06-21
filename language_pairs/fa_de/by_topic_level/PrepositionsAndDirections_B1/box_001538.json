@@ -1,0 +1,116 @@
+{
+  "box_id": "box_001538",
+  "title": "Prepositions & Directions B1",
+  "language_pair": "fa_de",
+  "category": "by_topic_level",
+  "level": "B1",
+  "topic": "Prepositions & Directions",
+  "part_number": 1,
+  "card_count": 2,
+  "created_at": "2026-06-21T10:39:59.601483+00:00",
+  "cards": [
+    {
+      "card_id": "about_0046_02__fa_de",
+      "word_id": "about_0046",
+      "sense_id": "about_0046_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "تقریبا",
+      "target_word": "ungefähr",
+      "phonetic": "/taʁˈiːbæn/",
+      "part_of_speech": "adverb",
+      "level": "B1",
+      "topic": "Prepositions & Directions",
+      "source_definition": "تقریباً، حدوداً",
+      "target_definition": "ungefähr; etwa",
+      "source_examples": [
+        "حدوداً ۱۰ دلار هزینه دارد."
+      ],
+      "target_examples": [
+        "Es kostet ungefähr 10 Dollar."
+      ],
+      "synonyms": {
+        "source": [
+          "حدوداً",
+          "نزدیک به"
+        ],
+        "target": [
+          "circa",
+          "rund"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "دقیقاً",
+          "معیّن"
+        ],
+        "target": [
+          "genau",
+          "präzise"
+        ]
+      },
+      "related_words": [
+        "around",
+        "approximately"
+      ],
+      "frequency": 1911008,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "apart_1201_02__fa_de",
+      "word_id": "apart_1201",
+      "sense_id": "apart_1201_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "جدا از",
+      "target_word": "abgesehen von",
+      "phonetic": "/dʒodɑ æz/",
+      "part_of_speech": "preposition",
+      "level": "B1",
+      "topic": "Prepositions & Directions",
+      "source_definition": "برای گفتن اینکه چیزی شامل نمی‌شود (در 'apart from')",
+      "target_definition": "wird verwendet, um auszudrücken, dass etwas nicht eingeschlossen ist (in 'apart from')",
+      "source_examples": [
+        "جدا از آب و هوا، همه چیز عالی بود."
+      ],
+      "target_examples": [
+        "Abgesehen vom Wetter war alles großartig."
+      ],
+      "synonyms": {
+        "source": [
+          "به جز",
+          "غیر از"
+        ],
+        "target": [
+          "außer",
+          "abgesehen von"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "شامل"
+        ],
+        "target": [
+          "einschließlich"
+        ]
+      },
+      "related_words": [
+        "apart from",
+        "separation",
+        "distance"
+      ],
+      "frequency": 32571,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

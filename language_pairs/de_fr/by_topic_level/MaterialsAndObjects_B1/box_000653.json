@@ -1,0 +1,174 @@
+{
+  "box_id": "box_000653",
+  "title": "Materials & Objects B1",
+  "language_pair": "de_fr",
+  "category": "by_topic_level",
+  "level": "B1",
+  "topic": "Materials & Objects",
+  "part_number": 1,
+  "card_count": 3,
+  "created_at": "2026-06-21T10:39:58.707886+00:00",
+  "cards": [
+    {
+      "card_id": "key_0860_02__de_fr",
+      "word_id": "key_0860",
+      "sense_id": "key_0860_02",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Schlüssel-",
+      "target_word": "clé",
+      "phonetic": "/ˈʃlʏsl̩/",
+      "part_of_speech": "adjective",
+      "level": "B1",
+      "topic": "Materials & Objects",
+      "source_definition": "sehr wichtig oder notwendig",
+      "target_definition": "très important ou nécessaire",
+      "source_examples": [
+        "Er ist ein Schlüsselspieler.",
+        "Das ist ein wichtiges Thema."
+      ],
+      "target_examples": [
+        "Il est un joueur clé.",
+        "C'est une question clé."
+      ],
+      "synonyms": {
+        "source": [
+          "entscheidend",
+          "wesentlich"
+        ],
+        "target": [
+          "crucial",
+          "essentiel"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "unbedeutend",
+          "nebensächlich"
+        ],
+        "target": [
+          "mineur",
+          "insignifiant"
+        ]
+      },
+      "related_words": [
+        "keyboard",
+        "keychain",
+        "essential"
+      ],
+      "frequency": 48732,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "stone_1360_02__de_fr",
+      "word_id": "stone_1360",
+      "sense_id": "stone_1360_02",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "steinigen",
+      "target_word": "lapider",
+      "phonetic": "/ˈʃtaɪnɪɡən/",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Materials & Objects",
+      "source_definition": "Steine nach jemandem oder etwas werfen",
+      "target_definition": "lancer des pierres sur quelqu'un ou quelque chose",
+      "source_examples": [
+        "Sie steinigten die Statue."
+      ],
+      "target_examples": [
+        "Ils ont lapidé la statue."
+      ],
+      "synonyms": {
+        "source": [
+          "bewerfen",
+          "schleudern"
+        ],
+        "target": [
+          "lapider",
+          "jeter"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "schützen",
+          "beschützen"
+        ],
+        "target": [
+          "protéger",
+          "abriter"
+        ]
+      },
+      "related_words": [
+        "stone wall",
+        "gemstone",
+        "rock"
+      ],
+      "frequency": 28548,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "knife_1366_02__de_fr",
+      "word_id": "knife_1366",
+      "sense_id": "knife_1366_02",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "erstechen",
+      "target_word": "poignarder",
+      "phonetic": "/ɛɐ̯ˈʃtɛçən/",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Materials & Objects",
+      "source_definition": "jemanden mit einem Messer stechen oder schneiden",
+      "target_definition": "poignarder ou couper quelqu'un avec un couteau",
+      "source_examples": [
+        "Er wurde auf der Straße erstochen."
+      ],
+      "target_examples": [
+        "Il a été poignardé dans la rue."
+      ],
+      "synonyms": {
+        "source": [
+          "stechen",
+          "schneiden"
+        ],
+        "target": [
+          "poignarder",
+          "taillader"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "verbinden",
+          "heilen"
+        ],
+        "target": [
+          "bander",
+          "guérir"
+        ]
+      },
+      "related_words": [
+        "knives",
+        "cut",
+        "blade"
+      ],
+      "frequency": 28455,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

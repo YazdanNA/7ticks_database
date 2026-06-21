@@ -1,0 +1,776 @@
+{
+  "box_id": "box_000872",
+  "title": "Animals & Environment A1",
+  "language_pair": "en_de",
+  "category": "by_topic_level",
+  "level": "A1",
+  "topic": "Animals & Environment",
+  "part_number": 1,
+  "card_count": 14,
+  "created_at": "2026-06-21T10:39:58.922617+00:00",
+  "cards": [
+    {
+      "card_id": "dog_0528_01__en_de",
+      "word_id": "dog_0528",
+      "sense_id": "dog_0528_01",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "dog",
+      "target_word": "Hund",
+      "phonetic": "/dɒɡ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Animals & Environment",
+      "source_definition": "a four-legged animal often kept as a pet",
+      "target_definition": "ein vierbeiniges Tier, das oft als Haustier gehalten wird",
+      "source_examples": [
+        "The dog is barking.",
+        "I have a dog at home."
+      ],
+      "target_examples": [
+        "Der Hund bellt.",
+        "Ich habe einen Hund zu Hause."
+      ],
+      "synonyms": {
+        "source": [
+          "canine",
+          "puppy",
+          "pooch"
+        ],
+        "target": [
+          "Hund",
+          "Köter"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "cat",
+          "wild animal"
+        ],
+        "target": [
+          "Katze",
+          "Wildtier"
+        ]
+      },
+      "related_words": [
+        "doggy",
+        "doghouse",
+        "puppy"
+      ],
+      "frequency": 98545,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "horse_0862_01__en_de",
+      "word_id": "horse_0862",
+      "sense_id": "horse_0862_01",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "horse",
+      "target_word": "Pferd",
+      "phonetic": "/hɔːrs/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Animals & Environment",
+      "source_definition": "a large animal used for riding and carrying things",
+      "target_definition": "ein großes Tier, das zum Reiten und Tragen von Gegenständen verwendet wird",
+      "source_examples": [
+        "She can ride a horse.",
+        "The horse is in the field."
+      ],
+      "target_examples": [
+        "Sie kann ein Pferd reiten.",
+        "Das Pferd ist auf der Weide."
+      ],
+      "synonyms": {
+        "source": [
+          "steed",
+          "pony"
+        ],
+        "target": [
+          "Pferd",
+          "Ross"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "cow",
+          "donkey"
+        ],
+        "target": [
+          "Kuh",
+          "Esel"
+        ]
+      },
+      "related_words": [
+        "horseback",
+        "horseman",
+        "pony"
+      ],
+      "frequency": 48627,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "fish_0876_01__en_de",
+      "word_id": "fish_0876",
+      "sense_id": "fish_0876_01",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "fish",
+      "target_word": "Fisch",
+      "phonetic": "/fɪʃ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Animals & Environment",
+      "source_definition": "a creature that lives in water and swims; its meat used as food",
+      "target_definition": "ein Lebewesen, das im Wasser lebt und schwimmt; sein Fleisch als Nahrung",
+      "source_examples": [
+        "There are many fish in the sea.",
+        "I eat fish on Fridays."
+      ],
+      "target_examples": [
+        "Es gibt viele Fische im Meer.",
+        "Ich esse freitags Fisch."
+      ],
+      "synonyms": {
+        "source": [
+          "fish",
+          "seafood"
+        ],
+        "target": [
+          "Fisch",
+          "Meeresfrüchte"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "meat",
+          "bird"
+        ],
+        "target": [
+          "Fleisch",
+          "Vogel"
+        ]
+      },
+      "related_words": [
+        "fisherman",
+        "fishing",
+        "seafood"
+      ],
+      "frequency": 47758,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "fish_0876_02__en_de",
+      "word_id": "fish_0876",
+      "sense_id": "fish_0876_02",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "fish",
+      "target_word": "fischen",
+      "phonetic": "/fɪʃ/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Animals & Environment",
+      "source_definition": "to try to catch fish",
+      "target_definition": "versuchen, Fische zu fangen",
+      "source_examples": [
+        "He is fishing in the river."
+      ],
+      "target_examples": [
+        "Er angelt im Fluss."
+      ],
+      "synonyms": {
+        "source": [
+          "angle",
+          "catch"
+        ],
+        "target": [
+          "angeln",
+          "fangen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "release",
+          "free"
+        ],
+        "target": [
+          "freilassen",
+          "befreien"
+        ]
+      },
+      "related_words": [
+        "fisherman",
+        "fishing",
+        "seafood"
+      ],
+      "frequency": 47758,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "fly_0940_01__en_de",
+      "word_id": "fly_0940",
+      "sense_id": "fly_0940_01",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "fly",
+      "target_word": "fliegen",
+      "phonetic": "/flaɪ/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Animals & Environment",
+      "source_definition": "to move through the air using wings or with an aircraft",
+      "target_definition": "mit Flügeln oder mit einem Flugzeug durch die Luft bewegen",
+      "source_examples": [
+        "Birds fly in the sky.",
+        "I fly to Paris next week."
+      ],
+      "target_examples": [
+        "Vögel fliegen am Himmel.",
+        "Ich fliege nächste Woche nach Paris."
+      ],
+      "synonyms": {
+        "source": [
+          "soar",
+          "glide"
+        ],
+        "target": [
+          "fliegen",
+          "schweben"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "land",
+          "fall"
+        ],
+        "target": [
+          "landen",
+          "fallen"
+        ]
+      },
+      "related_words": [
+        "flight",
+        "flying",
+        "airplane",
+        "insect"
+      ],
+      "frequency": 44620,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "fly_0940_02__en_de",
+      "word_id": "fly_0940",
+      "sense_id": "fly_0940_02",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "fly",
+      "target_word": "Fliege",
+      "phonetic": "/flaɪ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Animals & Environment",
+      "source_definition": "a small flying insect",
+      "target_definition": "ein kleines fliegendes Insekt",
+      "source_examples": [
+        "The fly landed on the table."
+      ],
+      "target_examples": [
+        "Die Fliege landete auf dem Tisch."
+      ],
+      "synonyms": {
+        "source": [
+          "insect"
+        ],
+        "target": [
+          "Insekt"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "spider",
+          "ant"
+        ],
+        "target": [
+          "Spinne",
+          "Ameise"
+        ]
+      },
+      "related_words": [
+        "flight",
+        "flying",
+        "airplane",
+        "insect"
+      ],
+      "frequency": 44620,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "cat_1042_01__en_de",
+      "word_id": "cat_1042",
+      "sense_id": "cat_1042_01",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "cat",
+      "target_word": "Katze",
+      "phonetic": "/kæt/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Animals & Environment",
+      "source_definition": "a small domesticated animal with soft fur, often kept as a pet",
+      "target_definition": "ein kleines Haustier mit weichem Fell, oft als Haustier gehalten",
+      "source_examples": [
+        "I have a black cat.",
+        "The cat is sleeping on the sofa."
+      ],
+      "target_examples": [
+        "Ich habe eine schwarze Katze.",
+        "Die Katze schläft auf dem Sofa."
+      ],
+      "synonyms": {
+        "source": [
+          "feline",
+          "kitten"
+        ],
+        "target": [
+          "Katze",
+          "Kätzchen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "dog",
+          "mouse"
+        ],
+        "target": [
+          "Hund",
+          "Maus"
+        ]
+      },
+      "related_words": [
+        "catlike",
+        "catty",
+        "kitten"
+      ],
+      "frequency": 38839,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "bear_1058_01__en_de",
+      "word_id": "bear_1058",
+      "sense_id": "bear_1058_01",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "bear",
+      "target_word": "Bär",
+      "phonetic": "/beər/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Animals & Environment",
+      "source_definition": "a large, heavy animal with thick fur and a short tail",
+      "target_definition": "ein großes, schweres Tier mit dickem Fell und kurzem Schwanz",
+      "source_examples": [
+        "A bear lives in the forest.",
+        "The bear is sleeping."
+      ],
+      "target_examples": [
+        "Ein Bär lebt im Wald.",
+        "Der Bär schläft."
+      ],
+      "synonyms": {
+        "source": [
+          "ursine"
+        ],
+        "target": [
+          "Bär"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "bull",
+          "wolf"
+        ],
+        "target": [
+          "Stier",
+          "Wolf"
+        ]
+      },
+      "related_words": [
+        "bearable",
+        "bearer",
+        "carry"
+      ],
+      "frequency": 37762,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "chicken_1198_01__en_de",
+      "word_id": "chicken_1198",
+      "sense_id": "chicken_1198_01",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "chicken",
+      "target_word": "Huhn",
+      "phonetic": "/ˈtʃɪkɪn/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Animals & Environment",
+      "source_definition": "a domestic bird; also its meat as food",
+      "target_definition": "ein Hausvogel; auch sein Fleisch als Nahrung",
+      "source_examples": [
+        "We have chickens on the farm.",
+        "I like to eat chicken."
+      ],
+      "target_examples": [
+        "Wir haben Hühner auf dem Bauernhof.",
+        "Ich esse gerne Hähnchen."
+      ],
+      "synonyms": {
+        "source": [
+          "poultry",
+          "hen"
+        ],
+        "target": [
+          "Geflügel",
+          "Huhn"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "cow",
+          "pig"
+        ],
+        "target": [
+          "Kuh",
+          "Schwein"
+        ]
+      },
+      "related_words": [
+        "poultry",
+        "hen",
+        "coward"
+      ],
+      "frequency": 32622,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "dogs_1288_01__en_de",
+      "word_id": "dogs_1288",
+      "sense_id": "dogs_1288_01",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "dogs",
+      "target_word": "Hunde",
+      "phonetic": "/dɒɡz/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Animals & Environment",
+      "source_definition": "plural of 'dog' – four-legged animals often kept as pets",
+      "target_definition": "Plural von 'Hund' – vierbeinige Tiere, die oft als Haustiere gehalten werden",
+      "source_examples": [
+        "Dogs are friendly animals.",
+        "We have two dogs at home."
+      ],
+      "target_examples": [
+        "Hunde sind freundliche Tiere.",
+        "Wir haben zwei Hunde zu Hause."
+      ],
+      "synonyms": {
+        "source": [
+          "canines",
+          "puppies"
+        ],
+        "target": [
+          "Hunde",
+          "Köter"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "cats",
+          "wild animals"
+        ],
+        "target": [
+          "Katzen",
+          "Wildtiere"
+        ]
+      },
+      "related_words": [
+        "dog",
+        "puppy",
+        "canine"
+      ],
+      "frequency": 30145,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "bird_1323_01__en_de",
+      "word_id": "bird_1323",
+      "sense_id": "bird_1323_01",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "bird",
+      "target_word": "Vogel",
+      "phonetic": "/bɜːrd/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Animals & Environment",
+      "source_definition": "a warm-blooded animal with feathers, wings, and a beak, usually able to fly",
+      "target_definition": "ein warmblütiges Tier mit Federn, Flügeln und einem Schnabel, das meist fliegen kann",
+      "source_examples": [
+        "The bird is singing in the tree.",
+        "Birds fly south in winter."
+      ],
+      "target_examples": [
+        "Der Vogel singt im Baum.",
+        "Vögel fliegen im Winter nach Süden."
+      ],
+      "synonyms": {
+        "source": [
+          "feathered friend",
+          "fowl"
+        ],
+        "target": [
+          "Vogel",
+          "Geflügel"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "fish",
+          "mammal"
+        ],
+        "target": [
+          "Fisch",
+          "Säugetier"
+        ]
+      },
+      "related_words": [
+        "birdwatching",
+        "birdhouse",
+        "feather"
+      ],
+      "frequency": 29288,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "animals_1336_01__en_de",
+      "word_id": "animals_1336",
+      "sense_id": "animals_1336_01",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "animals",
+      "target_word": "Tiere",
+      "phonetic": "/ˈænɪmlz/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Animals & Environment",
+      "source_definition": "plural of 'animal' – living creatures that are not plants, often including mammals, birds, fish, etc.",
+      "target_definition": "Plural von 'Tier' – Lebewesen, die keine Pflanzen sind, oft einschließlich Säugetiere, Vögel, Fische usw.",
+      "source_examples": [
+        "There are many animals in the zoo.",
+        "I love animals."
+      ],
+      "target_examples": [
+        "Es gibt viele Tiere im Zoo.",
+        "Ich liebe Tiere."
+      ],
+      "synonyms": {
+        "source": [
+          "creatures",
+          "fauna"
+        ],
+        "target": [
+          "Kreaturen",
+          "Fauna"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "plants",
+          "humans"
+        ],
+        "target": [
+          "Pflanzen",
+          "Menschen"
+        ]
+      },
+      "related_words": [
+        "animal",
+        "wildlife",
+        "fauna"
+      ],
+      "frequency": 29061,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "wild_1338_01__en_de",
+      "word_id": "wild_1338",
+      "sense_id": "wild_1338_01",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "wild",
+      "target_word": "wild",
+      "phonetic": "/waɪld/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Animals & Environment",
+      "source_definition": "living in nature, not tamed; uncontrolled; exciting",
+      "target_definition": "in der Natur lebend, nicht gezähmt; unkontrolliert; aufregend",
+      "source_examples": [
+        "Wild animals live in the forest.",
+        "The party was wild."
+      ],
+      "target_examples": [
+        "Wilde Tiere leben im Wald.",
+        "Die Party war wild."
+      ],
+      "synonyms": {
+        "source": [
+          "untamed",
+          "fierce"
+        ],
+        "target": [
+          "ungezähmt",
+          "heftig"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "tame",
+          "calm"
+        ],
+        "target": [
+          "zahm",
+          "ruhig"
+        ]
+      },
+      "related_words": [
+        "wildlife",
+        "wilderness",
+        "untamed"
+      ],
+      "frequency": 29018,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "animal_1353_01__en_de",
+      "word_id": "animal_1353",
+      "sense_id": "animal_1353_01",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "animal",
+      "target_word": "Tier",
+      "phonetic": "/ˈænɪməl/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Animals & Environment",
+      "source_definition": "a living creature that is not a plant or human",
+      "target_definition": "ein Lebewesen, das keine Pflanze und kein Mensch ist",
+      "source_examples": [
+        "Dogs are animals."
+      ],
+      "target_examples": [
+        "Hunde sind Tiere."
+      ],
+      "synonyms": {
+        "source": [
+          "creature",
+          "beast"
+        ],
+        "target": [
+          "Kreatur",
+          "Bestie"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "plant",
+          "human"
+        ],
+        "target": [
+          "Pflanze",
+          "Mensch"
+        ]
+      },
+      "related_words": [
+        "animal rights",
+        "wildlife",
+        "pet"
+      ],
+      "frequency": 28686,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

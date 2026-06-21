@@ -1,0 +1,1063 @@
+{
+  "box_id": "box_000614",
+  "title": "House & Home A1",
+  "language_pair": "de_fr",
+  "category": "by_topic_level",
+  "level": "A1",
+  "topic": "House & Home",
+  "part_number": 1,
+  "card_count": 19,
+  "created_at": "2026-06-21T10:39:58.673882+00:00",
+  "cards": [
+    {
+      "card_id": "home_0160_01__de_fr",
+      "word_id": "home_0160",
+      "sense_id": "home_0160_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Zuhause",
+      "target_word": "maison",
+      "phonetic": "/tsuˈhaʊzə/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "House & Home",
+      "source_definition": "der Ort, an dem jemand lebt; das eigene Haus",
+      "target_definition": "l'endroit où quelqu'un vit; sa maison",
+      "source_examples": [
+        "Ich gehe nach der Arbeit nach Hause.",
+        "Sie ist jetzt zu Hause."
+      ],
+      "target_examples": [
+        "Je rentre à la maison après le travail.",
+        "Elle est à la maison maintenant."
+      ],
+      "synonyms": {
+        "source": [
+          "Haus",
+          "Wohnsitz",
+          "Heim"
+        ],
+        "target": [
+          "maison",
+          "domicile",
+          "logis"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Arbeit",
+          "draußen"
+        ],
+        "target": [
+          "travail",
+          "dehors"
+        ]
+      },
+      "related_words": [
+        "homeless",
+        "homework",
+        "homeland"
+      ],
+      "frequency": 434860,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "house_0204_01__de_fr",
+      "word_id": "house_0204",
+      "sense_id": "house_0204_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Haus",
+      "target_word": "maison",
+      "phonetic": "/haʊs/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "House & Home",
+      "source_definition": "ein Gebäude, in dem Menschen wohnen",
+      "target_definition": "un bâtiment pour que les gens habitent",
+      "source_examples": [
+        "Wir wohnen in einem großen Haus.",
+        "Sie hat ein neues Haus gekauft."
+      ],
+      "target_examples": [
+        "Nous habitons une grande maison.",
+        "Elle a acheté une nouvelle maison."
+      ],
+      "synonyms": {
+        "source": [
+          "Zuhause",
+          "Wohnsitz",
+          "Gebäude"
+        ],
+        "target": [
+          "maison",
+          "domicile"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Straße",
+          "Obdachlosigkeit"
+        ],
+        "target": [
+          "rue",
+          "sans-abri"
+        ]
+      },
+      "related_words": [
+        "household",
+        "housing",
+        "home"
+      ],
+      "frequency": 303903,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "room_0268_01__de_fr",
+      "word_id": "room_0268",
+      "sense_id": "room_0268_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Zimmer",
+      "target_word": "pièce",
+      "phonetic": "/ˈtsɪmɐ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "House & Home",
+      "source_definition": "ein von Wänden umgebener Raum in einem Gebäude",
+      "target_definition": "un espace dans un bâtiment entouré de murs",
+      "source_examples": [
+        "Mein Zimmer ist sehr klein.",
+        "Wir brauchen ein Zimmer mit zwei Betten."
+      ],
+      "target_examples": [
+        "Ma chambre est très petite.",
+        "Nous avons besoin d'une chambre avec deux lits."
+      ],
+      "synonyms": {
+        "source": [
+          "Raum",
+          "Gemach"
+        ],
+        "target": [
+          "espace",
+          "salle"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "draußen",
+          "außen"
+        ],
+        "target": [
+          "dehors",
+          "extérieur"
+        ]
+      },
+      "related_words": [
+        "bedroom",
+        "living room",
+        "space"
+      ],
+      "frequency": 224802,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "door_0307_01__de_fr",
+      "word_id": "door_0307",
+      "sense_id": "door_0307_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Tür",
+      "target_word": "porte",
+      "phonetic": "/tyːɐ̯/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "House & Home",
+      "source_definition": "eine bewegliche Barriere zum Schließen eines Eingangs",
+      "target_definition": "une barrière articulée ou coulissante pour fermer une entrée",
+      "source_examples": [
+        "Bitte schließe die Tür.",
+        "Die Tür ist offen."
+      ],
+      "target_examples": [
+        "Ferme la porte, s'il te plaît.",
+        "La porte est ouverte."
+      ],
+      "synonyms": {
+        "source": [
+          "Tor",
+          "Eingang"
+        ],
+        "target": [
+          "porte",
+          "entrée"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Wand",
+          "Fenster"
+        ],
+        "target": [
+          "mur",
+          "fenêtre"
+        ]
+      },
+      "related_words": [
+        "doorway",
+        "doorbell",
+        "entrance"
+      ],
+      "frequency": 196315,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "bed_0506_01__de_fr",
+      "word_id": "bed_0506",
+      "sense_id": "bed_0506_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Bett",
+      "target_word": "lit",
+      "phonetic": "/bɛt/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "House & Home",
+      "source_definition": "ein Möbelstück zum Schlafen",
+      "target_definition": "un meuble pour dormir",
+      "source_examples": [
+        "Ich gehe um 23 Uhr ins Bett.",
+        "Sie machte ihr Bett."
+      ],
+      "target_examples": [
+        "Je vais au lit à 23 heures.",
+        "Elle a fait son lit."
+      ],
+      "synonyms": {
+        "source": [
+          "Bett",
+          "Liege"
+        ],
+        "target": [
+          "lit",
+          "couchette"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Boden",
+          "Sofa"
+        ],
+        "target": [
+          "sol",
+          "canapé"
+        ]
+      },
+      "related_words": [
+        "bedroom",
+        "bedding",
+        "sleep"
+      ],
+      "frequency": 104451,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "clean_0681_01__de_fr",
+      "word_id": "clean_0681",
+      "sense_id": "clean_0681_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "sauber",
+      "target_word": "propre",
+      "phonetic": "/ˈzaʊbɐ/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "House & Home",
+      "source_definition": "frei von Schmutz, Flecken oder Verunreinigungen",
+      "target_definition": "exempt de saleté, de taches ou de marques",
+      "source_examples": [
+        "Sie hat ein sauberes Haus.",
+        "Trage saubere Kleidung."
+      ],
+      "target_examples": [
+        "Elle a une maison propre.",
+        "Porte des vêtements propres."
+      ],
+      "synonyms": {
+        "source": [
+          "rein",
+          "blitzsauber",
+          "makellos"
+        ],
+        "target": [
+          "pur",
+          "immaculé",
+          "net"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "schmutzig",
+          "dreckig",
+          "verschmutzt"
+        ],
+        "target": [
+          "sale",
+          "crasseux"
+        ]
+      },
+      "related_words": [
+        "cleaner",
+        "cleanliness",
+        "cleaning"
+      ],
+      "frequency": 65803,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "clean_0681_02__de_fr",
+      "word_id": "clean_0681",
+      "sense_id": "clean_0681_02",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "reinigen",
+      "target_word": "nettoyer",
+      "phonetic": "/ˈʁaɪnɪɡən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "House & Home",
+      "source_definition": "Schmutz von etwas entfernen",
+      "target_definition": "enlever la saleté de quelque chose",
+      "source_examples": [
+        "Ich putze mein Zimmer jeden Tag.",
+        "Er putzte die Fenster."
+      ],
+      "target_examples": [
+        "Je nettoie ma chambre tous les jours.",
+        "Il a nettoyé les fenêtres."
+      ],
+      "synonyms": {
+        "source": [
+          "reinigen",
+          "waschen",
+          "aufräumen"
+        ],
+        "target": [
+          "laver",
+          "récurer",
+          "ranger"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "verschmutzen",
+          "beschmutzen"
+        ],
+        "target": [
+          "salir",
+          "tacher"
+        ]
+      },
+      "related_words": [
+        "cleaner",
+        "cleanliness",
+        "cleaning"
+      ],
+      "frequency": 65803,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "table_0797_01__de_fr",
+      "word_id": "table_0797",
+      "sense_id": "table_0797_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Tisch",
+      "target_word": "table",
+      "phonetic": "/tɪʃ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "House & Home",
+      "source_definition": "ein Möbelstück mit einer flachen Oberfläche und Beinen",
+      "target_definition": "un meuble avec un dessus plat et des pieds",
+      "source_examples": [
+        "Wir sitzen am Tisch zum Essen.",
+        "Sie legte das Buch auf den Tisch."
+      ],
+      "target_examples": [
+        "Nous nous asseyons à table pour manger.",
+        "Elle a posé le livre sur la table."
+      ],
+      "synonyms": {
+        "source": [
+          "Tisch",
+          "Pult"
+        ],
+        "target": [
+          "table",
+          "bureau"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Stuhl",
+          "Boden"
+        ],
+        "target": [
+          "chaise",
+          "sol"
+        ]
+      },
+      "related_words": [
+        "tablespoon",
+        "tablecloth",
+        "furniture"
+      ],
+      "frequency": 52714,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "floor_0808_01__de_fr",
+      "word_id": "floor_0808",
+      "sense_id": "floor_0808_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Boden",
+      "target_word": "sol",
+      "phonetic": "/ˈboːdən/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "House & Home",
+      "source_definition": "die untere Fläche eines Raumes; eine Ebene eines Gebäudes",
+      "target_definition": "la surface inférieure d'une pièce; un niveau d'un bâtiment",
+      "source_examples": [
+        "Das Buch fiel auf den Boden.",
+        "Wir wohnen im zweiten Stock."
+      ],
+      "target_examples": [
+        "Le livre est tombé par terre.",
+        "Nous habitons au deuxième étage."
+      ],
+      "synonyms": {
+        "source": [
+          "Boden",
+          "Etage"
+        ],
+        "target": [
+          "sol",
+          "niveau"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Decke",
+          "Dach"
+        ],
+        "target": [
+          "plafond",
+          "toit"
+        ]
+      },
+      "related_words": [
+        "flooring",
+        "ground"
+      ],
+      "frequency": 51827,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "mess_0937_01__de_fr",
+      "word_id": "mess_0937",
+      "sense_id": "mess_0937_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Durcheinander",
+      "target_word": "désordre",
+      "phonetic": "/dʊʁˈaɪnandɐ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "House & Home",
+      "source_definition": "ein schmutziger oder unordentlicher Zustand; eine schwierige Situation",
+      "target_definition": "un état sale ou en désordre; une situation difficile",
+      "source_examples": [
+        "Das Zimmer ist ein einziges Chaos.",
+        "Er hat das Projekt vermasselt."
+      ],
+      "target_examples": [
+        "La pièce est complètement en désordre.",
+        "Il a fait un désordre du projet."
+      ],
+      "synonyms": {
+        "source": [
+          "Chaos",
+          "Unordnung"
+        ],
+        "target": [
+          "bazar",
+          "fatras"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Ordnung",
+          "Sauberkeit"
+        ],
+        "target": [
+          "ordre",
+          "propreté"
+        ]
+      },
+      "related_words": [
+        "messy",
+        "clean",
+        "disorder",
+        "chaos"
+      ],
+      "frequency": 44684,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "mess_0937_02__de_fr",
+      "word_id": "mess_0937",
+      "sense_id": "mess_0937_02",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "verwirren",
+      "target_word": "déranger",
+      "phonetic": "/fɛɐ̯ˈvɪʁən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "House & Home",
+      "source_definition": "etwas schmutzig oder unordentlich machen; sich einmischen",
+      "target_definition": "rendre quelque chose sale ou en désordre; s'ingérer",
+      "source_examples": [
+        "Fass meine Sachen nicht an."
+      ],
+      "target_examples": [
+        "Ne touche pas à mes affaires."
+      ],
+      "synonyms": {
+        "source": [
+          "verunstalten",
+          "einmischen"
+        ],
+        "target": [
+          "brouiller",
+          "fourrer"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "sauber machen",
+          "ordnen"
+        ],
+        "target": [
+          "nettoyer",
+          "organiser"
+        ]
+      },
+      "related_words": [
+        "messy",
+        "clean",
+        "disorder",
+        "chaos"
+      ],
+      "frequency": 44684,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "window_0953_01__de_fr",
+      "word_id": "window_0953",
+      "sense_id": "window_0953_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Fenster",
+      "target_word": "fenêtre",
+      "phonetic": "/ˈfɛnstɐ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "House & Home",
+      "source_definition": "eine Öffnung in einer Wand oder einem Fahrzeug, die Licht und Luft hereinlässt",
+      "target_definition": "une ouverture dans un mur ou un véhicule qui laisse entrer la lumière et l'air",
+      "source_examples": [
+        "Bitte öffne das Fenster.",
+        "Sie schaute aus dem Fenster."
+      ],
+      "target_examples": [
+        "Ouvre la fenêtre, s'il te plaît.",
+        "Elle regarda par la fenêtre."
+      ],
+      "synonyms": {
+        "source": [
+          "Fenster",
+          "Scheibe"
+        ],
+        "target": [
+          "fenêtre",
+          "vitre"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Wand",
+          "Tür"
+        ],
+        "target": [
+          "mur",
+          "porte"
+        ]
+      },
+      "related_words": [
+        "windowpane",
+        "windowsill"
+      ],
+      "frequency": 43687,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "seat_0968_01__de_fr",
+      "word_id": "seat_0968",
+      "sense_id": "seat_0968_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Sitz",
+      "target_word": "siège",
+      "phonetic": "/zɪts/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "House & Home",
+      "source_definition": "ein Ort zum Sitzen",
+      "target_definition": "un endroit pour s'asseoir",
+      "source_examples": [
+        "Bitte nimm Platz.",
+        "Mein Platz ist neben dem Fenster."
+      ],
+      "target_examples": [
+        "Veuillez vous asseoir.",
+        "Ma place est à côté de la fenêtre."
+      ],
+      "synonyms": {
+        "source": [
+          "Sitzplatz",
+          "Stuhl"
+        ],
+        "target": [
+          "chaise",
+          "place"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Boden",
+          "Stehen"
+        ],
+        "target": [
+          "sol",
+          "debout"
+        ]
+      },
+      "related_words": [
+        "seating",
+        "chair"
+      ],
+      "frequency": 42796,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "wall_0985_01__de_fr",
+      "word_id": "wall_0985",
+      "sense_id": "wall_0985_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Wand",
+      "target_word": "mur",
+      "phonetic": "/vant/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "House & Home",
+      "source_definition": "eine senkrechte Struktur, die einen Bereich teilt oder umschließt",
+      "target_definition": "une structure verticale qui divise ou entoure une zone",
+      "source_examples": [
+        "Da ist ein Bild an der Wand.",
+        "Die Wand ist sehr hoch."
+      ],
+      "target_examples": [
+        "Il y a une image sur le mur.",
+        "Le mur est très haut."
+      ],
+      "synonyms": {
+        "source": [
+          "Mauer",
+          "Barriere"
+        ],
+        "target": [
+          "barrière",
+          "cloison"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Öffnung",
+          "Tür"
+        ],
+        "target": [
+          "ouverture",
+          "porte"
+        ]
+      },
+      "related_words": [
+        "wallpaper",
+        "wall-mounted"
+      ],
+      "frequency": 41971,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "apartment_1010_01__de_fr",
+      "word_id": "apartment_1010",
+      "sense_id": "apartment_1010_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Wohnung",
+      "target_word": "appartement",
+      "phonetic": "/ˈvoːnʊŋ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "House & Home",
+      "source_definition": "eine Wohnung, meist in einem Mehrfamilienhaus",
+      "target_definition": "un ensemble de pièces à vivre, généralement à un étage d'un immeuble",
+      "source_examples": [
+        "Wir wohnen in einer kleinen Wohnung.",
+        "Sie mietete eine Wohnung in der Stadt."
+      ],
+      "target_examples": [
+        "Nous vivons dans un petit appartement.",
+        "Elle a loué un appartement en ville."
+      ],
+      "synonyms": {
+        "source": [
+          "Wohnung",
+          "Maisonette"
+        ],
+        "target": [
+          "appartement",
+          "studio"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Haus",
+          "Villa"
+        ],
+        "target": [
+          "maison",
+          "villa"
+        ]
+      },
+      "related_words": [
+        "apartment building",
+        "flat",
+        "condominium"
+      ],
+      "frequency": 40598,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "dirty_1069_01__de_fr",
+      "word_id": "dirty_1069",
+      "sense_id": "dirty_1069_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "schmutzig",
+      "target_word": "sale",
+      "phonetic": "/ˈʃmʊtsɪç/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "House & Home",
+      "source_definition": "mit Schmutz bedeckt oder verschmutzt",
+      "target_definition": "couvert de saleté ou taché",
+      "source_examples": [
+        "Meine Hände sind schmutzig.",
+        "Wir müssen das schmutzige Geschirr spülen."
+      ],
+      "target_examples": [
+        "Mes mains sont sales.",
+        "Nous devons laver la vaisselle sale."
+      ],
+      "synonyms": {
+        "source": [
+          "schmutzig",
+          "unrein",
+          "dreckig"
+        ],
+        "target": [
+          "sale",
+          "crasseux",
+          "immonde"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "sauber",
+          "rein",
+          "makellos"
+        ],
+        "target": [
+          "propre",
+          "immaculé"
+        ]
+      },
+      "related_words": [
+        "dirt",
+        "dirtiness",
+        "soiled"
+      ],
+      "frequency": 37385,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "kitchen_1099_01__de_fr",
+      "word_id": "kitchen_1099",
+      "sense_id": "kitchen_1099_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Küche",
+      "target_word": "cuisine",
+      "phonetic": "/ˈkʏçə/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "House & Home",
+      "source_definition": "ein Raum, in dem Essen zubereitet und gekocht wird",
+      "target_definition": "une pièce où la nourriture est préparée et cuite",
+      "source_examples": [
+        "Sie kocht in der Küche.",
+        "Wir müssen die Küche putzen."
+      ],
+      "target_examples": [
+        "Elle cuisine dans la cuisine.",
+        "Nous devons nettoyer la cuisine."
+      ],
+      "synonyms": {
+        "source": [
+          "Küche",
+          "Kochraum"
+        ],
+        "target": [
+          "cuisine",
+          "cantine"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Schlafzimmer",
+          "Wohnzimmer"
+        ],
+        "target": [
+          "chambre",
+          "salon"
+        ]
+      },
+      "related_words": [
+        "kitchenware",
+        "kitchenette",
+        "cook"
+      ],
+      "frequency": 35918,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "bathroom_1277_01__de_fr",
+      "word_id": "bathroom_1277",
+      "sense_id": "bathroom_1277_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Badezimmer",
+      "target_word": "salle de bains",
+      "phonetic": "/ˈbaːdəˌtsɪmɐ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "House & Home",
+      "source_definition": "ein Raum mit einer Badewanne oder Dusche, einem Waschbecken und in der Regel einer Toilette",
+      "target_definition": "une pièce avec une baignoire ou une douche, un lavabo et généralement des toilettes",
+      "source_examples": [
+        "Das Badezimmer ist oben.",
+        "Ich muss auf die Toilette."
+      ],
+      "target_examples": [
+        "La salle de bains est à l'étage.",
+        "Je dois aller aux toilettes."
+      ],
+      "synonyms": {
+        "source": [
+          "Bad",
+          "Toilette"
+        ],
+        "target": [
+          "toilettes",
+          "WC"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Schlafzimmer",
+          "Küche"
+        ],
+        "target": [
+          "chambre",
+          "cuisine"
+        ]
+      },
+      "related_words": [
+        "bathroom sink",
+        "bath",
+        "shower"
+      ],
+      "frequency": 30460,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "lights_1381_01__de_fr",
+      "word_id": "lights_1381",
+      "sense_id": "lights_1381_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Lichter",
+      "target_word": "lumières",
+      "phonetic": "/ˈlɪçtɐ/",
+      "part_of_speech": "noun (plural)",
+      "level": "A1",
+      "topic": "House & Home",
+      "source_definition": "Plural von Licht – Vorrichtungen, die Beleuchtung erzeugen",
+      "target_definition": "pluriel de lumière – appareils produisant de l'éclairage",
+      "source_examples": [
+        "Bitte schalte das Licht aus."
+      ],
+      "target_examples": [
+        "Éteins les lumières, s'il te plaît."
+      ],
+      "synonyms": {
+        "source": [
+          "Lampen",
+          "Beleuchtung"
+        ],
+        "target": [
+          "lampes",
+          "éclairage"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Dunkelheit",
+          "Schatten"
+        ],
+        "target": [
+          "obscurité",
+          "ombres"
+        ]
+      },
+      "related_words": [
+        "light",
+        "lamp",
+        "brightness"
+      ],
+      "frequency": 28085,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

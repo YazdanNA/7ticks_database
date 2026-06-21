@@ -1,0 +1,2803 @@
+{
+  "box_id": "box_000305",
+  "title": "Feelings & Opinions Part 1",
+  "language_pair": "de_fa",
+  "category": "by_topic",
+  "level": null,
+  "topic": "Feelings & Opinions",
+  "part_number": 1,
+  "card_count": 50,
+  "created_at": "2026-06-21T10:39:58.358742+00:00",
+  "cards": [
+    {
+      "card_id": "like_0039_01__de_fa",
+      "word_id": "like_0039",
+      "sense_id": "like_0039_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "mögen",
+      "target_word": "دوست داشتن",
+      "phonetic": "/ˈmøːɡən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "etwas angenehm finden oder genießen",
+      "target_definition": "چیزی را خوشایند یافتن یا لذت بردن از آن",
+      "source_examples": [
+        "Ich mag Schokolade.",
+        "Sie liest gerne."
+      ],
+      "target_examples": [
+        "من شکلات دوست دارم.",
+        "او دوست دارد کتاب بخواند."
+      ],
+      "synonyms": {
+        "source": [
+          "genießen",
+          "lieben",
+          "vorziehen"
+        ],
+        "target": [
+          "لذت بردن",
+          "عاشق بودن",
+          "ترجیح دادن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "nicht mögen",
+          "hassen"
+        ],
+        "target": [
+          "نپسندیدن",
+          "بیزار بودن"
+        ]
+      },
+      "related_words": [
+        "dislike",
+        "liking",
+        "unlike",
+        "likely"
+      ],
+      "frequency": 2286933,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "like_0039_02__de_fa",
+      "word_id": "like_0039",
+      "sense_id": "like_0039_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "wie",
+      "target_word": "مثل",
+      "phonetic": "/viː/",
+      "part_of_speech": "preposition",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "ähnlich wie; auf die gleiche Weise wie",
+      "target_definition": "مشابه، مانند",
+      "source_examples": [
+        "Sie ist wie ihre Mutter.",
+        "Es sieht nach Regen aus."
+      ],
+      "target_examples": [
+        "او مثل مادرش است.",
+        "به نظر می‌رسد باران می‌آید."
+      ],
+      "synonyms": {
+        "source": [
+          "ähnlich wie",
+          "gleich"
+        ],
+        "target": [
+          "مانند",
+          "همانند"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "anders als",
+          "ungefähr wie"
+        ],
+        "target": [
+          "برخلاف",
+          "متفاوت از"
+        ]
+      },
+      "related_words": [
+        "dislike",
+        "liking",
+        "unlike",
+        "likely"
+      ],
+      "frequency": 2286933,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "well_0056_01__de_fa",
+      "word_id": "well_0056",
+      "sense_id": "well_0056_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "gut",
+      "target_word": "خوب",
+      "phonetic": "/ɡuːt/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "auf gute oder zufriedenstellende Weise; auch als Gesprächspartikel verwendet",
+      "target_definition": "به روش خوب یا رضایت‌بخش؛ همچنین به عنوان نشان‌دهندهٔ گفتار استفاده می‌شود",
+      "source_examples": [
+        "Sie singt gut.",
+        "Nun, ich denke, du hast recht."
+      ],
+      "target_examples": [
+        "او خوب آواز می‌خواند.",
+        "خب، فکر می‌کنم حق با تو است."
+      ],
+      "synonyms": {
+        "source": [
+          "gut",
+          "fein",
+          "richtig"
+        ],
+        "target": [
+          "خوب",
+          "عالی"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "schlecht",
+          "übel"
+        ],
+        "target": [
+          "بد",
+          "ضعیف"
+        ]
+      },
+      "related_words": [
+        "good",
+        "better",
+        "best"
+      ],
+      "frequency": 1621442,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "want_0058_01__de_fa",
+      "word_id": "want_0058",
+      "sense_id": "want_0058_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "wollen",
+      "target_word": "خواستن",
+      "phonetic": "/ˈvɔlən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "etwas begehren oder wünschen",
+      "target_definition": "چیزی را خواستن یا آرزو کردن",
+      "source_examples": [
+        "Ich will ein neues Telefon.",
+        "Sie will nach Hause gehen."
+      ],
+      "target_examples": [
+        "من یک گوشی جدید می‌خواهم.",
+        "او می‌خواهد به خانه برود."
+      ],
+      "synonyms": {
+        "source": [
+          "wünschen",
+          "begehren"
+        ],
+        "target": [
+          "خواستن",
+          "تمایل داشتن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ablehnen",
+          "verweigern"
+        ],
+        "target": [
+          "رد کردن",
+          "نخواستن"
+        ]
+      },
+      "related_words": [
+        "wanting",
+        "wanted",
+        "wish"
+      ],
+      "frequency": 1535169,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "good_0065_01__de_fa",
+      "word_id": "good_0065",
+      "sense_id": "good_0065_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "gut",
+      "target_word": "خوب",
+      "phonetic": "/ɡuːt/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "von hoher Qualität oder positiver Art",
+      "target_definition": "با کیفیت بالا یا ماهیت مثبت",
+      "source_examples": [
+        "Das ist ein gutes Buch.",
+        "Sie ist ein guter Mensch."
+      ],
+      "target_examples": [
+        "این کتاب خوبی است.",
+        "او آدم خوبی است."
+      ],
+      "synonyms": {
+        "source": [
+          "großartig",
+          "fein",
+          "positiv"
+        ],
+        "target": [
+          "عالی",
+          "خوب",
+          "مثبت"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "schlecht",
+          "arm",
+          "negativ"
+        ],
+        "target": [
+          "بد",
+          "ضعیف",
+          "منفی"
+        ]
+      },
+      "related_words": [
+        "well",
+        "better",
+        "best"
+      ],
+      "frequency": 1353790,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "need_0104_01__de_fa",
+      "word_id": "need_0104",
+      "sense_id": "need_0104_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "brauchen",
+      "target_word": "نیاز داشتن",
+      "phonetic": "/ˈbʁaʊxən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "etwas benötigen, weil es wesentlich oder wichtig ist",
+      "target_definition": "چیزی را نیاز داشتن چون ضروری یا مهم است",
+      "source_examples": [
+        "Ich brauche Wasser.",
+        "Sie braucht Hilfe."
+      ],
+      "target_examples": [
+        "من به آب نیاز دارم.",
+        "او به کمک نیاز دارد."
+      ],
+      "synonyms": {
+        "source": [
+          "benötigen",
+          "wünschen",
+          "entbehren"
+        ],
+        "target": [
+          "نیاز داشتن",
+          "خواستن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "haben",
+          "besitzen"
+        ],
+        "target": [
+          "داشتن",
+          "مالک بودن"
+        ]
+      },
+      "related_words": [
+        "needed",
+        "needful",
+        "requirement",
+        "necessity"
+      ],
+      "frequency": 796316,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "need_0104_02__de_fa",
+      "word_id": "need_0104",
+      "sense_id": "need_0104_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Bedarf",
+      "target_word": "نیاز",
+      "phonetic": "/bəˈdaʁf/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Feelings & Opinions",
+      "source_definition": "etwas, das benötigt oder notwendig ist",
+      "target_definition": "چیزی که لازم یا ضروری است",
+      "source_examples": [
+        "Wir müssen unsere Grundbedürfnisse befriedigen.",
+        "Essen und Wasser sind Grundbedürfnisse."
+      ],
+      "target_examples": [
+        "ما باید نیازهای اولیه خود را برآورده کنیم.",
+        "غذا و آب نیازهای اساسی هستند."
+      ],
+      "synonyms": {
+        "source": [
+          "Erfordernis",
+          "Notwendigkeit"
+        ],
+        "target": [
+          "نیاز",
+          "ضرورت"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Luxus",
+          "Extra"
+        ],
+        "target": [
+          "تجمل",
+          "اضافی"
+        ]
+      },
+      "related_words": [
+        "needed",
+        "needful",
+        "requirement",
+        "necessity"
+      ],
+      "frequency": 796316,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "love_0117_01__de_fa",
+      "word_id": "love_0117",
+      "sense_id": "love_0117_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "lieben",
+      "target_word": "عاشق بودن",
+      "phonetic": "/ˈliːbən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "eine tiefe Zuneigung oder Vorliebe für jemanden oder etwas empfinden",
+      "target_definition": "احساس محبت یا علاقه عمیق به کسی یا چیزی",
+      "source_examples": [
+        "Ich liebe meine Familie.",
+        "Sie liebt Schokolade."
+      ],
+      "target_examples": [
+        "من خانواده‌ام را دوست دارم.",
+        "او شکلات را دوست دارد."
+      ],
+      "synonyms": {
+        "source": [
+          "lieben",
+          "vergöttern",
+          "mögen"
+        ],
+        "target": [
+          "محبت داشتن",
+          "دوست داشتن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "hassen",
+          "verabscheuen"
+        ],
+        "target": [
+          "بیزار بودن",
+          "نفرت داشتن"
+        ]
+      },
+      "related_words": [
+        "lover",
+        "lovely",
+        "beloved",
+        "affection"
+      ],
+      "frequency": 654135,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "love_0117_02__de_fa",
+      "word_id": "love_0117",
+      "sense_id": "love_0117_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Liebe",
+      "target_word": "عشق",
+      "phonetic": "/ˈliːbə/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "ein starkes Gefühl der Zuneigung; großes Interesse oder Vergnügen",
+      "target_definition": "احساس قوی محبت؛ علاقه یا لذت زیاد",
+      "source_examples": [
+        "Liebe ist wichtig im Leben.",
+        "Sie hat eine große Liebe zur Musik."
+      ],
+      "target_examples": [
+        "عشق در زندگی مهم است.",
+        "او عشق زیادی به موسیقی دارد."
+      ],
+      "synonyms": {
+        "source": [
+          "Zuneigung",
+          "Hingabe",
+          "Leidenschaft"
+        ],
+        "target": [
+          "محبت",
+          "علاقه",
+          "شیفتگی"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Hass"
+        ],
+        "target": [
+          "نفرت"
+        ]
+      },
+      "related_words": [
+        "lover",
+        "lovely",
+        "beloved",
+        "affection"
+      ],
+      "frequency": 654135,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "sorry_0120_01__de_fa",
+      "word_id": "sorry_0120",
+      "sense_id": "sorry_0120_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "leid",
+      "target_word": "متاسف",
+      "phonetic": "/laɪt/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "Bedauern oder Mitgefühl empfinden; als Entschuldigung verwendet",
+      "target_definition": "احساس پشیمانی یا همدردی؛ برای عذرخواهی استفاده می‌شود",
+      "source_examples": [
+        "Es tut mir leid, dass ich zu spät komme.",
+        "Er tut mir leid."
+      ],
+      "target_examples": [
+        "متاسفم که دیر آمدم.",
+        "برای او متاسفم."
+      ],
+      "synonyms": {
+        "source": [
+          "entschuldigend",
+          "reumütig"
+        ],
+        "target": [
+          "پشیمان",
+          "متاسف"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "unentschuldigend",
+          "stolz"
+        ],
+        "target": [
+          "بی‌پشیمانی",
+          "مغرور"
+        ]
+      },
+      "related_words": [
+        "sorry to",
+        "apology",
+        "regret",
+        "sympathy"
+      ],
+      "frequency": 634261,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "sure_0131_01__de_fa",
+      "word_id": "sure_0131",
+      "sense_id": "sure_0131_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "sicher",
+      "target_word": "مطمئن",
+      "phonetic": "/ˈzɪçɐ/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "zuversichtlich und sicher in Bezug auf etwas",
+      "target_definition": "با اعتماد به نفس و مطمئن درباره چیزی",
+      "source_examples": [
+        "Ich bin sicher, dass er recht hat.",
+        "Bist du sicher?"
+      ],
+      "target_examples": [
+        "مطمئنم که او درست می‌گوید.",
+        "آیا مطمئنی؟"
+      ],
+      "synonyms": {
+        "source": [
+          "gewiss",
+          "zuversichtlich",
+          "sicher"
+        ],
+        "target": [
+          "معین",
+          "مطمئن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "unsicher",
+          "zweifelhaft"
+        ],
+        "target": [
+          "نامطمئن",
+          "مشکوک"
+        ]
+      },
+      "related_words": [
+        "surely",
+        "sure thing",
+        "assurance",
+        "certain"
+      ],
+      "frequency": 546535,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "great_0165_01__de_fa",
+      "word_id": "great_0165",
+      "sense_id": "great_0165_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "großartig",
+      "target_word": "عالی",
+      "phonetic": "/ˈɡʁoːsˌʔaʁtɪç/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "sehr gut; ausgezeichnet; groß",
+      "target_definition": "بسیار خوب؛ عالی؛ بزرگ",
+      "source_examples": [
+        "Das ist ein großartiger Film.",
+        "Wir hatten eine großartige Zeit."
+      ],
+      "target_examples": [
+        "این فیلم عالی است.",
+        "ما وقت عالی داشتیم."
+      ],
+      "synonyms": {
+        "source": [
+          "ausgezeichnet",
+          "wunderbar",
+          "fantastisch"
+        ],
+        "target": [
+          "عالی",
+          "فوق‌العاده"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "schlecht",
+          "arm",
+          "schrecklich"
+        ],
+        "target": [
+          "بد",
+          "ضعیف",
+          "وحشتناک"
+        ]
+      },
+      "related_words": [
+        "greatly",
+        "greatness",
+        "greatful"
+      ],
+      "frequency": 422753,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "better_0168_01__de_fa",
+      "word_id": "better_0168",
+      "sense_id": "better_0168_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "besser",
+      "target_word": "بهتر",
+      "phonetic": "/ˈbɛsɐ/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "von höherer Qualität oder geeigneter als etwas anderes",
+      "target_definition": "با کیفیت بالاتر یا مناسب‌تر از چیز دیگر",
+      "source_examples": [
+        "Dieser Kaffee ist besser als der andere.",
+        "Du solltest versuchen, besser zu sein."
+      ],
+      "target_examples": [
+        "این قهوه بهتر از آن است.",
+        "تو باید سعی کنی بهتر باشی."
+      ],
+      "synonyms": {
+        "source": [
+          "überlegen",
+          "feiner",
+          "ausgezeichnet"
+        ],
+        "target": [
+          "برتر",
+          "عالی‌تر"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "schlechter",
+          "minderwertig"
+        ],
+        "target": [
+          "بدتر",
+          "پایین‌تر"
+        ]
+      },
+      "related_words": [
+        "best",
+        "better off",
+        "improve"
+      ],
+      "frequency": 404394,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "feel_0186_01__de_fa",
+      "word_id": "feel_0186",
+      "sense_id": "feel_0186_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "fühlen",
+      "target_word": "احساس کردن",
+      "phonetic": "/ˈfyːlən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "eine Emotion oder Empfindung erleben; berühren",
+      "target_definition": "تجربه یک احساس یا حس؛ لمس کردن",
+      "source_examples": [
+        "Ich fühle mich heute glücklich.",
+        "Dieser Stoff fühlt sich weich an."
+      ],
+      "target_examples": [
+        "امروز احساس خوشحالی می‌کنم.",
+        "این پارچه نرم احساس می‌شود."
+      ],
+      "synonyms": {
+        "source": [
+          "spüren",
+          "erleben",
+          "berühren"
+        ],
+        "target": [
+          "حس کردن",
+          "لمس کردن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "taub",
+          "ignorieren"
+        ],
+        "target": [
+          "بی‌حس",
+          "نادیده گرفتن"
+        ]
+      },
+      "related_words": [
+        "feeling",
+        "felt",
+        "sensation"
+      ],
+      "frequency": 342785,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "nice_0194_01__de_fa",
+      "word_id": "nice_0194",
+      "sense_id": "nice_0194_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "nett",
+      "target_word": "خوب",
+      "phonetic": "/nɛt/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "angenehm; gutmütig; attraktiv",
+      "target_definition": "خوشایند؛ خوش‌طبیعت؛ جذاب",
+      "source_examples": [
+        "Sie ist eine nette Person.",
+        "Das ist eine schöne Aussicht."
+      ],
+      "target_examples": [
+        "او آدم خوبی است.",
+        "این منظره زیبایی است."
+      ],
+      "synonyms": {
+        "source": [
+          "freundlich",
+          "angenehm",
+          "lieblich"
+        ],
+        "target": [
+          "مهربان",
+          "خوشایند",
+          "دلپذیر"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "gemein",
+          "unangenehm",
+          "hässlich"
+        ],
+        "target": [
+          "بدجنس",
+          "ناخوشایند",
+          "زشت"
+        ]
+      },
+      "related_words": [
+        "nicely",
+        "nice to meet you"
+      ],
+      "frequency": 319252,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "believe_0197_01__de_fa",
+      "word_id": "believe_0197",
+      "sense_id": "believe_0197_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "glauben",
+      "target_word": "باور کردن",
+      "phonetic": "/ˈɡlaʊbən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "akzeptieren, dass etwas wahr ist oder existiert",
+      "target_definition": "پذیرفتن که چیزی درست است یا وجود دارد",
+      "source_examples": [
+        "Ich glaube an Gott.",
+        "Sie glaubt, dass er recht hat."
+      ],
+      "target_examples": [
+        "من به خدا باور دارم.",
+        "او معتقد است که درست می‌گوید."
+      ],
+      "synonyms": {
+        "source": [
+          "vertrauen",
+          "akzeptieren",
+          "betrachten"
+        ],
+        "target": [
+          "اعتماد کردن",
+          "پذیرفتن",
+          "در نظر گرفتن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "zweifeln",
+          "nicht glauben"
+        ],
+        "target": [
+          "تردید کردن",
+          "باور نکردن"
+        ]
+      },
+      "related_words": [
+        "belief",
+        "believer",
+        "unbelievable"
+      ],
+      "frequency": 314933,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "fine_0201_01__de_fa",
+      "word_id": "fine_0201",
+      "sense_id": "fine_0201_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "gut",
+      "target_word": "خوب",
+      "phonetic": "/ɡuːt/, /faɪn/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "von hoher Qualität; zufriedenstellend; gesund",
+      "target_definition": "با کیفیت بالا؛ رضایت‌بخش؛ سالم",
+      "source_examples": [
+        "Ich fühle mich gut.",
+        "Das ist in Ordnung für mich."
+      ],
+      "target_examples": [
+        "حالم خوب است.",
+        "این برای من خوب است."
+      ],
+      "synonyms": {
+        "source": [
+          "gut",
+          "in Ordnung",
+          "ausgezeichnet"
+        ],
+        "target": [
+          "خوب",
+          "عالی"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "schlecht",
+          "krank"
+        ],
+        "target": [
+          "بد",
+          "مریض"
+        ]
+      },
+      "related_words": [
+        "finely",
+        "fineness",
+        "okay"
+      ],
+      "frequency": 311091,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "fine_0201_02__de_fa",
+      "word_id": "fine_0201",
+      "sense_id": "fine_0201_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Bußgeld",
+      "target_word": "جریمه",
+      "phonetic": "/ˈbuːsɡɛlt/, /ˈɡɛltʃtʁaːfə/",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "eine Geldstrafe, die als Strafe auferlegt wird",
+      "target_definition": "مبلغی پول که به عنوان جریمه تعیین می‌شود",
+      "source_examples": [
+        "Er musste ein Bußgeld zahlen.",
+        "Das Bußgeld für zu schnelles Fahren beträgt 100 Dollar."
+      ],
+      "target_examples": [
+        "او مجبور شد جریمه بپردازد.",
+        "جریمه سرعت غیرمجاز ۱۰۰ دلار است."
+      ],
+      "synonyms": {
+        "source": [
+          "Strafe",
+          "Geldstrafe"
+        ],
+        "target": [
+          "جریمه",
+          "مجازات"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Belohnung",
+          "Entschädigung"
+        ],
+        "target": [
+          "پاداش",
+          "غرامت"
+        ]
+      },
+      "related_words": [
+        "finely",
+        "fineness",
+        "okay"
+      ],
+      "frequency": 311091,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "wrong_0219_01__de_fa",
+      "word_id": "wrong_0219",
+      "sense_id": "wrong_0219_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "falsch",
+      "target_word": "اشتباه",
+      "phonetic": "/falʃ/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "nicht korrekt; falsch; nicht geeignet",
+      "target_definition": "درست نیست؛ اشتباه؛ مناسب نیست",
+      "source_examples": [
+        "Die Antwort ist falsch.",
+        "Ich habe den falschen Bus genommen."
+      ],
+      "target_examples": [
+        "جواب اشتباه است.",
+        "اتوبوس اشتباهی را گرفتم."
+      ],
+      "synonyms": {
+        "source": [
+          "falsch",
+          "irrig",
+          "ungenau"
+        ],
+        "target": [
+          "نادرست",
+          "غلط"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "richtig",
+          "korrekt"
+        ],
+        "target": [
+          "درست",
+          "صحیح"
+        ]
+      },
+      "related_words": [
+        "wrongly",
+        "wrongdoing",
+        "mistake"
+      ],
+      "frequency": 290709,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "bad_0221_01__de_fa",
+      "word_id": "bad_0221",
+      "sense_id": "bad_0221_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "schlecht",
+      "target_word": "بد",
+      "phonetic": "/ʃlɛçt/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "von schlechter Qualität; nicht gut; schädlich",
+      "target_definition": "کیفیت پایین؛ خوب نیست؛ مضر",
+      "source_examples": [
+        "Das Wetter ist heute schlecht.",
+        "Er ist ein schlechter Fahrer."
+      ],
+      "target_examples": [
+        "هوا امروز بد است.",
+        "او راننده بدی است."
+      ],
+      "synonyms": {
+        "source": [
+          "schlecht",
+          "furchtbar",
+          "miserabel"
+        ],
+        "target": [
+          "بد",
+          "وحشتناک"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "gut",
+          "ausgezeichnet"
+        ],
+        "target": [
+          "خوب",
+          "عالی"
+        ]
+      },
+      "related_words": [
+        "badly",
+        "worse",
+        "worst"
+      ],
+      "frequency": 289092,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "care_0239_01__de_fa",
+      "word_id": "care_0239",
+      "sense_id": "care_0239_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "sich sorgen",
+      "target_word": "اهمیت دادن",
+      "phonetic": "/zɪç ˈzɔʁɡən/, /zɪç ˈkʏmɐn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "sich sorgen oder interessieren; sich kümmern",
+      "target_definition": "احساس نگرانی یا علاقه؛ مراقبت کردن",
+      "source_examples": [
+        "Mir ist egal, was du denkst.",
+        "Sie kümmert sich um ihre Mutter."
+      ],
+      "target_examples": [
+        "برای من مهم نیست که تو چه فکر می‌کنی.",
+        "او از مادرش مراقبت می‌کند."
+      ],
+      "synonyms": {
+        "source": [
+          "sich kümmern",
+          "beachten"
+        ],
+        "target": [
+          "توجه کردن",
+          "مراقبت کردن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ignorieren",
+          "vernachlässigen"
+        ],
+        "target": [
+          "نادیده گرفتن",
+          "غفلت کردن"
+        ]
+      },
+      "related_words": [
+        "careful",
+        "careless",
+        "caring"
+      ],
+      "frequency": 259376,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "best_0257_01__de_fa",
+      "word_id": "best_0257",
+      "sense_id": "best_0257_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "beste",
+      "target_word": "بهترین",
+      "phonetic": "/ˈbɛstə/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "von höchster Qualität oder am besten geeignet",
+      "target_definition": "با بالاترین کیفیت یا مناسب‌ترین",
+      "source_examples": [
+        "Sie ist meine beste Freundin.",
+        "Das ist die beste Pizza."
+      ],
+      "target_examples": [
+        "او بهترین دوست من است.",
+        "این بهترین پیتزا است."
+      ],
+      "synonyms": {
+        "source": [
+          "beste",
+          "überlegen"
+        ],
+        "target": [
+          "عالی",
+          "برترین"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "schlechteste",
+          "minderste"
+        ],
+        "target": [
+          "بدترین",
+          "ضعیف‌ترین"
+        ]
+      },
+      "related_words": [
+        "better",
+        "good",
+        "best friend"
+      ],
+      "frequency": 236388,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "miss_0274_01__de_fa",
+      "word_id": "miss_0274",
+      "sense_id": "miss_0274_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "vermissen",
+      "target_word": "دلتنگ شدن",
+      "phonetic": "/fɛɐ̯ˈmɪsən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "sich nach jemandem sehnen; etwas verpassen",
+      "target_definition": "دلتنگ کسی بودن؛ از دست دادن",
+      "source_examples": [
+        "Ich vermisse meine Familie.",
+        "Sie verpasste den Bus."
+      ],
+      "target_examples": [
+        "دلتنگ خانواده‌ام هستم.",
+        "او اتوبوس را از دست داد."
+      ],
+      "synonyms": {
+        "source": [
+          "sich sehnen",
+          "verfehlen"
+        ],
+        "target": [
+          "دلتنگ بودن",
+          "خطا کردن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "finden",
+          "erwischen"
+        ],
+        "target": [
+          "پیدا کردن",
+          "گرفتن"
+        ]
+      },
+      "related_words": [
+        "missing",
+        "missed",
+        "longing"
+      ],
+      "frequency": 215889,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "happy_0283_01__de_fa",
+      "word_id": "happy_0283",
+      "sense_id": "happy_0283_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "glücklich",
+      "target_word": "خوشحال",
+      "phonetic": "/ˈɡlʏklɪç/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "Freude oder Zufriedenheit empfindend",
+      "target_definition": "احساس لذت یا رضایت",
+      "source_examples": [
+        "Ich bin heute glücklich.",
+        "Sie hat ein glückliches Lächeln."
+      ],
+      "target_examples": [
+        "امروز خوشحال هستم.",
+        "او لبخند خوشحالی دارد."
+      ],
+      "synonyms": {
+        "source": [
+          "fröhlich",
+          "zufrieden"
+        ],
+        "target": [
+          "شاد",
+          "خشنود"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "traurig",
+          "unglücklich"
+        ],
+        "target": [
+          "غمگین",
+          "ناراحت"
+        ]
+      },
+      "related_words": [
+        "happiness",
+        "happy birthday",
+        "joy"
+      ],
+      "frequency": 205956,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "alone_0315_01__de_fa",
+      "word_id": "alone_0315",
+      "sense_id": "alone_0315_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "allein",
+      "target_word": "تنها",
+      "phonetic": "/aˈlaɪn/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "ohne andere; allein",
+      "target_definition": "بدون دیگران؛ تنها",
+      "source_examples": [
+        "Sie lebt allein.",
+        "Ich bin manchmal gerne allein."
+      ],
+      "target_examples": [
+        "او تنها زندگی می‌کند.",
+        "بعضی وقت‌ها دوست دارم تنها باشم."
+      ],
+      "synonyms": {
+        "source": [
+          "einsam",
+          "unbegleitet"
+        ],
+        "target": [
+          "تنها",
+          "بی‌همراه"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "zusammen",
+          "mit anderen"
+        ],
+        "target": [
+          "با هم",
+          "همراه"
+        ]
+      },
+      "related_words": [
+        "lonely",
+        "solitude",
+        "by myself"
+      ],
+      "frequency": 190824,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "hard_0319_01__de_fa",
+      "word_id": "hard_0319",
+      "sense_id": "hard_0319_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "hart",
+      "target_word": "سخت",
+      "phonetic": "/haʁt/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "fest und unnachgiebig; nicht weich",
+      "target_definition": "سفت و نرم‌نشدنی؛ نرم نیست",
+      "source_examples": [
+        "Der Stein ist hart.",
+        "Sie arbeitet hart."
+      ],
+      "target_examples": [
+        "سنگ سخت است.",
+        "او سخت کار می‌کند."
+      ],
+      "synonyms": {
+        "source": [
+          "fest",
+          "schwierig"
+        ],
+        "target": [
+          "سفت",
+          "دشوار"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "weich",
+          "leicht"
+        ],
+        "target": [
+          "نرم",
+          "آسان"
+        ]
+      },
+      "related_words": [
+        "hardly",
+        "hardness",
+        "difficult"
+      ],
+      "frequency": 186967,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "hope_0338_01__de_fa",
+      "word_id": "hope_0338",
+      "sense_id": "hope_0338_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "hoffen",
+      "target_word": "امید داشتن",
+      "phonetic": "/ˈhɔfən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "wollen, dass etwas geschieht oder wahr ist",
+      "target_definition": "خواستن اتفاق یا درستی چیزی",
+      "source_examples": [
+        "Ich hoffe, es geht dir gut.",
+        "Sie hofft zu gewinnen."
+      ],
+      "target_examples": [
+        "امیدوارم خوب باشی.",
+        "او امیدوار است برنده شود."
+      ],
+      "synonyms": {
+        "source": [
+          "wünschen",
+          "erhoffen"
+        ],
+        "target": [
+          "خواستن",
+          "آرزو کردن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "verzweifeln",
+          "bezweifeln"
+        ],
+        "target": [
+          "ناامید شدن",
+          "تردید کردن"
+        ]
+      },
+      "related_words": [
+        "hopeful",
+        "hopeless",
+        "wish"
+      ],
+      "frequency": 175762,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "hope_0338_02__de_fa",
+      "word_id": "hope_0338",
+      "sense_id": "hope_0338_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Hoffnung",
+      "target_word": "امید",
+      "phonetic": "/ˈhɔfnʊŋ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "ein Gefühl der Erwartung und des Wunsches, dass etwas Bestimmtes geschieht",
+      "target_definition": "احساس انتظار و تمایل برای وقوع چیزی",
+      "source_examples": [
+        "Es gibt noch Hoffnung."
+      ],
+      "target_examples": [
+        "هنوز امید وجود دارد."
+      ],
+      "synonyms": {
+        "source": [
+          "Erwartung",
+          "Wunsch"
+        ],
+        "target": [
+          "انتظار",
+          "آرزو"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Verzweiflung",
+          "Hoffnungslosigkeit"
+        ],
+        "target": [
+          "ناامیدی",
+          "بی‌امیدی"
+        ]
+      },
+      "related_words": [
+        "hopeful",
+        "hopeless",
+        "wish"
+      ],
+      "frequency": 175762,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "wants_0348_01__de_fa",
+      "word_id": "wants_0348",
+      "sense_id": "wants_0348_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "will",
+      "target_word": "می‌خواهد",
+      "phonetic": "/vɪl/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "dritte Person Singular von 'wollen' – wünscht",
+      "target_definition": "سوم شخص مفرد 'خواستن' – می‌خواهد",
+      "source_examples": [
+        "Sie will ein neues Auto.",
+        "Er will gehen."
+      ],
+      "target_examples": [
+        "او یک ماشین جدید می‌خواهد.",
+        "او می‌خواهد برود."
+      ],
+      "synonyms": {
+        "source": [
+          "wünscht",
+          "begehrt"
+        ],
+        "target": [
+          "می‌خواهد",
+          "تمایل دارد"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "lehnt ab",
+          "verweigert"
+        ],
+        "target": [
+          "رد می‌کند",
+          "امتناع می‌کند"
+        ]
+      },
+      "related_words": [
+        "want",
+        "wanting",
+        "desire"
+      ],
+      "frequency": 168781,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "worry_0351_01__de_fa",
+      "word_id": "worry_0351",
+      "sense_id": "worry_0351_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "sich sorgen",
+      "target_word": "نگران بودن",
+      "phonetic": "/zɪç ˈzɔʁɡən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "sich Sorgen machen oder besorgt sein über etwas",
+      "target_definition": "نگران بودن یا نگرانی داشتن درباره چیزی",
+      "source_examples": [
+        "Mach dir keine Sorgen, alles wird gut.",
+        "Sie sorgt sich um ihre Kinder."
+      ],
+      "target_examples": [
+        "نگران نباش، همه چیز خوب خواهد شد.",
+        "او نگران بچه‌هایش است."
+      ],
+      "synonyms": {
+        "source": [
+          "sich Sorgen machen",
+          "beunruhigen"
+        ],
+        "target": [
+          "نگران بودن",
+          "دلواپسی داشتن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "beruhigen",
+          "beschwichtigen"
+        ],
+        "target": [
+          "آرام کردن",
+          "اطمینان بخشیدن"
+        ]
+      },
+      "related_words": [
+        "worried",
+        "worrying",
+        "anxiety"
+      ],
+      "frequency": 166159,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "worry_0351_02__de_fa",
+      "word_id": "worry_0351",
+      "sense_id": "worry_0351_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Sorge",
+      "target_word": "نگرانی",
+      "phonetic": "/ˈzɔʁɡə/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "ein Gefühl der Angst oder Besorgnis",
+      "target_definition": "احساس نگرانی یا دلواپسی",
+      "source_examples": [
+        "Er hat viele Sorgen."
+      ],
+      "target_examples": [
+        "او نگرانی‌های زیادی دارد."
+      ],
+      "synonyms": {
+        "source": [
+          "Angst",
+          "Besorgnis"
+        ],
+        "target": [
+          "اضطراب",
+          "دغدغه"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Frieden",
+          "Ruhe"
+        ],
+        "target": [
+          "آرامش",
+          "آسودگی"
+        ]
+      },
+      "related_words": [
+        "worried",
+        "worrying",
+        "anxiety"
+      ],
+      "frequency": 166159,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "crazy_0374_01__de_fa",
+      "word_id": "crazy_0374",
+      "sense_id": "crazy_0374_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "verrückt",
+      "target_word": "دیوانه",
+      "phonetic": "/fɛɐ̯ˈʁʏkt/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "nicht vernünftig; sehr dumm oder seltsam",
+      "target_definition": "عاقلانه نیست؛ بسیار احمقانه یا عجیب",
+      "source_examples": [
+        "Das ist eine verrückte Idee.",
+        "Bist du verrückt?"
+      ],
+      "target_examples": [
+        "این ایده دیوانه‌کننده است.",
+        "دیوانه هستی؟"
+      ],
+      "synonyms": {
+        "source": [
+          "verrückt",
+          "wahnsinnig"
+        ],
+        "target": [
+          "مجنون",
+          "دیوانه"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "vernünftig",
+          "rational"
+        ],
+        "target": [
+          "عاقل",
+          "معقول"
+        ]
+      },
+      "related_words": [
+        "crazy about",
+        "insane",
+        "mad"
+      ],
+      "frequency": 148841,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "easy_0397_01__de_fa",
+      "word_id": "easy_0397",
+      "sense_id": "easy_0397_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "einfach",
+      "target_word": "آسان",
+      "phonetic": "/ˈaɪnfax/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "nicht schwierig; einfach",
+      "target_definition": "دشوار نیست؛ ساده",
+      "source_examples": [
+        "Dieser Test ist einfach.",
+        "Es ist leicht zu lernen."
+      ],
+      "target_examples": [
+        "این آزمون آسان است.",
+        "یادگیری آن آسان است."
+      ],
+      "synonyms": {
+        "source": [
+          "einfach",
+          "leicht"
+        ],
+        "target": [
+          "ساده",
+          "بی‌دردسر"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "schwer",
+          "schwierig"
+        ],
+        "target": [
+          "سخت",
+          "دشوار"
+        ]
+      },
+      "related_words": [
+        "easily",
+        "easier",
+        "simple"
+      ],
+      "frequency": 138793,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "afraid_0416_01__de_fa",
+      "word_id": "afraid_0416",
+      "sense_id": "afraid_0416_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "ängstlich",
+      "target_word": "ترسیده",
+      "phonetic": "/ˈɛŋstlɪç/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "Angst oder Besorgnis empfindend",
+      "target_definition": "احساس ترس یا اضطراب داشتن",
+      "source_examples": [
+        "Ich habe Angst vor Spinnen.",
+        "Sie hat Angst zu sprechen."
+      ],
+      "target_examples": [
+        "من از عنکبوت می‌ترسم.",
+        "او از صحبت کردن می‌ترسد."
+      ],
+      "synonyms": {
+        "source": [
+          "verängstigt",
+          "erschrocken"
+        ],
+        "target": [
+          "ترسیده",
+          "هراسان"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "mutig",
+          "furchtlos"
+        ],
+        "target": [
+          "شجاع",
+          "بی‌ترس"
+        ]
+      },
+      "related_words": [
+        "fear",
+        "scared",
+        "frightened"
+      ],
+      "frequency": 132423,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "wish_0438_01__de_fa",
+      "word_id": "wish_0438",
+      "sense_id": "wish_0438_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "wünschen",
+      "target_word": "آرزو کردن",
+      "phonetic": "/ˈvʏnʃən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "einen Wunsch nach etwas haben oder äußern",
+      "target_definition": "احساس یا بیان تمایل به چیزی",
+      "source_examples": [
+        "Ich wünschte, ich hätte mehr Zeit.",
+        "Sie wünscht sich zu reisen."
+      ],
+      "target_examples": [
+        "کاش وقت بیشتری داشتم.",
+        "او آرزو دارد سفر کند."
+      ],
+      "synonyms": {
+        "source": [
+          "wünschen",
+          "möchten"
+        ],
+        "target": [
+          "خواستن",
+          "تمایل داشتن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ablehnen",
+          "verweigern"
+        ],
+        "target": [
+          "رد کردن",
+          "امتناع کردن"
+        ]
+      },
+      "related_words": [
+        "wishful",
+        "wishes",
+        "desire"
+      ],
+      "frequency": 125807,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "wish_0438_02__de_fa",
+      "word_id": "wish_0438",
+      "sense_id": "wish_0438_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Wunsch",
+      "target_word": "آرزو",
+      "phonetic": "/vʊnʃ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "ein Wunsch oder eine Hoffnung",
+      "target_definition": "یک آرزو یا امید",
+      "source_examples": [
+        "Wünsch dir etwas.",
+        "Mein Wunsch ging in Erfüllung."
+      ],
+      "target_examples": [
+        "یک آرزو کن.",
+        "آرزویم برآورده شد."
+      ],
+      "synonyms": {
+        "source": [
+          "Wunsch",
+          "Traum"
+        ],
+        "target": [
+          "آرزو",
+          "رؤیا"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Realität",
+          "Gewissheit"
+        ],
+        "target": [
+          "واقعیت",
+          "قطعیت"
+        ]
+      },
+      "related_words": [
+        "wishful",
+        "wishes",
+        "desire"
+      ],
+      "frequency": 125807,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "trust_0484_01__de_fa",
+      "word_id": "trust_0484",
+      "sense_id": "trust_0484_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "vertrauen",
+      "target_word": "اعتماد کردن",
+      "phonetic": "/fɛɐ̯ˈtʁaʊən/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Feelings & Opinions",
+      "source_definition": "glauben, dass jemand ehrlich und zuverlässig ist",
+      "target_definition": "باور کردن که کسی صادق و قابل اعتماد است",
+      "source_examples": [
+        "Ich vertraue meinen Freunden.",
+        "Du kannst ihr vertrauen."
+      ],
+      "target_examples": [
+        "من به دوستانم اعتماد دارم.",
+        "تو می‌توانی به او اعتماد کنی."
+      ],
+      "synonyms": {
+        "source": [
+          "vertrauen",
+          "glauben an"
+        ],
+        "target": [
+          "اعتماد کردن",
+          "باور کردن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "misstrauen",
+          "zweifeln"
+        ],
+        "target": [
+          "بی‌اعتماد شدن",
+          "شک کردن"
+        ]
+      },
+      "related_words": [
+        "trustful",
+        "trustworthy",
+        "trustee"
+      ],
+      "frequency": 109349,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "trust_0484_02__de_fa",
+      "word_id": "trust_0484",
+      "sense_id": "trust_0484_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Vertrauen",
+      "target_word": "اعتماد",
+      "phonetic": "/fɛɐ̯ˈtʁaʊən/",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "Vertrauen in die Ehrlichkeit oder Fähigkeit einer Person oder Sache",
+      "target_definition": "اطمینان به صداقت یا توانایی کسی یا چیزی",
+      "source_examples": [
+        "Wir haben gegenseitiges Vertrauen."
+      ],
+      "target_examples": [
+        "ما اعتماد متقابل داریم."
+      ],
+      "synonyms": {
+        "source": [
+          "Glaube",
+          "Zuversicht"
+        ],
+        "target": [
+          "ایمان",
+          "اعتماد"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Misstrauen",
+          "Zweifel"
+        ],
+        "target": [
+          "بی‌اعتمادی",
+          "شک"
+        ]
+      },
+      "related_words": [
+        "trustful",
+        "trustworthy",
+        "trustee"
+      ],
+      "frequency": 109349,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "stupid_0501_01__de_fa",
+      "word_id": "stupid_0501",
+      "sense_id": "stupid_0501_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "dumm",
+      "target_word": "احمق",
+      "phonetic": "/dʊm/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "mangelnde Intelligenz oder gutes Urteilsvermögen zeigend; albern oder töricht",
+      "target_definition": "نشان‌دهنده کمبود هوش یا قضاوت خوب؛ احمقانه یا بی‌خردانه",
+      "source_examples": [
+        "Das war ein dummer Fehler.",
+        "Sei nicht so dumm!"
+      ],
+      "target_examples": [
+        "این یک اشتباه احمقانه بود.",
+        "اینقدر احمق نباش!"
+      ],
+      "synonyms": {
+        "source": [
+          "dumm",
+          "albern",
+          "töricht"
+        ],
+        "target": [
+          "احمق",
+          "بی‌خرد",
+          "نادان"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "klug",
+          "intelligent",
+          "weise"
+        ],
+        "target": [
+          "باهوش",
+          "هوشمند",
+          "عاقل"
+        ]
+      },
+      "related_words": [
+        "stupidity",
+        "stupidly",
+        "foolish"
+      ],
+      "frequency": 105060,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "wow_0504_01__de_fa",
+      "word_id": "wow_0504",
+      "sense_id": "wow_0504_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "wow",
+      "target_word": "وای",
+      "phonetic": "/waʊ/",
+      "part_of_speech": "interjection",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "verwendet, um Überraschung, Bewunderung oder Erstaunen auszudrücken",
+      "target_definition": "برای ابراز شگفتی، تحسین یا حیرت استفاده می‌شود",
+      "source_examples": [
+        "Wow! Das ist großartig!",
+        "Wow, du hast den Job bekommen!"
+      ],
+      "target_examples": [
+        "وای! این شگفت‌انگیز است!",
+        "وای، تو کار رو گرفتی!"
+      ],
+      "synonyms": {
+        "source": [
+          "ach",
+          "oh",
+          "Mann"
+        ],
+        "target": [
+          "وای",
+          "به به"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ach was",
+          "egal"
+        ],
+        "target": [
+          "بابا",
+          "هرچی"
+        ]
+      },
+      "related_words": [
+        "wow factor",
+        "surprise"
+      ],
+      "frequency": 104619,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "seems_0511_01__de_fa",
+      "word_id": "seems_0511",
+      "sense_id": "seems_0511_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "scheint",
+      "target_word": "به نظر می‌رسد",
+      "phonetic": "/ʃaɪnt/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "dritte Person Singular von 'scheinen' – den Anschein haben; den Eindruck erwecken",
+      "target_definition": "سوم شخص مفرد 'به نظر رسیدن' – به نظر می‌رسد؛ این تصور را ایجاد می‌کند",
+      "source_examples": [
+        "Sie scheint müde zu sein.",
+        "Es scheint eine gute Idee zu sein."
+      ],
+      "target_examples": [
+        "او به نظر خسته می‌رسد.",
+        "به نظر ایده خوبی می‌رسد."
+      ],
+      "synonyms": {
+        "source": [
+          "scheint",
+          "sieht aus"
+        ],
+        "target": [
+          "به نظر می‌رسد",
+          "نمایان است"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ist",
+          "definitiv ist"
+        ],
+        "target": [
+          "هست",
+          "قطعاً است"
+        ]
+      },
+      "related_words": [
+        "seem",
+        "seeming",
+        "apparent"
+      ],
+      "frequency": 103976,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "hate_0522_01__de_fa",
+      "word_id": "hate_0522",
+      "sense_id": "hate_0522_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "hassen",
+      "target_word": "متنفر بودن",
+      "phonetic": "/ˈhasən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "etwas oder jemanden sehr stark nicht mögen",
+      "target_definition": "به شدت از چیزی یا کسی متنفر بودن",
+      "source_examples": [
+        "Ich hasse es, früh aufzustehen.",
+        "Sie hasst Spinnen."
+      ],
+      "target_examples": [
+        "از زود بیدار شدن متنفرم.",
+        "او از عنکبوت متنفر است."
+      ],
+      "synonyms": {
+        "source": [
+          "hassen",
+          "verabscheuen"
+        ],
+        "target": [
+          "بیزار بودن",
+          "متنفر بودن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "lieben",
+          "mögen"
+        ],
+        "target": [
+          "دوست داشتن",
+          "عاشق بودن"
+        ]
+      },
+      "related_words": [
+        "hateful",
+        "hatred",
+        "loath"
+      ],
+      "frequency": 100170,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "hate_0522_02__de_fa",
+      "word_id": "hate_0522",
+      "sense_id": "hate_0522_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Hass",
+      "target_word": "تنفر",
+      "phonetic": "/has/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Feelings & Opinions",
+      "source_definition": "ein starkes Gefühl der Abneigung",
+      "target_definition": "یک احساس قوی بیزاری",
+      "source_examples": [
+        "Er ist voller Hass.",
+        "Wir müssen Hass überwinden."
+      ],
+      "target_examples": [
+        "او پر از نفرت است.",
+        "ما باید بر نفرت غلبه کنیم."
+      ],
+      "synonyms": {
+        "source": [
+          "Hass",
+          "Feindschaft",
+          "Antipathie"
+        ],
+        "target": [
+          "کینه",
+          "دشمنی"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Liebe",
+          "Zuneigung"
+        ],
+        "target": [
+          "عشق",
+          "محبت"
+        ]
+      },
+      "related_words": [
+        "hateful",
+        "hatred",
+        "loath"
+      ],
+      "frequency": 100170,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "feeling_0548_01__de_fa",
+      "word_id": "feeling_0548",
+      "sense_id": "feeling_0548_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Gefühl",
+      "target_word": "احساس",
+      "phonetic": "/ɡəˈfyːl/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "eine Emotion oder Empfindung; eine Stimmung",
+      "target_definition": "یک عاطفه یا حس؛ یک حالت",
+      "source_examples": [
+        "Ich habe ein Gefühl, dass etwas nicht stimmt.",
+        "Sie hat meine Gefühle verletzt."
+      ],
+      "target_examples": [
+        "حسی دارم که چیزی اشتباه است.",
+        "او به احساساتم صدمه زد."
+      ],
+      "synonyms": {
+        "source": [
+          "Emotion",
+          "Empfindung",
+          "Ahnung"
+        ],
+        "target": [
+          "عاطفه",
+          "حس"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Apathie",
+          "Gleichgültigkeit"
+        ],
+        "target": [
+          "بی‌تفاوتی",
+          "بی‌حسی"
+        ]
+      },
+      "related_words": [
+        "feel",
+        "felt",
+        "emotional"
+      ],
+      "frequency": 92992,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "scared_0576_01__de_fa",
+      "word_id": "scared_0576",
+      "sense_id": "scared_0576_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "verängstigt",
+      "target_word": "ترسیده",
+      "phonetic": "/fɛɐ̯ˈʔɛŋstɪçt/, /ɛɐ̯ˈʃʁɔkən/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "verängstigt oder ängstlich",
+      "target_definition": "ترسیده یا هراسان",
+      "source_examples": [
+        "Ich habe Angst vor Spinnen.",
+        "Sie sah verängstigt aus."
+      ],
+      "target_examples": [
+        "من از عنکبوت می‌ترسم.",
+        "او ترسیده به نظر می‌رسید."
+      ],
+      "synonyms": {
+        "source": [
+          "ängstlich",
+          "entsetzt"
+        ],
+        "target": [
+          "وحشت‌زده",
+          "هراسان"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "mutig",
+          "furchtlos"
+        ],
+        "target": [
+          "شجاع",
+          "بی‌ترس"
+        ]
+      },
+      "related_words": [
+        "scare",
+        "scary",
+        "scaring"
+      ],
+      "frequency": 84933,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "glad_0601_01__de_fa",
+      "word_id": "glad_0601",
+      "sense_id": "glad_0601_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "froh",
+      "target_word": "خوشحال",
+      "phonetic": "/fʁoː/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "erfreut oder glücklich über etwas",
+      "target_definition": "از چیزی خوشحال یا راضی",
+      "source_examples": [
+        "Ich freue mich, dich zu sehen.",
+        "Sie war froh, dass sie die Prüfung bestanden hat."
+      ],
+      "target_examples": [
+        "از دیدن شما خوشحالم.",
+        "او خوشحال بود که امتحان را قبول شد."
+      ],
+      "synonyms": {
+        "source": [
+          "glücklich",
+          "erfreut",
+          "zufrieden"
+        ],
+        "target": [
+          "خوشحال",
+          "راضی",
+          "مسرور"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "traurig",
+          "unglücklich",
+          "betrübt"
+        ],
+        "target": [
+          "ناراحت",
+          "غمگین",
+          "متأسف"
+        ]
+      },
+      "related_words": [
+        "gladly",
+        "gladness",
+        "happy"
+      ],
+      "frequency": 78945,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "seem_0621_01__de_fa",
+      "word_id": "seem_0621",
+      "sense_id": "seem_0621_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "scheinen",
+      "target_word": "به نظر رسیدن",
+      "phonetic": "/ˈʃaɪnən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "den Eindruck erwecken zu sein; scheinen",
+      "target_definition": "این تصور را ایجاد کردن که هست؛ به نظر رسیدن",
+      "source_examples": [
+        "Sie scheint müde zu sein.",
+        "Es scheint eine gute Idee zu sein."
+      ],
+      "target_examples": [
+        "او خسته به نظر می‌رسد.",
+        "به نظر ایده خوبی می‌رسد."
+      ],
+      "synonyms": {
+        "source": [
+          "scheinen",
+          "aussehen",
+          "wirken"
+        ],
+        "target": [
+          "به نظر رسیدن",
+          "نمایان شدن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "sein",
+          "sicher sein"
+        ],
+        "target": [
+          "بودن",
+          "مطمئن بودن"
+        ]
+      },
+      "related_words": [
+        "seeming",
+        "seemingly",
+        "appear"
+      ],
+      "frequency": 75744,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "dream_0625_01__de_fa",
+      "word_id": "dream_0625",
+      "sense_id": "dream_0625_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Traum",
+      "target_word": "خواب",
+      "phonetic": "/tʁaʊm/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "eine Reihe von Bildern, Gefühlen usw., die während des Schlafes auftreten",
+      "target_definition": "یک سری تصاویر، احساسات و غیره که در طول خواب رخ می‌دهد",
+      "source_examples": [
+        "Ich hatte letzte Nacht einen seltsamen Traum.",
+        "Er träumt oft vom Fliegen."
+      ],
+      "target_examples": [
+        "دیشب خواب عجیبی دیدم.",
+        "او اغلب در خواب پرواز می‌کند."
+      ],
+      "synonyms": {
+        "source": [
+          "Traum",
+          "Vision",
+          "Albtraum"
+        ],
+        "target": [
+          "رؤیا",
+          "خیال"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Realität",
+          "Tatsache"
+        ],
+        "target": [
+          "واقعیت",
+          "حقیقت"
+        ]
+      },
+      "related_words": [
+        "dreamer",
+        "dreamlike",
+        "nightmare"
+      ],
+      "frequency": 75468,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "dream_0625_02__de_fa",
+      "word_id": "dream_0625",
+      "sense_id": "dream_0625_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "träumen",
+      "target_word": "خواب دیدن",
+      "phonetic": "/ˈtʁɔʏmən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "im Schlaf träumen; sich vorstellen",
+      "target_definition": "در خواب دیدن؛ تصور کردن",
+      "source_examples": [
+        "Sie träumte davon, Ärztin zu werden.",
+        "Ich hätte nie geträumt, dass es so einfach sein würde."
+      ],
+      "target_examples": [
+        "او آرزو داشت دکتر شود.",
+        "هرگز تصور نمی‌کردم اینقدر آسان باشد."
+      ],
+      "synonyms": {
+        "source": [
+          "träumen",
+          "sich vorstellen",
+          "phantasieren"
+        ],
+        "target": [
+          "خیال کردن",
+          "تصور کردن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Realität",
+          "Verzweiflung"
+        ],
+        "target": [
+          "واقعیت",
+          "ناامیدی"
+        ]
+      },
+      "related_words": [
+        "dreamer",
+        "dreamlike",
+        "nightmare"
+      ],
+      "frequency": 75468,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "lucky_0633_01__de_fa",
+      "word_id": "lucky_0633",
+      "sense_id": "lucky_0633_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "glücklich",
+      "target_word": "خوش‌شانس",
+      "phonetic": "/ˈɡlʏklɪç/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "Glück habend; durch Zufall günstig",
+      "target_definition": "دارای شانس خوب؛ به طور تصادفی مطلوب",
+      "source_examples": [
+        "Sie hatte Glück, den Preis zu gewinnen.",
+        "Ich fühle mich heute glücklich."
+      ],
+      "target_examples": [
+        "او خوش‌شانس بود که جایزه را برد.",
+        "امروز احساس خوش‌شانسی می‌کنم."
+      ],
+      "synonyms": {
+        "source": [
+          "glücklich",
+          "vom Glück begünstigt",
+          "gesegnet"
+        ],
+        "target": [
+          "خوش‌شانس",
+          "مبارک"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "unglücklich",
+          "pechvoll",
+          "verflucht"
+        ],
+        "target": [
+          "بدشانس",
+          "مغرور"
+        ]
+      },
+      "related_words": [
+        "luck",
+        "luckily",
+        "fortunate"
+      ],
+      "frequency": 73156,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

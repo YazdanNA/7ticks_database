@@ -1,0 +1,2022 @@
+{
+  "box_id": "box_001543",
+  "title": "Body & Health A1 Part 2",
+  "language_pair": "fa_de",
+  "category": "by_topic_level",
+  "level": "A1",
+  "topic": "Body & Health",
+  "part_number": 2,
+  "card_count": 37,
+  "created_at": "2026-06-21T10:39:59.607077+00:00",
+  "cards": [
+    {
+      "card_id": "cell_0936_01__fa_de",
+      "word_id": "cell_0936",
+      "sense_id": "cell_0936_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "سلول",
+      "target_word": "Zelle",
+      "phonetic": "/selul/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "کوچکترین واحد ماده زنده؛ یک اتاق کوچک (در زندان)",
+      "target_definition": "die kleinste Einheit der lebenden Materie; eine kleine Zelle (im Gefängnis)",
+      "source_examples": [
+        "بدن انسان از سلول‌ها ساخته شده است.",
+        "زندانی در سلول خود بود."
+      ],
+      "target_examples": [
+        "Der menschliche Körper besteht aus Zellen.",
+        "Der Gefangene war in seiner Zelle."
+      ],
+      "synonyms": {
+        "source": [
+          "واحد زیستی",
+          "اتاق زندان"
+        ],
+        "target": [
+          "biologische Einheit",
+          "Gefängniszelle"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ارگانیسم",
+          "فضای آزاد"
+        ],
+        "target": [
+          "Organismus",
+          "freier Raum"
+        ]
+      },
+      "related_words": [
+        "cellular",
+        "cell phone",
+        "biology",
+        "battery"
+      ],
+      "frequency": 44766,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "cell_0936_02__fa_de",
+      "word_id": "cell_0936",
+      "sense_id": "cell_0936_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "سلول",
+      "target_word": "Zelle",
+      "phonetic": "/selul/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "دستگاهی که انرژی شیمیایی را به برق تبدیل می‌کند (باتری)",
+      "target_definition": "ein Gerät, das chemische Energie in Elektrizität umwandelt (Batterie)",
+      "source_examples": [
+        "تلفن به یک باتری جدید نیاز دارد."
+      ],
+      "target_examples": [
+        "Das Handy braucht eine neue Batterie."
+      ],
+      "synonyms": {
+        "source": [
+          "باتری",
+          "منبع انرژی"
+        ],
+        "target": [
+          "Batterie",
+          "Stromquelle"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "شارژ",
+          "تخلیه"
+        ],
+        "target": [
+          "Ladung",
+          "Entladung"
+        ]
+      },
+      "related_words": [
+        "cellular",
+        "cell phone",
+        "biology",
+        "battery"
+      ],
+      "frequency": 44766,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "smell_0939_01__fa_de",
+      "word_id": "smell_0939",
+      "sense_id": "smell_0939_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "بو کردن",
+      "target_word": "riechen",
+      "phonetic": "/bu kærdæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "بو را حس کردن یا بو دادن",
+      "target_definition": "einen Geruch wahrnehmen oder abgeben",
+      "source_examples": [
+        "گل‌ها بوی خوبی می‌دهند.",
+        "آیا می‌توانی بوی نان را حس کنی؟"
+      ],
+      "target_examples": [
+        "Die Blumen riechen gut.",
+        "Kannst du das Brot riechen?"
+      ],
+      "synonyms": {
+        "source": [
+          "بو",
+          "رایحه"
+        ],
+        "target": [
+          "riechen",
+          "duften"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بی‌بو",
+          "نادیده گرفتن"
+        ],
+        "target": [
+          "geruchlos",
+          "ignorieren"
+        ]
+      },
+      "related_words": [
+        "smell",
+        "scent",
+        "odor",
+        "aroma"
+      ],
+      "frequency": 44662,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "smell_0939_02__fa_de",
+      "word_id": "smell_0939",
+      "sense_id": "smell_0939_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "بو",
+      "target_word": "Geruch",
+      "phonetic": "/bu/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "کیفیتی که توسط بینی حس می‌شود؛ بو",
+      "target_definition": "eine Eigenschaft, die von der Nase wahrgenommen wird; ein Geruch",
+      "source_examples": [
+        "در آشپزخانه بوی عجیبی است."
+      ],
+      "target_examples": [
+        "In der Küche gibt es einen seltsamen Geruch."
+      ],
+      "synonyms": {
+        "source": [
+          "بو",
+          "رایحه"
+        ],
+        "target": [
+          "Geruch",
+          "Duft"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بی‌بو",
+          "تازه"
+        ],
+        "target": [
+          "geruchlos",
+          "frisch"
+        ]
+      },
+      "related_words": [
+        "smell",
+        "scent",
+        "odor",
+        "aroma"
+      ],
+      "frequency": 44662,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "hungry_0950_01__fa_de",
+      "word_id": "hungry_0950",
+      "sense_id": "hungry_0950_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "گرسنه",
+      "target_word": "hungrig",
+      "phonetic": "/ɡerosne/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "احساس نیاز به خوردن",
+      "target_definition": "das Bedürfnis zu essen verspürend",
+      "source_examples": [
+        "من خیلی گرسنه هستم.",
+        "بچه‌ها بعد از مدرسه همیشه گرسنه هستند."
+      ],
+      "target_examples": [
+        "Ich bin sehr hungrig.",
+        "Die Kinder sind nach der Schule immer hungrig."
+      ],
+      "synonyms": {
+        "source": [
+          "گرسنه",
+          "محتاج غذا"
+        ],
+        "target": [
+          "hungrig",
+          "ausgehungert"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "سیر",
+          "راضی"
+        ],
+        "target": [
+          "satt",
+          "zufrieden"
+        ]
+      },
+      "related_words": [
+        "hunger",
+        "food",
+        "eat",
+        "appetite"
+      ],
+      "frequency": 43870,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "bloody_0976_01__fa_de",
+      "word_id": "bloody_0976",
+      "sense_id": "bloody_0976_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "خونی",
+      "target_word": "blutig",
+      "phonetic": "/xuni/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "پوشیده یا لکه‌دار از خون",
+      "target_definition": "mit Blut bedeckt oder befleckt",
+      "source_examples": [
+        "او بینی خونینی داشت.",
+        "حوله خونی بود."
+      ],
+      "target_examples": [
+        "Er hatte eine blutige Nase.",
+        "Das Handtuch war blutig."
+      ],
+      "synonyms": {
+        "source": [
+          "خونین",
+          "خون‌آلود"
+        ],
+        "target": [
+          "blutend",
+          "blutig"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "تمیز",
+          "بی‌خون"
+        ],
+        "target": [
+          "sauber",
+          "blutlos"
+        ]
+      },
+      "related_words": [
+        "blood",
+        "bloodshed"
+      ],
+      "frequency": 42189,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "bloody_0976_02__fa_de",
+      "word_id": "bloody_0976",
+      "sense_id": "bloody_0976_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "خون",
+      "target_word": "verdammt",
+      "phonetic": "/xun/, /lenæt/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "برای تأکید بر چیزی استفاده می‌شود (غیررسمی، بریتانیایی)",
+      "target_definition": "wird verwendet, um etwas zu betonen (informell, britisch)",
+      "source_examples": [
+        "این یک غذای خیلی خوب بود.",
+        "او باز هم خیلی دیر کرده است."
+      ],
+      "target_examples": [
+        "Das war ein verdammt gutes Essen.",
+        "Er ist schon wieder verdammt spät."
+      ],
+      "synonyms": {
+        "source": [
+          "خیلی",
+          "بسیار"
+        ],
+        "target": [
+          "sehr",
+          "äußerst"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "کمی",
+          "به سختی"
+        ],
+        "target": [
+          "leicht",
+          "kaum"
+        ]
+      },
+      "related_words": [
+        "blood",
+        "bloodshed"
+      ],
+      "frequency": 42189,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "sleeping_1018_01__fa_de",
+      "word_id": "sleeping_1018",
+      "sense_id": "sleeping_1018_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "خوابیدن (حال)",
+      "target_word": "schlafend",
+      "phonetic": "/xɑbidæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "حال استمراری 'خوابیدن' – در حالت خواب بودن",
+      "target_definition": "Partizip Präsens von 'schlafen' – sich in einem Zustand des Schlafes befinden",
+      "source_examples": [
+        "بچه خوابیده است.",
+        "وقتی زنگ زدی خواب بودم."
+      ],
+      "target_examples": [
+        "Das Baby schläft.",
+        "Ich schlief, als du anriefst."
+      ],
+      "synonyms": {
+        "source": [
+          "خوابیده",
+          "آرام گرفته"
+        ],
+        "target": [
+          "schlummernd",
+          "ruhend"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بیدار",
+          "هوشیار"
+        ],
+        "target": [
+          "wach",
+          "erwachend"
+        ]
+      },
+      "related_words": [
+        "sleep",
+        "sleeper",
+        "sleepy"
+      ],
+      "frequency": 40063,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "dying_1027_01__fa_de",
+      "word_id": "dying_1027",
+      "sense_id": "dying_1027_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "در حال مرگ",
+      "target_word": "sterbend",
+      "phonetic": "/dær hɑl e mærg/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "حال استمراری 'مردن' – نزدیک به مرگ بودن یا از زندگی باز ایستادن",
+      "target_definition": "Partizip Präsens von 'sterben' – dem Tod nahe sein oder aufhören zu leben",
+      "source_examples": [
+        "گیاه در حال مرگ است.",
+        "او در حال مرگ بر اثر سرطان است."
+      ],
+      "target_examples": [
+        "Die Pflanze stirbt.",
+        "Er stirbt an Krebs."
+      ],
+      "synonyms": {
+        "source": [
+          "در حال نابودی",
+          "محو"
+        ],
+        "target": [
+          "vergehend",
+          "absterbend"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "زنده",
+          "شاداب"
+        ],
+        "target": [
+          "lebend",
+          "gedeihend"
+        ]
+      },
+      "related_words": [
+        "die",
+        "death",
+        "dead"
+      ],
+      "frequency": 39582,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "fat_1080_01__fa_de",
+      "word_id": "fat_1080",
+      "sense_id": "fat_1080_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "چاق",
+      "target_word": "dick",
+      "phonetic": "/tʃɑɣ/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "وزن بدن اضافی داشتن؛ چاق",
+      "target_definition": "übermäßiges Körpergewicht habend; fettleibig",
+      "source_examples": [
+        "او چاق است چون زیاد می‌خورد.",
+        "من باید چربی کم کنم."
+      ],
+      "target_examples": [
+        "Er ist dick, weil er zu viel isst.",
+        "Ich muss Fett verlieren."
+      ],
+      "synonyms": {
+        "source": [
+          "چاق",
+          "اضافه وزن"
+        ],
+        "target": [
+          "übergewichtig",
+          "fettleibig",
+          "mollig"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "لاغر",
+          "باریک"
+        ],
+        "target": [
+          "dünn",
+          "schlank",
+          "mager"
+        ]
+      },
+      "related_words": [
+        "fatty",
+        "fatten",
+        "obese"
+      ],
+      "frequency": 36929,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "fat_1080_02__fa_de",
+      "word_id": "fat_1080",
+      "sense_id": "fat_1080_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "چربی",
+      "target_word": "Fett",
+      "phonetic": "/tʃærbi/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "یک ماده روغنی طبیعی که در بدن حیوانات و گیاهان یافت می‌شود",
+      "target_definition": "eine natürliche ölige Substanz, die in tierischen Körpern und Pflanzen vorkommt",
+      "source_examples": [
+        "این گوشت چربی زیادی دارد."
+      ],
+      "target_examples": [
+        "Dieses Fleisch hat viel Fett."
+      ],
+      "synonyms": {
+        "source": [
+          "روغن",
+          "چربی"
+        ],
+        "target": [
+          "Fett",
+          "Öl",
+          "Schmiere"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "لاغر",
+          "پروتئین"
+        ],
+        "target": [
+          "mager",
+          "Protein"
+        ]
+      },
+      "related_words": [
+        "fatty",
+        "fatten",
+        "obese"
+      ],
+      "frequency": 36929,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "arms_1101_01__fa_de",
+      "word_id": "arms_1101",
+      "sense_id": "arms_1101_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "بازوها",
+      "target_word": "Arme",
+      "phonetic": "/bɑzu hɑ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "جمع بازو – دو اندام فوقانی بدن انسان",
+      "target_definition": "Plural von Arm – die beiden oberen Gliedmaßen des menschlichen Körpers",
+      "source_examples": [
+        "او نوزاد را در آغوش گرفت.",
+        "او دست‌هایش را روی هم گذاشت."
+      ],
+      "target_examples": [
+        "Sie hielt das Baby in ihren Armen.",
+        "Er verschränkte seine Arme."
+      ],
+      "synonyms": {
+        "source": [
+          "اندام‌ها",
+          "بازوها"
+        ],
+        "target": [
+          "Gliedmaßen",
+          "Arme"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "پاها"
+        ],
+        "target": [
+          "Beine"
+        ]
+      },
+      "related_words": [
+        "arm",
+        "armpit",
+        "weapon"
+      ],
+      "frequency": 35862,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "patient_1103_01__fa_de",
+      "word_id": "patient_1103",
+      "sense_id": "patient_1103_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "بیمار",
+      "target_word": "Patient",
+      "phonetic": "/bimɑr/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "شخصی که تحت مراقبت پزشکی است",
+      "target_definition": "eine Person, die medizinisch behandelt wird",
+      "source_examples": [
+        "دکتر بیمار را معاینه کرد.",
+        "او یک بیمار در بیمارستان است."
+      ],
+      "target_examples": [
+        "Der Arzt untersuchte den Patienten.",
+        "Sie ist eine Patientin im Krankenhaus."
+      ],
+      "synonyms": {
+        "source": [
+          "بیمار",
+          "مریض"
+        ],
+        "target": [
+          "Kranker",
+          "Leidender"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "پزشک",
+          "پرستار"
+        ],
+        "target": [
+          "Arzt",
+          "Krankenschwester"
+        ]
+      },
+      "related_words": [
+        "patience",
+        "impatient",
+        "treatment"
+      ],
+      "frequency": 35839,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "patient_1103_02__fa_de",
+      "word_id": "patient_1103",
+      "sense_id": "patient_1103_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "صبور",
+      "target_word": "geduldig",
+      "phonetic": "/sæbur/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "قادر به صبر کردن با آرامش بدون ناراحتی",
+      "target_definition": "in der Lage, ruhig zu warten, ohne verärgert zu werden",
+      "source_examples": [
+        "او با کودکان بسیار صبور است.",
+        "صبور باش؛ نوبت تو خواهد رسید."
+      ],
+      "target_examples": [
+        "Sie ist sehr geduldig mit Kindern.",
+        "Sei geduldig; deine Reihe wird kommen."
+      ],
+      "synonyms": {
+        "source": [
+          "آرام",
+          "متحمل"
+        ],
+        "target": [
+          "ruhig",
+          "tolerant"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بی‌صبر",
+          "ناآرام"
+        ],
+        "target": [
+          "ungeduldig",
+          "ruhelos"
+        ]
+      },
+      "related_words": [
+        "patience",
+        "impatient",
+        "treatment"
+      ],
+      "frequency": 35839,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "foot_1123_01__fa_de",
+      "word_id": "foot_1123",
+      "sense_id": "foot_1123_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "پا",
+      "target_word": "Fuß",
+      "phonetic": "/pɑ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "قسمت پایین پا؛ واحد طول معادل ۱۲ اینچ",
+      "target_definition": "der untere Teil des Beins; eine Längeneinheit von 12 Zoll",
+      "source_examples": [
+        "پایم درد می‌کند.",
+        "او شش فوت قد دارد."
+      ],
+      "target_examples": [
+        "Mein Fuß tut weh.",
+        "Er ist sechs Fuß groß."
+      ],
+      "synonyms": {
+        "source": [
+          "پا",
+          "سم"
+        ],
+        "target": [
+          "Fuß",
+          "Pfote"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "دست",
+          "سر"
+        ],
+        "target": [
+          "Hand",
+          "Kopf"
+        ]
+      },
+      "related_words": [
+        "feet",
+        "football",
+        "inch"
+      ],
+      "frequency": 35049,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "foot_1123_02__fa_de",
+      "word_id": "foot_1123",
+      "sense_id": "foot_1123_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "پرداخت کردن",
+      "target_word": "bezahlen",
+      "phonetic": "/pærdɑxt kærdæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "پرداخت کردن (یک قبض) (عامیانه)",
+      "target_definition": "bezahlen (eine Rechnung) (informell)",
+      "source_examples": [
+        "چه کسی قبض را پرداخت می‌کند؟"
+      ],
+      "target_examples": [
+        "Wer wird die Rechnung bezahlen?"
+      ],
+      "synonyms": {
+        "source": [
+          "پرداخت",
+          "پوشش دادن"
+        ],
+        "target": [
+          "bezahlen",
+          "decken"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بدهکار بودن",
+          "اجتناب"
+        ],
+        "target": [
+          "schulden",
+          "vermeiden"
+        ]
+      },
+      "related_words": [
+        "feet",
+        "football",
+        "inch"
+      ],
+      "frequency": 35049,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "drugs_1143_01__fa_de",
+      "word_id": "drugs_1143",
+      "sense_id": "drugs_1143_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "مواد مخدر",
+      "target_word": "Drogen",
+      "phonetic": "/mavɑdde mohædder/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "جمع 'دارو' – مواد مورد استفاده به عنوان دارو یا مواد غیرقانونی",
+      "target_definition": "Plural von 'Drug' – Substanzen, die als Medikamente oder illegale Substanzen verwendet werden",
+      "source_examples": [
+        "پزشکان برای درمان بیماری‌ها دارو تجویز می‌کنند.",
+        "او به دلیل فروش مواد مخدر دستگیر شد."
+      ],
+      "target_examples": [
+        "Ärzte verschreiben Medikamente zur Behandlung von Krankheiten.",
+        "Er wurde wegen Drogenhandels verhaftet."
+      ],
+      "synonyms": {
+        "source": [
+          "داروها",
+          "مخدرها"
+        ],
+        "target": [
+          "Medikamente",
+          "Betäubungsmittel"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "داروهای مجاز",
+          "نسخه‌ها"
+        ],
+        "target": [
+          "Arzneimittel",
+          "Verschreibungen"
+        ]
+      },
+      "related_words": [
+        "drug",
+        "pharmacy",
+        "medication"
+      ],
+      "frequency": 34330,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "legs_1167_01__fa_de",
+      "word_id": "legs_1167",
+      "sense_id": "legs_1167_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "پاها",
+      "target_word": "Beine",
+      "phonetic": "/pɒhɒ/",
+      "part_of_speech": "noun (plural)",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "جمع پا – اندام‌های مورد استفاده برای راه رفتن و ایستادن",
+      "target_definition": "Plural von Bein – die Gliedmaßen zum Gehen und Stehen",
+      "source_examples": [
+        "بعد از دویدن پاهایم خسته است."
+      ],
+      "target_examples": [
+        "Meine Beine sind nach dem Laufen müde."
+      ],
+      "synonyms": {
+        "source": [
+          "اندام‌های پایین",
+          "ساق‌ها"
+        ],
+        "target": [
+          "Beine",
+          "Gliedmaßen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بازوها",
+          "دست‌ها"
+        ],
+        "target": [
+          "Arme",
+          "Hände"
+        ]
+      },
+      "related_words": [
+        "leg",
+        "limb",
+        "walk"
+      ],
+      "frequency": 33499,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "fit_1179_01__fa_de",
+      "word_id": "fit_1179",
+      "sense_id": "fit_1179_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "اندازه بودن",
+      "target_word": "passen",
+      "phonetic": "/ɒndɒze budæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "اندازه یا شکل مناسب برای کسی یا چیزی بودن",
+      "target_definition": "die richtige Größe oder Form für jemanden oder etwas haben",
+      "source_examples": [
+        "این کفش‌ها به من می‌آیند."
+      ],
+      "target_examples": [
+        "Diese Schuhe passen mir gut."
+      ],
+      "synonyms": {
+        "source": [
+          "مناسب بودن",
+          "اندازه بودن"
+        ],
+        "target": [
+          "passen",
+          "stehen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ناهماهنگ",
+          "گشاد"
+        ],
+        "target": [
+          "nicht passen",
+          "weit"
+        ]
+      },
+      "related_words": [
+        "fitness",
+        "healthy",
+        "fit in"
+      ],
+      "frequency": 33155,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "fit_1179_02__fa_de",
+      "word_id": "fit_1179",
+      "sense_id": "fit_1179_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "سالم",
+      "target_word": "fit",
+      "phonetic": "/sɒlem/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "سالم و از نظر جسمی قوی",
+      "target_definition": "gesund und körperlich stark",
+      "source_examples": [
+        "او برای سالم ماندن ورزش می‌کند."
+      ],
+      "target_examples": [
+        "Sie trainiert, um fit zu bleiben."
+      ],
+      "synonyms": {
+        "source": [
+          "تندرست",
+          "نیرومند"
+        ],
+        "target": [
+          "gesund",
+          "kräftig"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ناسالم",
+          "ضعیف"
+        ],
+        "target": [
+          "untrainiert",
+          "schwach"
+        ]
+      },
+      "related_words": [
+        "fitness",
+        "healthy",
+        "fit in"
+      ],
+      "frequency": 33155,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "pregnant_1184_01__fa_de",
+      "word_id": "pregnant_1184",
+      "sense_id": "pregnant_1184_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "باردار",
+      "target_word": "schwanger",
+      "phonetic": "/bɒrdɒr/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "داشتن یک نوزاد در حال رشد در بدن",
+      "target_definition": "ein Baby im Körper heranwachsend",
+      "source_examples": [
+        "او با اولین فرزندش باردار است."
+      ],
+      "target_examples": [
+        "Sie ist mit ihrem ersten Kind schwanger."
+      ],
+      "synonyms": {
+        "source": [
+          "باردار",
+          "آبستن"
+        ],
+        "target": [
+          "schwanger",
+          "in anderen Umständen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "باردار نیست",
+          "نازا"
+        ],
+        "target": [
+          "nicht schwanger",
+          "unfruchtbar"
+        ]
+      },
+      "related_words": [
+        "pregnancy",
+        "baby",
+        "expecting"
+      ],
+      "frequency": 32995,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "arm_1191_01__fa_de",
+      "word_id": "arm_1191",
+      "sense_id": "arm_1191_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "بازو",
+      "target_word": "Arm",
+      "phonetic": "/bɒzu/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "اندام بالایی بدن انسان",
+      "target_definition": "das obere Glied des menschlichen Körpers",
+      "source_examples": [
+        "او بازویش را شکست."
+      ],
+      "target_examples": [
+        "Er brach sich den Arm."
+      ],
+      "synonyms": {
+        "source": [
+          "دست",
+          "اندام"
+        ],
+        "target": [
+          "Arm",
+          "Oberarm"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "پا",
+          "ساق"
+        ],
+        "target": [
+          "Bein",
+          "Fuß"
+        ]
+      },
+      "related_words": [
+        "army",
+        "armchair",
+        "armed"
+      ],
+      "frequency": 32824,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "leg_1216_01__fa_de",
+      "word_id": "leg_1216",
+      "sense_id": "leg_1216_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "پا",
+      "target_word": "Bein",
+      "phonetic": "/pɑ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "یکی از اندام‌های شخص یا حیوان برای راه رفتن؛ بخشی از یک سفر یا مسابقه",
+      "target_definition": "eines der Gliedmaßen einer Person oder eines Tieres zum Gehen; ein Teil einer Reise oder eines Rennens",
+      "source_examples": [
+        "پایش شکست.",
+        "بخش آخر سفر خسته‌کننده بود."
+      ],
+      "target_examples": [
+        "Er brach sich das Bein.",
+        "Die letzte Etappe der Reise war anstrengend."
+      ],
+      "synonyms": {
+        "source": [
+          "اندام",
+          "مرحله"
+        ],
+        "target": [
+          "Bein",
+          "Etappe"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بازو",
+          "کل"
+        ],
+        "target": [
+          "Arm",
+          "Ganzes"
+        ]
+      },
+      "related_words": [
+        "legged",
+        "legroom",
+        "stage"
+      ],
+      "frequency": 32150,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "gasps_1255_01__fa_de",
+      "word_id": "gasps_1255",
+      "sense_id": "gasps_1255_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "نفس نفس می‌زند",
+      "target_word": "keucht",
+      "phonetic": "/næfæs næfæs mi zænæd/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "سوم شخص مفرد 'نفس نفس زدن' – به دلیل تعجب یا درد سریع نفس می‌کشد",
+      "target_definition": "dritte Person Singular von 'keuchen' – atmet schnell wegen Überraschung oder Schmerz",
+      "source_examples": [
+        "او از تعجب نفس نفس می‌زند.",
+        "او برای نفس کشیدن تقلا می‌کند."
+      ],
+      "target_examples": [
+        "Sie keucht vor Überraschung.",
+        "Er ringt nach Luft."
+      ],
+      "synonyms": {
+        "source": [
+          "نفس زدن",
+          "پف کردن"
+        ],
+        "target": [
+          "keucht",
+          "schnappt"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "آرام نفس می‌کشد",
+          "آرام می‌گیرد"
+        ],
+        "target": [
+          "atmet ruhig",
+          "entspannt sich"
+        ]
+      },
+      "related_words": [
+        "gasp",
+        "breathless"
+      ],
+      "frequency": 31166,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "gasps_1255_02__fa_de",
+      "word_id": "gasps_1255",
+      "sense_id": "gasps_1255_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "نفس‌های تند",
+      "target_word": "Keucher",
+      "phonetic": "/næfæshɑje tond/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "جمع 'نفس' – نفس‌های سریع",
+      "target_definition": "Plural von 'Keuch' – schnelle Atemzüge",
+      "source_examples": [
+        "ما نفس‌های تند از شوک شنیدیم."
+      ],
+      "target_examples": [
+        "Wir hörten überraschte Keucher."
+      ],
+      "synonyms": {
+        "source": [
+          "نفس‌ها"
+        ],
+        "target": [
+          "Keucher"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "آه‌ها"
+        ],
+        "target": [
+          "Seufzer"
+        ]
+      },
+      "related_words": [
+        "gasp",
+        "breathless"
+      ],
+      "frequency": 31166,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "nose_1267_01__fa_de",
+      "word_id": "nose_1267",
+      "sense_id": "nose_1267_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "بینی",
+      "target_word": "Nase",
+      "phonetic": "/bini/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "بخشی از صورت که برای تنفس و بویایی استفاده می‌شود",
+      "target_definition": "der Teil des Gesichts, der zum Atmen und Riechen dient",
+      "source_examples": [
+        "سرماخورده‌ام و بینی‌ام گرفته است.",
+        "سگ با بینی خود بو کشید."
+      ],
+      "target_examples": [
+        "Ich bin erkältet und meine Nase ist zu.",
+        "Der Hund schnüffelte mit der Nase."
+      ],
+      "synonyms": {
+        "source": [
+          "بینی",
+          "پوزه"
+        ],
+        "target": [
+          "Nase",
+          "Rüssel"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "دهان",
+          "گوش"
+        ],
+        "target": [
+          "Mund",
+          "Ohr"
+        ]
+      },
+      "related_words": [
+        "nasal",
+        "nosebleed",
+        "nosy"
+      ],
+      "frequency": 30741,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "throat_1291_01__fa_de",
+      "word_id": "throat_1291",
+      "sense_id": "throat_1291_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "گلو",
+      "target_word": "Kehle",
+      "phonetic": "/ɡælu/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "بخش جلویی گردن، یا مجرای داخل آن برای غذا و هوا",
+      "target_definition": "der vordere Teil des Halses oder der Durchgang darin für Nahrung und Luft",
+      "source_examples": [
+        "گلویم درد می‌کند.",
+        "او قبل از صحبت کردن گلویش را صاف کرد."
+      ],
+      "target_examples": [
+        "Ich habe Halsschmerzen.",
+        "Er räusperte sich, bevor er sprach."
+      ],
+      "synonyms": {
+        "source": [
+          "گلو",
+          "حلق"
+        ],
+        "target": [
+          "Kehle",
+          "Rachen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "دهان",
+          "بینی"
+        ],
+        "target": [
+          "Mund",
+          "Nase"
+        ]
+      },
+      "related_words": [
+        "throaty",
+        "sore throat",
+        "throat clearing"
+      ],
+      "frequency": 30111,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "neck_1296_01__fa_de",
+      "word_id": "neck_1296",
+      "sense_id": "neck_1296_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "گردن",
+      "target_word": "Hals",
+      "phonetic": "/ɡær dæn/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "بخشی از بدن که سر را به بقیه بدن متصل می‌کند",
+      "target_definition": "der Teil des Körpers, der den Kopf mit dem Rest des Körpers verbindet",
+      "source_examples": [
+        "او یک گردنبند دور گردنش داشت.",
+        "گردنم درد می‌کند."
+      ],
+      "target_examples": [
+        "Sie trug eine Kette um den Hals.",
+        "Mein Hals tut weh."
+      ],
+      "synonyms": {
+        "source": [
+          "گردن",
+          "پشت گردن"
+        ],
+        "target": [
+          "Hals",
+          "Nacken"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "سر",
+          "شانه"
+        ],
+        "target": [
+          "Kopf",
+          "Schulter"
+        ]
+      },
+      "related_words": [
+        "necklace",
+        "necktie",
+        "cervical"
+      ],
+      "frequency": 30032,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "medical_1313_01__fa_de",
+      "word_id": "medical_1313",
+      "sense_id": "medical_1313_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "پزشکی",
+      "target_word": "medizinisch",
+      "phonetic": "/pezeshki/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "مربوط به پزشکی، پزشکان یا درمان بیماری",
+      "target_definition": "in Bezug auf Medizin, Ärzte oder die Behandlung von Krankheiten",
+      "source_examples": [
+        "او به مراقبت پزشکی نیاز دارد.",
+        "من در یک آزمایشگاه پزشکی کار می‌کنم."
+      ],
+      "target_examples": [
+        "Sie braucht ärztliche Hilfe.",
+        "Ich arbeite in einem medizinischen Labor."
+      ],
+      "synonyms": {
+        "source": [
+          "بالینی",
+          "بهداشتی"
+        ],
+        "target": [
+          "klinisch",
+          "gesundheitlich"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "جراحی",
+          "غیرپزشکی"
+        ],
+        "target": [
+          "chirurgisch",
+          "nichtmedizinisch"
+        ]
+      },
+      "related_words": [
+        "medicine",
+        "medical care",
+        "doctor"
+      ],
+      "frequency": 29536,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "asleep_1315_01__fa_de",
+      "word_id": "asleep_1315",
+      "sense_id": "asleep_1315_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "خوابیده",
+      "target_word": "schlafend",
+      "phonetic": "/xɑbide/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "در حالت خواب؛ خوابیده",
+      "target_definition": "in einem Zustand des Schlafes; schlafend",
+      "source_examples": [
+        "بچه خوابیده است.",
+        "من در طول فیلم خوابم برد."
+      ],
+      "target_examples": [
+        "Das Baby schläft.",
+        "Ich bin während des Films eingeschlafen."
+      ],
+      "synonyms": {
+        "source": [
+          "خواب",
+          "در خواب"
+        ],
+        "target": [
+          "schlafend",
+          "ruhend"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بیدار",
+          "هوشیار"
+        ],
+        "target": [
+          "wach",
+          "wachsam"
+        ]
+      },
+      "related_words": [
+        "sleep",
+        "fall asleep",
+        "sleepy"
+      ],
+      "frequency": 29514,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "skin_1365_01__fa_de",
+      "word_id": "skin_1365",
+      "sense_id": "skin_1365_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "پوست",
+      "target_word": "Haut",
+      "phonetic": "/pust/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "لایه بیرونی بدن انسان یا حیوان",
+      "target_definition": "die äußere Schicht des menschlichen oder tierischen Körpers",
+      "source_examples": [
+        "او پوست روشنی دارد."
+      ],
+      "target_examples": [
+        "Sie hat helle Haut."
+      ],
+      "synonyms": {
+        "source": [
+          "پوست",
+          "برون‌پوست"
+        ],
+        "target": [
+          "Epidermis",
+          "Haut"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "استخوان",
+          "عضله"
+        ],
+        "target": [
+          "Knochen",
+          "Muskel"
+        ]
+      },
+      "related_words": [
+        "skinny",
+        "epidermis",
+        "leather"
+      ],
+      "frequency": 28459,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "drug_1370_01__fa_de",
+      "word_id": "drug_1370",
+      "sense_id": "drug_1370_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "دارو",
+      "target_word": "Droge",
+      "phonetic": "/dɒru/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "ماده‌ای که به عنوان دارو یا برای تفریح استفاده می‌شود",
+      "target_definition": "eine Substanz, die als Medizin oder zum Vergnügen verwendet wird",
+      "source_examples": [
+        "پزشک یک دارو تجویز کرد.",
+        "سوءمصرف مواد مخدر مضر است."
+      ],
+      "target_examples": [
+        "Der Arzt verschrieb ein Medikament.",
+        "Drogenmissbrauch ist schädlich."
+      ],
+      "synonyms": {
+        "source": [
+          "دارو",
+          "ماده"
+        ],
+        "target": [
+          "Arzneimittel",
+          "Rauschmittel"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "غذا",
+          "دارونما"
+        ],
+        "target": [
+          "Lebensmittel",
+          "Placebo"
+        ]
+      },
+      "related_words": [
+        "pharmacy",
+        "medication",
+        "addiction"
+      ],
+      "frequency": 28386,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "blind_1374_01__fa_de",
+      "word_id": "blind_1374",
+      "sense_id": "blind_1374_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "نابینا",
+      "target_word": "blind",
+      "phonetic": "/nɒbinɒ/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "ناتوان از دیدن",
+      "target_definition": "nicht sehen können",
+      "source_examples": [
+        "او یک چشمش نابینا است."
+      ],
+      "target_examples": [
+        "Er ist auf einem Auge blind."
+      ],
+      "synonyms": {
+        "source": [
+          "نابینا",
+          "بی‌بصیرت"
+        ],
+        "target": [
+          "sehbehindert",
+          "blind"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بینا",
+          "دوربین"
+        ],
+        "target": [
+          "sehend",
+          "sehfähig"
+        ]
+      },
+      "related_words": [
+        "blindfold",
+        "blinding",
+        "sight"
+      ],
+      "frequency": 28208,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "health_1423_01__fa_de",
+      "word_id": "health_1423",
+      "sense_id": "health_1423_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "سلامتی",
+      "target_word": "Gesundheit",
+      "phonetic": "/sælɑmæti/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "وضعیت بدن یا ذهن یک فرد؛ حالت سالم بودن",
+      "target_definition": "der Zustand des Körpers oder Geistes einer Person; der Zustand des Wohlbefindens",
+      "source_examples": [
+        "ورزش برای سلامتی شما مفید است.",
+        "سلامتی او خوب نیست."
+      ],
+      "target_examples": [
+        "Bewegung ist gut für deine Gesundheit.",
+        "Sie ist gesundheitlich angeschlagen."
+      ],
+      "synonyms": {
+        "source": [
+          "تندرستی",
+          "تناسب"
+        ],
+        "target": [
+          "Wohlbefinden",
+          "Fitness"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بیماری",
+          "مرض"
+        ],
+        "target": [
+          "Krankheit",
+          "Erkrankung"
+        ]
+      },
+      "related_words": [
+        "healthy",
+        "healthcare",
+        "wellness"
+      ],
+      "frequency": 26936,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "teeth_1514_01__fa_de",
+      "word_id": "teeth_1514",
+      "sense_id": "teeth_1514_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "دندان‌ها",
+      "target_word": "Zähne",
+      "phonetic": "/dændɑnhɑ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "جمع 'دندان' – ساختارهای استخوانی سفید در دهان برای گاز گرفتن و جویدن",
+      "target_definition": "Plural von 'Zahn' – weiße knöcherne Strukturen im Mund zum Beißen und Kauen",
+      "source_examples": [
+        "روزی دو بار دندان‌هایت را مسواک بزن.",
+        "او دندان‌های سفیدی دارد."
+      ],
+      "target_examples": [
+        "Putze deine Zähne zweimal am Tag.",
+        "Sie hat weiße Zähne."
+      ],
+      "synonyms": {
+        "source": [
+          "دندان‌ها",
+          "دندان"
+        ],
+        "target": [
+          "Zähne",
+          "Gebiss"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "لثه",
+          "بی‌دندان"
+        ],
+        "target": [
+          "Zahnfleisch",
+          "zahnlos"
+        ]
+      },
+      "related_words": [
+        "tooth",
+        "toothbrush",
+        "dental"
+      ],
+      "frequency": 24741,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "hurts_1521_01__fa_de",
+      "word_id": "hurts_1521",
+      "sense_id": "hurts_1521_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "درد می‌کند",
+      "target_word": "verletzt",
+      "phonetic": "/dærd mi konæd/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "سوم شخص مفرد 'صدمه زدن' – باعث درد یا آسیب می‌شود؛ درد می‌کشد",
+      "target_definition": "dritte Person Singular von 'verletzen' – verursacht Schmerzen oder Verletzungen; fühlt Schmerz",
+      "source_examples": [
+        "سرم درد می‌کند.",
+        "وقتی راه می‌روم درد می‌کند."
+      ],
+      "target_examples": [
+        "Mein Kopf tut weh.",
+        "Es tut weh, wenn ich gehe."
+      ],
+      "synonyms": {
+        "source": [
+          "درد دارد",
+          "اذیت می‌کند"
+        ],
+        "target": [
+          "schmerzt",
+          "tut weh"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "تسکین می‌دهد",
+          "شفا می‌دهد"
+        ],
+        "target": [
+          "lindert",
+          "heilt"
+        ]
+      },
+      "related_words": [
+        "hurt",
+        "hurting",
+        "pain"
+      ],
+      "frequency": 24666,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "heads_1550_01__fa_de",
+      "word_id": "heads_1550",
+      "sense_id": "heads_1550_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "سرها",
+      "target_word": "Köpfe",
+      "phonetic": "/sær hɑ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "جمع 'سر' – قسمت بالای بدن؛ قسمت جلو یا بالای چیزی",
+      "target_definition": "Plural von 'Kopf' – der obere Teil des Körpers; der vordere oder obere Teil von etwas",
+      "source_examples": [
+        "وقتی وارد شد، سرها چرخید.",
+        "آنها سکه انداختند و روی شیر افتاد."
+      ],
+      "target_examples": [
+        "Köpfe drehten sich, als sie eintrat.",
+        "Sie warfen eine Münze und sie landete auf Kopf."
+      ],
+      "synonyms": {
+        "source": [
+          "جمجمه‌ها",
+          "بالا"
+        ],
+        "target": [
+          "Schädel",
+          "Oberseiten"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "خط",
+          "پاها"
+        ],
+        "target": [
+          "Zahl",
+          "Füße"
+        ]
+      },
+      "related_words": [
+        "head",
+        "heading",
+        "leader"
+      ],
+      "frequency": 23986,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

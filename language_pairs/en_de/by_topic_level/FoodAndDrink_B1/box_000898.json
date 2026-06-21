@@ -1,0 +1,66 @@
+{
+  "box_id": "box_000898",
+  "title": "Food & Drink B1",
+  "language_pair": "en_de",
+  "category": "by_topic_level",
+  "level": "B1",
+  "topic": "Food & Drink",
+  "part_number": 1,
+  "card_count": 1,
+  "created_at": "2026-06-21T10:39:58.963698+00:00",
+  "cards": [
+    {
+      "card_id": "cup_1397_02__en_de",
+      "word_id": "cup_1397",
+      "sense_id": "cup_1397_02",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "cup",
+      "target_word": "zu einer Tasse formen",
+      "phonetic": "/kʌp/",
+      "part_of_speech": "verb (informal)",
+      "level": "B1",
+      "topic": "Food & Drink",
+      "source_definition": "to form a cup shape with the hands",
+      "target_definition": "mit den Händen eine Tassenform machen",
+      "source_examples": [
+        "She cupped her hands around the fire."
+      ],
+      "target_examples": [
+        "Sie formte ihre Hände um das Feuer."
+      ],
+      "synonyms": {
+        "source": [
+          "hold",
+          "enclose"
+        ],
+        "target": [
+          "halten",
+          "umfassen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "spread",
+          "open"
+        ],
+        "target": [
+          "ausbreiten",
+          "öffnen"
+        ]
+      },
+      "related_words": [
+        "cupboard",
+        "coffee cup",
+        "teacup"
+      ],
+      "frequency": 27547,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

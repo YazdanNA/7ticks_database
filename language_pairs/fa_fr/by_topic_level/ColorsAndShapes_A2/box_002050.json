@@ -1,0 +1,168 @@
+{
+  "box_id": "box_002050",
+  "title": "Colors & Shapes A2",
+  "language_pair": "fa_fr",
+  "category": "by_topic_level",
+  "level": "A2",
+  "topic": "Colors & Shapes",
+  "part_number": 1,
+  "card_count": 3,
+  "created_at": "2026-06-21T10:40:00.111749+00:00",
+  "cards": [
+    {
+      "card_id": "white_0564_02__fa_fr",
+      "word_id": "white_0564",
+      "sense_id": "white_0564_02",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "سفید",
+      "target_word": "blanc",
+      "phonetic": "/sefiːd/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Colors & Shapes",
+      "source_definition": "رنگ سفید",
+      "target_definition": "la couleur blanche",
+      "source_examples": [
+        "من سفید را به سیاه ترجیح می‌دهم."
+      ],
+      "target_examples": [
+        "Je préfère le blanc au noir."
+      ],
+      "synonyms": {
+        "source": [
+          "سفیدی"
+        ],
+        "target": [
+          "blancheur"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "سیاهی"
+        ],
+        "target": [
+          "noir"
+        ]
+      },
+      "related_words": [
+        "whiteness",
+        "whiten",
+        "whitewash"
+      ],
+      "frequency": 87357,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "red_0580_02__fa_fr",
+      "word_id": "red_0580",
+      "sense_id": "red_0580_02",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "قرمز",
+      "target_word": "rouge",
+      "phonetic": "/ɡermez/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Colors & Shapes",
+      "source_definition": "رنگ قرمز",
+      "target_definition": "la couleur rouge",
+      "source_examples": [
+        "قرمز رنگ مورد علاقه من است."
+      ],
+      "target_examples": [
+        "Le rouge est ma couleur préférée."
+      ],
+      "synonyms": {
+        "source": [
+          "سرخ"
+        ],
+        "target": [
+          "écarlate"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "سبز",
+          "آبی"
+        ],
+        "target": [
+          "vert",
+          "bleu"
+        ]
+      },
+      "related_words": [
+        "reddish",
+        "redness",
+        "blood-red"
+      ],
+      "frequency": 84035,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "green_1003_02__fa_fr",
+      "word_id": "green_1003",
+      "sense_id": "green_1003_02",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "سبز",
+      "target_word": "vert",
+      "phonetic": "/sæbz/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Colors & Shapes",
+      "source_definition": "رنگ سبز؛ همچنین یک منطقه چمن",
+      "target_definition": "la couleur verte; aussi une zone d'herbe",
+      "source_examples": [
+        "سبز رنگ مورد علاقه من است.",
+        "آن‌ها روی چمن روستا نشستند."
+      ],
+      "target_examples": [
+        "Le vert est ma couleur préférée.",
+        "Ils se sont assis sur le vert du village."
+      ],
+      "synonyms": {
+        "source": [
+          "فضای سبز",
+          "چمنزار"
+        ],
+        "target": [
+          "pelouse",
+          "espace vert"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "قهوه‌ای",
+          "خاکستری"
+        ],
+        "target": [
+          "marron",
+          "gris"
+        ]
+      },
+      "related_words": [
+        "greenery",
+        "greenish",
+        "greenhouse"
+      ],
+      "frequency": 40940,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

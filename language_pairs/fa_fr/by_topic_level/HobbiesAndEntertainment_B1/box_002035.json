@@ -1,0 +1,175 @@
+{
+  "box_id": "box_002035",
+  "title": "Hobbies & Entertainment B1",
+  "language_pair": "fa_fr",
+  "category": "by_topic_level",
+  "level": "B1",
+  "topic": "Hobbies & Entertainment",
+  "part_number": 1,
+  "card_count": 3,
+  "created_at": "2026-06-21T10:40:00.101513+00:00",
+  "cards": [
+    {
+      "card_id": "game_0453_02__fa_fr",
+      "word_id": "game_0453",
+      "sense_id": "game_0453_02",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "شکار",
+      "target_word": "gibier",
+      "phonetic": "/ʃekɑr/",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Hobbies & Entertainment",
+      "source_definition": "حیوانات وحشی شکار شده برای ورزش یا غذا",
+      "target_definition": "animaux sauvages chassés pour le sport ou la nourriture",
+      "source_examples": [
+        "او برای شکار به جنگل رفت."
+      ],
+      "target_examples": [
+        "Il est allé chasser le gibier dans la forêt."
+      ],
+      "synonyms": {
+        "source": [
+          "شکار",
+          "طعمه"
+        ],
+        "target": [
+          "proie",
+          "gibier"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "حیوانات اهلی"
+        ],
+        "target": [
+          "animaux domestiques"
+        ]
+      },
+      "related_words": [
+        "gamer",
+        "gameplay",
+        "games"
+      ],
+      "frequency": 121499,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "funny_0534_02__fa_fr",
+      "word_id": "funny_0534",
+      "sense_id": "funny_0534_02",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "عجیب",
+      "target_word": "bizarre",
+      "phonetic": "/ædʒib/",
+      "part_of_speech": "adjective",
+      "level": "B1",
+      "topic": "Hobbies & Entertainment",
+      "source_definition": "عجیب یا غیرعادی؛ ایجاد حس شگفتی",
+      "target_definition": "étrange ou inhabituel; provoquant un sentiment de surprise",
+      "source_examples": [
+        "اینجا بوی عجیبی می‌آید.",
+        "عجیب است – فکر می‌کردم سر کار هستی."
+      ],
+      "target_examples": [
+        "Il y a une drôle d'odeur ici.",
+        "C'est bizarre – je pensais que tu étais au travail."
+      ],
+      "synonyms": {
+        "source": [
+          "عجیب",
+          "غریب"
+        ],
+        "target": [
+          "bizarre",
+          "étrange",
+          "curieux"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "عادی",
+          "معمولی"
+        ],
+        "target": [
+          "normal",
+          "ordinaire"
+        ]
+      },
+      "related_words": [
+        "fun",
+        "funnily",
+        "humor"
+      ],
+      "frequency": 97197,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "stage_1236_02__fa_fr",
+      "word_id": "stage_1236",
+      "sense_id": "stage_1236_02",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "اجرا کردن",
+      "target_word": "monter",
+      "phonetic": "/eʤrɑ kærdæn/",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Hobbies & Entertainment",
+      "source_definition": "سازماندهی و ارائه یک اجرا یا رویداد",
+      "target_definition": "organiser et présenter une représentation ou un événement",
+      "source_examples": [
+        "آنها یک اعتراض ترتیب دادند.",
+        "نمایش در لندن اجرا شد."
+      ],
+      "target_examples": [
+        "Ils ont organisé une manifestation.",
+        "La pièce a été montée à Londres."
+      ],
+      "synonyms": {
+        "source": [
+          "اجرا کردن",
+          "تولید کردن"
+        ],
+        "target": [
+          "représenter",
+          "produire"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "لغو کردن",
+          "به تعویق انداختن"
+        ],
+        "target": [
+          "annuler",
+          "remettre"
+        ]
+      },
+      "related_words": [
+        "staging",
+        "staged",
+        "phase"
+      ],
+      "frequency": 31643,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

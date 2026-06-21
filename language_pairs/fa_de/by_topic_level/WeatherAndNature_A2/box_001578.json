@@ -1,0 +1,448 @@
+{
+  "box_id": "box_001578",
+  "title": "Weather & Nature A2",
+  "language_pair": "fa_de",
+  "category": "by_topic_level",
+  "level": "A2",
+  "topic": "Weather & Nature",
+  "part_number": 1,
+  "card_count": 8,
+  "created_at": "2026-06-21T10:39:59.647734+00:00",
+  "cards": [
+    {
+      "card_id": "light_0531_02__fa_de",
+      "word_id": "light_0531",
+      "sense_id": "light_0531_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "سبک",
+      "target_word": "leicht",
+      "phonetic": "/sæbok/",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Weather & Nature",
+      "source_definition": "سنگین نیست؛ وزن کم",
+      "target_definition": "nicht schwer; von geringem Gewicht",
+      "source_examples": [
+        "این کیف خیلی سبک است.",
+        "او یک ژاکت سبک پوشید."
+      ],
+      "target_examples": [
+        "Diese Tasche ist sehr leicht.",
+        "Sie trug eine leichte Jacke."
+      ],
+      "synonyms": {
+        "source": [
+          "سبک",
+          "بی‌وزن"
+        ],
+        "target": [
+          "leicht",
+          "leichtgewichtig"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "سنگین"
+        ],
+        "target": [
+          "schwer"
+        ]
+      },
+      "related_words": [
+        "lighten",
+        "lighting",
+        "bright"
+      ],
+      "frequency": 97870,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "hot_0533_02__fa_de",
+      "word_id": "hot_0533",
+      "sense_id": "hot_0533_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "تند",
+      "target_word": "scharf",
+      "phonetic": "/tond/",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Weather & Nature",
+      "source_definition": "تند؛ دارای طعم قوی که باعث احساس سوزش می‌شود",
+      "target_definition": "scharf; einen starken Geschmack habend, der ein brennendes Gefühl verursacht",
+      "source_examples": [
+        "این کاری خیلی تند است.",
+        "من غذای تند دوست دارم."
+      ],
+      "target_examples": [
+        "Dieses Curry ist sehr scharf.",
+        "Ich mag scharfes Essen."
+      ],
+      "synonyms": {
+        "source": [
+          "تند",
+          "پرادویه"
+        ],
+        "target": [
+          "scharf",
+          "feurig"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ملایم",
+          "بی‌مزه"
+        ],
+        "target": [
+          "mild",
+          "fade"
+        ]
+      },
+      "related_words": [
+        "hotly",
+        "hotness",
+        "heat"
+      ],
+      "frequency": 97339,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "earth_0583_02__fa_de",
+      "word_id": "earth_0583",
+      "sense_id": "earth_0583_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "خاک",
+      "target_word": "Erde",
+      "phonetic": "/xɑk/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Weather & Nature",
+      "source_definition": "خاک یا زمین",
+      "target_definition": "der Boden oder die Erde",
+      "source_examples": [
+        "باید دانه‌ها را در خاک بکاریم.",
+        "خاک قهوه‌ای تیره است."
+      ],
+      "target_examples": [
+        "Wir müssen die Samen in die Erde pflanzen.",
+        "Die Erde ist dunkelbraun."
+      ],
+      "synonyms": {
+        "source": [
+          "خاک",
+          "زمین"
+        ],
+        "target": [
+          "Boden",
+          "Erde"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "هوا",
+          "آب"
+        ],
+        "target": [
+          "Luft",
+          "Wasser"
+        ]
+      },
+      "related_words": [
+        "earthly",
+        "earthquake",
+        "earthen"
+      ],
+      "frequency": 83210,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "land_0690_02__fa_de",
+      "word_id": "land_0690",
+      "sense_id": "land_0690_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "فرود آمدن",
+      "target_word": "landen",
+      "phonetic": "/forud ɑmædæn/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Weather & Nature",
+      "source_definition": "پس از پرواز به زمین آمدن",
+      "target_definition": "nach dem Fliegen auf den Boden kommen",
+      "source_examples": [
+        "هواپیما ساعت ۶ فرود می‌آید.",
+        "پرنده روی پشت بام نشست."
+      ],
+      "target_examples": [
+        "Das Flugzeug wird um 18 Uhr landen.",
+        "Der Vogel landete auf dem Dach."
+      ],
+      "synonyms": {
+        "source": [
+          "فرود آمدن",
+          "نشستن"
+        ],
+        "target": [
+          "landen",
+          "aufsetzen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "برخاستن",
+          "پرواز کردن"
+        ],
+        "target": [
+          "abheben",
+          "fliegen"
+        ]
+      },
+      "related_words": [
+        "landscape",
+        "landing",
+        "ground"
+      ],
+      "frequency": 63888,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "field_1022_02__fa_de",
+      "word_id": "field_1022",
+      "sense_id": "field_1022_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "زمینه",
+      "target_word": "Gebiet",
+      "phonetic": "/zæmine/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Weather & Nature",
+      "source_definition": "یک شاخه از دانش یا فعالیت",
+      "target_definition": "ein Wissens- oder Tätigkeitsbereich",
+      "source_examples": [
+        "او در زمینه پزشکی کار می‌کند."
+      ],
+      "target_examples": [
+        "Sie arbeitet im medizinischen Bereich."
+      ],
+      "synonyms": {
+        "source": [
+          "حوزه",
+          "رشته"
+        ],
+        "target": [
+          "Bereich",
+          "Disziplin"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "نامربوط",
+          "بی‌ربط"
+        ],
+        "target": [
+          "unzusammenhängend",
+          "irrelevant"
+        ]
+      },
+      "related_words": [
+        "fieldwork",
+        "fieldsman",
+        "area"
+      ],
+      "frequency": 39733,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "wind_1089_02__fa_de",
+      "word_id": "wind_1089",
+      "sense_id": "wind_1089_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "پیچیدن",
+      "target_word": "winden",
+      "phonetic": "/piʧidæn/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Weather & Nature",
+      "source_definition": "چیزی را پیچاندن یا چرخاندن؛ مسیری پرپیچ و خم ایجاد کردن",
+      "target_definition": "etwas drehen oder wenden; einen Weg machen, der sich schlängelt",
+      "source_examples": [
+        "مسیر در جنگل پیچ می‌خورد.",
+        "او روبان را دور جعبه پیچید."
+      ],
+      "target_examples": [
+        "Der Weg schlängelt sich durch den Wald.",
+        "Sie wickelte das Band um die Schachtel."
+      ],
+      "synonyms": {
+        "source": [
+          "پیچیدن",
+          "تاب دادن"
+        ],
+        "target": [
+          "winden",
+          "wickeln",
+          "schlängeln"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "راست کردن",
+          "باز کردن"
+        ],
+        "target": [
+          "gerade machen",
+          "abwickeln"
+        ]
+      },
+      "related_words": [
+        "windy",
+        "windmill",
+        "breeze"
+      ],
+      "frequency": 36653,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "ray_1233_01__fa_de",
+      "word_id": "ray_1233",
+      "sense_id": "ray_1233_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "پرتو",
+      "target_word": "Strahl",
+      "phonetic": "/pærto/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Weather & Nature",
+      "source_definition": "یک پرتو باریک از نور، گرما یا انرژی دیگر؛ همچنین یک نام کوچک مردانه",
+      "target_definition": "ein schmaler Strahl von Licht, Wärme oder anderer Energie; auch ein männlicher Vorname",
+      "source_examples": [
+        "پرتوهای خورشید اتاق را گرم کرد.",
+        "ری نام برادر من است."
+      ],
+      "target_examples": [
+        "Die Sonnenstrahlen wärmten den Raum.",
+        "Ray ist der Name meines Bruders."
+      ],
+      "synonyms": {
+        "source": [
+          "پرتو",
+          "شعاع"
+        ],
+        "target": [
+          "Strahl",
+          "Lichtstrahl"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "سایه",
+          "تاریکی"
+        ],
+        "target": [
+          "Schatten",
+          "Dunkelheit"
+        ]
+      },
+      "related_words": [
+        "ray of light",
+        "sunray",
+        "X-ray"
+      ],
+      "frequency": 31703,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "warm_1310_02__fa_de",
+      "word_id": "warm_1310",
+      "sense_id": "warm_1310_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "گرم کردن",
+      "target_word": "erwärmen",
+      "phonetic": "/ɡærm kærdæn/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Weather & Nature",
+      "source_definition": "چیزی را گرم‌تر کردن",
+      "target_definition": "etwas heißer machen",
+      "source_examples": [
+        "قبل از خوردن سوپ را گرم کن."
+      ],
+      "target_examples": [
+        "Wärme die Suppe vor dem Essen auf."
+      ],
+      "synonyms": {
+        "source": [
+          "گرم کردن",
+          "حرارت دادن"
+        ],
+        "target": [
+          "erwärmen",
+          "aufwärmen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "خنک کردن",
+          "سرد کردن"
+        ],
+        "target": [
+          "kühlen",
+          "abkühlen"
+        ]
+      },
+      "related_words": [
+        "warmth",
+        "warmly",
+        "heated"
+      ],
+      "frequency": 29573,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

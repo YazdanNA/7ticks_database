@@ -1,0 +1,336 @@
+{
+  "box_id": "box_000654",
+  "title": "Shopping & Money A2",
+  "language_pair": "de_fr",
+  "category": "by_topic_level",
+  "level": "A2",
+  "topic": "Shopping & Money",
+  "part_number": 1,
+  "card_count": 6,
+  "created_at": "2026-06-21T10:39:58.708546+00:00",
+  "cards": [
+    {
+      "card_id": "bank_0884_02__de_fr",
+      "word_id": "bank_0884",
+      "sense_id": "bank_0884_02",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "einzahlen",
+      "target_word": "déposer",
+      "phonetic": "/ˈaɪnˌtsaːlən/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Shopping & Money",
+      "source_definition": "Geld auf ein Bankkonto einzahlen",
+      "target_definition": "mettre de l'argent sur un compte bancaire",
+      "source_examples": [
+        "Ich zahle mein Gehalt jeden Monat ein."
+      ],
+      "target_examples": [
+        "Je dépose mon salaire chaque mois."
+      ],
+      "synonyms": {
+        "source": [
+          "einzahlen",
+          "sparen"
+        ],
+        "target": [
+          "déposer",
+          "économiser"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "abheben",
+          "ausgeben"
+        ],
+        "target": [
+          "retirer",
+          "dépenser"
+        ]
+      },
+      "related_words": [
+        "banker",
+        "banking",
+        "account"
+      ],
+      "frequency": 47204,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "rich_0914_02__de_fr",
+      "word_id": "rich_0914",
+      "sense_id": "rich_0914_02",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "gehaltvoll",
+      "target_word": "riche",
+      "phonetic": "/ɡəˈhaltfɔl/",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Shopping & Money",
+      "source_definition": "einen starken oder vollen Geschmack habend; reichhaltig",
+      "target_definition": "ayant une saveur forte ou complète; abondant",
+      "source_examples": [
+        "Dieser Kuchen ist sehr gehaltvoll."
+      ],
+      "target_examples": [
+        "Ce gâteau est très riche."
+      ],
+      "synonyms": {
+        "source": [
+          "geschmackvoll",
+          "reichhaltig"
+        ],
+        "target": [
+          "savoureux",
+          "abondant"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "geschmacklos",
+          "arm"
+        ],
+        "target": [
+          "fade",
+          "pauvre"
+        ]
+      },
+      "related_words": [
+        "riches",
+        "wealth",
+        "affluent",
+        "abundant"
+      ],
+      "frequency": 46092,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "store_1025_02__de_fr",
+      "word_id": "store_1025",
+      "sense_id": "store_1025_02",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "lagern",
+      "target_word": "stocker",
+      "phonetic": "/ˈlaːɡɐn/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Shopping & Money",
+      "source_definition": "etwas an einem Ort für den späteren Gebrauch aufbewahren",
+      "target_definition": "garder quelque chose dans un endroit pour une utilisation ultérieure",
+      "source_examples": [
+        "Bewahre die Lebensmittel an einem kühlen Ort auf."
+      ],
+      "target_examples": [
+        "Stockez les aliments dans un endroit frais."
+      ],
+      "synonyms": {
+        "source": [
+          "aufbewahren",
+          "lagern"
+        ],
+        "target": [
+          "conserver",
+          "réserver"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "wegwerfen",
+          "entsorgen"
+        ],
+        "target": [
+          "jeter",
+          "éliminer"
+        ]
+      },
+      "related_words": [
+        "storage",
+        "storehouse",
+        "shop"
+      ],
+      "frequency": 39641,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "gift_1053_02__de_fr",
+      "word_id": "gift_1053",
+      "sense_id": "gift_1053_02",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Gabe",
+      "target_word": "don",
+      "phonetic": "/ˈɡaːbə/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Shopping & Money",
+      "source_definition": "ein natürliches Talent oder eine Fähigkeit",
+      "target_definition": "un talent naturel ou une capacité",
+      "source_examples": [
+        "Sie hat eine Gabe für Musik."
+      ],
+      "target_examples": [
+        "Elle a un don pour la musique."
+      ],
+      "synonyms": {
+        "source": [
+          "Talent",
+          "Begabung",
+          "Gabe"
+        ],
+        "target": [
+          "talent",
+          "aptitude",
+          "don"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Unfähigkeit",
+          "Schwäche"
+        ],
+        "target": [
+          "incapacité",
+          "faiblesse"
+        ]
+      },
+      "related_words": [
+        "gifted",
+        "giftwrap",
+        "present"
+      ],
+      "frequency": 38293,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "price_1161_02__de_fr",
+      "word_id": "price_1161",
+      "sense_id": "price_1161_02",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "preisgeben",
+      "target_word": "tarifer",
+      "phonetic": "/ˈpʁaɪsɡeːbən/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Shopping & Money",
+      "source_definition": "einen Preis für etwas festlegen",
+      "target_definition": "fixer un prix sur quelque chose",
+      "source_examples": [
+        "Sie setzten den Preis für das Haus zu hoch an."
+      ],
+      "target_examples": [
+        "Ils ont fixé un prix trop élevé pour la maison."
+      ],
+      "synonyms": {
+        "source": [
+          "bewerten",
+          "preisen"
+        ],
+        "target": [
+          "évaluer",
+          "tarifer"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "unterschätzen",
+          "unterbewerten"
+        ],
+        "target": [
+          "sous-estimer",
+          "dévaloriser"
+        ]
+      },
+      "related_words": [
+        "priceless",
+        "cost",
+        "value"
+      ],
+      "frequency": 33684,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "credit_1538_01__de_fr",
+      "word_id": "credit_1538",
+      "sense_id": "credit_1538_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Kredit",
+      "target_word": "crédit",
+      "phonetic": "/kʁeˈdiːt/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Shopping & Money",
+      "source_definition": "die Möglichkeit, etwas zu kaufen und später zu bezahlen; Anerkennung für etwas Gutes",
+      "target_definition": "la capacité d'acheter quelque chose et de payer plus tard ; reconnaissance pour quelque chose de bien",
+      "source_examples": [
+        "Ich habe das Telefon auf Kredit gekauft.",
+        "Sie verdient Anerkennung für ihre Arbeit."
+      ],
+      "target_examples": [
+        "J'ai acheté le téléphone à crédit.",
+        "Elle mérite du crédit pour son travail."
+      ],
+      "synonyms": {
+        "source": [
+          "Anerkennung",
+          "Darlehen"
+        ],
+        "target": [
+          "reconnaissance",
+          "prêt"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Tadel",
+          "Schuld"
+        ],
+        "target": [
+          "blâme",
+          "dette"
+        ]
+      },
+      "related_words": [
+        "credit card",
+        "credible",
+        "loan"
+      ],
+      "frequency": 24208,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

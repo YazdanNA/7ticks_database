@@ -1,0 +1,178 @@
+{
+  "box_id": "box_001546",
+  "title": "Grammar & Function Words B1",
+  "language_pair": "fa_de",
+  "category": "by_topic_level",
+  "level": "B1",
+  "topic": "Grammar & Function Words",
+  "part_number": 1,
+  "card_count": 3,
+  "created_at": "2026-06-21T10:39:59.610757+00:00",
+  "cards": [
+    {
+      "card_id": "very_0110_02__fa_de",
+      "word_id": "very_0110",
+      "sense_id": "very_0110_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "همان",
+      "target_word": "genau",
+      "phonetic": "/hæmɑn/",
+      "part_of_speech": "adjective",
+      "level": "B1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "برای تأکید بر اینکه دقیقاً همان چیز مورد نظر است استفاده می‌شود",
+      "target_definition": "wird verwendet, um zu betonen, dass genau das gemeinte Ding bezeichnet wird",
+      "source_examples": [
+        "این همان کتابی است که می‌خواستم.",
+        "او دقیقاً همان را گفت."
+      ],
+      "target_examples": [
+        "Das ist genau das Buch, das ich wollte.",
+        "Er sagte genau das."
+      ],
+      "synonyms": {
+        "source": [
+          "دقیق",
+          "همان"
+        ],
+        "target": [
+          "genau",
+          "exakt",
+          "derselbe"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "متفاوت",
+          "دیگر"
+        ],
+        "target": [
+          "anders",
+          "anderer"
+        ]
+      },
+      "related_words": [
+        "very much",
+        "extremely",
+        "exact",
+        "precise"
+      ],
+      "frequency": 726857,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "though_0466_02__fa_de",
+      "word_id": "though_0466",
+      "sense_id": "though_0466_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "با این حال",
+      "target_word": "trotzdem",
+      "phonetic": "/bɑ in hɑl/",
+      "part_of_speech": "adverb",
+      "level": "B1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "با این حال؛ هرچند (در پایان یک بند استفاده می‌شود)",
+      "target_definition": "trotzdem; jedoch (am Ende eines Satzteils verwendet)",
+      "source_examples": [
+        "گران است؛ با این حال می‌خرمش."
+      ],
+      "target_examples": [
+        "Es ist teuer; ich werde es trotzdem kaufen."
+      ],
+      "synonyms": {
+        "source": [
+          "با این حال",
+          "هرچند"
+        ],
+        "target": [
+          "trotzdem",
+          "jedoch"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بنابراین",
+          "در نتیجه"
+        ],
+        "target": [
+          "deshalb",
+          "folglich"
+        ]
+      },
+      "related_words": [
+        "although",
+        "through",
+        "thought"
+      ],
+      "frequency": 116101,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "indeed_1246_01__fa_de",
+      "word_id": "indeed_1246",
+      "sense_id": "indeed_1246_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "در واقع",
+      "target_word": "in der Tat",
+      "phonetic": "/dær vɑɣe'/",
+      "part_of_speech": "adverb",
+      "level": "B1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "برای تأکید بر یک جمله یا ابراز موافقت استفاده می‌شود",
+      "target_definition": "wird verwendet, um eine Aussage zu betonen oder Zustimmung auszudrücken",
+      "source_examples": [
+        "در واقع کار دشواری بود.",
+        "به راستی، با شما موافقم."
+      ],
+      "target_examples": [
+        "Es war in der Tat eine schwierige Aufgabe.",
+        "Tatsächlich stimme ich Ihnen zu."
+      ],
+      "synonyms": {
+        "source": [
+          "واقعاً",
+          "بدون شک"
+        ],
+        "target": [
+          "tatsächlich",
+          "zweifellos"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "به سختی",
+          "تقریباً نه"
+        ],
+        "target": [
+          "kaum",
+          "knapp"
+        ]
+      },
+      "related_words": [
+        "true",
+        "certainly",
+        "really"
+      ],
+      "frequency": 31423,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

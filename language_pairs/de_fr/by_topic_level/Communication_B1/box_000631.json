@@ -1,0 +1,119 @@
+{
+  "box_id": "box_000631",
+  "title": "Communication B1",
+  "language_pair": "de_fr",
+  "category": "by_topic_level",
+  "level": "B1",
+  "topic": "Communication",
+  "part_number": 1,
+  "card_count": 2,
+  "created_at": "2026-06-21T10:39:58.690091+00:00",
+  "cards": [
+    {
+      "card_id": "welcome_0496_03__de_fr",
+      "word_id": "welcome_0496",
+      "sense_id": "welcome_0496_03",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "willkommen",
+      "target_word": "bienvenu",
+      "phonetic": "/vɪlˈkɔmən/, /ɛɐ̯ˈvʏnʃt/",
+      "part_of_speech": "adjective",
+      "level": "B1",
+      "topic": "Communication",
+      "source_definition": "erfreulich oder gerne gesehen",
+      "target_definition": "agréable ou bien reçu",
+      "source_examples": [
+        "Deine Hilfe ist willkommen."
+      ],
+      "target_examples": [
+        "Votre aide est la bienvenue."
+      ],
+      "synonyms": {
+        "source": [
+          "erwünscht",
+          "geschätzt"
+        ],
+        "target": [
+          "apprécié",
+          "agréable"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "unwillkommen",
+          "unangenehm"
+        ],
+        "target": [
+          "malvenu",
+          "déplaisant"
+        ]
+      },
+      "related_words": [
+        "welcoming",
+        "welcome mat",
+        "greeting"
+      ],
+      "frequency": 107033,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "bullshit_1391_01__de_fr",
+      "word_id": "bullshit_1391",
+      "sense_id": "bullshit_1391_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Blödsinn",
+      "target_word": "connerie",
+      "phonetic": "/ˈbløːtzɪn/",
+      "part_of_speech": "noun (informal, offensive)",
+      "level": "B1",
+      "topic": "Communication",
+      "source_definition": "Unsinn; unwahre oder törichte Reden",
+      "target_definition": "non-sens; propos faux ou stupides",
+      "source_examples": [
+        "Das ist eine Menge Blödsinn."
+      ],
+      "target_examples": [
+        "C'est un tas de conneries."
+      ],
+      "synonyms": {
+        "source": [
+          "Unsinn",
+          "Quatsch"
+        ],
+        "target": [
+          "bêtises",
+          "absurdité"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Wahrheit",
+          "Tatsache"
+        ],
+        "target": [
+          "vérité",
+          "fait"
+        ]
+      },
+      "related_words": [
+        "bull",
+        "nonsense",
+        "lie"
+      ],
+      "frequency": 27636,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

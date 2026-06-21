@@ -1,0 +1,724 @@
+{
+  "box_id": "box_001029",
+  "title": "Technology & Digital",
+  "language_pair": "en_fa",
+  "category": "by_topic",
+  "level": null,
+  "topic": "Technology & Digital",
+  "part_number": 1,
+  "card_count": 13,
+  "created_at": "2026-06-21T10:39:59.100216+00:00",
+  "cards": [
+    {
+      "card_id": "phone_0337_01__en_fa",
+      "word_id": "phone_0337",
+      "sense_id": "phone_0337_01",
+      "source_language": "en",
+      "target_language": "fa",
+      "source_word": "phone",
+      "target_word": "تلفن",
+      "phonetic": "/fəʊn/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Technology & Digital",
+      "source_definition": "a device for transmitting sound over distances",
+      "target_definition": "دستگاهی برای انتقال صدا در مسافت‌ها",
+      "source_examples": [
+        "I need a new phone.",
+        "She answered the phone."
+      ],
+      "target_examples": [
+        "به یک تلفن جدید نیاز دارم.",
+        "او تلفن را پاسخ داد."
+      ],
+      "synonyms": {
+        "source": [
+          "telephone",
+          "mobile"
+        ],
+        "target": [
+          "تلفن",
+          "موبایل"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "letter",
+          "email"
+        ],
+        "target": [
+          "نامه",
+          "ایمیل"
+        ]
+      },
+      "related_words": [
+        "telephone",
+        "mobile",
+        "call"
+      ],
+      "frequency": 176725,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "phone_0337_02__en_fa",
+      "word_id": "phone_0337",
+      "sense_id": "phone_0337_02",
+      "source_language": "en",
+      "target_language": "fa",
+      "source_word": "phone",
+      "target_word": "تماس گرفتن",
+      "phonetic": "/fəʊn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Technology & Digital",
+      "source_definition": "to call someone on the telephone",
+      "target_definition": "با تلفن تماس گرفتن با کسی",
+      "source_examples": [
+        "I'll phone you later."
+      ],
+      "target_examples": [
+        "بعداً به تو زنگ می‌زنم."
+      ],
+      "synonyms": {
+        "source": [
+          "call",
+          "ring"
+        ],
+        "target": [
+          "تماس گرفتن",
+          "زنگ زدن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "text",
+          "email"
+        ],
+        "target": [
+          "پیامک فرستادن",
+          "ایمیل"
+        ]
+      },
+      "related_words": [
+        "telephone",
+        "mobile",
+        "call"
+      ],
+      "frequency": 176725,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "system_0759_01__en_fa",
+      "word_id": "system_0759",
+      "sense_id": "system_0759_01",
+      "source_language": "en",
+      "target_language": "fa",
+      "source_word": "system",
+      "target_word": "سیستم",
+      "phonetic": "/ˈsɪstəm/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Technology & Digital",
+      "source_definition": "a set of connected things or parts that work together",
+      "target_definition": "مجموعه‌ای از چیزهای متصل یا قطعات که با هم کار می‌کنند",
+      "source_examples": [
+        "The computer system is down.",
+        "We need a new system for filing."
+      ],
+      "target_examples": [
+        "سیستم کامپیوتر از کار افتاده است.",
+        "ما به یک سیستم جدید برای بایگانی نیاز داریم."
+      ],
+      "synonyms": {
+        "source": [
+          "network",
+          "scheme"
+        ],
+        "target": [
+          "شبکه",
+          "طرح"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "chaos",
+          "disorder"
+        ],
+        "target": [
+          "بی‌نظمی",
+          "هرج و مرج"
+        ]
+      },
+      "related_words": [
+        "systematic",
+        "systemic",
+        "network"
+      ],
+      "frequency": 56479,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "radio_0902_01__en_fa",
+      "word_id": "radio_0902",
+      "sense_id": "radio_0902_01",
+      "source_language": "en",
+      "target_language": "fa",
+      "source_word": "radio",
+      "target_word": "رادیو",
+      "phonetic": "/ˈreɪdiəʊ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Technology & Digital",
+      "source_definition": "a device that receives and plays sound broadcasts",
+      "target_definition": "دستگاهی که پخش‌های صوتی را دریافت و پخش می‌کند",
+      "source_examples": [
+        "I listen to the radio every morning.",
+        "Can you turn the radio on?"
+      ],
+      "target_examples": [
+        "هر روز صبح به رادیو گوش می‌دهم.",
+        "آیا می‌توانی رادیو را روشن کنی؟"
+      ],
+      "synonyms": {
+        "source": [
+          "receiver",
+          "wireless"
+        ],
+        "target": [
+          "گیرنده",
+          "بی‌سیم"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "TV",
+          "television"
+        ],
+        "target": [
+          "تلویزیون"
+        ]
+      },
+      "related_words": [
+        "broadcast",
+        "receiver",
+        "frequency",
+        "radio station"
+      ],
+      "frequency": 46423,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "record_0907_01__en_fa",
+      "word_id": "record_0907",
+      "sense_id": "record_0907_01",
+      "source_language": "en",
+      "target_language": "fa",
+      "source_word": "record",
+      "target_word": "رکورد",
+      "phonetic": "/ˈrekɔːrd/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Technology & Digital",
+      "source_definition": "a written account or a physical medium for storing sound; a best achievement",
+      "target_definition": "یک سند مکتوب یا یک رسانه فیزیکی برای ذخیره صدا؛ یک دستاورد برتر",
+      "source_examples": [
+        "He set a new record in the race.",
+        "She keeps a record of her expenses."
+      ],
+      "target_examples": [
+        "او یک رکورد جدید در مسابقه ثبت کرد.",
+        "او ثبت‌های از مخارج خود نگهداری می‌کند."
+      ],
+      "synonyms": {
+        "source": [
+          "document",
+          "best",
+          "disc"
+        ],
+        "target": [
+          "سند",
+          "بهترین",
+          "صفحه"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "worst",
+          "erase"
+        ],
+        "target": [
+          "بدترین",
+          "پاک کردن"
+        ]
+      },
+      "related_words": [
+        "recording",
+        "record player",
+        "vinyl",
+        "album"
+      ],
+      "frequency": 46257,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "record_0907_02__en_fa",
+      "word_id": "record_0907",
+      "sense_id": "record_0907_02",
+      "source_language": "en",
+      "target_language": "fa",
+      "source_word": "record",
+      "target_word": "ضبط کردن",
+      "phonetic": "/rɪˈkɔːrd/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Technology & Digital",
+      "source_definition": "to store sound or images on a device; to write something down",
+      "target_definition": "ذخیره صدا یا تصویر روی دستگاه؛ نوشتن چیزی",
+      "source_examples": [
+        "I recorded the song on my phone."
+      ],
+      "target_examples": [
+        "من آهنگ را روی گوشیم ضبط کردم."
+      ],
+      "synonyms": {
+        "source": [
+          "document",
+          "capture"
+        ],
+        "target": [
+          "ضبط کردن",
+          "ثبت کردن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "erase",
+          "delete"
+        ],
+        "target": [
+          "پاک کردن",
+          "حذف کردن"
+        ]
+      },
+      "related_words": [
+        "recording",
+        "record player",
+        "vinyl",
+        "album"
+      ],
+      "frequency": 46257,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "camera_0974_01__en_fa",
+      "word_id": "camera_0974",
+      "sense_id": "camera_0974_01",
+      "source_language": "en",
+      "target_language": "fa",
+      "source_word": "camera",
+      "target_word": "دوربین",
+      "phonetic": "/ˈkæmərə/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Technology & Digital",
+      "source_definition": "a device for taking photographs or recording video",
+      "target_definition": "دستگاهی برای عکس گرفتن یا فیلمبرداری",
+      "source_examples": [
+        "I bought a new camera.",
+        "She took a picture with her camera."
+      ],
+      "target_examples": [
+        "من یک دوربین جدید خریدم.",
+        "او با دوربینش عکس گرفت."
+      ],
+      "synonyms": {
+        "source": [
+          "camcorder",
+          "lens"
+        ],
+        "target": [
+          "دوربین عکاسی",
+          "فیلمبردار"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "mirror",
+          "screen"
+        ],
+        "target": [
+          "آینه",
+          "صفحه"
+        ]
+      },
+      "related_words": [
+        "photograph",
+        "video"
+      ],
+      "frequency": 42303,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "machine_1002_01__en_fa",
+      "word_id": "machine_1002",
+      "sense_id": "machine_1002_01",
+      "source_language": "en",
+      "target_language": "fa",
+      "source_word": "machine",
+      "target_word": "ماشین",
+      "phonetic": "/məˈʃiːn/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Technology & Digital",
+      "source_definition": "a piece of equipment with moving parts that uses power to do work",
+      "target_definition": "یک وسیله با قطعات متحرک که از نیرو برای انجام کار استفاده می‌کند",
+      "source_examples": [
+        "The machine is broken.",
+        "We use machines in factories."
+      ],
+      "target_examples": [
+        "ماشین خراب است.",
+        "ما در کارخانه‌ها از ماشین‌آلات استفاده می‌کنیم."
+      ],
+      "synonyms": {
+        "source": [
+          "appliance",
+          "device"
+        ],
+        "target": [
+          "دستگاه",
+          "وسیله"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "hand tool",
+          "manual"
+        ],
+        "target": [
+          "ابزار دستی",
+          "دستی"
+        ]
+      },
+      "related_words": [
+        "machinery",
+        "mechanic",
+        "mechanical"
+      ],
+      "frequency": 41028,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "computer_1070_01__en_fa",
+      "word_id": "computer_1070",
+      "sense_id": "computer_1070_01",
+      "source_language": "en",
+      "target_language": "fa",
+      "source_word": "computer",
+      "target_word": "کامپیوتر",
+      "phonetic": "/kəmˈpjuːtər/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Technology & Digital",
+      "source_definition": "an electronic device that can store, process, and retrieve data",
+      "target_definition": "یک دستگاه الکترونیکی که می‌تواند داده‌ها را ذخیره، پردازش و بازیابی کند",
+      "source_examples": [
+        "I use a computer at work.",
+        "She bought a new computer."
+      ],
+      "target_examples": [
+        "من در محل کار از کامپیوتر استفاده می‌کنم.",
+        "او یک کامپیوتر جدید خرید."
+      ],
+      "synonyms": {
+        "source": [
+          "PC",
+          "laptop",
+          "machine"
+        ],
+        "target": [
+          "رایانه",
+          "لپ‌تاپ"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "manual",
+          "typewriter"
+        ],
+        "target": [
+          "دستی",
+          "ماشین تحریر"
+        ]
+      },
+      "related_words": [
+        "computing",
+        "computation",
+        "technology"
+      ],
+      "frequency": 37344,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "video_1317_01__en_fa",
+      "word_id": "video_1317",
+      "sense_id": "video_1317_01",
+      "source_language": "en",
+      "target_language": "fa",
+      "source_word": "video",
+      "target_word": "ویدئو",
+      "phonetic": "/ˈvɪdiəʊ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Technology & Digital",
+      "source_definition": "a recording of moving images and sound, or a system for doing this",
+      "target_definition": "ضبط تصاویر متحرک و صدا، یا سیستمی برای این کار",
+      "source_examples": [
+        "We watched a video on YouTube.",
+        "She recorded a video of the concert."
+      ],
+      "target_examples": [
+        "ما یک ویدئو در یوتیوب تماشا کردیم.",
+        "او از کنسرت یک ویدئو ضبط کرد."
+      ],
+      "synonyms": {
+        "source": [
+          "clip",
+          "recording"
+        ],
+        "target": [
+          "کلیپ",
+          "ضبط"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "audio",
+          "still image"
+        ],
+        "target": [
+          "صوتی",
+          "تصویر ثابت"
+        ]
+      },
+      "related_words": [
+        "video game",
+        "video call",
+        "recording"
+      ],
+      "frequency": 29481,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "engine_1349_01__en_fa",
+      "word_id": "engine_1349",
+      "sense_id": "engine_1349_01",
+      "source_language": "en",
+      "target_language": "fa",
+      "source_word": "engine",
+      "target_word": "موتور",
+      "phonetic": "/ˈendʒɪn/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Technology & Digital",
+      "source_definition": "a machine that produces power and makes a vehicle or machine move",
+      "target_definition": "ماشینی که نیرو تولید می‌کند و وسیله نقلیه یا ماشین را به حرکت در می‌آورد",
+      "source_examples": [
+        "The car engine is very powerful.",
+        "The engine started with a roar."
+      ],
+      "target_examples": [
+        "موتور ماشین بسیار قدرتمند است.",
+        "موتور با صدای غرش روشن شد."
+      ],
+      "synonyms": {
+        "source": [
+          "motor",
+          "machine"
+        ],
+        "target": [
+          "موتور",
+          "پیشرانه"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "body",
+          "frame"
+        ],
+        "target": [
+          "بدنه",
+          "شاسی"
+        ]
+      },
+      "related_words": [
+        "engineer",
+        "engine room",
+        "motor"
+      ],
+      "frequency": 28754,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "code_1385_01__en_fa",
+      "word_id": "code_1385",
+      "sense_id": "code_1385_01",
+      "source_language": "en",
+      "target_language": "fa",
+      "source_word": "code",
+      "target_word": "کد",
+      "phonetic": "/koʊd/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Technology & Digital",
+      "source_definition": "a system of words, letters, or symbols used to represent a message",
+      "target_definition": "سیستمی از کلمات، حروف یا نمادها برای نشان دادن یک پیام",
+      "source_examples": [
+        "Enter the secret code."
+      ],
+      "target_examples": [
+        "کد مخفی را وارد کن."
+      ],
+      "synonyms": {
+        "source": [
+          "cipher",
+          "key"
+        ],
+        "target": [
+          "رمز",
+          "کلید"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "plain text",
+          "decoded"
+        ],
+        "target": [
+          "متن ساده",
+          "رمزگشایی شده"
+        ]
+      },
+      "related_words": [
+        "coder",
+        "programming",
+        "encryption"
+      ],
+      "frequency": 27938,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "code_1385_02__en_fa",
+      "word_id": "code_1385",
+      "sense_id": "code_1385_02",
+      "source_language": "en",
+      "target_language": "fa",
+      "source_word": "code",
+      "target_word": "کد نویسی کردن",
+      "phonetic": "/koʊd/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Technology & Digital",
+      "source_definition": "to write computer code; to encode",
+      "target_definition": "نوشتن کد کامپیوتری؛ رمزگذاری کردن",
+      "source_examples": [
+        "She codes websites."
+      ],
+      "target_examples": [
+        "او وب‌سایت‌ها را کد نویسی می‌کند."
+      ],
+      "synonyms": {
+        "source": [
+          "program",
+          "encode"
+        ],
+        "target": [
+          "برنامه‌نویسی کردن",
+          "رمزگذاری"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "decode",
+          "decrypt"
+        ],
+        "target": [
+          "رمزگشایی",
+          "کدگشایی"
+        ]
+      },
+      "related_words": [
+        "coder",
+        "programming",
+        "encryption"
+      ],
+      "frequency": 27938,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

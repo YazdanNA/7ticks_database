@@ -1,0 +1,68 @@
+{
+  "box_id": "box_000411",
+  "title": "Senses B1",
+  "language_pair": "de_fa",
+  "category": "by_topic_level",
+  "level": "B1",
+  "topic": "Senses",
+  "part_number": 1,
+  "card_count": 1,
+  "created_at": "2026-06-21T10:39:58.465880+00:00",
+  "cards": [
+    {
+      "card_id": "sound_0592_03__de_fa",
+      "word_id": "sound_0592",
+      "sense_id": "sound_0592_03",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "gesund",
+      "target_word": "سالم",
+      "phonetic": "/ɡəˈzʊnt/, /zoˈliːdə/",
+      "part_of_speech": "adjective",
+      "level": "B1",
+      "topic": "Senses",
+      "source_definition": "in gutem Zustand; stabil oder zuverlässig",
+      "target_definition": "در وضعیت خوب؛ محکم یا قابل اعتماد",
+      "source_examples": [
+        "Er ist ein solider Denker.",
+        "Das Gebäude ist baulich einwandfrei."
+      ],
+      "target_examples": [
+        "او یک متفکر محکم است.",
+        "ساختمان از نظر ساختاری سالم است."
+      ],
+      "synonyms": {
+        "source": [
+          "solide",
+          "stabil"
+        ],
+        "target": [
+          "محکم",
+          "با دوام"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "schwach",
+          "instabil"
+        ],
+        "target": [
+          "ضعیف",
+          "ناپایدار"
+        ]
+      },
+      "related_words": [
+        "soundly",
+        "soundproof",
+        "soundtrack"
+      ],
+      "frequency": 80575,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

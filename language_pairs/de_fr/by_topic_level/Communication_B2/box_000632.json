@@ -1,0 +1,121 @@
+{
+  "box_id": "box_000632",
+  "title": "Communication B2",
+  "language_pair": "de_fr",
+  "category": "by_topic_level",
+  "level": "B2",
+  "topic": "Communication",
+  "part_number": 1,
+  "card_count": 2,
+  "created_at": "2026-06-21T10:39:58.690846+00:00",
+  "cards": [
+    {
+      "card_id": "telling_0500_02__de_fr",
+      "word_id": "telling_0500",
+      "sense_id": "telling_0500_02",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "aufschlussreich",
+      "target_word": "révélateur",
+      "phonetic": "/ˈaʊfʃlʊsˌʁaɪç/, /bəˈt͡saɪçnənt/",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "Communication",
+      "source_definition": "eine auffällige oder aufschlussreiche Wirkung habend",
+      "target_definition": "ayant un effet frappant ou révélateur",
+      "source_examples": [
+        "Das Schweigen war aufschlussreich.",
+        "Ihre Reaktion war sehr bezeichnend."
+      ],
+      "target_examples": [
+        "Le silence était révélateur.",
+        "Sa réaction était très significative."
+      ],
+      "synonyms": {
+        "source": [
+          "aufschlussreich",
+          "bezeichnend"
+        ],
+        "target": [
+          "révélateur",
+          "significatif"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "irreführend",
+          "unaufschlussreich"
+        ],
+        "target": [
+          "trompeur",
+          "peu révélateur"
+        ]
+      },
+      "related_words": [
+        "tell",
+        "told",
+        "tellingly"
+      ],
+      "frequency": 105128,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "bullshit_1391_02__de_fr",
+      "word_id": "bullshit_1391",
+      "sense_id": "bullshit_1391_02",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "quatschen",
+      "target_word": "dire des conneries",
+      "phonetic": "/ˈkvatʃən/",
+      "part_of_speech": "verb (informal, offensive)",
+      "level": "B2",
+      "topic": "Communication",
+      "source_definition": "Unsinn reden oder täuschen",
+      "target_definition": "dire des bêtises ou tromper",
+      "source_examples": [
+        "Er quatscht nur."
+      ],
+      "target_examples": [
+        "Il raconte juste des conneries."
+      ],
+      "synonyms": {
+        "source": [
+          "lügen",
+          "erfinden"
+        ],
+        "target": [
+          "mentir",
+          "inventer"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "die Wahrheit sagen",
+          "ehrlich sein"
+        ],
+        "target": [
+          "dire la vérité",
+          "être honnête"
+        ]
+      },
+      "related_words": [
+        "bull",
+        "nonsense",
+        "lie"
+      ],
+      "frequency": 27636,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

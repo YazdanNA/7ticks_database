@@ -1,0 +1,123 @@
+{
+  "box_id": "box_001020",
+  "title": "Body & Health Part 3",
+  "language_pair": "en_fa",
+  "category": "by_topic",
+  "level": null,
+  "topic": "Body & Health",
+  "part_number": 3,
+  "card_count": 2,
+  "created_at": "2026-06-21T10:39:59.091086+00:00",
+  "cards": [
+    {
+      "card_id": "suicide_1539_01__en_fa",
+      "word_id": "suicide_1539",
+      "sense_id": "suicide_1539_01",
+      "source_language": "en",
+      "target_language": "fa",
+      "source_word": "suicide",
+      "target_word": "خودکشی",
+      "phonetic": "/ˈsuːɪsaɪd/",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Body & Health",
+      "source_definition": "the act of killing yourself intentionally",
+      "target_definition": "عمل کشتن عمدی خود",
+      "source_examples": [
+        "Suicide is a serious issue.",
+        "He tried to commit suicide."
+      ],
+      "target_examples": [
+        "خودکشی یک مسئله جدی است.",
+        "او سعی به خودکشی کرد."
+      ],
+      "synonyms": {
+        "source": [
+          "self-killing",
+          "self-murder"
+        ],
+        "target": [
+          "خودکشی",
+          "مرگ خودخواسته"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "survival",
+          "life"
+        ],
+        "target": [
+          "زندگی",
+          "بقا"
+        ]
+      },
+      "related_words": [
+        "suicidal",
+        "suicidally",
+        "self-harm"
+      ],
+      "frequency": 24206,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "heads_1550_01__en_fa",
+      "word_id": "heads_1550",
+      "sense_id": "heads_1550_01",
+      "source_language": "en",
+      "target_language": "fa",
+      "source_word": "heads",
+      "target_word": "سرها",
+      "phonetic": "/hedz/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "plural of 'head' – the upper part of the body; the front or top part of something",
+      "target_definition": "جمع 'سر' – قسمت بالای بدن؛ قسمت جلو یا بالای چیزی",
+      "source_examples": [
+        "Heads turned when she entered.",
+        "They tossed a coin and it landed on heads."
+      ],
+      "target_examples": [
+        "وقتی وارد شد، سرها چرخید.",
+        "آنها سکه انداختند و روی شیر افتاد."
+      ],
+      "synonyms": {
+        "source": [
+          "crania",
+          "tops"
+        ],
+        "target": [
+          "جمجمه‌ها",
+          "بالا"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "tails",
+          "feet"
+        ],
+        "target": [
+          "خط",
+          "پاها"
+        ]
+      },
+      "related_words": [
+        "head",
+        "heading",
+        "leader"
+      ],
+      "frequency": 23986,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

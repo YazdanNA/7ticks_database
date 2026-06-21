@@ -1,0 +1,1855 @@
+{
+  "box_id": "box_000326",
+  "title": "Food & Drink",
+  "language_pair": "de_fa",
+  "category": "by_topic",
+  "level": null,
+  "topic": "Food & Drink",
+  "part_number": 1,
+  "card_count": 34,
+  "created_at": "2026-06-21T10:39:58.381807+00:00",
+  "cards": [
+    {
+      "card_id": "eat_0363_01__de_fa",
+      "word_id": "eat_0363",
+      "sense_id": "eat_0363_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "essen",
+      "target_word": "خوردن",
+      "phonetic": "/ˈɛsən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "Nahrung in den Mund nehmen, kauen und schlucken",
+      "target_definition": "غذا را در دهان بردن، جویدن و بلعیدن",
+      "source_examples": [
+        "Ich esse um 7 Uhr Frühstück.",
+        "Sie isst viel Obst."
+      ],
+      "target_examples": [
+        "ساعت ۷ صبحانه می‌خورم.",
+        "او میوه زیادی می‌خورد."
+      ],
+      "synonyms": {
+        "source": [
+          "essen",
+          "verzehren"
+        ],
+        "target": [
+          "مصرف کردن",
+          "غذا خوردن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "trinken",
+          "fasten"
+        ],
+        "target": [
+          "نوشیدن",
+          "روزه گرفتن"
+        ]
+      },
+      "related_words": [
+        "eating",
+        "ate",
+        "meal"
+      ],
+      "frequency": 157103,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "water_0375_01__de_fa",
+      "word_id": "water_0375",
+      "sense_id": "water_0375_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Wasser",
+      "target_word": "آب",
+      "phonetic": "/ˈvasɐ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "eine klare Flüssigkeit, die für das Leben unerlässlich ist",
+      "target_definition": "مایعی شفاف که برای زندگی ضروری است",
+      "source_examples": [
+        "Ich trinke jeden Tag Wasser.",
+        "Das Wasser ist kalt."
+      ],
+      "target_examples": [
+        "هر روز آب می‌خورم.",
+        "آب سرد است."
+      ],
+      "synonyms": {
+        "source": [
+          "Wasser",
+          "Flüssigkeit"
+        ],
+        "target": [
+          "آب",
+          "مایع"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Feuer",
+          "Eis"
+        ],
+        "target": [
+          "آتش",
+          "یخ"
+        ]
+      },
+      "related_words": [
+        "waterfall",
+        "drink",
+        "wet"
+      ],
+      "frequency": 148734,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "water_0375_02__de_fa",
+      "word_id": "water_0375",
+      "sense_id": "water_0375_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "gießen",
+      "target_word": "آبیاری کردن",
+      "phonetic": "/ˈɡiːsən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "Pflanzen mit Wasser versorgen",
+      "target_definition": "به گیاهان آب دادن",
+      "source_examples": [
+        "Ich gieße die Pflanzen jeden Morgen."
+      ],
+      "target_examples": [
+        "هر روز صبح به گیاهان آب می‌دهم."
+      ],
+      "synonyms": {
+        "source": [
+          "bewässern",
+          "besprengen"
+        ],
+        "target": [
+          "آبیاری کردن",
+          "پاشیدن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "trocknen",
+          "dehydrieren"
+        ],
+        "target": [
+          "خشک کردن",
+          "بی‌آب کردن"
+        ]
+      },
+      "related_words": [
+        "waterfall",
+        "drink",
+        "wet"
+      ],
+      "frequency": 148734,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "drink_0385_01__de_fa",
+      "word_id": "drink_0385",
+      "sense_id": "drink_0385_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "trinken",
+      "target_word": "نوشیدن",
+      "phonetic": "/ˈtrɪŋkən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "Flüssigkeit in den Mund nehmen und schlucken",
+      "target_definition": "مایع را در دهان بردن و بلعیدن",
+      "source_examples": [
+        "Ich trinke jeden Morgen Kaffee.",
+        "Sie trinkt viel Wasser."
+      ],
+      "target_examples": [
+        "هر روز صبح قهوه می‌نوشم.",
+        "او آب زیادی می‌نوشد."
+      ],
+      "synonyms": {
+        "source": [
+          "trinken",
+          "schlürfen"
+        ],
+        "target": [
+          "نوشیدن",
+          "جرعه جرعه خوردن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "essen",
+          "fasten"
+        ],
+        "target": [
+          "خوردن",
+          "روزه گرفتن"
+        ]
+      },
+      "related_words": [
+        "drinking",
+        "drank",
+        "drunk"
+      ],
+      "frequency": 145213,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "drink_0385_02__de_fa",
+      "word_id": "drink_0385",
+      "sense_id": "drink_0385_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Getränk",
+      "target_word": "نوشیدنی",
+      "phonetic": "/ɡəˈtʁɛŋk/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "eine zum Trinken bestimmte Flüssigkeit",
+      "target_definition": "یک مایع برای نوشیدن",
+      "source_examples": [
+        "Möchtest du etwas trinken?"
+      ],
+      "target_examples": [
+        "نوشیدنی می‌خواهی؟"
+      ],
+      "synonyms": {
+        "source": [
+          "Getränk",
+          "Schluck"
+        ],
+        "target": [
+          "نوشیدنی",
+          "جرعه"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Essen",
+          "fest"
+        ],
+        "target": [
+          "غذا",
+          "جامد"
+        ]
+      },
+      "related_words": [
+        "drinking",
+        "drank",
+        "drunk"
+      ],
+      "frequency": 145213,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "honey_0502_01__de_fa",
+      "word_id": "honey_0502",
+      "sense_id": "honey_0502_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Honig",
+      "target_word": "عسل",
+      "phonetic": "/ˈhoːnɪç/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "eine süße, klebrige Substanz, die von Bienen aus Blütennektar hergestellt wird",
+      "target_definition": "یک ماده شیرین و چسبناک که توسط زنبورها از شهد گل‌ها تولید می‌شود",
+      "source_examples": [
+        "Ich mag Honig in meinem Tee.",
+        "Honig ist sehr süß."
+      ],
+      "target_examples": [
+        "من عسل را در چایم دوست دارم.",
+        "عسل خیلی شیرین است."
+      ],
+      "synonyms": {
+        "source": [
+          "Süßstoff",
+          "Nektar"
+        ],
+        "target": [
+          "شیرین‌کننده",
+          "شهد"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Essig",
+          "Bitterkeit"
+        ],
+        "target": [
+          "سرکه",
+          "تلخی"
+        ]
+      },
+      "related_words": [
+        "honeybee",
+        "honeymoon",
+        "sweetener"
+      ],
+      "frequency": 104949,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "honey_0502_02__de_fa",
+      "word_id": "honey_0502",
+      "sense_id": "honey_0502_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Schatz",
+      "target_word": "عزیزم",
+      "phonetic": "/ʃats/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Food & Drink",
+      "source_definition": "ein Kosewort für einen geliebten Menschen",
+      "target_definition": "یک اصطلاح محبت‌آمیز برای یک عزیز",
+      "source_examples": [
+        "Kannst du mir das Salz reichen, Schatz?",
+        "Ich liebe dich, Schatz."
+      ],
+      "target_examples": [
+        "عزیزم، می‌تونی نمک رو به من بدی؟",
+        "عزیزم، دوستت دارم."
+      ],
+      "synonyms": {
+        "source": [
+          "Schatz",
+          "Liebling"
+        ],
+        "target": [
+          "عزیزم",
+          "جانم"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Fremder",
+          "Feind"
+        ],
+        "target": [
+          "غریبه",
+          "دشمن"
+        ]
+      },
+      "related_words": [
+        "honeybee",
+        "honeymoon",
+        "sweetener"
+      ],
+      "frequency": 104949,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "food_0530_01__de_fa",
+      "word_id": "food_0530",
+      "sense_id": "food_0530_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Essen",
+      "target_word": "غذا",
+      "phonetic": "/ˈɛsən/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "Substanzen, die Menschen oder Tiere essen, um zu leben und gesund zu bleiben",
+      "target_definition": "موادی که انسان‌ها یا حیوانات برای زنده ماندن و سالم ماندن می‌خورند",
+      "source_examples": [
+        "Ich liebe italienisches Essen.",
+        "Wir müssen Essen für die Woche kaufen."
+      ],
+      "target_examples": [
+        "من غذای ایتالیایی را دوست دارم.",
+        "باید برای هفته غذا بخریم."
+      ],
+      "synonyms": {
+        "source": [
+          "Nahrungsmittel",
+          "Mahlzeiten",
+          "Lebensmittel"
+        ],
+        "target": [
+          "خوراک",
+          "تغذیه"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Getränk",
+          "Wasser",
+          "Hunger"
+        ],
+        "target": [
+          "نوشیدنی",
+          "آب",
+          "گرسنگی"
+        ]
+      },
+      "related_words": [
+        "foodie",
+        "foodstuff",
+        "diet"
+      ],
+      "frequency": 97884,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "dinner_0551_01__de_fa",
+      "word_id": "dinner_0551",
+      "sense_id": "dinner_0551_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Abendessen",
+      "target_word": "شام",
+      "phonetic": "/ˈaːbəntˌɛsən/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "die Hauptmahlzeit des Tages, normalerweise abends gegessen",
+      "target_definition": "وعده اصلی روز، معمولاً عصر خورده می‌شود",
+      "source_examples": [
+        "Wir essen um 19 Uhr zu Abend.",
+        "Was gibt es heute zum Abendessen?"
+      ],
+      "target_examples": [
+        "ما ساعت ۷ شام می‌خوریم.",
+        "شب چه چیزی برای شام داریم؟"
+      ],
+      "synonyms": {
+        "source": [
+          "Abendessen",
+          "Abendbrot"
+        ],
+        "target": [
+          "شام",
+          "غذا"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Frühstück",
+          "Mittagessen"
+        ],
+        "target": [
+          "صبحانه",
+          "نهار"
+        ]
+      },
+      "related_words": [
+        "dine",
+        "diner",
+        "dinnertime"
+      ],
+      "frequency": 91754,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "sweet_0630_01__de_fa",
+      "word_id": "sweet_0630",
+      "sense_id": "sweet_0630_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "süß",
+      "target_word": "شیرین",
+      "phonetic": "/zyːs/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "wie Zucker schmeckend; angenehm",
+      "target_definition": "طعم شکر مانند؛ دلپذیر",
+      "source_examples": [
+        "Dieser Kuchen ist sehr süß.",
+        "Sie hat ein süßes Lächeln."
+      ],
+      "target_examples": [
+        "این کیک خیلی شیرین است.",
+        "او لبخند شیرینی دارد."
+      ],
+      "synonyms": {
+        "source": [
+          "süß",
+          "lieb",
+          "freundlich"
+        ],
+        "target": [
+          "شیرین",
+          "خوش",
+          "دلپذیر"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "sauer",
+          "bitter",
+          "hart"
+        ],
+        "target": [
+          "ترش",
+          "تلخ"
+        ]
+      },
+      "related_words": [
+        "sweeten",
+        "sweetness",
+        "candy"
+      ],
+      "frequency": 74044,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "coffee_0650_01__de_fa",
+      "word_id": "coffee_0650",
+      "sense_id": "coffee_0650_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Kaffee",
+      "target_word": "قهوه",
+      "phonetic": "/ˈkafe/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "ein dunkles, heißes Getränk aus gerösteten Kaffeebohnen",
+      "target_definition": "یک نوشیدنی تیره و گرم که از دانه‌های قهوه بو داده تهیه می‌شود",
+      "source_examples": [
+        "Ich trinke jeden Morgen Kaffee.",
+        "Kann ich eine Tasse Kaffee haben?"
+      ],
+      "target_examples": [
+        "من هر صبح قهوه می‌خورم.",
+        "می‌توانم یک فنجان قهوه داشته باشم؟"
+      ],
+      "synonyms": {
+        "source": [
+          "Kaffee",
+          "Mokka"
+        ],
+        "target": [
+          "قهوه",
+          "اسپرسو"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Tee",
+          "Wasser"
+        ],
+        "target": [
+          "چای",
+          "آب"
+        ]
+      },
+      "related_words": [
+        "coffee shop",
+        "coffee bean",
+        "caffeine"
+      ],
+      "frequency": 70440,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "lunch_0863_01__de_fa",
+      "word_id": "lunch_0863",
+      "sense_id": "lunch_0863_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Mittagessen",
+      "target_word": "نهار",
+      "phonetic": "/ˈmɪtaːkˌʔɛsən/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "eine Mahlzeit, die am Mittag gegessen wird",
+      "target_definition": "وعده غذایی که در وسط روز خورده می‌شود",
+      "source_examples": [
+        "Ich esse um 12 Uhr zu Mittag.",
+        "Sie aß ein Sandwich zum Mittagessen."
+      ],
+      "target_examples": [
+        "من ساعت ۱۲ ناهار می‌خورم.",
+        "او برای ناهار ساندویچ خورد."
+      ],
+      "synonyms": {
+        "source": [
+          "Mittag",
+          "Lunch"
+        ],
+        "target": [
+          "نهار",
+          "غذای ظهر"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Frühstück",
+          "Abendessen"
+        ],
+        "target": [
+          "صبحانه",
+          "شام"
+        ]
+      },
+      "related_words": [
+        "lunchtime",
+        "luncheon",
+        "meal"
+      ],
+      "frequency": 48522,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "tea_0892_01__de_fa",
+      "word_id": "tea_0892",
+      "sense_id": "tea_0892_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Tee",
+      "target_word": "چای",
+      "phonetic": "/teː/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "ein heißes Getränk, das durch Übergießen von getrockneten Blättern mit kochendem Wasser zubereitet wird; die getrockneten Blätter dafür",
+      "target_definition": "نوشیدنی گرم که با ریختن آب جوش روی برگ‌های خشک تهیه می‌شود؛ برگ‌های خشک برای این کار",
+      "source_examples": [
+        "Ich trinke jeden Morgen Tee.",
+        "Möchtest du etwas Tee?"
+      ],
+      "target_examples": [
+        "من هر روز صبح چای می‌خورم.",
+        "چای دوست داری؟"
+      ],
+      "synonyms": {
+        "source": [
+          "Tee",
+          "Kräutertee"
+        ],
+        "target": [
+          "چای",
+          "دمنوش"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Kaffee",
+          "Saft"
+        ],
+        "target": [
+          "قهوه",
+          "آبمیوه"
+        ]
+      },
+      "related_words": [
+        "teabag",
+        "teacup",
+        "tea time"
+      ],
+      "frequency": 46848,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "wine_1009_01__de_fa",
+      "word_id": "wine_1009",
+      "sense_id": "wine_1009_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Wein",
+      "target_word": "شراب",
+      "phonetic": "/vaɪn/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "ein alkoholisches Getränk aus Trauben",
+      "target_definition": "نوشیدنی الکلی ساخته شده از انگور",
+      "source_examples": [
+        "Möchten Sie ein Glas Wein?",
+        "Dieser Wein kommt aus Frankreich."
+      ],
+      "target_examples": [
+        "یک لیوان شراب میل دارید؟",
+        "این شراب از فرانسه است."
+      ],
+      "synonyms": {
+        "source": [
+          "Wein",
+          "Rebsaft"
+        ],
+        "target": [
+          "شراب",
+          "می"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Wasser",
+          "Saft"
+        ],
+        "target": [
+          "آب",
+          "آب میوه"
+        ]
+      },
+      "related_words": [
+        "wineyard",
+        "winery",
+        "vintage"
+      ],
+      "frequency": 40604,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "beer_1046_01__de_fa",
+      "word_id": "beer_1046",
+      "sense_id": "beer_1046_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Bier",
+      "target_word": "آبجو",
+      "phonetic": "/biːɐ̯/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "ein alkoholisches Getränk aus Malz und Hopfen",
+      "target_definition": "نوشیدنی الکلی ساخته شده از مالت و رازک",
+      "source_examples": [
+        "Möchtest du ein Bier?",
+        "Er bestellte ein Glas Bier."
+      ],
+      "target_examples": [
+        "آبجو میل داری؟",
+        "او یک لیوان آبجو سفارش داد."
+      ],
+      "synonyms": {
+        "source": [
+          "Bier",
+          "Brause"
+        ],
+        "target": [
+          "آبجو",
+          "ماءالشعیر"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Wein",
+          "Wasser"
+        ],
+        "target": [
+          "شراب",
+          "آب"
+        ]
+      },
+      "related_words": [
+        "brewery",
+        "beer garden",
+        "ale"
+      ],
+      "frequency": 38613,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "eating_1056_01__de_fa",
+      "word_id": "eating_1056",
+      "sense_id": "eating_1056_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "essend",
+      "target_word": "خوردن (حال)",
+      "phonetic": "/ˈɛsənt/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "Partizip Präsens von 'essen' – Nahrung zu sich nehmen",
+      "target_definition": "حال استمراری 'خوردن' – مصرف کردن غذا",
+      "source_examples": [
+        "Ich esse einen Apfel.",
+        "Sie isst zu Abend."
+      ],
+      "target_examples": [
+        "من در حال خوردن سیب هستم.",
+        "او شام می‌خورد."
+      ],
+      "synonyms": {
+        "source": [
+          "essend",
+          "verzehrend"
+        ],
+        "target": [
+          "خوردن",
+          "صرف کردن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "hungernd",
+          "fastend"
+        ],
+        "target": [
+          "گرسنگی کشیدن",
+          "روزه گرفتن"
+        ]
+      },
+      "related_words": [
+        "eat",
+        "eaten",
+        "meal"
+      ],
+      "frequency": 37867,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "drinking_1128_01__de_fa",
+      "word_id": "drinking_1128",
+      "sense_id": "drinking_1128_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "trinkend",
+      "target_word": "نوشیدن (حال)",
+      "phonetic": "/ˈtrɪŋkənt/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "Partizip Präsens von 'trinken' – Flüssigkeit zu sich nehmen",
+      "target_definition": "حال استمراری 'نوشیدن' – مصرف مایع",
+      "source_examples": [
+        "Sie trinkt Wasser.",
+        "Sie trinken Kaffee."
+      ],
+      "target_examples": [
+        "او آب می‌نوشد.",
+        "آنها قهوه می‌نوشند."
+      ],
+      "synonyms": {
+        "source": [
+          "schlürfend",
+          "schluckend"
+        ],
+        "target": [
+          "جرعه جرعه خوردن",
+          "بلعیدن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "essend",
+          "fastend"
+        ],
+        "target": [
+          "خوردن",
+          "روزه گرفتن"
+        ]
+      },
+      "related_words": [
+        "drink",
+        "drunk",
+        "alcohol"
+      ],
+      "frequency": 34835,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "drinking_1128_02__de_fa",
+      "word_id": "drinking_1128",
+      "sense_id": "drinking_1128_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Trinken",
+      "target_word": "نوشیدن الکل",
+      "phonetic": "/ˈtrɪŋkən/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "die Handlung des Alkoholkonsums (oft im Zusammenhang mit Alkoholismus verwendet)",
+      "target_definition": "عمل مصرف الکل (اغلب در زمینه اعتیاد به الکل استفاده می‌شود)",
+      "source_examples": [
+        "Trinken kann gesundheitsschädlich sein."
+      ],
+      "target_examples": [
+        "نوشیدن الکل می‌تواند برای سلامتی مضر باشد."
+      ],
+      "synonyms": {
+        "source": [
+          "Alkoholkonsum"
+        ],
+        "target": [
+          "مصرف الکل"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Nüchternheit"
+        ],
+        "target": [
+          "پرهیز از الکل"
+        ]
+      },
+      "related_words": [
+        "drink",
+        "drunk",
+        "alcohol"
+      ],
+      "frequency": 34835,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "taste_1217_01__de_fa",
+      "word_id": "taste_1217",
+      "sense_id": "taste_1217_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Geschmack",
+      "target_word": "مزه",
+      "phonetic": "/ɡəˈʃmak/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "das Geschmacksempfinden im Mund; eine kleine Menge Nahrung",
+      "target_definition": "احساس طعم در دهان؛ مقدار کمی غذا",
+      "source_examples": [
+        "Diese Suppe hat einen tollen Geschmack.",
+        "Ich werde einen Bissen von deinem Kuchen probieren."
+      ],
+      "target_examples": [
+        "این سوپ مزه عالی دارد.",
+        "یک مزه از کیکت می‌چشم."
+      ],
+      "synonyms": {
+        "source": [
+          "Geschmack",
+          "Bissen"
+        ],
+        "target": [
+          "طعم",
+          "چشیدن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Ekel",
+          "Abneigung"
+        ],
+        "target": [
+          "بی‌مزگی",
+          "ناخوشایندی"
+        ]
+      },
+      "related_words": [
+        "tasty",
+        "tasteless",
+        "flavor"
+      ],
+      "frequency": 32114,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "taste_1217_02__de_fa",
+      "word_id": "taste_1217",
+      "sense_id": "taste_1217_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "schmecken",
+      "target_word": "چشیدن",
+      "phonetic": "/ˈʃmɛkən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "den Geschmack von Nahrung wahrnehmen oder erfahren; eine kleine Menge probieren",
+      "target_definition": "طعم غذا را حس کردن یا تجربه کردن؛ مقدار کمی امتحان کردن",
+      "source_examples": [
+        "Ich schmeckte die Suppe.",
+        "Diese Milch schmeckt sauer."
+      ],
+      "target_examples": [
+        "سوپ را چشیدم.",
+        "این شیر مزه ترش دارد."
+      ],
+      "synonyms": {
+        "source": [
+          "probieren",
+          "kosten"
+        ],
+        "target": [
+          "امتحان کردن",
+          "چشیدن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "nicht mögen",
+          "verzichten"
+        ],
+        "target": [
+          "ناخوش داشتن",
+          "خودداری"
+        ]
+      },
+      "related_words": [
+        "tasty",
+        "tasteless",
+        "flavor"
+      ],
+      "frequency": 32114,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "helping_1231_01__de_fa",
+      "word_id": "helping_1231",
+      "sense_id": "helping_1231_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Portion",
+      "target_word": "پرس غذا",
+      "phonetic": "/pɔʁˈtsi̯oːn/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Food & Drink",
+      "source_definition": "eine Portion Essen, die einer Person serviert wird; die Handlung des Helfens",
+      "target_definition": "یک وعده غذا که به یک نفر سرو می‌شود؛ عمل کمک کردن",
+      "source_examples": [
+        "Sie nahm sich eine zweite Portion Kartoffeln.",
+        "Danke für deine Hilfe."
+      ],
+      "target_examples": [
+        "او یک پرس دیگر سیب‌زمینی برداشت.",
+        "از کمک شما متشکرم."
+      ],
+      "synonyms": {
+        "source": [
+          "Portion",
+          "Hilfe"
+        ],
+        "target": [
+          "بخش",
+          "کمک"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "hungernd",
+          "behindernd"
+        ],
+        "target": [
+          "گرسنه",
+          "مزاحمت"
+        ]
+      },
+      "related_words": [
+        "help",
+        "helper",
+        "portion"
+      ],
+      "frequency": 31754,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "helping_1231_02__de_fa",
+      "word_id": "helping_1231",
+      "sense_id": "helping_1231_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "helfend",
+      "target_word": "کمک کردن (حال)",
+      "phonetic": "/ˈhɛlfənt/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "Partizip Präsens von 'helfen' – Hilfe leistend",
+      "target_definition": "حال استمراری 'کمک کردن' – کمک کردن",
+      "source_examples": [
+        "Sie helfen dem alten Mann."
+      ],
+      "target_examples": [
+        "آنها به پیرمرد کمک می‌کنند."
+      ],
+      "synonyms": {
+        "source": [
+          "unterstützend",
+          "behilflich"
+        ],
+        "target": [
+          "یاری‌دهنده",
+          "پشتیبان"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "behindernd",
+          "blockierend"
+        ],
+        "target": [
+          "مانع",
+          "مزاحم"
+        ]
+      },
+      "related_words": [
+        "help",
+        "helper",
+        "portion"
+      ],
+      "frequency": 31754,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "breakfast_1256_01__de_fa",
+      "word_id": "breakfast_1256",
+      "sense_id": "breakfast_1256_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Frühstück",
+      "target_word": "صبحانه",
+      "phonetic": "/ˈfʁyːʃtʏk/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "die erste Mahlzeit des Tages, die morgens gegessen wird",
+      "target_definition": "اولین وعده غذایی روز، که صبح خورده می‌شود",
+      "source_examples": [
+        "Ich frühstücke um 7 Uhr.",
+        "Sie aß zum Frühstück Brot mit Butter."
+      ],
+      "target_examples": [
+        "من ساعت ۷ صبحانه می‌خورم.",
+        "او برای صبحانه نان و کره خورد."
+      ],
+      "synonyms": {
+        "source": [
+          "Frühstück"
+        ],
+        "target": [
+          "خوراک صبح"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Abendessen",
+          "Mittagessen"
+        ],
+        "target": [
+          "شام",
+          "نهار"
+        ]
+      },
+      "related_words": [
+        "breakfast time",
+        "brunch"
+      ],
+      "frequency": 31116,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "breakfast_1256_02__de_fa",
+      "word_id": "breakfast_1256",
+      "sense_id": "breakfast_1256_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "frühstücken",
+      "target_word": "صبحانه خوردن",
+      "phonetic": "/ˈfʁyːʃtʏkən/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Food & Drink",
+      "source_definition": "frühstücken",
+      "target_definition": "صبحانه خوردن",
+      "source_examples": [
+        "Wir frühstückten im Hotel."
+      ],
+      "target_examples": [
+        "ما در هتل صبحانه خوردیم."
+      ],
+      "synonyms": {
+        "source": [
+          "frühstücken"
+        ],
+        "target": [
+          "صبحانه خوردن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Frühstück auslassen"
+        ],
+        "target": [
+          "صبحانه نخوردن"
+        ]
+      },
+      "related_words": [
+        "breakfast time",
+        "brunch"
+      ],
+      "frequency": 31116,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "fresh_1261_01__de_fa",
+      "word_id": "fresh_1261",
+      "sense_id": "fresh_1261_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "frisch",
+      "target_word": "تازه",
+      "phonetic": "/fʁɪʃ/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "neu; kürzlich gemacht oder erhalten; nicht alt oder abgestanden",
+      "target_definition": "جدید؛ به تازگی ساخته یا به دست آمده؛ نه کهنه یا مانده",
+      "source_examples": [
+        "Ich habe frisches Brot gekauft.",
+        "Wir brauchen frische Luft."
+      ],
+      "target_examples": [
+        "نان تازه خریدم.",
+        "ما به هوای تازه نیاز داریم."
+      ],
+      "synonyms": {
+        "source": [
+          "frisch",
+          "neu"
+        ],
+        "target": [
+          "تازه",
+          "نو"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "alt",
+          "abgestanden"
+        ],
+        "target": [
+          "کهنه",
+          "مانده"
+        ]
+      },
+      "related_words": [
+        "freshly",
+        "refresh",
+        "freshman"
+      ],
+      "frequency": 30978,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "fresh_1261_02__de_fa",
+      "word_id": "fresh_1261",
+      "sense_id": "fresh_1261_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "frisch",
+      "target_word": "با طراوت",
+      "phonetic": "/fʁɪʃ/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "sauber, kühl oder erfrischend",
+      "target_definition": "تمیز، خنک یا با طراوت",
+      "source_examples": [
+        "Die Morgenluft ist frisch."
+      ],
+      "target_examples": [
+        "هوای صبح با طراوت است."
+      ],
+      "synonyms": {
+        "source": [
+          "kühl",
+          "erfrischend"
+        ],
+        "target": [
+          "خنک",
+          "با طراوت"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "stickig",
+          "heiß"
+        ],
+        "target": [
+          "گرفتگی",
+          "گرم"
+        ]
+      },
+      "related_words": [
+        "freshly",
+        "refresh",
+        "freshman"
+      ],
+      "frequency": 30978,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "cook_1364_01__de_fa",
+      "word_id": "cook_1364",
+      "sense_id": "cook_1364_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "kochen",
+      "target_word": "پختن",
+      "phonetic": "/ˈkɔxən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "Lebensmittel zum Essen durch Erhitzen zubereiten",
+      "target_definition": "آماده کردن غذا برای خوردن با حرارت دادن",
+      "source_examples": [
+        "Ich koche jeden Abend das Abendessen."
+      ],
+      "target_examples": [
+        "من هر شب شام می‌پزم."
+      ],
+      "synonyms": {
+        "source": [
+          "kochen",
+          "backen"
+        ],
+        "target": [
+          "پختن",
+          "آشپزی کردن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "roh essen",
+          "nicht garen"
+        ],
+        "target": [
+          "خام خوردن",
+          "نپختن"
+        ]
+      },
+      "related_words": [
+        "cooker",
+        "cooking",
+        "chef"
+      ],
+      "frequency": 28490,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "cook_1364_02__de_fa",
+      "word_id": "cook_1364",
+      "sense_id": "cook_1364_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Koch",
+      "target_word": "آشپز",
+      "phonetic": "/kɔx/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "eine Person, die Essen zubereitet, besonders beruflich",
+      "target_definition": "فردی که غذا تهیه می‌کند، به ویژه به صورت حرفه‌ای",
+      "source_examples": [
+        "Er ist ein großartiger Koch."
+      ],
+      "target_examples": [
+        "او آشپز عالی است."
+      ],
+      "synonyms": {
+        "source": [
+          "Chefkoch",
+          "Koch"
+        ],
+        "target": [
+          "سرآشپز",
+          "آشپز"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Gast",
+          "Kunde"
+        ],
+        "target": [
+          "مشتری",
+          "میهمان"
+        ]
+      },
+      "related_words": [
+        "cooker",
+        "cooking",
+        "chef"
+      ],
+      "frequency": 28490,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "cup_1397_01__de_fa",
+      "word_id": "cup_1397",
+      "sense_id": "cup_1397_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Tasse",
+      "target_word": "فنجان",
+      "phonetic": "/ˈtasə/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "ein kleiner Behälter mit Griff zum Trinken",
+      "target_definition": "یک ظرف کوچک با دسته برای نوشیدن",
+      "source_examples": [
+        "Ich trinke Kaffee aus einer Tasse."
+      ],
+      "target_examples": [
+        "من از فنجان قهوه می‌نوشم."
+      ],
+      "synonyms": {
+        "source": [
+          "Becher",
+          "Glas"
+        ],
+        "target": [
+          "لیوان",
+          "استکان"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Schüssel",
+          "Teller"
+        ],
+        "target": [
+          "کاسه",
+          "بشقاب"
+        ]
+      },
+      "related_words": [
+        "cupboard",
+        "coffee cup",
+        "teacup"
+      ],
+      "frequency": 27547,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "cup_1397_02__de_fa",
+      "word_id": "cup_1397",
+      "sense_id": "cup_1397_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "zu einer Tasse formen",
+      "target_word": "دست را فنجان کردن",
+      "phonetic": "/tsu ˈaɪnɐ ˈtasə ˈfɔʁmən/",
+      "part_of_speech": "verb (informal)",
+      "level": "B1",
+      "topic": "Food & Drink",
+      "source_definition": "mit den Händen eine Tassenform machen",
+      "target_definition": "با دست‌ها شکل فنجان درست کردن",
+      "source_examples": [
+        "Sie formte ihre Hände um das Feuer."
+      ],
+      "target_examples": [
+        "او دست‌هایش را دور آتش فنجان کرد."
+      ],
+      "synonyms": {
+        "source": [
+          "halten",
+          "umfassen"
+        ],
+        "target": [
+          "نگه داشتن",
+          "در بر گرفتن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ausbreiten",
+          "öffnen"
+        ],
+        "target": [
+          "باز کردن",
+          "گسترش"
+        ]
+      },
+      "related_words": [
+        "cupboard",
+        "coffee cup",
+        "teacup"
+      ],
+      "frequency": 27547,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "restaurant_1413_01__de_fa",
+      "word_id": "restaurant_1413",
+      "sense_id": "restaurant_1413_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Restaurant",
+      "target_word": "رستوران",
+      "phonetic": "/ʁɛstoˈʁɑ̃ː/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "ein Ort, an dem Mahlzeiten serviert werden",
+      "target_definition": "محلی که غذا به مشتریان سرو می‌شود",
+      "source_examples": [
+        "Wir aßen in einem schönen Restaurant zu Abend.",
+        "Das Restaurant ist berühmt für seine Pizza."
+      ],
+      "target_examples": [
+        "ما در یک رستوران خوب شام خوردیم.",
+        "رستوران به پیتزای خود معروف است."
+      ],
+      "synonyms": {
+        "source": [
+          "Café",
+          "Gaststätte"
+        ],
+        "target": [
+          "کافه",
+          "غذاخوری"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Zuhause",
+          "Straßenverkäufer"
+        ],
+        "target": [
+          "خانه",
+          "دستفروش"
+        ]
+      },
+      "related_words": [
+        "café",
+        "menu",
+        "dining"
+      ],
+      "frequency": 27228,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "milk_1438_01__de_fa",
+      "word_id": "milk_1438",
+      "sense_id": "milk_1438_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Milch",
+      "target_word": "شیر",
+      "phonetic": "/mɪlç/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "eine weiße Flüssigkeit, die von weiblichen Säugetieren, besonders Kühen, produziert und als Nahrung verwendet wird",
+      "target_definition": "مایع سفیدی که توسط پستانداران ماده، به ویژه گاوها، تولید می‌شود و به عنوان غذا استفاده می‌شود",
+      "source_examples": [
+        "Ich trinke jeden Tag Milch.",
+        "Sie kaufte einen Karton Milch."
+      ],
+      "target_examples": [
+        "من هر روز شیر می‌خورم.",
+        "او یک کارتن شیر خرید."
+      ],
+      "synonyms": {
+        "source": [
+          "Milch",
+          "Kuhmilch"
+        ],
+        "target": [
+          "شیر",
+          "لبنیات"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Wasser",
+          "Saft"
+        ],
+        "target": [
+          "آب",
+          "آب میوه"
+        ]
+      },
+      "related_words": [
+        "milky",
+        "dairy",
+        "cow"
+      ],
+      "frequency": 26678,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "milk_1438_02__de_fa",
+      "word_id": "milk_1438",
+      "sense_id": "milk_1438_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "melken",
+      "target_word": "شیر دوشیدن",
+      "phonetic": "/ˈmɛlkən/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Food & Drink",
+      "source_definition": "Milch von einer Kuh oder einem anderen Tier nehmen",
+      "target_definition": "شیر گرفتن از گاو یا حیوان دیگر",
+      "source_examples": [
+        "Der Bauer melkt die Kühe jeden Morgen."
+      ],
+      "target_examples": [
+        "کشاورز هر روز صبح گاوها را می‌دوشد."
+      ],
+      "synonyms": {
+        "source": [
+          "extrahieren",
+          "ziehen"
+        ],
+        "target": [
+          "دوشیدن",
+          "استخراج"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "pasteurisieren",
+          "abfüllen"
+        ],
+        "target": [
+          "پاستوریزه کردن",
+          "بطری کردن"
+        ]
+      },
+      "related_words": [
+        "milky",
+        "dairy",
+        "cow"
+      ],
+      "frequency": 26678,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "oil_1543_01__de_fa",
+      "word_id": "oil_1543",
+      "sense_id": "oil_1543_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Öl",
+      "target_word": "روغن",
+      "phonetic": "/øːl/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "eine dicke Flüssigkeit zum Kochen, als Brennstoff oder zur Schmierung",
+      "target_definition": "مایع غلیظی که برای پخت و پز، سوخت یا روان‌کاری استفاده می‌شود",
+      "source_examples": [
+        "Kochen Sie das Gemüse in Öl.",
+        "Das Auto braucht einen Ölwechsel."
+      ],
+      "target_examples": [
+        "سبزیجات را در روغن بپز.",
+        "ماشین نیاز به تعویض روغن دارد."
+      ],
+      "synonyms": {
+        "source": [
+          "Fett",
+          "Schmiermittel"
+        ],
+        "target": [
+          "چربی",
+          "روان‌کننده"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Wasser",
+          "Trockenheit"
+        ],
+        "target": [
+          "آب",
+          "خشکی"
+        ]
+      },
+      "related_words": [
+        "oily",
+        "olive oil",
+        "petroleum"
+      ],
+      "frequency": 24139,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

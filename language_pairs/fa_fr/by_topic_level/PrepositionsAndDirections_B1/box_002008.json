@@ -1,0 +1,116 @@
+{
+  "box_id": "box_002008",
+  "title": "Prepositions & Directions B1",
+  "language_pair": "fa_fr",
+  "category": "by_topic_level",
+  "level": "B1",
+  "topic": "Prepositions & Directions",
+  "part_number": 1,
+  "card_count": 2,
+  "created_at": "2026-06-21T10:40:00.077195+00:00",
+  "cards": [
+    {
+      "card_id": "about_0046_02__fa_fr",
+      "word_id": "about_0046",
+      "sense_id": "about_0046_02",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "تقریبا",
+      "target_word": "environ",
+      "phonetic": "/taʁˈiːbæn/",
+      "part_of_speech": "adverb",
+      "level": "B1",
+      "topic": "Prepositions & Directions",
+      "source_definition": "تقریباً، حدوداً",
+      "target_definition": "environ; à peu près",
+      "source_examples": [
+        "حدوداً ۱۰ دلار هزینه دارد."
+      ],
+      "target_examples": [
+        "Ça coûte environ 10 dollars."
+      ],
+      "synonyms": {
+        "source": [
+          "حدوداً",
+          "نزدیک به"
+        ],
+        "target": [
+          "approximativement",
+          "autour de"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "دقیقاً",
+          "معیّن"
+        ],
+        "target": [
+          "exactement",
+          "précisément"
+        ]
+      },
+      "related_words": [
+        "around",
+        "approximately"
+      ],
+      "frequency": 1911008,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "apart_1201_02__fa_fr",
+      "word_id": "apart_1201",
+      "sense_id": "apart_1201_02",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "جدا از",
+      "target_word": "à part",
+      "phonetic": "/dʒodɑ æz/",
+      "part_of_speech": "preposition",
+      "level": "B1",
+      "topic": "Prepositions & Directions",
+      "source_definition": "برای گفتن اینکه چیزی شامل نمی‌شود (در 'apart from')",
+      "target_definition": "utilisé pour dire que quelque chose n'est pas inclus (dans 'apart from')",
+      "source_examples": [
+        "جدا از آب و هوا، همه چیز عالی بود."
+      ],
+      "target_examples": [
+        "À part le temps, tout était parfait."
+      ],
+      "synonyms": {
+        "source": [
+          "به جز",
+          "غیر از"
+        ],
+        "target": [
+          "sauf",
+          "en dehors de"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "شامل"
+        ],
+        "target": [
+          "y compris"
+        ]
+      },
+      "related_words": [
+        "apart from",
+        "separation",
+        "distance"
+      ],
+      "frequency": 32571,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

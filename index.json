@@ -1,0 +1,91 @@
+{
+  "version": "1.0.0",
+  "updated_at": "2026-06-21T10:39:57.686106+00:00",
+  "language_pairs": [
+    {
+      "pair_id": "de_en",
+      "card_count": 1978,
+      "box_count": 235
+    },
+    {
+      "pair_id": "de_fa",
+      "card_count": 1978,
+      "box_count": 235
+    },
+    {
+      "pair_id": "de_fr",
+      "card_count": 1978,
+      "box_count": 235
+    },
+    {
+      "pair_id": "en_de",
+      "card_count": 1978,
+      "box_count": 235
+    },
+    {
+      "pair_id": "en_fa",
+      "card_count": 1978,
+      "box_count": 235
+    },
+    {
+      "pair_id": "en_fr",
+      "card_count": 1978,
+      "box_count": 235
+    },
+    {
+      "pair_id": "fa_de",
+      "card_count": 1978,
+      "box_count": 235
+    },
+    {
+      "pair_id": "fa_en",
+      "card_count": 1978,
+      "box_count": 235
+    },
+    {
+      "pair_id": "fa_fr",
+      "card_count": 1978,
+      "box_count": 235
+    },
+    {
+      "pair_id": "fr_de",
+      "card_count": 1978,
+      "box_count": 235
+    },
+    {
+      "pair_id": "fr_en",
+      "card_count": 1978,
+      "box_count": 235
+    },
+    {
+      "pair_id": "fr_fa",
+      "card_count": 1978,
+      "box_count": 235
+    }
+  ],
+  "statistics": {
+    "total_words": 1500,
+    "total_senses": 1978,
+    "total_topics": 33,
+    "total_levels": 4,
+    "total_languages": 4,
+    "total_language_pairs": 12,
+    "parts_of_speech": {
+      "noun": 575,
+      "verb": 424,
+      "adjective": 198,
+      "adverb": 89,
+      "pronoun": 44,
+      "preposition": 41,
+      "interjection": 35,
+      "determiner": 33,
+      "proper_noun": 17,
+      "number": 14,
+      "conjunction": 13,
+      "modal verb": 12,
+      "letter": 2,
+      "proper noun": 2,
+      "contraction": 1
+    }
+  }
+}

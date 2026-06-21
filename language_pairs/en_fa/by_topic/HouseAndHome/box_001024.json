@@ -1,0 +1,1059 @@
+{
+  "box_id": "box_001024",
+  "title": "House & Home",
+  "language_pair": "en_fa",
+  "category": "by_topic",
+  "level": null,
+  "topic": "House & Home",
+  "part_number": 1,
+  "card_count": 19,
+  "created_at": "2026-06-21T10:39:59.094681+00:00",
+  "cards": [
+    {
+      "card_id": "home_0160_01__en_fa",
+      "word_id": "home_0160",
+      "sense_id": "home_0160_01",
+      "source_language": "en",
+      "target_language": "fa",
+      "source_word": "home",
+      "target_word": "خانه",
+      "phonetic": "/hoʊm/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "House & Home",
+      "source_definition": "the place where someone lives; one's house",
+      "target_definition": "محلی که کسی در آن زندگی می‌کند؛ خانه",
+      "source_examples": [
+        "I go home after work.",
+        "She is at home now."
+      ],
+      "target_examples": [
+        "بعد از کار به خانه می‌روم.",
+        "او الان در خانه است."
+      ],
+      "synonyms": {
+        "source": [
+          "house",
+          "residence",
+          "domicile"
+        ],
+        "target": [
+          "خانه",
+          "مسکن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "work",
+          "outside"
+        ],
+        "target": [
+          "کار",
+          "بیرون"
+        ]
+      },
+      "related_words": [
+        "homeless",
+        "homework",
+        "homeland"
+      ],
+      "frequency": 434860,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "house_0204_01__en_fa",
+      "word_id": "house_0204",
+      "sense_id": "house_0204_01",
+      "source_language": "en",
+      "target_language": "fa",
+      "source_word": "house",
+      "target_word": "خانه",
+      "phonetic": "/haʊs/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "House & Home",
+      "source_definition": "a building for people to live in",
+      "target_definition": "ساختمانی برای زندگی مردم",
+      "source_examples": [
+        "We live in a big house.",
+        "She bought a new house."
+      ],
+      "target_examples": [
+        "ما در یک خانه بزرگ زندگی می‌کنیم.",
+        "او یک خانه جدید خرید."
+      ],
+      "synonyms": {
+        "source": [
+          "home",
+          "residence",
+          "dwelling"
+        ],
+        "target": [
+          "خانه",
+          "مسکن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "street",
+          "homelessness"
+        ],
+        "target": [
+          "خیابان",
+          "بی‌خانمانی"
+        ]
+      },
+      "related_words": [
+        "household",
+        "housing",
+        "home"
+      ],
+      "frequency": 303903,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "room_0268_01__en_fa",
+      "word_id": "room_0268",
+      "sense_id": "room_0268_01",
+      "source_language": "en",
+      "target_language": "fa",
+      "source_word": "room",
+      "target_word": "اتاق",
+      "phonetic": "/ruːm/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "House & Home",
+      "source_definition": "a space within a building enclosed by walls",
+      "target_definition": "فضایی در داخل ساختمان که با دیوار محصور شده است",
+      "source_examples": [
+        "My room is very small.",
+        "We need a room with two beds."
+      ],
+      "target_examples": [
+        "اتاق من بسیار کوچک است.",
+        "ما به اتاقی با دو تخت نیاز داریم."
+      ],
+      "synonyms": {
+        "source": [
+          "chamber",
+          "space"
+        ],
+        "target": [
+          "فضا",
+          "حیاط"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "outside",
+          "outdoors"
+        ],
+        "target": [
+          "بیرون",
+          "فضای باز"
+        ]
+      },
+      "related_words": [
+        "bedroom",
+        "living room",
+        "space"
+      ],
+      "frequency": 224802,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "door_0307_01__en_fa",
+      "word_id": "door_0307",
+      "sense_id": "door_0307_01",
+      "source_language": "en",
+      "target_language": "fa",
+      "source_word": "door",
+      "target_word": "در",
+      "phonetic": "/dɔːr/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "House & Home",
+      "source_definition": "a hinged or sliding barrier for closing an entrance",
+      "target_definition": "یک مانع لولایی یا کشویی برای بستن ورودی",
+      "source_examples": [
+        "Please close the door.",
+        "The door is open."
+      ],
+      "target_examples": [
+        "لطفاً در را ببند.",
+        "در باز است."
+      ],
+      "synonyms": {
+        "source": [
+          "gate",
+          "entry"
+        ],
+        "target": [
+          "دروازه",
+          "ورودی"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "wall",
+          "window"
+        ],
+        "target": [
+          "دیوار",
+          "پنجره"
+        ]
+      },
+      "related_words": [
+        "doorway",
+        "doorbell",
+        "entrance"
+      ],
+      "frequency": 196315,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "bed_0506_01__en_fa",
+      "word_id": "bed_0506",
+      "sense_id": "bed_0506_01",
+      "source_language": "en",
+      "target_language": "fa",
+      "source_word": "bed",
+      "target_word": "تخت",
+      "phonetic": "/bed/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "House & Home",
+      "source_definition": "a piece of furniture for sleeping on",
+      "target_definition": "یک وسیله مبلمان برای خوابیدن روی آن",
+      "source_examples": [
+        "I go to bed at 11 PM.",
+        "She made her bed."
+      ],
+      "target_examples": [
+        "من ساعت ۱۱ شب می‌خوابم.",
+        "او تختش را مرتب کرد."
+      ],
+      "synonyms": {
+        "source": [
+          "bedstead",
+          "cot"
+        ],
+        "target": [
+          "تخت",
+          "رخت‌خواب"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "floor",
+          "sofa"
+        ],
+        "target": [
+          "زمین",
+          "مبل"
+        ]
+      },
+      "related_words": [
+        "bedroom",
+        "bedding",
+        "sleep"
+      ],
+      "frequency": 104451,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "clean_0681_01__en_fa",
+      "word_id": "clean_0681",
+      "sense_id": "clean_0681_01",
+      "source_language": "en",
+      "target_language": "fa",
+      "source_word": "clean",
+      "target_word": "تمیز",
+      "phonetic": "/kliːn/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "House & Home",
+      "source_definition": "free from dirt, marks, or stains",
+      "target_definition": "عاری از کثیفی، لکه یا آلودگی",
+      "source_examples": [
+        "She has a clean house.",
+        "Wear clean clothes."
+      ],
+      "target_examples": [
+        "او خانه تمیزی دارد.",
+        "لباس تمیز بپوش."
+      ],
+      "synonyms": {
+        "source": [
+          "pure",
+          "sterile",
+          "spotless"
+        ],
+        "target": [
+          "پاک",
+          "پاکیزه"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "dirty",
+          "filthy",
+          "stained"
+        ],
+        "target": [
+          "کثیف",
+          "آلوده"
+        ]
+      },
+      "related_words": [
+        "cleaner",
+        "cleanliness",
+        "cleaning"
+      ],
+      "frequency": 65803,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "clean_0681_02__en_fa",
+      "word_id": "clean_0681",
+      "sense_id": "clean_0681_02",
+      "source_language": "en",
+      "target_language": "fa",
+      "source_word": "clean",
+      "target_word": "تمیز کردن",
+      "phonetic": "/kliːn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "House & Home",
+      "source_definition": "to remove dirt from something",
+      "target_definition": "کثیفی را از چیزی پاک کردن",
+      "source_examples": [
+        "I clean my room every day.",
+        "He cleaned the windows."
+      ],
+      "target_examples": [
+        "من هر روز اتاقم را تمیز می‌کنم.",
+        "او پنجره‌ها را تمیز کرد."
+      ],
+      "synonyms": {
+        "source": [
+          "wash",
+          "scrub",
+          "tidy"
+        ],
+        "target": [
+          "تمیز کردن",
+          "شستن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "dirty",
+          "soil",
+          "stain"
+        ],
+        "target": [
+          "کثیف کردن",
+          "آلوده کردن"
+        ]
+      },
+      "related_words": [
+        "cleaner",
+        "cleanliness",
+        "cleaning"
+      ],
+      "frequency": 65803,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "table_0797_01__en_fa",
+      "word_id": "table_0797",
+      "sense_id": "table_0797_01",
+      "source_language": "en",
+      "target_language": "fa",
+      "source_word": "table",
+      "target_word": "میز",
+      "phonetic": "/ˈteɪbl/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "House & Home",
+      "source_definition": "a piece of furniture with a flat top and legs",
+      "target_definition": "یک قطعه مبلمان با سطح صاف و پایه‌ها",
+      "source_examples": [
+        "We sit at the table to eat.",
+        "She put the book on the table."
+      ],
+      "target_examples": [
+        "ما سر میز می‌نشینیم تا غذا بخوریم.",
+        "او کتاب را روی میز گذاشت."
+      ],
+      "synonyms": {
+        "source": [
+          "desk",
+          "stand"
+        ],
+        "target": [
+          "میز",
+          "تحریر"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "chair",
+          "floor"
+        ],
+        "target": [
+          "صندلی",
+          "زمین"
+        ]
+      },
+      "related_words": [
+        "tablespoon",
+        "tablecloth",
+        "furniture"
+      ],
+      "frequency": 52714,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "floor_0808_01__en_fa",
+      "word_id": "floor_0808",
+      "sense_id": "floor_0808_01",
+      "source_language": "en",
+      "target_language": "fa",
+      "source_word": "floor",
+      "target_word": "کف",
+      "phonetic": "/flɔːr/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "House & Home",
+      "source_definition": "the lower surface of a room; a level of a building",
+      "target_definition": "سطح پایین اتاق؛ یک طبقه از ساختمان",
+      "source_examples": [
+        "The book fell on the floor.",
+        "We live on the second floor."
+      ],
+      "target_examples": [
+        "کتاب روی زمین افتاد.",
+        "ما در طبقه دوم زندگی می‌کنیم."
+      ],
+      "synonyms": {
+        "source": [
+          "ground",
+          "level"
+        ],
+        "target": [
+          "زمین",
+          "اشکوب"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ceiling",
+          "roof"
+        ],
+        "target": [
+          "سقف",
+          "بام"
+        ]
+      },
+      "related_words": [
+        "flooring",
+        "ground"
+      ],
+      "frequency": 51827,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "mess_0937_01__en_fa",
+      "word_id": "mess_0937",
+      "sense_id": "mess_0937_01",
+      "source_language": "en",
+      "target_language": "fa",
+      "source_word": "mess",
+      "target_word": "به‌هم‌ریختگی",
+      "phonetic": "/mes/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "House & Home",
+      "source_definition": "a dirty or untidy state; a difficult situation",
+      "target_definition": "حالت کثیف یا نامرتب؛ یک وضعیت دشوار",
+      "source_examples": [
+        "The room is a complete mess.",
+        "He made a mess of the project."
+      ],
+      "target_examples": [
+        "اتاق کاملاً به‌هم‌ریخته است.",
+        "او پروژه را به‌هم ریخت."
+      ],
+      "synonyms": {
+        "source": [
+          "clutter",
+          "chaos"
+        ],
+        "target": [
+          "آشفتگی",
+          "بی‌نظمی"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "order",
+          "tidiness"
+        ],
+        "target": [
+          "نظم",
+          "تمیزی"
+        ]
+      },
+      "related_words": [
+        "messy",
+        "clean",
+        "disorder",
+        "chaos"
+      ],
+      "frequency": 44684,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "mess_0937_02__en_fa",
+      "word_id": "mess_0937",
+      "sense_id": "mess_0937_02",
+      "source_language": "en",
+      "target_language": "fa",
+      "source_word": "mess",
+      "target_word": "به‌هم ریختن",
+      "phonetic": "/mes/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "House & Home",
+      "source_definition": "to make something dirty or untidy; to interfere",
+      "target_definition": "چیزی را کثیف یا نامرتب کردن؛ دخالت کردن",
+      "source_examples": [
+        "Don't mess with my things."
+      ],
+      "target_examples": [
+        "با وسایل من ور نرو."
+      ],
+      "synonyms": {
+        "source": [
+          "disorder",
+          "meddle"
+        ],
+        "target": [
+          "آشفتن",
+          "دخالت کردن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "clean",
+          "organize"
+        ],
+        "target": [
+          "تمیز کردن",
+          "مرتب کردن"
+        ]
+      },
+      "related_words": [
+        "messy",
+        "clean",
+        "disorder",
+        "chaos"
+      ],
+      "frequency": 44684,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "window_0953_01__en_fa",
+      "word_id": "window_0953",
+      "sense_id": "window_0953_01",
+      "source_language": "en",
+      "target_language": "fa",
+      "source_word": "window",
+      "target_word": "پنجره",
+      "phonetic": "/ˈwɪndoʊ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "House & Home",
+      "source_definition": "an opening in a wall or vehicle that lets in light and air",
+      "target_definition": "روزنه‌ای در دیوار یا وسیله نقلیه که نور و هوا را وارد می‌کند",
+      "source_examples": [
+        "Please open the window.",
+        "She looked out of the window."
+      ],
+      "target_examples": [
+        "لطفاً پنجره را باز کن.",
+        "او از پنجره به بیرون نگاه کرد."
+      ],
+      "synonyms": {
+        "source": [
+          "pane",
+          "glass"
+        ],
+        "target": [
+          "پنجره",
+          "شیشه"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "wall",
+          "door"
+        ],
+        "target": [
+          "دیوار",
+          "در"
+        ]
+      },
+      "related_words": [
+        "windowpane",
+        "windowsill"
+      ],
+      "frequency": 43687,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "seat_0968_01__en_fa",
+      "word_id": "seat_0968",
+      "sense_id": "seat_0968_01",
+      "source_language": "en",
+      "target_language": "fa",
+      "source_word": "seat",
+      "target_word": "صندلی",
+      "phonetic": "/siːt/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "House & Home",
+      "source_definition": "a place to sit",
+      "target_definition": "جایی برای نشستن",
+      "source_examples": [
+        "Please have a seat.",
+        "My seat is next to the window."
+      ],
+      "target_examples": [
+        "لطفاً بنشین.",
+        "صندلی من کنار پنجره است."
+      ],
+      "synonyms": {
+        "source": [
+          "chair",
+          "place"
+        ],
+        "target": [
+          "نشیمن",
+          "جایگاه"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "floor",
+          "standing"
+        ],
+        "target": [
+          "زمین",
+          "ایستادن"
+        ]
+      },
+      "related_words": [
+        "seating",
+        "chair"
+      ],
+      "frequency": 42796,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "wall_0985_01__en_fa",
+      "word_id": "wall_0985",
+      "sense_id": "wall_0985_01",
+      "source_language": "en",
+      "target_language": "fa",
+      "source_word": "wall",
+      "target_word": "دیوار",
+      "phonetic": "/wɔːl/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "House & Home",
+      "source_definition": "a vertical structure that divides or encloses an area",
+      "target_definition": "یک سازه عمودی که یک منطقه را تقسیم یا محصور می‌کند",
+      "source_examples": [
+        "There is a picture on the wall.",
+        "The wall is very high."
+      ],
+      "target_examples": [
+        "یک تصویر روی دیوار است.",
+        "دیوار خیلی بلند است."
+      ],
+      "synonyms": {
+        "source": [
+          "barrier",
+          "partition"
+        ],
+        "target": [
+          "حصار",
+          "پارتیشن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "opening",
+          "door"
+        ],
+        "target": [
+          "دهانه",
+          "در"
+        ]
+      },
+      "related_words": [
+        "wallpaper",
+        "wall-mounted"
+      ],
+      "frequency": 41971,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "apartment_1010_01__en_fa",
+      "word_id": "apartment_1010",
+      "sense_id": "apartment_1010_01",
+      "source_language": "en",
+      "target_language": "fa",
+      "source_word": "apartment",
+      "target_word": "آپارتمان",
+      "phonetic": "/əˈpɑːrtmənt/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "House & Home",
+      "source_definition": "a set of rooms for living in, usually on one floor of a building",
+      "target_definition": "یک مجموعه اتاق برای زندگی، معمولاً در یک طبقه از یک ساختمان",
+      "source_examples": [
+        "We live in a small apartment.",
+        "She rented an apartment in the city."
+      ],
+      "target_examples": [
+        "ما در یک آپارتمان کوچک زندگی می‌کنیم.",
+        "او یک آپارتمان در شهر اجاره کرد."
+      ],
+      "synonyms": {
+        "source": [
+          "flat",
+          "condo"
+        ],
+        "target": [
+          "واحد مسکونی",
+          "سوئیت"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "house",
+          "villa"
+        ],
+        "target": [
+          "خانه",
+          "ویلا"
+        ]
+      },
+      "related_words": [
+        "apartment building",
+        "flat",
+        "condominium"
+      ],
+      "frequency": 40598,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "dirty_1069_01__en_fa",
+      "word_id": "dirty_1069",
+      "sense_id": "dirty_1069_01",
+      "source_language": "en",
+      "target_language": "fa",
+      "source_word": "dirty",
+      "target_word": "کثیف",
+      "phonetic": "/ˈdɜːrti/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "House & Home",
+      "source_definition": "covered with dirt or stained",
+      "target_definition": "پوشیده از کثیفی یا لکه‌دار",
+      "source_examples": [
+        "My hands are dirty.",
+        "We need to clean the dirty dishes."
+      ],
+      "target_examples": [
+        "دست‌هایم کثیف است.",
+        "ما باید ظرف‌های کثیف را بشوییم."
+      ],
+      "synonyms": {
+        "source": [
+          "unclean",
+          "soiled",
+          "filthy"
+        ],
+        "target": [
+          "کثیف",
+          "آلوده"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "clean",
+          "spotless",
+          "pure"
+        ],
+        "target": [
+          "تمیز",
+          "پاک"
+        ]
+      },
+      "related_words": [
+        "dirt",
+        "dirtiness",
+        "soiled"
+      ],
+      "frequency": 37385,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "kitchen_1099_01__en_fa",
+      "word_id": "kitchen_1099",
+      "sense_id": "kitchen_1099_01",
+      "source_language": "en",
+      "target_language": "fa",
+      "source_word": "kitchen",
+      "target_word": "آشپزخانه",
+      "phonetic": "/ˈkɪtʃɪn/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "House & Home",
+      "source_definition": "a room where food is prepared and cooked",
+      "target_definition": "اتاقی که در آن غذا تهیه و پخته می‌شود",
+      "source_examples": [
+        "She is cooking in the kitchen.",
+        "We need to clean the kitchen."
+      ],
+      "target_examples": [
+        "او در آشپزخانه آشپزی می‌کند.",
+        "ما باید آشپزخانه را تمیز کنیم."
+      ],
+      "synonyms": {
+        "source": [
+          "cookroom",
+          "galley"
+        ],
+        "target": [
+          "آشپزخانه"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "bedroom",
+          "living room"
+        ],
+        "target": [
+          "اتاق خواب",
+          "نشیمن"
+        ]
+      },
+      "related_words": [
+        "kitchenware",
+        "kitchenette",
+        "cook"
+      ],
+      "frequency": 35918,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "bathroom_1277_01__en_fa",
+      "word_id": "bathroom_1277",
+      "sense_id": "bathroom_1277_01",
+      "source_language": "en",
+      "target_language": "fa",
+      "source_word": "bathroom",
+      "target_word": "حمام",
+      "phonetic": "/ˈbæθruːm/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "House & Home",
+      "source_definition": "a room with a bath or shower, a washbasin, and usually a toilet",
+      "target_definition": "اتاقی با وان حمام یا دوش، روشویی و معمولاً توالت",
+      "source_examples": [
+        "The bathroom is upstairs.",
+        "I need to go to the bathroom."
+      ],
+      "target_examples": [
+        "حمام در طبقه بالا است.",
+        "باید به دستشویی بروم."
+      ],
+      "synonyms": {
+        "source": [
+          "restroom",
+          "lavatory"
+        ],
+        "target": [
+          "دستشویی",
+          "توالت"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "bedroom",
+          "kitchen"
+        ],
+        "target": [
+          "اتاق خواب",
+          "آشپزخانه"
+        ]
+      },
+      "related_words": [
+        "bathroom sink",
+        "bath",
+        "shower"
+      ],
+      "frequency": 30460,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "lights_1381_01__en_fa",
+      "word_id": "lights_1381",
+      "sense_id": "lights_1381_01",
+      "source_language": "en",
+      "target_language": "fa",
+      "source_word": "lights",
+      "target_word": "چراغ‌ها",
+      "phonetic": "/laɪts/",
+      "part_of_speech": "noun (plural)",
+      "level": "A1",
+      "topic": "House & Home",
+      "source_definition": "plural of light – devices that produce illumination",
+      "target_definition": "جمع نور – وسایل تولید روشنایی",
+      "source_examples": [
+        "Please turn off the lights."
+      ],
+      "target_examples": [
+        "لطفاً چراغ‌ها را خاموش کن."
+      ],
+      "synonyms": {
+        "source": [
+          "lamps",
+          "illumination"
+        ],
+        "target": [
+          "چراغ‌ها",
+          "روشنایی"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "darkness",
+          "shadows"
+        ],
+        "target": [
+          "تاریکی",
+          "سایه"
+        ]
+      },
+      "related_words": [
+        "light",
+        "lamp",
+        "brightness"
+      ],
+      "frequency": 28085,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

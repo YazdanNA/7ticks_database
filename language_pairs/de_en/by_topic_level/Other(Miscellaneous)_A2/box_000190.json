@@ -1,0 +1,68 @@
+{
+  "box_id": "box_000190",
+  "title": "Other (Miscellaneous) A2",
+  "language_pair": "de_en",
+  "category": "by_topic_level",
+  "level": "A2",
+  "topic": "Other (Miscellaneous)",
+  "part_number": 1,
+  "card_count": 1,
+  "created_at": "2026-06-21T10:39:58.238505+00:00",
+  "cards": [
+    {
+      "card_id": "goddamn_1285_01__de_en",
+      "word_id": "goddamn_1285",
+      "sense_id": "goddamn_1285_01",
+      "source_language": "de",
+      "target_language": "en",
+      "source_word": "verdammt",
+      "target_word": "goddamn",
+      "phonetic": "/fɛɐ̯ˈdamt/",
+      "part_of_speech": "adjective (informal, offensive)",
+      "level": "A2",
+      "topic": "Other (Miscellaneous)",
+      "source_definition": "verwendet, um Wut, Ärger oder Betonung auszudrücken (vulgär)",
+      "target_definition": "used to express anger, annoyance, or emphasis (vulgar)",
+      "source_examples": [
+        "Das ist eine verdammte Schande!",
+        "Er ist ein verdammter Narr."
+      ],
+      "target_examples": [
+        "That's a goddamn shame!",
+        "He's a goddamn fool."
+      ],
+      "synonyms": {
+        "source": [
+          "verdammt",
+          "verflucht"
+        ],
+        "target": [
+          "damn",
+          "bloody"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "gesegnet",
+          "heilig"
+        ],
+        "target": [
+          "blessed",
+          "holy"
+        ]
+      },
+      "related_words": [
+        "goddammit",
+        "damn",
+        "gosh"
+      ],
+      "frequency": 30201,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

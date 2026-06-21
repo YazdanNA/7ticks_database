@@ -1,0 +1,2728 @@
+{
+  "box_id": "box_001639",
+  "title": "Beginner Part 35",
+  "language_pair": "fa_de",
+  "category": "by_learning_path",
+  "level": null,
+  "topic": null,
+  "part_number": 35,
+  "card_count": 50,
+  "created_at": "2026-06-21T10:39:59.704912+00:00",
+  "cards": [
+    {
+      "card_id": "trouble_0480_02__fa_de",
+      "word_id": "trouble_0480",
+      "sense_id": "trouble_0480_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "آزار دادن",
+      "target_word": "beunruhigen",
+      "phonetic": "/ɑzɑr dɑdæn/, /nɑrɑhæt kærdæn/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Abstract Concepts",
+      "source_definition": "برای کسی مشکل یا نگرانی ایجاد کردن",
+      "target_definition": "jemandem Schwierigkeiten oder Sorgen bereiten",
+      "source_examples": [
+        "خودت را ناراحت نکن.",
+        "ممکن است زحمت یک لیوان آب را برایم بکشی؟"
+      ],
+      "target_examples": [
+        "Mach dir keine Mühe.",
+        "Darf ich Sie um ein Glas Wasser bitten?"
+      ],
+      "synonyms": {
+        "source": [
+          "نگران کردن",
+          "اذیت کردن"
+        ],
+        "target": [
+          "beunruhigen",
+          "belästigen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "آرام کردن",
+          "تسلی دادن"
+        ],
+        "target": [
+          "beruhigen",
+          "trösten"
+        ]
+      },
+      "related_words": [
+        "troublesome",
+        "troubled",
+        "troublemaker"
+      ],
+      "frequency": 110339,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "trust_0484_01__fa_de",
+      "word_id": "trust_0484",
+      "sense_id": "trust_0484_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "اعتماد کردن",
+      "target_word": "vertrauen",
+      "phonetic": "/e'temɑd kærdæn/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Feelings & Opinions",
+      "source_definition": "باور کردن که کسی صادق و قابل اعتماد است",
+      "target_definition": "glauben, dass jemand ehrlich und zuverlässig ist",
+      "source_examples": [
+        "من به دوستانم اعتماد دارم.",
+        "تو می‌توانی به او اعتماد کنی."
+      ],
+      "target_examples": [
+        "Ich vertraue meinen Freunden.",
+        "Du kannst ihr vertrauen."
+      ],
+      "synonyms": {
+        "source": [
+          "اعتماد کردن",
+          "باور کردن"
+        ],
+        "target": [
+          "vertrauen",
+          "glauben an"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بی‌اعتماد شدن",
+          "شک کردن"
+        ],
+        "target": [
+          "misstrauen",
+          "zweifeln"
+        ]
+      },
+      "related_words": [
+        "trustful",
+        "trustworthy",
+        "trustee"
+      ],
+      "frequency": 109349,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "question_0488_02__fa_de",
+      "word_id": "question_0488",
+      "sense_id": "question_0488_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "زیر سوال بردن",
+      "target_word": "hinterfragen",
+      "phonetic": "/zire soɑl bærdæn/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Communication",
+      "source_definition": "شک کردن یا به چالش کشیدن چیزی",
+      "target_definition": "etwas anzweifeln oder in Frage stellen",
+      "source_examples": [
+        "من در صداقت او شک دارم."
+      ],
+      "target_examples": [
+        "Ich bezweifle seine Ehrlichkeit."
+      ],
+      "synonyms": {
+        "source": [
+          "به چالش کشیدن",
+          "تردید کردن"
+        ],
+        "target": [
+          "anzweifeln",
+          "hinterfragen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "پذیرفتن",
+          "باور کردن"
+        ],
+        "target": [
+          "akzeptieren",
+          "glauben"
+        ]
+      },
+      "related_words": [
+        "questionnaire",
+        "questioning",
+        "query"
+      ],
+      "frequency": 108539,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "high_0493_02__fa_de",
+      "word_id": "high_0493",
+      "sense_id": "high_0493_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "زیاد",
+      "target_word": "hoch",
+      "phonetic": "/zijɑd/, /bɑlɑ/",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Abstract Concepts",
+      "source_definition": "بیشتر از حد معمول در مقدار یا شدت",
+      "target_definition": "größer als normal in Menge oder Intensität",
+      "source_examples": [
+        "قیمت خیلی بالاست.",
+        "دمای بالا پیش‌بینی می‌شود."
+      ],
+      "target_examples": [
+        "Der Preis ist zu hoch.",
+        "Es werden hohe Temperaturen erwartet."
+      ],
+      "synonyms": {
+        "source": [
+          "بسیار",
+          "شدید"
+        ],
+        "target": [
+          "hoch",
+          "extrem"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "کم",
+          "معتدل"
+        ],
+        "target": [
+          "niedrig",
+          "mäßig"
+        ]
+      },
+      "related_words": [
+        "height",
+        "highly",
+        "highlight"
+      ],
+      "frequency": 107472,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "high_0493_03__fa_de",
+      "word_id": "high_0493",
+      "sense_id": "high_0493_03",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "بالا",
+      "target_word": "hoch",
+      "phonetic": "/bɑlɑ/",
+      "part_of_speech": "adverb",
+      "level": "A2",
+      "topic": "Abstract Concepts",
+      "source_definition": "در یا به سطح یا موقعیت بالا",
+      "target_definition": "auf oder auf eine hohe Ebene oder Position",
+      "source_examples": [
+        "او توپ را بالا در هوا پرتاب کرد."
+      ],
+      "target_examples": [
+        "Er warf den Ball hoch in die Luft."
+      ],
+      "synonyms": {
+        "source": [
+          "بلند",
+          "به بالا"
+        ],
+        "target": [
+          "hoch",
+          "aufwärts"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "پایین",
+          "زیر"
+        ],
+        "target": [
+          "niedrig",
+          "unten"
+        ]
+      },
+      "related_words": [
+        "height",
+        "highly",
+        "highlight"
+      ],
+      "frequency": 107472,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "free_0494_03__fa_de",
+      "word_id": "free_0494",
+      "sense_id": "free_0494_03",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "آزاد",
+      "target_word": "frei",
+      "phonetic": "/ɑzɑd/, /dær dæstres/",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Abstract Concepts",
+      "source_definition": "اشغال نبودن یا در دسترس",
+      "target_definition": "nicht belegt oder in Gebrauch; verfügbar",
+      "source_examples": [
+        "این صندلی آزاد است؟",
+        "جمعه آزادم."
+      ],
+      "target_examples": [
+        "Ist dieser Platz frei?",
+        "Ich habe am Freitag frei."
+      ],
+      "synonyms": {
+        "source": [
+          "خالی",
+          "آزاد"
+        ],
+        "target": [
+          "frei",
+          "leer"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "اشغال",
+          "مشغول"
+        ],
+        "target": [
+          "belegt",
+          "beschäftigt"
+        ]
+      },
+      "related_words": [
+        "freedom",
+        "freely",
+        "freebie"
+      ],
+      "frequency": 107167,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "welcome_0496_02__fa_de",
+      "word_id": "welcome_0496",
+      "sense_id": "welcome_0496_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "خوش‌آمد گفتن",
+      "target_word": "begrüßen",
+      "phonetic": "/xoʃ ɑmæd ɡoftæn/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Communication",
+      "source_definition": "با خوش‌رویی به کسی خوش‌آمد گفتن",
+      "target_definition": "jemanden freudig begrüßen",
+      "source_examples": [
+        "ما از مهمانان به گرمی استقبال کردیم."
+      ],
+      "target_examples": [
+        "Wir begrüßten die Gäste herzlich."
+      ],
+      "synonyms": {
+        "source": [
+          "استقبال کردن",
+          "پذیرایی کردن"
+        ],
+        "target": [
+          "begrüßen",
+          "empfangen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "نادیده گرفتن",
+          "طرد کردن"
+        ],
+        "target": [
+          "ignorieren",
+          "meiden"
+        ]
+      },
+      "related_words": [
+        "welcoming",
+        "welcome mat",
+        "greeting"
+      ],
+      "frequency": 107033,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "either_0498_02__fa_de",
+      "word_id": "either_0498",
+      "sense_id": "either_0498_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "همچنین نه",
+      "target_word": "auch nicht",
+      "phonetic": "/hæmtʃenin næ/",
+      "part_of_speech": "adverb",
+      "level": "A2",
+      "topic": "Grammar & Function Words",
+      "source_definition": "در جملات منفی به معنی 'همچنین نه'",
+      "target_definition": "in negativen Aussagen verwendet, um 'auch nicht' zu bedeuten",
+      "source_examples": [
+        "من هم قهوه دوست ندارم.",
+        "او هم نیامد."
+      ],
+      "target_examples": [
+        "Ich mag Kaffee auch nicht.",
+        "Sie kam auch nicht."
+      ],
+      "synonyms": {
+        "source": [
+          "نه همچنین",
+          "نه"
+        ],
+        "target": [
+          "auch nicht",
+          "ebenso wenig"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "همچنین",
+          "نیز"
+        ],
+        "target": [
+          "auch",
+          "ebenfalls"
+        ]
+      },
+      "related_words": [
+        "neither",
+        "or",
+        "either...or"
+      ],
+      "frequency": 105767,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "hurry_0499_02__fa_de",
+      "word_id": "hurry_0499",
+      "sense_id": "hurry_0499_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "عجله",
+      "target_word": "Eile",
+      "phonetic": "/ædʒæle/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "وضعیت فوریت یا سرعت",
+      "target_definition": "eine Situation der Dringlichkeit oder Geschwindigkeit",
+      "source_examples": [
+        "عجله‌ای نیست.",
+        "من عجله دارم."
+      ],
+      "target_examples": [
+        "Es eilt nicht.",
+        "Ich habe es eilig."
+      ],
+      "synonyms": {
+        "source": [
+          "شتاب",
+          "تندی"
+        ],
+        "target": [
+          "Eile",
+          "Hast"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "آرامش",
+          "فراغت"
+        ],
+        "target": [
+          "Ruhe",
+          "Muße"
+        ]
+      },
+      "related_words": [
+        "hurried",
+        "hurriedly",
+        "hurry up"
+      ],
+      "frequency": 105446,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "honey_0502_02__fa_de",
+      "word_id": "honey_0502",
+      "sense_id": "honey_0502_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "عزیزم",
+      "target_word": "Schatz",
+      "phonetic": "/æzizæm/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Food & Drink",
+      "source_definition": "یک اصطلاح محبت‌آمیز برای یک عزیز",
+      "target_definition": "ein Kosewort für einen geliebten Menschen",
+      "source_examples": [
+        "عزیزم، می‌تونی نمک رو به من بدی؟",
+        "عزیزم، دوستت دارم."
+      ],
+      "target_examples": [
+        "Kannst du mir das Salz reichen, Schatz?",
+        "Ich liebe dich, Schatz."
+      ],
+      "synonyms": {
+        "source": [
+          "عزیزم",
+          "جانم"
+        ],
+        "target": [
+          "Schatz",
+          "Liebling"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "غریبه",
+          "دشمن"
+        ],
+        "target": [
+          "Fremder",
+          "Feind"
+        ]
+      },
+      "related_words": [
+        "honeybee",
+        "honeymoon",
+        "sweetener"
+      ],
+      "frequency": 104949,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "power_0503_01__fa_de",
+      "word_id": "power_0503",
+      "sense_id": "power_0503_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "قدرت",
+      "target_word": "Kraft",
+      "phonetic": "/ɣodræt/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Abstract Concepts",
+      "source_definition": "توانایی یا ظرفیت انجام کاری؛ قدرت",
+      "target_definition": "die Fähigkeit oder Kapazität, etwas zu tun; Stärke",
+      "source_examples": [
+        "او قدرت تغییر دادن چیزها را دارد.",
+        "قدرت پاهایم را از دست دادم."
+      ],
+      "target_examples": [
+        "Sie hat die Kraft, Dinge zu verändern.",
+        "Ich verlor die Kraft in meinen Beinen."
+      ],
+      "synonyms": {
+        "source": [
+          "نیرو",
+          "توان",
+          "زور"
+        ],
+        "target": [
+          "Stärke",
+          "Kraft",
+          "Macht"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ضعف",
+          "ناتوانی"
+        ],
+        "target": [
+          "Schwäche",
+          "Machtlosigkeit"
+        ]
+      },
+      "related_words": [
+        "powerful",
+        "powerless",
+        "powerhouse"
+      ],
+      "frequency": 104938,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "power_0503_02__fa_de",
+      "word_id": "power_0503",
+      "sense_id": "power_0503_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "برق",
+      "target_word": "Strom",
+      "phonetic": "/bærɣ/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Abstract Concepts",
+      "source_definition": "انرژی، به ویژه انرژی الکتریکی، برای کار انداختن ماشین‌آلات",
+      "target_definition": "Energie, insbesondere elektrische Energie, zum Betreiben von Maschinen",
+      "source_examples": [
+        "برق در طوفان قطع شد.",
+        "این ماشین قدرت زیادی دارد."
+      ],
+      "target_examples": [
+        "Der Strom fiel während des Sturms aus.",
+        "Dieses Auto hat viel Leistung."
+      ],
+      "synonyms": {
+        "source": [
+          "برق",
+          "انرژی"
+        ],
+        "target": [
+          "Strom",
+          "Energie"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "قطع برق"
+        ],
+        "target": [
+          "Stromausfall"
+        ]
+      },
+      "related_words": [
+        "powerful",
+        "powerless",
+        "powerhouse"
+      ],
+      "frequency": 104938,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "save_0520_02__fa_de",
+      "word_id": "save_0520",
+      "sense_id": "save_0520_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "ذخیره کردن",
+      "target_word": "speichern",
+      "phonetic": "/zæxire kærdæn/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "ذخیره کردن داده‌ها روی کامپیوتر یا دستگاه دیگر",
+      "target_definition": "Daten auf einem Computer oder anderen Gerät speichern",
+      "source_examples": [
+        "فراموش نکن که سندت را ذخیره کنی.",
+        "فایل را روی دسکتاپ ذخیره کن."
+      ],
+      "target_examples": [
+        "Vergiss nicht, dein Dokument zu speichern.",
+        "Speichere die Datei auf dem Desktop."
+      ],
+      "synonyms": {
+        "source": [
+          "ذخیره",
+          "پشتیبان"
+        ],
+        "target": [
+          "speichern",
+          "sichern"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "حذف کردن",
+          "پاک کردن"
+        ],
+        "target": [
+          "löschen",
+          "entfernen"
+        ]
+      },
+      "related_words": [
+        "saver",
+        "saving",
+        "rescue"
+      ],
+      "frequency": 100595,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "hate_0522_02__fa_de",
+      "word_id": "hate_0522",
+      "sense_id": "hate_0522_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "تنفر",
+      "target_word": "Hass",
+      "phonetic": "/tænæfær/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Feelings & Opinions",
+      "source_definition": "یک احساس قوی بیزاری",
+      "target_definition": "ein starkes Gefühl der Abneigung",
+      "source_examples": [
+        "او پر از نفرت است.",
+        "ما باید بر نفرت غلبه کنیم."
+      ],
+      "target_examples": [
+        "Er ist voller Hass.",
+        "Wir müssen Hass überwinden."
+      ],
+      "synonyms": {
+        "source": [
+          "کینه",
+          "دشمنی"
+        ],
+        "target": [
+          "Hass",
+          "Feindschaft",
+          "Antipathie"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "عشق",
+          "محبت"
+        ],
+        "target": [
+          "Liebe",
+          "Zuneigung"
+        ]
+      },
+      "related_words": [
+        "hateful",
+        "hatred",
+        "loath"
+      ],
+      "frequency": 100170,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "lord_0526_01__fa_de",
+      "word_id": "lord_0526",
+      "sense_id": "lord_0526_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "ارباب",
+      "target_word": "Herr",
+      "phonetic": "/ær bɑb/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Politics & Society",
+      "source_definition": "شخصی با رتبه اجتماعی یا اقتدار بالا؛ ارباب",
+      "target_definition": "eine Person mit hohem sozialem Rang oder Autorität; ein Herr",
+      "source_examples": [
+        "ارباب عمارت.",
+        "او مثل یک ارباب رفتار کرد."
+      ],
+      "target_examples": [
+        "Der Herr des Herrenhauses.",
+        "Er benahm sich wie ein Herr."
+      ],
+      "synonyms": {
+        "source": [
+          "نجیب‌زاده",
+          "حاکم"
+        ],
+        "target": [
+          "Edelmann",
+          "Herr",
+          "Herrscher"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "خدمتکار",
+          "رعیت"
+        ],
+        "target": [
+          "Diener",
+          "Untertan"
+        ]
+      },
+      "related_words": [
+        "lordly",
+        "lordship",
+        "landlord"
+      ],
+      "frequency": 99419,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "light_0531_02__fa_de",
+      "word_id": "light_0531",
+      "sense_id": "light_0531_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "سبک",
+      "target_word": "leicht",
+      "phonetic": "/sæbok/",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Weather & Nature",
+      "source_definition": "سنگین نیست؛ وزن کم",
+      "target_definition": "nicht schwer; von geringem Gewicht",
+      "source_examples": [
+        "این کیف خیلی سبک است.",
+        "او یک ژاکت سبک پوشید."
+      ],
+      "target_examples": [
+        "Diese Tasche ist sehr leicht.",
+        "Sie trug eine leichte Jacke."
+      ],
+      "synonyms": {
+        "source": [
+          "سبک",
+          "بی‌وزن"
+        ],
+        "target": [
+          "leicht",
+          "leichtgewichtig"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "سنگین"
+        ],
+        "target": [
+          "schwer"
+        ]
+      },
+      "related_words": [
+        "lighten",
+        "lighting",
+        "bright"
+      ],
+      "frequency": 97870,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "hot_0533_02__fa_de",
+      "word_id": "hot_0533",
+      "sense_id": "hot_0533_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "تند",
+      "target_word": "scharf",
+      "phonetic": "/tond/",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Weather & Nature",
+      "source_definition": "تند؛ دارای طعم قوی که باعث احساس سوزش می‌شود",
+      "target_definition": "scharf; einen starken Geschmack habend, der ein brennendes Gefühl verursacht",
+      "source_examples": [
+        "این کاری خیلی تند است.",
+        "من غذای تند دوست دارم."
+      ],
+      "target_examples": [
+        "Dieses Curry ist sehr scharf.",
+        "Ich mag scharfes Essen."
+      ],
+      "synonyms": {
+        "source": [
+          "تند",
+          "پرادویه"
+        ],
+        "target": [
+          "scharf",
+          "feurig"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ملایم",
+          "بی‌مزه"
+        ],
+        "target": [
+          "mild",
+          "fade"
+        ]
+      },
+      "related_words": [
+        "hotly",
+        "hotness",
+        "heat"
+      ],
+      "frequency": 97339,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "clear_0535_02__fa_de",
+      "word_id": "clear_0535",
+      "sense_id": "clear_0535_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "پاک کردن",
+      "target_word": "räumen",
+      "phonetic": "/pɑk kærdæn/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Abstract Concepts",
+      "source_definition": "چیزی را برداشتن یا فضایی را خالی کردن",
+      "target_definition": "etwas entfernen oder einen Raum leer machen",
+      "source_examples": [
+        "لطفاً میز را پاک کن.",
+        "باید جاده را پاک کنیم."
+      ],
+      "target_examples": [
+        "Räume bitte den Tisch ab.",
+        "Wir müssen die Straße räumen."
+      ],
+      "synonyms": {
+        "source": [
+          "خالی کردن",
+          "برداشتن"
+        ],
+        "target": [
+          "leeren",
+          "entfernen",
+          "freimachen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "مسدود کردن",
+          "انباشتن"
+        ],
+        "target": [
+          "blockieren",
+          "verstopfen"
+        ]
+      },
+      "related_words": [
+        "clearly",
+        "clearance",
+        "clarity"
+      ],
+      "frequency": 96753,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "needs_0536_02__fa_de",
+      "word_id": "needs_0536",
+      "sense_id": "needs_0536_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "نیازها",
+      "target_word": "Bedürfnisse",
+      "phonetic": "/niɑzhɑ/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Abstract Concepts",
+      "source_definition": "جمع 'نیاز' – ضروریات یا الزامات اولیه",
+      "target_definition": "Plural von 'Bedürfnis' – grundlegende Notwendigkeiten oder Anforderungen",
+      "source_examples": [
+        "ما باید نیازهای اساسی خود را برآورده کنیم.",
+        "نیازهای بسیاری بیش از نیازهای اندکی است."
+      ],
+      "target_examples": [
+        "Wir müssen unsere Grundbedürfnisse befriedigen.",
+        "Die Bedürfnisse der Vielen überwiegen die Bedürfnisse der Wenigen."
+      ],
+      "synonyms": {
+        "source": [
+          "الزامات",
+          "ضروریات"
+        ],
+        "target": [
+          "Anforderungen",
+          "Notwendigkeiten"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "خواسته‌ها",
+          "تمایلات"
+        ],
+        "target": [
+          "Wünsche",
+          "Begierden"
+        ]
+      },
+      "related_words": [
+        "need",
+        "needful",
+        "necessary"
+      ],
+      "frequency": 96695,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "living_0546_02__fa_de",
+      "word_id": "living_0546",
+      "sense_id": "living_0546_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "معیشت",
+      "target_word": "Lebensunterhalt",
+      "phonetic": "/mæiʃæt/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Body & Health",
+      "source_definition": "یک راه برای کسب درآمد؛ معیشت",
+      "target_definition": "eine Art, Geld zu verdienen; der Lebensunterhalt",
+      "source_examples": [
+        "او به عنوان معلم امرار معاش می‌کند.",
+        "شغل شما چیست؟"
+      ],
+      "target_examples": [
+        "Er verdient seinen Lebensunterhalt als Lehrer.",
+        "Was machst du beruflich?"
+      ],
+      "synonyms": {
+        "source": [
+          "درآمد",
+          "کار"
+        ],
+        "target": [
+          "Lebensunterhalt",
+          "Einkommen",
+          "Arbeit"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بیکاری",
+          "مرگ"
+        ],
+        "target": [
+          "Arbeitslosigkeit",
+          "Tod"
+        ]
+      },
+      "related_words": [
+        "live",
+        "life",
+        "survive"
+      ],
+      "frequency": 93864,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "lose_0547_02__fa_de",
+      "word_id": "lose_0547",
+      "sense_id": "lose_0547_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "باختن",
+      "target_word": "verlieren",
+      "phonetic": "/bɑxtæn/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "نبردن در یک بازی یا مسابقه",
+      "target_definition": "ein Spiel oder einen Wettbewerb nicht gewinnen",
+      "source_examples": [
+        "تیم ما مسابقه را باخت.",
+        "او از باختن متنفر است."
+      ],
+      "target_examples": [
+        "Unser Team hat das Spiel verloren.",
+        "Er hasst es zu verlieren."
+      ],
+      "synonyms": {
+        "source": [
+          "شکست خوردن",
+          "باختن"
+        ],
+        "target": [
+          "verlieren",
+          "unterliegen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "برنده شدن",
+          "پیروز شدن"
+        ],
+        "target": [
+          "gewinnen",
+          "siegen"
+        ]
+      },
+      "related_words": [
+        "loser",
+        "loss",
+        "lost"
+      ],
+      "frequency": 93066,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "cause_0550_02__fa_de",
+      "word_id": "cause_0550",
+      "sense_id": "cause_0550_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "علت",
+      "target_word": "Ursache",
+      "phonetic": "/ellæt/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Abstract Concepts",
+      "source_definition": "دلیل اینکه چیزی اتفاق می‌افتد؛ یک انگیزه یا اصل",
+      "target_definition": "der Grund, warum etwas geschieht; ein Motiv oder ein Prinzip",
+      "source_examples": [
+        "ما علت آتش‌سوزی را نمی‌دانیم.",
+        "او برای یک هدف خوب جنگید."
+      ],
+      "target_examples": [
+        "Wir kennen die Ursache des Feuers nicht.",
+        "Er kämpfte für eine gute Sache."
+      ],
+      "synonyms": {
+        "source": [
+          "دلیل",
+          "ریشه"
+        ],
+        "target": [
+          "Grund",
+          "Ursache",
+          "Quelle"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "نتیجه",
+          "اثر"
+        ],
+        "target": [
+          "Ergebnis",
+          "Wirkung"
+        ]
+      },
+      "related_words": [
+        "causal",
+        "causation",
+        "because"
+      ],
+      "frequency": 91820,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "king_0554_02__fa_de",
+      "word_id": "king_0554",
+      "sense_id": "king_0554_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "شاه",
+      "target_word": "König",
+      "phonetic": "/ʃɑh/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "People & Relationships",
+      "source_definition": "مهمترین مهره در شطرنج",
+      "target_definition": "die wichtigste Figur beim Schach",
+      "source_examples": [
+        "در شطرنج باید از شاه خود محافظت کنی."
+      ],
+      "target_examples": [
+        "Du musst deinen König beim Schach schützen."
+      ],
+      "synonyms": {
+        "source": [
+          "شاه",
+          "مهره"
+        ],
+        "target": [
+          "König",
+          "Figur"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "سرباز",
+          "وزیر"
+        ],
+        "target": [
+          "Bauer",
+          "Dame"
+        ]
+      },
+      "related_words": [
+        "kingdom",
+        "kingly",
+        "royal"
+      ],
+      "frequency": 90167,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "running_0555_02__fa_de",
+      "word_id": "running_0555",
+      "sense_id": "running_0555_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "دویدن",
+      "target_word": "Laufen",
+      "phonetic": "/dævidæn/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "عمل یا ورزش دویدن",
+      "target_definition": "die Handlung oder der Sport des Laufens",
+      "source_examples": [
+        "دویدن برای سلامتی مفید است."
+      ],
+      "target_examples": [
+        "Laufen ist gut für die Gesundheit."
+      ],
+      "synonyms": {
+        "source": [
+          "آهسته دویدن",
+          "دوی سرعت"
+        ],
+        "target": [
+          "Joggen",
+          "Sprint"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "راه رفتن",
+          "بی‌تحرکی"
+        ],
+        "target": [
+          "Gehen",
+          "Untätigkeit"
+        ]
+      },
+      "related_words": [
+        "run",
+        "runner",
+        "runway"
+      ],
+      "frequency": 89284,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "sort_0558_02__fa_de",
+      "word_id": "sort_0558",
+      "sense_id": "sort_0558_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "مرتب کردن",
+      "target_word": "sortieren",
+      "phonetic": "/mærætæb kærdæn/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Abstract Concepts",
+      "source_definition": "چیدن یا طبقه‌بندی اشیاء در دسته‌ها",
+      "target_definition": "Gegenstände in Kategorien ordnen oder einteilen",
+      "source_examples": [
+        "لطفاً لباس‌ها را بر اساس رنگ مرتب کن."
+      ],
+      "target_examples": [
+        "Bitte sortiere die Kleidung nach Farben."
+      ],
+      "synonyms": {
+        "source": [
+          "طبقه‌بندی کردن",
+          "چیدن"
+        ],
+        "target": [
+          "kategorisieren",
+          "ordnen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "مخلوط کردن",
+          "به هم ریختن"
+        ],
+        "target": [
+          "mischen",
+          "durcheinander bringen"
+        ]
+      },
+      "related_words": [
+        "sorter",
+        "sorting",
+        "assort"
+      ],
+      "frequency": 88633,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "white_0564_02__fa_de",
+      "word_id": "white_0564",
+      "sense_id": "white_0564_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "سفید",
+      "target_word": "Weiß",
+      "phonetic": "/sefiːd/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Colors & Shapes",
+      "source_definition": "رنگ سفید",
+      "target_definition": "die Farbe Weiß",
+      "source_examples": [
+        "من سفید را به سیاه ترجیح می‌دهم."
+      ],
+      "target_examples": [
+        "Ich bevorzuge Weiß gegenüber Schwarz."
+      ],
+      "synonyms": {
+        "source": [
+          "سفیدی"
+        ],
+        "target": [
+          "Weiße"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "سیاهی"
+        ],
+        "target": [
+          "Schwarz"
+        ]
+      },
+      "related_words": [
+        "whiteness",
+        "whiten",
+        "whitewash"
+      ],
+      "frequency": 87357,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "alright_0566_02__fa_de",
+      "word_id": "alright_0566",
+      "sense_id": "alright_0566_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "خوب",
+      "target_word": "in Ordnung",
+      "phonetic": "/xub/",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Grammar & Function Words",
+      "source_definition": "در وضعیت رضایت‌بخش",
+      "target_definition": "in einem zufriedenstellenden Zustand",
+      "source_examples": [
+        "حالا حالم خوب است."
+      ],
+      "target_examples": [
+        "Ich fühle mich jetzt in Ordnung."
+      ],
+      "synonyms": {
+        "source": [
+          "خوب",
+          "سالم"
+        ],
+        "target": [
+          "gut",
+          "wohl"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بد",
+          "ناخوش"
+        ],
+        "target": [
+          "schlecht",
+          "krank"
+        ]
+      },
+      "related_words": [
+        "all right",
+        "okay",
+        "fine"
+      ],
+      "frequency": 86894,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "sick_0567_02__fa_de",
+      "word_id": "sick_0567",
+      "sense_id": "sick_0567_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "خسته",
+      "target_word": "leid",
+      "phonetic": "/xæste/, /dælzæde/",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Body & Health",
+      "source_definition": "خسته از چیزی؛ احساس بیزاری شدید",
+      "target_definition": "etwas leid sein; starke Abneigung empfinden",
+      "source_examples": [
+        "از این هوا خسته شده‌ام.",
+        "از خوردن همان غذا خسته شده است."
+      ],
+      "target_examples": [
+        "Ich habe dieses Wetter satt.",
+        "Er hat es satt, dasselbe Essen zu essen."
+      ],
+      "synonyms": {
+        "source": [
+          "خسته",
+          "بیزار"
+        ],
+        "target": [
+          "leid",
+          "überdrüssig"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "مشتاق",
+          "دوست‌دار"
+        ],
+        "target": [
+          "begeistert",
+          "liebend"
+        ]
+      },
+      "related_words": [
+        "sickness",
+        "sickly",
+        "sickening"
+      ],
+      "frequency": 86304,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "safe_0571_02__fa_de",
+      "word_id": "safe_0571",
+      "sense_id": "safe_0571_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "گاوصندوق",
+      "target_word": "Safe",
+      "phonetic": "/ɡɑv sænduɣ/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Abstract Concepts",
+      "source_definition": "یک جعبه فلزی محکم برای نگهداری اشیاء با ارزش",
+      "target_definition": "ein starker Metallkasten zur Aufbewahrung von Wertgegenständen",
+      "source_examples": [
+        "او جواهرات را در گاوصندوق گذاشت."
+      ],
+      "target_examples": [
+        "Er legte den Schmuck in den Safe."
+      ],
+      "synonyms": {
+        "source": [
+          "گاوصندوق",
+          "خزانه"
+        ],
+        "target": [
+          "Tresor",
+          "Geldschrank"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "جعبه باز",
+          "ظرف"
+        ],
+        "target": [
+          "offene Box",
+          "Behälter"
+        ]
+      },
+      "related_words": [
+        "safely",
+        "safety",
+        "safeguard"
+      ],
+      "frequency": 85940,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "poor_0573_02__fa_de",
+      "word_id": "poor_0573",
+      "sense_id": "poor_0573_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "ضعیف",
+      "target_word": "schlecht",
+      "phonetic": "/zæ'if/, /nɑmærɣub/",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Abstract Concepts",
+      "source_definition": "در کیفیت خوب نیست؛ پایین‌تر از استاندارد",
+      "target_definition": "nicht gut in der Qualität; unter dem Standard",
+      "source_examples": [
+        "غذا ضعیف بود.",
+        "او ضعف بینایی دارد."
+      ],
+      "target_examples": [
+        "Das Essen war schlecht.",
+        "Er hat eine schlechte Sehkraft."
+      ],
+      "synonyms": {
+        "source": [
+          "نامرغوب",
+          "ناقص"
+        ],
+        "target": [
+          "minderwertig",
+          "unzureichend"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "خوب",
+          "عالی"
+        ],
+        "target": [
+          "gut",
+          "ausgezeichnet"
+        ]
+      },
+      "related_words": [
+        "poverty",
+        "poorly",
+        "poorness"
+      ],
+      "frequency": 85630,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "ass_0574_01__fa_de",
+      "word_id": "ass_0574",
+      "sense_id": "ass_0574_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "الاغ",
+      "target_word": "Esel",
+      "phonetic": "/olɑɣ/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Animals & Environment",
+      "source_definition": "الاغ (حیوان)",
+      "target_definition": "ein Esel (Tier)",
+      "source_examples": [
+        "کشاورز یک الاغ دارد.",
+        "الاغ‌ها حیوانات مفیدی هستند."
+      ],
+      "target_examples": [
+        "Der Bauer besitzt einen Esel.",
+        "Esel sind nützliche Tiere."
+      ],
+      "synonyms": {
+        "source": [
+          "الاغ",
+          "قاطر"
+        ],
+        "target": [
+          "Esel",
+          "Maultier"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "اسب",
+          "نریان"
+        ],
+        "target": [
+          "Pferd",
+          "Hengst"
+        ]
+      },
+      "related_words": [
+        "donkey",
+        "jackass",
+        "asshole"
+      ],
+      "frequency": 85445,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "ass_0574_02__fa_de",
+      "word_id": "ass_0574",
+      "sense_id": "ass_0574_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "الاغ (عامیانه)",
+      "target_word": "Arsch",
+      "phonetic": "/olɑɣ/",
+      "part_of_speech": "noun (vulgar)",
+      "level": "A2",
+      "topic": "Animals & Environment",
+      "source_definition": "یک آدم احمق؛ همچنین عامیانه برای باسن (مبتذل)",
+      "target_definition": "eine dumme Person; auch umgangssprachlich für Gesäß (vulgär)",
+      "source_examples": [
+        "اینقدر الاغ نباش.",
+        "روی باسنش افتاد."
+      ],
+      "target_examples": [
+        "Sei nicht so ein Arsch.",
+        "Er fiel auf den Arsch."
+      ],
+      "synonyms": {
+        "source": [
+          "احمق",
+          "کون"
+        ],
+        "target": [
+          "Idiot",
+          "Dummkopf",
+          "Arsch"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "نابغه",
+          "آدم باهوش"
+        ],
+        "target": [
+          "Genie",
+          "kluge Person"
+        ]
+      },
+      "related_words": [
+        "donkey",
+        "jackass",
+        "asshole"
+      ],
+      "frequency": 85445,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "shoot_0575_02__fa_de",
+      "word_id": "shoot_0575",
+      "sense_id": "shoot_0575_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "عکس گرفتن",
+      "target_word": "aufnehmen",
+      "phonetic": "/æks ɡereftæn/, /film ɡereftæn/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "عکس‌برداری یا فیلم‌برداری کردن",
+      "target_definition": "etwas fotografieren oder filmen",
+      "source_examples": [
+        "ما در حال فیلم‌برداری هستیم.",
+        "من چند عکس از منظره گرفتم."
+      ],
+      "target_examples": [
+        "Wir drehen ein Video.",
+        "Ich habe einige Bilder von der Landschaft aufgenommen."
+      ],
+      "synonyms": {
+        "source": [
+          "عکس گرفتن",
+          "فیلم گرفتن"
+        ],
+        "target": [
+          "fotografieren",
+          "filmen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "پاک کردن",
+          "حذف کردن"
+        ],
+        "target": [
+          "löschen",
+          "entfernen"
+        ]
+      },
+      "related_words": [
+        "shot",
+        "shooter",
+        "shooting"
+      ],
+      "frequency": 84975,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "shoot_0575_03__fa_de",
+      "word_id": "shoot_0575",
+      "sense_id": "shoot_0575_03",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "جوانه",
+      "target_word": "Trieb",
+      "phonetic": "/dʒævane/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "یک رشد جدید روی گیاه",
+      "target_definition": "ein neuer Trieb an einer Pflanze",
+      "source_examples": [
+        "گیاه جوانه‌های جدید دارد."
+      ],
+      "target_examples": [
+        "Die Pflanze hat neue Triebe."
+      ],
+      "synonyms": {
+        "source": [
+          "جوانه",
+          "غنچه"
+        ],
+        "target": [
+          "Spross",
+          "Knospe"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ریشه",
+          "پژمرده"
+        ],
+        "target": [
+          "Wurzel",
+          "welk"
+        ]
+      },
+      "related_words": [
+        "shot",
+        "shooter",
+        "shooting"
+      ],
+      "frequency": 84975,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "serious_0578_02__fa_de",
+      "word_id": "serious_0578",
+      "sense_id": "serious_0578_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "جدی",
+      "target_word": "schwerwiegend",
+      "phonetic": "/jeddi/, /ʃædid/",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Abstract Concepts",
+      "source_definition": "مهم، با اهمیت یا شدید",
+      "target_definition": "bedeutsam, wichtig oder schwerwiegend",
+      "source_examples": [
+        "او یک بیماری جدی دارد.",
+        "باید یک گفتگوی جدی داشته باشیم."
+      ],
+      "target_examples": [
+        "Er hat eine ernsthafte Krankheit.",
+        "Wir müssen ein ernstes Gespräch führen."
+      ],
+      "synonyms": {
+        "source": [
+          "شدید",
+          "بحرانی"
+        ],
+        "target": [
+          "schwer",
+          "kritisch"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "کوچک",
+          "بی‌اهمیت"
+        ],
+        "target": [
+          "geringfügig",
+          "unbedeutend"
+        ]
+      },
+      "related_words": [
+        "seriously",
+        "seriousness",
+        "earnest"
+      ],
+      "frequency": 84813,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "red_0580_02__fa_de",
+      "word_id": "red_0580",
+      "sense_id": "red_0580_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "قرمز",
+      "target_word": "Rot",
+      "phonetic": "/ɡermez/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Colors & Shapes",
+      "source_definition": "رنگ قرمز",
+      "target_definition": "die Farbe Rot",
+      "source_examples": [
+        "قرمز رنگ مورد علاقه من است."
+      ],
+      "target_examples": [
+        "Rot ist meine Lieblingsfarbe."
+      ],
+      "synonyms": {
+        "source": [
+          "سرخ"
+        ],
+        "target": [
+          "Karmin"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "سبز",
+          "آبی"
+        ],
+        "target": [
+          "Grün",
+          "Blau"
+        ]
+      },
+      "related_words": [
+        "reddish",
+        "redness",
+        "blood-red"
+      ],
+      "frequency": 84035,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "touch_0582_02__fa_de",
+      "word_id": "touch_0582",
+      "sense_id": "touch_0582_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "حس لامسه",
+      "target_word": "Tastsinn",
+      "phonetic": "/hes lɑmse/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "حسی که با آن چیزها را حس می‌کنی",
+      "target_definition": "der Sinn, mit dem man Dinge fühlt",
+      "source_examples": [
+        "لمس پارچه نرم است."
+      ],
+      "target_examples": [
+        "Die Berührung des Stoffes ist weich."
+      ],
+      "synonyms": {
+        "source": [
+          "احساس",
+          "تماس"
+        ],
+        "target": [
+          "Tastgefühl",
+          "Kontakt"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بینایی",
+          "شنوایی"
+        ],
+        "target": [
+          "Sehen",
+          "Hören"
+        ]
+      },
+      "related_words": [
+        "touchy",
+        "untouched",
+        "touching"
+      ],
+      "frequency": 83756,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "earth_0583_02__fa_de",
+      "word_id": "earth_0583",
+      "sense_id": "earth_0583_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "خاک",
+      "target_word": "Erde",
+      "phonetic": "/xɑk/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Weather & Nature",
+      "source_definition": "خاک یا زمین",
+      "target_definition": "der Boden oder die Erde",
+      "source_examples": [
+        "باید دانه‌ها را در خاک بکاریم.",
+        "خاک قهوه‌ای تیره است."
+      ],
+      "target_examples": [
+        "Wir müssen die Samen in die Erde pflanzen.",
+        "Die Erde ist dunkelbraun."
+      ],
+      "synonyms": {
+        "source": [
+          "خاک",
+          "زمین"
+        ],
+        "target": [
+          "Boden",
+          "Erde"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "هوا",
+          "آب"
+        ],
+        "target": [
+          "Luft",
+          "Wasser"
+        ]
+      },
+      "related_words": [
+        "earthly",
+        "earthquake",
+        "earthen"
+      ],
+      "frequency": 83210,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "company_0586_02__fa_de",
+      "word_id": "company_0586",
+      "sense_id": "company_0586_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "هم‌نشینی",
+      "target_word": "Gesellschaft",
+      "phonetic": "/hæmneʃini/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Work & Career",
+      "source_definition": "حالت بودن با شخص دیگر؛ هم‌نشینی",
+      "target_definition": "der Zustand des Beisammenseins mit einer anderen Person; Gesellschaft",
+      "source_examples": [
+        "از هم‌نشینی شما لذت می‌برم.",
+        "او هم‌نشین خوبی است."
+      ],
+      "target_examples": [
+        "Ich genieße deine Gesellschaft.",
+        "Er ist eine gute Gesellschaft."
+      ],
+      "synonyms": {
+        "source": [
+          "همراهی",
+          "رفاقت"
+        ],
+        "target": [
+          "Gesellschaft",
+          "Begleitung"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "تنهایی",
+          "انزوا"
+        ],
+        "target": [
+          "Einsamkeit",
+          "Alleinsein"
+        ]
+      },
+      "related_words": [
+        "companion",
+        "accompany",
+        "corporate"
+      ],
+      "frequency": 82284,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "past_0587_03__fa_de",
+      "word_id": "past_0587",
+      "sense_id": "past_0587_03",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "گذشته",
+      "target_word": "vergangen",
+      "phonetic": "/ɡozaʃte/",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Time & Calendar",
+      "source_definition": "گذشته در زمان",
+      "target_definition": "zeitlich vergangen",
+      "source_examples": [
+        "رویدادهای گذشته تاریخ هستند."
+      ],
+      "target_examples": [
+        "Vergangene Ereignisse sind Geschichte."
+      ],
+      "synonyms": {
+        "source": [
+          "قبلی",
+          "سابق"
+        ],
+        "target": [
+          "früher",
+          "ehemalig"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "آینده",
+          "حال"
+        ],
+        "target": [
+          "zukünftig",
+          "gegenwärtig"
+        ]
+      },
+      "related_words": [
+        "pastime",
+        "pastoral",
+        "historical"
+      ],
+      "frequency": 81831,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "bitch_0590_01__fa_de",
+      "word_id": "bitch_0590",
+      "sense_id": "bitch_0590_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "سگ ماده",
+      "target_word": "Hündin",
+      "phonetic": "/sæg mɑde/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Animals & Environment",
+      "source_definition": "سگ ماده یا روباه ماده",
+      "target_definition": "eine Hündin oder Fähe (weiblicher Fuchs)",
+      "source_examples": [
+        "سگ ماده توله‌هایی به دنیا آورد.",
+        "سگ ماده، سگ مونث است."
+      ],
+      "target_examples": [
+        "Die Hündin hat Welpen geboren.",
+        "Eine Hündin ist ein weiblicher Hund."
+      ],
+      "synonyms": {
+        "source": [
+          "سگ ماده"
+        ],
+        "target": [
+          "Hündin"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "سگ نر"
+        ],
+        "target": [
+          "Rüde"
+        ]
+      },
+      "related_words": [
+        "bitchy",
+        "bitching",
+        "son of a bitch"
+      ],
+      "frequency": 81395,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "sighs_0593_01__fa_de",
+      "word_id": "sighs_0593",
+      "sense_id": "sighs_0593_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "آه می‌کشد",
+      "target_word": "seufzt",
+      "phonetic": "/ɑh mi kæʃæd/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Communication",
+      "source_definition": "سوم شخص مفرد 'آه کشیدن' – یک نفس بلند بیرون می‌دهد تا احساسات را نشان دهد",
+      "target_definition": "dritte Person Singular von 'seufzen' – einen langen Atemzug ausstoßen, um Emotionen zu zeigen",
+      "source_examples": [
+        "او وقتی خسته است آه می‌کشد.",
+        "او با آسودگی آه می‌کشد."
+      ],
+      "target_examples": [
+        "Sie seufzt, wenn sie müde ist.",
+        "Er seufzt erleichtert."
+      ],
+      "synonyms": {
+        "source": [
+          "ناله کردن",
+          "آه کشیدن"
+        ],
+        "target": [
+          "ächzen",
+          "stöhnen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "خندیدن",
+          "لبخند زدن"
+        ],
+        "target": [
+          "lachen",
+          "lächeln"
+        ]
+      },
+      "related_words": [
+        "sigh",
+        "sighing",
+        "groan"
+      ],
+      "frequency": 80364,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "sighs_0593_02__fa_de",
+      "word_id": "sighs_0593",
+      "sense_id": "sighs_0593_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "آه‌ها",
+      "target_word": "Seufzer",
+      "phonetic": "/ɑh hɑ/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Communication",
+      "source_definition": "جمع آه – نفس‌های بلند قابل شنیدن",
+      "target_definition": "Plural von Seufzer – hörbare lange Atemzüge",
+      "source_examples": [
+        "ما می‌توانستیم آه‌های ناامیدی او را بشنویم."
+      ],
+      "target_examples": [
+        "Wir konnten ihre enttäuschten Seufzer hören."
+      ],
+      "synonyms": {
+        "source": [
+          "ناله‌ها",
+          "آه‌ها"
+        ],
+        "target": [
+          "Stöhnen",
+          "Ächzen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "خنده‌ها",
+          "تشویق"
+        ],
+        "target": [
+          "Lachen",
+          "Jubel"
+        ]
+      },
+      "related_words": [
+        "sigh",
+        "sighing",
+        "groan"
+      ],
+      "frequency": 80364,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "top_0599_02__fa_de",
+      "word_id": "top_0599",
+      "sense_id": "top_0599_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "بالاتنه",
+      "target_word": "Oberteil",
+      "phonetic": "/bɑlɑtæne/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Prepositions & Directions",
+      "source_definition": "یک لباس که روی بالاتنه پوشیده می‌شود",
+      "target_definition": "ein Kleidungsstück, das am Oberkörper getragen wird",
+      "source_examples": [
+        "او یک بالاتنه قرمز پوشیده بود.",
+        "باید یک بالاتنه جدید بخرم."
+      ],
+      "target_examples": [
+        "Sie trug ein rotes Oberteil.",
+        "Ich muss ein neues Oberteil kaufen."
+      ],
+      "synonyms": {
+        "source": [
+          "بلوز",
+          "پیراهن"
+        ],
+        "target": [
+          "Bluse",
+          "Hemd"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "پایین تنه",
+          "شلوار"
+        ],
+        "target": [
+          "Unterteil",
+          "Hose"
+        ]
+      },
+      "related_words": [
+        "topless",
+        "topping",
+        "topmost"
+      ],
+      "frequency": 79575,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "top_0599_03__fa_de",
+      "word_id": "top_0599",
+      "sense_id": "top_0599_03",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "برتر",
+      "target_word": "oberste",
+      "phonetic": "/bærætær/, /bɑlɑtærin/",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Prepositions & Directions",
+      "source_definition": "بالاترین رتبه یا اهمیت",
+      "target_definition": "höchsten Ranges oder größter Bedeutung",
+      "source_examples": [
+        "او یک دانش‌آموز برتر است.",
+        "ما به کیفیت برتر نیاز داریم."
+      ],
+      "target_examples": [
+        "Sie ist eine der besten Schülerinnen.",
+        "Wir brauchen Spitzenqualität."
+      ],
+      "synonyms": {
+        "source": [
+          "پیشرو",
+          "اصلی"
+        ],
+        "target": [
+          "führend",
+          "oberst"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "پایین‌ترین",
+          "ضعیف‌ترین"
+        ],
+        "target": [
+          "unterste",
+          "niedrigste"
+        ]
+      },
+      "related_words": [
+        "topless",
+        "topping",
+        "topmost"
+      ],
+      "frequency": 79575,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "win_0600_02__fa_de",
+      "word_id": "win_0600",
+      "sense_id": "win_0600_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "پیروزی",
+      "target_word": "Sieg",
+      "phonetic": "/piruzi/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "یک پیروزی یا موفقیت",
+      "target_definition": "ein Sieg oder Erfolg",
+      "source_examples": [
+        "این یک پیروزی عالی بود.",
+        "ما پیروزی خود را جشن گرفتیم."
+      ],
+      "target_examples": [
+        "Das war ein großartiger Sieg.",
+        "Wir feierten unseren Sieg."
+      ],
+      "synonyms": {
+        "source": [
+          "پیروزی",
+          "موفقیت"
+        ],
+        "target": [
+          "Sieg",
+          "Erfolg"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "شکست",
+          "باخت"
+        ],
+        "target": [
+          "Niederlage",
+          "Verlust"
+        ]
+      },
+      "related_words": [
+        "winner",
+        "winning",
+        "victory"
+      ],
+      "frequency": 79112,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "jack_0610_01__fa_de",
+      "word_id": "jack_0610",
+      "sense_id": "jack_0610_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "جک",
+      "target_word": "Wagenheber",
+      "phonetic": "/dʒæk/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Materials & Objects",
+      "source_definition": "وسیله‌ای برای بلند کردن اشیاء سنگین، مانند ماشین",
+      "target_definition": "ein Gerät zum Heben schwerer Gegenstände, z.B. ein Auto",
+      "source_examples": [
+        "او از جک برای تعویض لاستیک استفاده کرد.",
+        "جک به راحتی ماشین را بلند کرد."
+      ],
+      "target_examples": [
+        "Er benutzte einen Wagenheber, um den Reifen zu wechseln.",
+        "Der Wagenheber hob das Auto leicht an."
+      ],
+      "synonyms": {
+        "source": [
+          "بالابر"
+        ],
+        "target": [
+          "Hebevorrichtung"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "پایین‌بر"
+        ],
+        "target": [
+          "Senkvorrichtung"
+        ]
+      },
+      "related_words": [
+        "jack up",
+        "jackknife",
+        "lift"
+      ],
+      "frequency": 77644,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "murder_0622_02__fa_de",
+      "word_id": "murder_0622",
+      "sense_id": "murder_0622_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "قتل کردن",
+      "target_word": "ermorden",
+      "phonetic": "/ɣætl kærdæn/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Politics & Society",
+      "source_definition": "کسی را عمداً کشتن",
+      "target_definition": "jemanden absichtlich töten",
+      "source_examples": [
+        "او توسط برادر خود کشته شد.",
+        "قاتل قربانی خود را کشت."
+      ],
+      "target_examples": [
+        "Er wurde von seinem eigenen Bruder ermordet.",
+        "Der Mörder tötete sein Opfer."
+      ],
+      "synonyms": {
+        "source": [
+          "کشتن",
+          "ترور کردن"
+        ],
+        "target": [
+          "töten",
+          "ermorden",
+          "umbringen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "نجات دادن",
+          "محافظت کردن"
+        ],
+        "target": [
+          "retten",
+          "schützen"
+        ]
+      },
+      "related_words": [
+        "murderer",
+        "murderous",
+        "kill"
+      ],
+      "frequency": 75724,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "lie_0624_02__fa_de",
+      "word_id": "lie_0624",
+      "sense_id": "lie_0624_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "دروغ گفتن",
+      "target_word": "lügen",
+      "phonetic": "/doruɣ ɡoftæn/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "چیزی گفتن که درست نیست",
+      "target_definition": "etwas sagen, das nicht wahr ist",
+      "source_examples": [
+        "او در مورد سنش دروغ گفت.",
+        "به من دروغ نگو."
+      ],
+      "target_examples": [
+        "Sie log über ihr Alter.",
+        "Lüg mich nicht an."
+      ],
+      "synonyms": {
+        "source": [
+          "دروغ گفتن",
+          "فریب دادن"
+        ],
+        "target": [
+          "lügen",
+          "täuschen",
+          "belügen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "راست گفتن",
+          "اعتراف کردن"
+        ],
+        "target": [
+          "die Wahrheit sagen",
+          "gestehen"
+        ]
+      },
+      "related_words": [
+        "liar",
+        "lying",
+        "truth"
+      ],
+      "frequency": 75492,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "sense_0632_02__fa_de",
+      "word_id": "sense_0632",
+      "sense_id": "sense_0632_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "احساس",
+      "target_word": "Gefühl",
+      "phonetic": "/ehsɑs/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Body & Health",
+      "source_definition": "احساس یا درک چیزی",
+      "target_definition": "ein Gefühl oder Verständnis für etwas",
+      "source_examples": [
+        "احساس از دست دادن دارم.",
+        "او حس جهت‌یابی ندارد."
+      ],
+      "target_examples": [
+        "Ich habe ein Gefühl des Verlustes.",
+        "Er hat keinen Orientierungssinn."
+      ],
+      "synonyms": {
+        "source": [
+          "احساس",
+          "تصور"
+        ],
+        "target": [
+          "Gefühl",
+          "Eindruck",
+          "Ahnung"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بی‌معنی",
+          "سردرگمی"
+        ],
+        "target": [
+          "Unsinn",
+          "Verwirrung"
+        ]
+      },
+      "related_words": [
+        "sensible",
+        "sensitive",
+        "sensory"
+      ],
+      "frequency": 73637,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

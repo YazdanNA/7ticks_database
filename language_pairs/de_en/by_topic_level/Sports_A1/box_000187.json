@@ -1,0 +1,172 @@
+{
+  "box_id": "box_000187",
+  "title": "Sports A1",
+  "language_pair": "de_en",
+  "category": "by_topic_level",
+  "level": "A1",
+  "topic": "Sports",
+  "part_number": 1,
+  "card_count": 3,
+  "created_at": "2026-06-21T10:39:58.236663+00:00",
+  "cards": [
+    {
+      "card_id": "race_1174_01__de_en",
+      "word_id": "race_1174",
+      "sense_id": "race_1174_01",
+      "source_language": "de",
+      "target_language": "en",
+      "source_word": "Rennen",
+      "target_word": "race",
+      "phonetic": "/ˈʁɛnən/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Sports",
+      "source_definition": "ein Wettbewerb der Geschwindigkeit",
+      "target_definition": "a competition of speed",
+      "source_examples": [
+        "Er gewann das Rennen."
+      ],
+      "target_examples": [
+        "He won the race."
+      ],
+      "synonyms": {
+        "source": [
+          "Wettkampf",
+          "Wettrennen"
+        ],
+        "target": [
+          "contest",
+          "competition"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Spaziergang",
+          "Gehen"
+        ],
+        "target": [
+          "walk",
+          "stroll"
+        ]
+      },
+      "related_words": [
+        "racer",
+        "racing",
+        "competition"
+      ],
+      "frequency": 33324,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "race_1174_02__de_en",
+      "word_id": "race_1174",
+      "sense_id": "race_1174_02",
+      "source_language": "de",
+      "target_language": "en",
+      "source_word": "Rasse",
+      "target_word": "race",
+      "phonetic": "/ˈʁasə/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Sports",
+      "source_definition": "eine Gruppe von Menschen mit gemeinsamen körperlichen Merkmalen (Ethnie)",
+      "target_definition": "a group of people sharing common physical characteristics (ethnicity)",
+      "source_examples": [
+        "Menschen aller Rassen sind willkommen."
+      ],
+      "target_examples": [
+        "People of all races are welcome."
+      ],
+      "synonyms": {
+        "source": [
+          "Ethnie",
+          "Herkunft"
+        ],
+        "target": [
+          "ethnicity",
+          "origin"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Einzelperson",
+          "Mensch"
+        ],
+        "target": [
+          "individual",
+          "person"
+        ]
+      },
+      "related_words": [
+        "racer",
+        "racing",
+        "competition"
+      ],
+      "frequency": 33324,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "race_1174_03__de_en",
+      "word_id": "race_1174",
+      "sense_id": "race_1174_03",
+      "source_language": "de",
+      "target_language": "en",
+      "source_word": "rennen",
+      "target_word": "race",
+      "phonetic": "/ˈʁɛnən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Sports",
+      "source_definition": "an einem Rennen teilnehmen; sich schnell bewegen",
+      "target_definition": "to compete in a race; to move swiftly",
+      "source_examples": [
+        "Sie rannten zur Ziellinie."
+      ],
+      "target_examples": [
+        "They raced to the finish line."
+      ],
+      "synonyms": {
+        "source": [
+          "wetteifern",
+          "eilen"
+        ],
+        "target": [
+          "compete",
+          "hurry"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "gehen",
+          "schlendern"
+        ],
+        "target": [
+          "walk",
+          "amble"
+        ]
+      },
+      "related_words": [
+        "racer",
+        "racing",
+        "competition"
+      ],
+      "frequency": 33324,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

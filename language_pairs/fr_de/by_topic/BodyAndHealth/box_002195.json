@@ -1,0 +1,123 @@
+{
+  "box_id": "box_002195",
+  "title": "Body & Health Part 3",
+  "language_pair": "fr_de",
+  "category": "by_topic",
+  "level": null,
+  "topic": "Body & Health",
+  "part_number": 3,
+  "card_count": 2,
+  "created_at": "2026-06-21T10:40:00.247181+00:00",
+  "cards": [
+    {
+      "card_id": "suicide_1539_01__fr_de",
+      "word_id": "suicide_1539",
+      "sense_id": "suicide_1539_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "suicide",
+      "target_word": "Selbstmord",
+      "phonetic": "/sɥi.sid/",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Body & Health",
+      "source_definition": "l'acte de se tuer volontairement",
+      "target_definition": "die Handlung, sich selbst absichtlich zu töten",
+      "source_examples": [
+        "Le suicide est un problème sérieux.",
+        "Il a tenté de se suicider."
+      ],
+      "target_examples": [
+        "Selbstmord ist ein ernstes Problem.",
+        "Er versuchte Selbstmord zu begehen."
+      ],
+      "synonyms": {
+        "source": [
+          "suicide",
+          "mort volontaire"
+        ],
+        "target": [
+          "Selbstmord",
+          "Freitod"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "survie",
+          "vie"
+        ],
+        "target": [
+          "Überleben",
+          "Leben"
+        ]
+      },
+      "related_words": [
+        "suicidal",
+        "suicidally",
+        "self-harm"
+      ],
+      "frequency": 24206,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "heads_1550_01__fr_de",
+      "word_id": "heads_1550",
+      "sense_id": "heads_1550_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "têtes",
+      "target_word": "Köpfe",
+      "phonetic": "/tɛt/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "pluriel de 'tête' – la partie supérieure du corps ; la partie avant ou supérieure de quelque chose",
+      "target_definition": "Plural von 'Kopf' – der obere Teil des Körpers; der vordere oder obere Teil von etwas",
+      "source_examples": [
+        "Les têtes se sont tournées quand elle est entrée.",
+        "Ils ont lancé une pièce et c'est tombé sur face."
+      ],
+      "target_examples": [
+        "Köpfe drehten sich, als sie eintrat.",
+        "Sie warfen eine Münze und sie landete auf Kopf."
+      ],
+      "synonyms": {
+        "source": [
+          "crânes",
+          "dessus"
+        ],
+        "target": [
+          "Schädel",
+          "Oberseiten"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "piles",
+          "pieds"
+        ],
+        "target": [
+          "Zahl",
+          "Füße"
+        ]
+      },
+      "related_words": [
+        "head",
+        "heading",
+        "leader"
+      ],
+      "frequency": 23986,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

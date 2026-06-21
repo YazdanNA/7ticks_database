@@ -1,0 +1,174 @@
+{
+  "box_id": "box_002063",
+  "title": "Materials & Objects B1",
+  "language_pair": "fa_fr",
+  "category": "by_topic_level",
+  "level": "B1",
+  "topic": "Materials & Objects",
+  "part_number": 1,
+  "card_count": 3,
+  "created_at": "2026-06-21T10:40:00.119480+00:00",
+  "cards": [
+    {
+      "card_id": "key_0860_02__fa_fr",
+      "word_id": "key_0860",
+      "sense_id": "key_0860_02",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "کلیدی",
+      "target_word": "clé",
+      "phonetic": "/kelidi/",
+      "part_of_speech": "adjective",
+      "level": "B1",
+      "topic": "Materials & Objects",
+      "source_definition": "بسیار مهم یا ضروری",
+      "target_definition": "très important ou nécessaire",
+      "source_examples": [
+        "او یک بازیکن کلیدی است.",
+        "این یک مسئله کلیدی است."
+      ],
+      "target_examples": [
+        "Il est un joueur clé.",
+        "C'est une question clé."
+      ],
+      "synonyms": {
+        "source": [
+          "حیاتی",
+          "ضروری"
+        ],
+        "target": [
+          "crucial",
+          "essentiel"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "جزئی",
+          "بی‌اهمیت"
+        ],
+        "target": [
+          "mineur",
+          "insignifiant"
+        ]
+      },
+      "related_words": [
+        "keyboard",
+        "keychain",
+        "essential"
+      ],
+      "frequency": 48732,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "stone_1360_02__fa_fr",
+      "word_id": "stone_1360",
+      "sense_id": "stone_1360_02",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "سنگ زدن",
+      "target_word": "lapider",
+      "phonetic": "/sæng zædæn/",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Materials & Objects",
+      "source_definition": "به سوی کسی یا چیزی سنگ پرتاب کردن",
+      "target_definition": "lancer des pierres sur quelqu'un ou quelque chose",
+      "source_examples": [
+        "آنها به مجسمه سنگ زدند."
+      ],
+      "target_examples": [
+        "Ils ont lapidé la statue."
+      ],
+      "synonyms": {
+        "source": [
+          "پرتاب سنگ",
+          "انداختن"
+        ],
+        "target": [
+          "lapider",
+          "jeter"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "محافظت کردن",
+          "پناه دادن"
+        ],
+        "target": [
+          "protéger",
+          "abriter"
+        ]
+      },
+      "related_words": [
+        "stone wall",
+        "gemstone",
+        "rock"
+      ],
+      "frequency": 28548,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "knife_1366_02__fa_fr",
+      "word_id": "knife_1366",
+      "sense_id": "knife_1366_02",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "چاقو زدن",
+      "target_word": "poignarder",
+      "phonetic": "/tʃɒɣu zædæn/",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Materials & Objects",
+      "source_definition": "با چاقو زدن یا بریدن کسی",
+      "target_definition": "poignarder ou couper quelqu'un avec un couteau",
+      "source_examples": [
+        "او در خیابان با چاقو زده شد."
+      ],
+      "target_examples": [
+        "Il a été poignardé dans la rue."
+      ],
+      "synonyms": {
+        "source": [
+          "زدن با چاقو",
+          "بریدن"
+        ],
+        "target": [
+          "poignarder",
+          "taillader"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بستن زخم",
+          "درمان کردن"
+        ],
+        "target": [
+          "bander",
+          "guérir"
+        ]
+      },
+      "related_words": [
+        "knives",
+        "cut",
+        "blade"
+      ],
+      "frequency": 28455,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

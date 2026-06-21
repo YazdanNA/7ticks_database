@@ -1,0 +1,1543 @@
+{
+  "box_id": "box_002260",
+  "title": "Shopping & Money A1",
+  "language_pair": "fr_de",
+  "category": "by_topic_level",
+  "level": "A1",
+  "topic": "Shopping & Money",
+  "part_number": 1,
+  "card_count": 28,
+  "created_at": "2026-06-21T10:40:00.307451+00:00",
+  "cards": [
+    {
+      "card_id": "money_0178_01__fr_de",
+      "word_id": "money_0178",
+      "sense_id": "money_0178_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "argent",
+      "target_word": "Geld",
+      "phonetic": "/aʁ.ʒɑ̃/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "un moyen d'échange; pièces et billets",
+      "target_definition": "ein Tauschmittel; Münzen und Banknoten",
+      "source_examples": [
+        "Je n'ai pas d'argent.",
+        "L'argent est important."
+      ],
+      "target_examples": [
+        "Ich habe kein Geld.",
+        "Geld ist wichtig."
+      ],
+      "synonyms": {
+        "source": [
+          "argent",
+          "devise",
+          "fonds"
+        ],
+        "target": [
+          "Geld",
+          "Bargeld",
+          "Mittel"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "pauvreté",
+          "dette"
+        ],
+        "target": [
+          "Armut",
+          "Schulden"
+        ]
+      },
+      "related_words": [
+        "monetary",
+        "financial",
+        "cash"
+      ],
+      "frequency": 370857,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "pay_0373_01__fr_de",
+      "word_id": "pay_0373",
+      "sense_id": "pay_0373_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "payer",
+      "target_word": "zahlen",
+      "phonetic": "/pɛ.je/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "donner de l'argent en échange de biens ou de services",
+      "target_definition": "Geld im Austausch für Waren oder Dienstleistungen geben",
+      "source_examples": [
+        "J'ai payé le café.",
+        "Combien as-tu payé ?"
+      ],
+      "target_examples": [
+        "Ich habe den Kaffee bezahlt.",
+        "Wie viel hast du bezahlt?"
+      ],
+      "synonyms": {
+        "source": [
+          "payer",
+          "régler"
+        ],
+        "target": [
+          "bezahlen",
+          "ausgeben"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "recevoir",
+          "devoir"
+        ],
+        "target": [
+          "erhalten",
+          "schulden"
+        ]
+      },
+      "related_words": [
+        "payment",
+        "paid",
+        "salary"
+      ],
+      "frequency": 148904,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "buy_0489_01__fr_de",
+      "word_id": "buy_0489",
+      "sense_id": "buy_0489_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "acheter",
+      "target_word": "kaufen",
+      "phonetic": "/aʃ.te/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "obtenir quelque chose en échange d'argent",
+      "target_definition": "etwas im Austausch gegen Geld erwerben",
+      "source_examples": [
+        "Je dois acheter du lait.",
+        "Elle a acheté une nouvelle voiture."
+      ],
+      "target_examples": [
+        "Ich muss Milch kaufen.",
+        "Sie kaufte ein neues Auto."
+      ],
+      "synonyms": {
+        "source": [
+          "acheter",
+          "acquérir"
+        ],
+        "target": [
+          "kaufen",
+          "erwerben"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "vendre",
+          "donner"
+        ],
+        "target": [
+          "verkaufen",
+          "geben"
+        ]
+      },
+      "related_words": [
+        "buyer",
+        "buying",
+        "purchase"
+      ],
+      "frequency": 108052,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "order_0532_01__fr_de",
+      "word_id": "order_0532",
+      "sense_id": "order_0532_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "commande",
+      "target_word": "Bestellung",
+      "phonetic": "/kɔ.mɑ̃d/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "une demande d'achat ou de fourniture; un ordre",
+      "target_definition": "eine Aufforderung zu kaufen oder etwas zu liefern; ein Befehl",
+      "source_examples": [
+        "Je voudrais passer une commande de pizza.",
+        "Les ordres sont d'attendre ici."
+      ],
+      "target_examples": [
+        "Ich möchte eine Pizza bestellen.",
+        "Die Befehle sind, hier zu warten."
+      ],
+      "synonyms": {
+        "source": [
+          "commande",
+          "instruction",
+          "ordre"
+        ],
+        "target": [
+          "Befehl",
+          "Bestellung",
+          "Anweisung"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "désordre",
+          "chaos"
+        ],
+        "target": [
+          "Chaos",
+          "Unordnung"
+        ]
+      },
+      "related_words": [
+        "orderly",
+        "disorder",
+        "commander"
+      ],
+      "frequency": 97797,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "order_0532_02__fr_de",
+      "word_id": "order_0532",
+      "sense_id": "order_0532_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "commander",
+      "target_word": "bestellen",
+      "phonetic": "/kɔ.mɑ̃.de/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "demander que quelque chose soit fait, fourni ou exécuté",
+      "target_definition": "darum bitten, dass etwas gemacht, geliefert oder getan wird",
+      "source_examples": [
+        "J'ai commandé un café.",
+        "L'officier leur a ordonné de s'arrêter."
+      ],
+      "target_examples": [
+        "Ich bestellte einen Kaffee.",
+        "Der Offizier befahl ihnen anzuhalten."
+      ],
+      "synonyms": {
+        "source": [
+          "ordonner",
+          "commander"
+        ],
+        "target": [
+          "befehlen",
+          "bestellen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "obéir",
+          "suivre"
+        ],
+        "target": [
+          "gehorchen",
+          "folgen"
+        ]
+      },
+      "related_words": [
+        "orderly",
+        "disorder",
+        "commander"
+      ],
+      "frequency": 97797,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "sell_0744_01__fr_de",
+      "word_id": "sell_0744",
+      "sense_id": "sell_0744_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "vendre",
+      "target_word": "verkaufen",
+      "phonetic": "/vɑ̃dʁ/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "donner quelque chose à quelqu'un en échange d'argent",
+      "target_definition": "jemandem etwas im Austausch gegen Geld geben",
+      "source_examples": [
+        "Ils vendent des fruits et légumes.",
+        "J'ai vendu ma vieille voiture."
+      ],
+      "target_examples": [
+        "Sie verkaufen Obst und Gemüse.",
+        "Ich habe mein altes Auto verkauft."
+      ],
+      "synonyms": {
+        "source": [
+          "vendre",
+          "commercialiser"
+        ],
+        "target": [
+          "verkaufen",
+          "vertreiben"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "acheter",
+          "acquérir"
+        ],
+        "target": [
+          "kaufen",
+          "erwerben"
+        ]
+      },
+      "related_words": [
+        "seller",
+        "sale",
+        "selling"
+      ],
+      "frequency": 57721,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "spend_0815_01__fr_de",
+      "word_id": "spend_0815",
+      "sense_id": "spend_0815_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "dépenser",
+      "target_word": "ausgeben",
+      "phonetic": "/de.pɑ̃.se/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "dépenser de l'argent pour quelque chose",
+      "target_definition": "Geld für etwas ausgeben",
+      "source_examples": [
+        "Je dépense beaucoup d'argent en vêtements.",
+        "Elle a dépensé 50 dollars en courses."
+      ],
+      "target_examples": [
+        "Ich gebe viel Geld für Kleidung aus.",
+        "Sie gab 50 Dollar für Lebensmittel aus."
+      ],
+      "synonyms": {
+        "source": [
+          "payer",
+          "dépenser"
+        ],
+        "target": [
+          "ausgeben",
+          "zahlen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "économiser",
+          "gagner"
+        ],
+        "target": [
+          "sparen",
+          "verdienen"
+        ]
+      },
+      "related_words": [
+        "spent",
+        "spender"
+      ],
+      "frequency": 51470,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "spend_0815_02__fr_de",
+      "word_id": "spend_0815",
+      "sense_id": "spend_0815_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "passer",
+      "target_word": "verbringen",
+      "phonetic": "/pa.se/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "passer du temps d'une certaine manière",
+      "target_definition": "Zeit auf eine bestimmte Weise verbringen",
+      "source_examples": [
+        "Nous avons passé la journée à la plage.",
+        "Il passe ses week-ends à jouer au football."
+      ],
+      "target_examples": [
+        "Wir verbrachten den Tag am Strand.",
+        "Er verbringt seine Wochenenden mit Fußballspielen."
+      ],
+      "synonyms": {
+        "source": [
+          "passer",
+          "consacrer"
+        ],
+        "target": [
+          "verbringen",
+          "aufwenden"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "gâcher",
+          "gaspiller"
+        ],
+        "target": [
+          "verschwenden",
+          "vergeuden"
+        ]
+      },
+      "related_words": [
+        "spent",
+        "spender"
+      ],
+      "frequency": 51470,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "paid_0823_01__fr_de",
+      "word_id": "paid_0823",
+      "sense_id": "paid_0823_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "a payé",
+      "target_word": "bezahlt",
+      "phonetic": "/a pɛ.je/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "passé et participe passé de 'payer' – a donné de l'argent pour des biens ou services",
+      "target_definition": "Vergangenheit und Partizip Perfekt von 'bezahlen' – Geld für Waren oder Dienstleistungen gegeben",
+      "source_examples": [
+        "J'ai payé 10 dollars pour le livre.",
+        "As-tu payé le loyer ?"
+      ],
+      "target_examples": [
+        "Ich habe 10 Dollar für das Buch bezahlt.",
+        "Hast du die Miete bezahlt?"
+      ],
+      "synonyms": {
+        "source": [
+          "payé",
+          "réglé"
+        ],
+        "target": [
+          "bezahlt",
+          "beglichen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "dû",
+          "impayé"
+        ],
+        "target": [
+          "geschuldet",
+          "unbezahlt"
+        ]
+      },
+      "related_words": [
+        "pay",
+        "payment"
+      ],
+      "frequency": 51338,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "bought_0824_01__fr_de",
+      "word_id": "bought_0824",
+      "sense_id": "bought_0824_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "a acheté",
+      "target_word": "kaufte",
+      "phonetic": "/a aʃ.te/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "passé et participe passé de 'acheter' – a acquis en payant",
+      "target_definition": "Vergangenheit und Partizip Perfekt von 'kaufen' – durch Bezahlung erworben",
+      "source_examples": [
+        "J'ai acheté une nouvelle voiture.",
+        "Elle a acheté des courses pour la semaine."
+      ],
+      "target_examples": [
+        "Ich habe ein neues Auto gekauft.",
+        "Sie kaufte Lebensmittel für die Woche."
+      ],
+      "synonyms": {
+        "source": [
+          "a acheté",
+          "a acquis"
+        ],
+        "target": [
+          "kaufte",
+          "erwarb"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "a vendu",
+          "a donné"
+        ],
+        "target": [
+          "verkaufte",
+          "verschenkte"
+        ]
+      },
+      "related_words": [
+        "buy",
+        "buyer"
+      ],
+      "frequency": 51325,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "bill_0846_01__fr_de",
+      "word_id": "bill_0846",
+      "sense_id": "bill_0846_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "facture",
+      "target_word": "Rechnung",
+      "phonetic": "/fak.tyʁ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "un relevé de l'argent dû pour des biens ou services",
+      "target_definition": "eine Auflistung des für Waren oder Dienstleistungen geschuldeten Geldes",
+      "source_examples": [
+        "J'ai payé la facture du restaurant.",
+        "La facture d'électricité est due."
+      ],
+      "target_examples": [
+        "Ich bezahlte die Rechnung im Restaurant.",
+        "Die Stromrechnung ist fällig."
+      ],
+      "synonyms": {
+        "source": [
+          "facture",
+          "addition"
+        ],
+        "target": [
+          "Rechnung",
+          "Zahlungsaufforderung"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "reçu",
+          "remboursement"
+        ],
+        "target": [
+          "Quittung",
+          "Erstattung"
+        ]
+      },
+      "related_words": [
+        "billing",
+        "billboard"
+      ],
+      "frequency": 49727,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "bill_0846_02__fr_de",
+      "word_id": "bill_0846",
+      "sense_id": "bill_0846_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "projet de loi",
+      "target_word": "Gesetzesvorlage",
+      "phonetic": "/pʁɔ.ʒɛ də lwa/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "une proposition de loi discutée au parlement",
+      "target_definition": "ein Gesetzesvorschlag, der im Parlament diskutiert wird",
+      "source_examples": [
+        "Le projet de loi a été adopté par le parlement.",
+        "Ils débattent d'un nouveau projet de loi."
+      ],
+      "target_examples": [
+        "Die Gesetzesvorlage wurde vom Parlament verabschiedet.",
+        "Sie debattieren über eine neue Vorlage."
+      ],
+      "synonyms": {
+        "source": [
+          "projet de loi",
+          "loi"
+        ],
+        "target": [
+          "Gesetzentwurf",
+          "Vorlage"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "abrogation"
+        ],
+        "target": [
+          "Aufhebung"
+        ]
+      },
+      "related_words": [
+        "billing",
+        "billboard"
+      ],
+      "frequency": 49727,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "bank_0884_01__fr_de",
+      "word_id": "bank_0884",
+      "sense_id": "bank_0884_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "banque",
+      "target_word": "Bank",
+      "phonetic": "/bɑ̃k/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "un endroit où l'argent est conservé ou emprunté; la rive d'une rivière",
+      "target_definition": "ein Ort, an dem Geld aufbewahrt oder geliehen wird; das Ufer eines Flusses",
+      "source_examples": [
+        "Je dois aller à la banque.",
+        "Nous nous sommes assis sur la rive."
+      ],
+      "target_examples": [
+        "Ich muss zur Bank gehen.",
+        "Wir saßen am Flussufer."
+      ],
+      "synonyms": {
+        "source": [
+          "institution financière",
+          "bord"
+        ],
+        "target": [
+          "Finanzinstitut",
+          "Rand"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "rivière",
+          "courant"
+        ],
+        "target": [
+          "Fluss",
+          "Strömung"
+        ]
+      },
+      "related_words": [
+        "banker",
+        "banking",
+        "account"
+      ],
+      "frequency": 47204,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "rich_0914_01__fr_de",
+      "word_id": "rich_0914",
+      "sense_id": "rich_0914_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "riche",
+      "target_word": "reich",
+      "phonetic": "/ʁiʃ/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "avoir beaucoup d'argent ou de biens",
+      "target_definition": "viel Geld oder Besitz haben",
+      "source_examples": [
+        "C'est un homme très riche.",
+        "Elle rêve de devenir riche."
+      ],
+      "target_examples": [
+        "Er ist ein sehr reicher Mann.",
+        "Sie träumt davon, reich zu werden."
+      ],
+      "synonyms": {
+        "source": [
+          "riche",
+          "aisé"
+        ],
+        "target": [
+          "wohlhabend",
+          "vermögend"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "pauvre",
+          "indigent"
+        ],
+        "target": [
+          "arm",
+          "mittellos"
+        ]
+      },
+      "related_words": [
+        "riches",
+        "wealth",
+        "affluent",
+        "abundant"
+      ],
+      "frequency": 46092,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "spent_0961_01__fr_de",
+      "word_id": "spent_0961",
+      "sense_id": "spent_0961_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "a dépensé",
+      "target_word": "gab aus",
+      "phonetic": "/a de.pɑ̃.se/, /a pa.se/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "passé et participe passé de 'dépenser' – a utilisé du temps ou de l'argent",
+      "target_definition": "Vergangenheit und Partizip Perfekt von 'ausgeben' – Zeit oder Geld verwendet",
+      "source_examples": [
+        "J'ai dépensé tout mon argent.",
+        "Nous avons passé le week-end à la plage."
+      ],
+      "target_examples": [
+        "Ich gab mein ganzes Geld aus.",
+        "Wir verbrachten das Wochenende am Strand."
+      ],
+      "synonyms": {
+        "source": [
+          "utilisé",
+          "consacré"
+        ],
+        "target": [
+          "verbraucht",
+          "ausgegeben"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "économisé",
+          "gagné"
+        ],
+        "target": [
+          "gespart",
+          "verdient"
+        ]
+      },
+      "related_words": [
+        "spend",
+        "spender"
+      ],
+      "frequency": 43244,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "spent_0961_02__fr_de",
+      "word_id": "spent_0961",
+      "sense_id": "spent_0961_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "épuisé",
+      "target_word": "erschöpft",
+      "phonetic": "/e.pɥi.ze/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "épuisé ou utilisé",
+      "target_definition": "erschöpft oder aufgebraucht",
+      "source_examples": [
+        "Elle se sentait complètement épuisée.",
+        "La cartouche est usée."
+      ],
+      "target_examples": [
+        "Sie fühlte sich völlig erschöpft.",
+        "Die Patrone ist verbraucht."
+      ],
+      "synonyms": {
+        "source": [
+          "épuisé",
+          "épuisé"
+        ],
+        "target": [
+          "erschöpft",
+          "abgenutzt"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "frais",
+          "reposé"
+        ],
+        "target": [
+          "frisch",
+          "ausgeruht"
+        ]
+      },
+      "related_words": [
+        "spend",
+        "spender"
+      ],
+      "frequency": 43244,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "store_1025_01__fr_de",
+      "word_id": "store_1025",
+      "sense_id": "store_1025_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "magasin",
+      "target_word": "Geschäft",
+      "phonetic": "/ma.ɡa.zɛ̃/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "un lieu où les marchandises sont vendues au public",
+      "target_definition": "ein Ort, an dem Waren an die Öffentlichkeit verkauft werden",
+      "source_examples": [
+        "J'ai acheté cette chemise dans un magasin.",
+        "Le magasin est fermé le dimanche."
+      ],
+      "target_examples": [
+        "Ich habe dieses Hemd in einem Geschäft gekauft.",
+        "Das Geschäft ist sonntags geschlossen."
+      ],
+      "synonyms": {
+        "source": [
+          "boutique",
+          "commerce"
+        ],
+        "target": [
+          "Laden",
+          "Geschäft"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "boutique en ligne",
+          "marché"
+        ],
+        "target": [
+          "Online-Shop",
+          "Marktplatz"
+        ]
+      },
+      "related_words": [
+        "storage",
+        "storehouse",
+        "shop"
+      ],
+      "frequency": 39641,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "shop_1029_01__fr_de",
+      "word_id": "shop_1029",
+      "sense_id": "shop_1029_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "magasin",
+      "target_word": "Laden",
+      "phonetic": "/ma.ɡa.zɛ̃/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "un bâtiment ou une pièce où des biens ou services sont vendus",
+      "target_definition": "ein Gebäude oder Raum, in dem Waren oder Dienstleistungen verkauft werden",
+      "source_examples": [
+        "Je suis allé au magasin pour acheter du lait.",
+        "Le magasin ouvre à 9h."
+      ],
+      "target_examples": [
+        "Ich ging zum Laden, um Milch zu kaufen.",
+        "Der Laden öffnet um 9 Uhr."
+      ],
+      "synonyms": {
+        "source": [
+          "magasin",
+          "boutique"
+        ],
+        "target": [
+          "Laden",
+          "Geschäft"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "marché",
+          "en ligne"
+        ],
+        "target": [
+          "Markt",
+          "Online"
+        ]
+      },
+      "related_words": [
+        "shopping",
+        "shopper",
+        "shopkeeper"
+      ],
+      "frequency": 39570,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "shop_1029_02__fr_de",
+      "word_id": "shop_1029",
+      "sense_id": "shop_1029_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "faire du shopping",
+      "target_word": "einkaufen",
+      "phonetic": "/fɛʁ dy ʃɔ.piŋ/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "aller dans les magasins pour acheter des choses",
+      "target_definition": "in Geschäfte gehen, um Dinge zu kaufen",
+      "source_examples": [
+        "Nous avons fait du shopping pour des vêtements toute la journée."
+      ],
+      "target_examples": [
+        "Wir haben den ganzen Tag Kleidung gekauft."
+      ],
+      "synonyms": {
+        "source": [
+          "acheter",
+          "acquérir"
+        ],
+        "target": [
+          "kaufen",
+          "erwerben"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "vendre",
+          "retourner"
+        ],
+        "target": [
+          "verkaufen",
+          "zurückgeben"
+        ]
+      },
+      "related_words": [
+        "shopping",
+        "shopper",
+        "shopkeeper"
+      ],
+      "frequency": 39570,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "cash_1040_01__fr_de",
+      "word_id": "cash_1040",
+      "sense_id": "cash_1040_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "espèces",
+      "target_word": "Bargeld",
+      "phonetic": "/ɛs.pɛs/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "argent sous forme de pièces ou de billets, pas de chèques ou de crédit",
+      "target_definition": "Geld in Form von Münzen oder Scheinen, nicht Schecks oder Kredit",
+      "source_examples": [
+        "Je dois payer en espèces.",
+        "As-tu de l'argent liquide sur toi ?"
+      ],
+      "target_examples": [
+        "Ich muss mit Bargeld bezahlen.",
+        "Hast du Bargeld dabei?"
+      ],
+      "synonyms": {
+        "source": [
+          "argent",
+          "liquide"
+        ],
+        "target": [
+          "Bargeld",
+          "Geld"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "crédit",
+          "chèque"
+        ],
+        "target": [
+          "Kredit",
+          "Scheck"
+        ]
+      },
+      "related_words": [
+        "cashier",
+        "cashless",
+        "payment"
+      ],
+      "frequency": 38862,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "gift_1053_01__fr_de",
+      "word_id": "gift_1053",
+      "sense_id": "gift_1053_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "cadeau",
+      "target_word": "Geschenk",
+      "phonetic": "/ka.do/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "quelque chose donné à quelqu'un sans paiement; un cadeau",
+      "target_definition": "etwas, das jemandem ohne Bezahlung gegeben wird; ein Geschenk",
+      "source_examples": [
+        "J'ai acheté un cadeau pour ma mère.",
+        "La montre était un cadeau de mon père."
+      ],
+      "target_examples": [
+        "Ich kaufte ein Geschenk für meine Mutter.",
+        "Die Uhr war ein Geschenk von meinem Vater."
+      ],
+      "synonyms": {
+        "source": [
+          "cadeau",
+          "don",
+          "offrande"
+        ],
+        "target": [
+          "Geschenk",
+          "Präsent",
+          "Gabe"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "paiement",
+          "amende"
+        ],
+        "target": [
+          "Zahlung",
+          "Strafe"
+        ]
+      },
+      "related_words": [
+        "gifted",
+        "giftwrap",
+        "present"
+      ],
+      "frequency": 38293,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "owe_1094_01__fr_de",
+      "word_id": "owe_1094",
+      "sense_id": "owe_1094_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "devoir",
+      "target_word": "schulden",
+      "phonetic": "/də.vwaʁ/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "devoir de l'argent ou quelque chose à quelqu'un",
+      "target_definition": "jemandem Geld oder etwas schulden",
+      "source_examples": [
+        "Je te dois 10 dollars.",
+        "Elle doit de l'argent à la banque."
+      ],
+      "target_examples": [
+        "Ich schulde dir 10 Dollar.",
+        "Sie schuldet der Bank Geld."
+      ],
+      "synonyms": {
+        "source": [
+          "devoir",
+          "être redevable"
+        ],
+        "target": [
+          "schulden",
+          "verpflichtet sein"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "posséder",
+          "être créancier"
+        ],
+        "target": [
+          "besitzen",
+          "haben"
+        ]
+      },
+      "related_words": [
+        "owing",
+        "debt",
+        "obligation"
+      ],
+      "frequency": 36280,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "price_1161_01__fr_de",
+      "word_id": "price_1161",
+      "sense_id": "price_1161_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "prix",
+      "target_word": "Preis",
+      "phonetic": "/pʁi/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "la somme d'argent nécessaire pour acheter quelque chose",
+      "target_definition": "der Geldbetrag, der zum Kauf von etwas erforderlich ist",
+      "source_examples": [
+        "Le prix de ce livre est de 10 dollars."
+      ],
+      "target_examples": [
+        "Der Preis dieses Buches beträgt 10 Dollar."
+      ],
+      "synonyms": {
+        "source": [
+          "coût",
+          "valeur"
+        ],
+        "target": [
+          "Kosten",
+          "Wert"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "valeur",
+          "mérite"
+        ],
+        "target": [
+          "Wert",
+          "Nutzen"
+        ]
+      },
+      "related_words": [
+        "priceless",
+        "cost",
+        "value"
+      ],
+      "frequency": 33684,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "dollars_1187_01__fr_de",
+      "word_id": "dollars_1187",
+      "sense_id": "dollars_1187_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "dollars",
+      "target_word": "Dollar",
+      "phonetic": "/dɔ.laʁ/",
+      "part_of_speech": "noun (plural)",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "pluriel de dollar – la monnaie des États-Unis et de plusieurs autres pays",
+      "target_definition": "Plural von Dollar – die Währung der USA und einiger anderer Länder",
+      "source_examples": [
+        "Le livre coûte dix dollars."
+      ],
+      "target_examples": [
+        "Das Buch kostet zehn Dollar."
+      ],
+      "synonyms": {
+        "source": [
+          "dollars",
+          "billets verts"
+        ],
+        "target": [
+          "Dollar",
+          "US-Dollar"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "centimes",
+          "euros"
+        ],
+        "target": [
+          "Cent",
+          "Euro"
+        ]
+      },
+      "related_words": [
+        "dollar",
+        "money",
+        "currency"
+      ],
+      "frequency": 32945,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "sold_1234_01__fr_de",
+      "word_id": "sold_1234",
+      "sense_id": "sold_1234_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "vendu",
+      "target_word": "verkaufte",
+      "phonetic": "/vɑ̃.dy/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "passé et participe passé de 'vendre' – échangé contre de l'argent",
+      "target_definition": "Vergangenheit und Partizip Perfekt von 'verkaufen' – gegen Geld getauscht",
+      "source_examples": [
+        "Elle a vendu sa voiture.",
+        "Les billets étaient épuisés."
+      ],
+      "target_examples": [
+        "Sie verkaufte ihr Auto.",
+        "Die Karten waren ausverkauft."
+      ],
+      "synonyms": {
+        "source": [
+          "vendu",
+          "échangé"
+        ],
+        "target": [
+          "verkauft",
+          "gehandelt"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "acheté"
+        ],
+        "target": [
+          "gekauft",
+          "erworben"
+        ]
+      },
+      "related_words": [
+        "sell",
+        "sale",
+        "seller"
+      ],
+      "frequency": 31691,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "cost_1292_01__fr_de",
+      "word_id": "cost_1292",
+      "sense_id": "cost_1292_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "coût",
+      "target_word": "Kosten",
+      "phonetic": "/ku/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "la somme d'argent nécessaire pour acheter, faire ou fabriquer quelque chose",
+      "target_definition": "der Geldbetrag, der benötigt wird, um etwas zu kaufen, zu tun oder herzustellen",
+      "source_examples": [
+        "Le coût de la voiture est élevé.",
+        "Nous devons calculer les coûts."
+      ],
+      "target_examples": [
+        "Die Kosten für das Auto sind hoch.",
+        "Wir müssen die Kosten berechnen."
+      ],
+      "synonyms": {
+        "source": [
+          "prix",
+          "dépense"
+        ],
+        "target": [
+          "Preis",
+          "Ausgabe"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "profit",
+          "revenu"
+        ],
+        "target": [
+          "Gewinn",
+          "Einkommen"
+        ]
+      },
+      "related_words": [
+        "costly",
+        "cost-effective",
+        "expensive"
+      ],
+      "frequency": 30097,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "cost_1292_02__fr_de",
+      "word_id": "cost_1292",
+      "sense_id": "cost_1292_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "coûter",
+      "target_word": "kosten",
+      "phonetic": "/ku.te/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "avoir un prix particulier; causer une perte ou un sacrifice",
+      "target_definition": "einen bestimmten Preis haben; Verlust oder Opfer verursachen",
+      "source_examples": [
+        "Ce livre coûte 20 dollars.",
+        "L'erreur lui a coûté son emploi."
+      ],
+      "target_examples": [
+        "Dieses Buch kostet 20 Dollar.",
+        "Der Fehler kostete ihn seinen Job."
+      ],
+      "synonyms": {
+        "source": [
+          "coûter",
+          "sacrifier"
+        ],
+        "target": [
+          "kosten",
+          "verursachen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "économiser",
+          "profiter"
+        ],
+        "target": [
+          "sparen",
+          "profitieren"
+        ]
+      },
+      "related_words": [
+        "costly",
+        "cost-effective",
+        "expensive"
+      ],
+      "frequency": 30097,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "paying_1531_01__fr_de",
+      "word_id": "paying_1531",
+      "sense_id": "paying_1531_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "payant",
+      "target_word": "zahlend",
+      "phonetic": "/pɛ.jɑ̃/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "participe présent de 'payer' – donner de l'argent pour des biens ou des services",
+      "target_definition": "Partizip Präsens von 'zahlen' – Geld für Waren oder Dienstleistungen geben",
+      "source_examples": [
+        "Je paie les billets.",
+        "Elle fait attention au professeur."
+      ],
+      "target_examples": [
+        "Ich bezahle die Tickets.",
+        "Sie achtet auf den Lehrer."
+      ],
+      "synonyms": {
+        "source": [
+          "dépensant",
+          "compensant"
+        ],
+        "target": [
+          "bezahlend",
+          "entlohnend"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "recevant",
+          "ignorant"
+        ],
+        "target": [
+          "empfangend",
+          "ignorierend"
+        ]
+      },
+      "related_words": [
+        "pay",
+        "paid",
+        "payment"
+      ],
+      "frequency": 24386,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

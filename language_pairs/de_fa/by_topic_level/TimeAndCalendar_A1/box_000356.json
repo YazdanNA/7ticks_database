@@ -1,0 +1,1321 @@
+{
+  "box_id": "box_000356",
+  "title": "Time & Calendar A1 Part 2",
+  "language_pair": "de_fa",
+  "category": "by_topic_level",
+  "level": "A1",
+  "topic": "Time & Calendar",
+  "part_number": 2,
+  "card_count": 24,
+  "created_at": "2026-06-21T10:39:58.413309+00:00",
+  "cards": [
+    {
+      "card_id": "date_0651_01__de_fa",
+      "word_id": "date_0651",
+      "sense_id": "date_0651_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Datum",
+      "target_word": "تاریخ",
+      "phonetic": "/ˈdaːtʊm/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "ein bestimmter Tag des Monats oder Jahres",
+      "target_definition": "یک روز خاص از ماه یا سال",
+      "source_examples": [
+        "Welches Datum haben wir heute?",
+        "Unser Hochzeitsdatum ist der 15. Juni."
+      ],
+      "target_examples": [
+        "امروز چندمه؟",
+        "تاریخ عروسی ما ۱۵ ژوئن است."
+      ],
+      "synonyms": {
+        "source": [
+          "Tag",
+          "Kalendertag"
+        ],
+        "target": [
+          "روز",
+          "روز تقویم"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Ewigkeit"
+        ],
+        "target": [
+          "ابدیت"
+        ]
+      },
+      "related_words": [
+        "dated",
+        "dating",
+        "calendar"
+      ],
+      "frequency": 69923,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "weeks_0659_01__de_fa",
+      "word_id": "weeks_0659",
+      "sense_id": "weeks_0659_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Wochen",
+      "target_word": "هفته‌ها",
+      "phonetic": "/ˈvɔxən/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "Plural von 'Woche' – Zeiträume von sieben Tagen",
+      "target_definition": "جمع 'هفته' – دوره‌های هفت روزه",
+      "source_examples": [
+        "Sie war zwei Wochen abwesend.",
+        "Es dauerte drei Wochen."
+      ],
+      "target_examples": [
+        "او دو هفته غایب بود.",
+        "سه هفته طول کشید."
+      ],
+      "synonyms": {
+        "source": [
+          "Sieben-Tage-Zeiträume"
+        ],
+        "target": [
+          "دوره هفت روزه"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Tage",
+          "Monate"
+        ],
+        "target": [
+          "روزها",
+          "ماه‌ها"
+        ]
+      },
+      "related_words": [
+        "week",
+        "weekly",
+        "calendar"
+      ],
+      "frequency": 68864,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "future_0677_01__de_fa",
+      "word_id": "future_0677",
+      "sense_id": "future_0677_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Zukunft",
+      "target_word": "آینده",
+      "phonetic": "/ˈtsuːkʊnft/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "die Zeit, die nach der Gegenwart kommt",
+      "target_definition": "زمانی که پس از حال می‌آید",
+      "source_examples": [
+        "Ich freue mich auf die Zukunft.",
+        "Wir wissen nicht, was die Zukunft bringt."
+      ],
+      "target_examples": [
+        "من در مورد آینده هیجان‌زده هستم.",
+        "نمی‌دانیم آینده چه خواهد داشت."
+      ],
+      "synonyms": {
+        "source": [
+          "Zukunft",
+          "Morgen"
+        ],
+        "target": [
+          "آینده",
+          "فردا"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Vergangenheit",
+          "Gegenwart"
+        ],
+        "target": [
+          "گذشته",
+          "حال"
+        ]
+      },
+      "related_words": [
+        "futureless",
+        "futuristic",
+        "tomorrow"
+      ],
+      "frequency": 66566,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "early_0683_01__de_fa",
+      "word_id": "early_0683",
+      "sense_id": "early_0683_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "früh",
+      "target_word": "زود",
+      "phonetic": "/fʁyː/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "vor der üblichen oder erwarteten Zeit; nahe am Anfang",
+      "target_definition": "قبل از زمان معمول یا مورد انتظار؛ نزدیک به آغاز",
+      "source_examples": [
+        "Ich bin heute früh aufgewacht.",
+        "Er kommt früh zur Arbeit."
+      ],
+      "target_examples": [
+        "من امروز زود بیدار شدم.",
+        "او زود سر کار می‌رسد."
+      ],
+      "synonyms": {
+        "source": [
+          "früh",
+          "vorzeitig"
+        ],
+        "target": [
+          "قبل از موعد",
+          "پیش از"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "spät",
+          "verspätet"
+        ],
+        "target": [
+          "دیر",
+          "دیروقت"
+        ]
+      },
+      "related_words": [
+        "earlier",
+        "earliest",
+        "premature"
+      ],
+      "frequency": 65439,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "yesterday_0684_01__de_fa",
+      "word_id": "yesterday_0684",
+      "sense_id": "yesterday_0684_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "gestern",
+      "target_word": "دیروز",
+      "phonetic": "/ˈɡɛstɐn/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "am Tag vor heute",
+      "target_definition": "در روز قبل از امروز",
+      "source_examples": [
+        "Gestern war es sonnig.",
+        "Wir gingen gestern ins Kino."
+      ],
+      "target_examples": [
+        "دیروز هوا آفتابی بود.",
+        "ما دیروز به سینما رفتیم."
+      ],
+      "synonyms": {
+        "source": [
+          "der Tag zuvor"
+        ],
+        "target": [
+          "دیروز"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "morgen",
+          "heute"
+        ],
+        "target": [
+          "فردا",
+          "امروز"
+        ]
+      },
+      "related_words": [
+        "yesteryear",
+        "today",
+        "tomorrow"
+      ],
+      "frequency": 65305,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "age_0743_01__de_fa",
+      "word_id": "age_0743",
+      "sense_id": "age_0743_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Alter",
+      "target_word": "سن",
+      "phonetic": "/ˈaltɐ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "die Zeitspanne, die eine Person oder Sache existiert hat",
+      "target_definition": "مدت زمانی که یک شخص یا چیز وجود داشته است",
+      "source_examples": [
+        "Wie alt sind Sie?",
+        "Der Baum ist Hunderte von Jahren alt."
+      ],
+      "target_examples": [
+        "سن شما چند است؟",
+        "سن درخت صدها سال است."
+      ],
+      "synonyms": {
+        "source": [
+          "Jahre",
+          "Lebenszeit"
+        ],
+        "target": [
+          "سال",
+          "عمر"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Jugend",
+          "Kindheit"
+        ],
+        "target": [
+          "جوانی",
+          "کودکی"
+        ]
+      },
+      "related_words": [
+        "aged",
+        "ageing",
+        "ancient"
+      ],
+      "frequency": 57722,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "during_0749_01__de_fa",
+      "word_id": "during_0749",
+      "sense_id": "during_0749_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "während",
+      "target_word": "در طول",
+      "phonetic": "/ˈvɛːʁənt/",
+      "part_of_speech": "preposition",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "während der Dauer eines Zeitraums",
+      "target_definition": "در طول یک دوره زمانی",
+      "source_examples": [
+        "Wir blieben während des Sturms drinnen.",
+        "Sie rief mich während der Besprechung an."
+      ],
+      "target_examples": [
+        "ما در طول طوفان داخل ماندیم.",
+        "او در طول جلسه با من تماس گرفت."
+      ],
+      "synonyms": {
+        "source": [
+          "während",
+          "innerhalb"
+        ],
+        "target": [
+          "در حین",
+          "در طول"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "vor",
+          "nach"
+        ],
+        "target": [
+          "قبل",
+          "بعد"
+        ]
+      },
+      "related_words": [
+        "while",
+        "throughout",
+        "during"
+      ],
+      "frequency": 57018,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "birthday_0752_01__de_fa",
+      "word_id": "birthday_0752",
+      "sense_id": "birthday_0752_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Geburtstag",
+      "target_word": "تولد",
+      "phonetic": "/ɡəˈbʊʁt͡sˌtaːk/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "der Tag, an dem eine Person geboren wurde; der Jahrestag dieses Tages",
+      "target_definition": "روزی که شخص متولد شده است؛ سالگرد آن روز",
+      "source_examples": [
+        "Ich habe am 5. Mai Geburtstag.",
+        "Alles Gute zum Geburtstag!"
+      ],
+      "target_examples": [
+        "تولد من پنجم مه است.",
+        "تولدت مبارک!"
+      ],
+      "synonyms": {
+        "source": [
+          "Geburtstag",
+          "Jahrestag"
+        ],
+        "target": [
+          "سالروز تولد",
+          "روز تولد"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Todestag"
+        ],
+        "target": [
+          "روز مرگ"
+        ]
+      },
+      "related_words": [
+        "birthday cake",
+        "birthday party",
+        "celebration"
+      ],
+      "frequency": 56760,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "month_0765_01__de_fa",
+      "word_id": "month_0765",
+      "sense_id": "month_0765_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Monat",
+      "target_word": "ماه",
+      "phonetic": "/ˈmoːnat/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "jede der zwölf Unterteilungen eines Jahres",
+      "target_definition": "هر یک از دوازده بخش سال",
+      "source_examples": [
+        "Der Januar ist der erste Monat.",
+        "Ich werde nächsten Monat reisen."
+      ],
+      "target_examples": [
+        "ژانویه اولین ماه است.",
+        "من ماه دیگر سفر می‌کنم."
+      ],
+      "synonyms": {
+        "source": [
+          "Monat",
+          "Kalendermonat"
+        ],
+        "target": [
+          "ماه",
+          "ماه قمری"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Jahr",
+          "Woche"
+        ],
+        "target": [
+          "سال",
+          "هفته"
+        ]
+      },
+      "related_words": [
+        "monthly",
+        "calendar",
+        "year"
+      ],
+      "frequency": 55922,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "christmas_0778_01__de_fa",
+      "word_id": "christmas_0778",
+      "sense_id": "christmas_0778_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Weihnachten",
+      "target_word": "کریسمس",
+      "phonetic": "/ˈvaɪ̯naxtn̩/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "das christliche Fest zur Feier der Geburt Jesu Christi, am 25. Dezember",
+      "target_definition": "جشن مسیحی برای گرامیداشت تولد عیسی مسیح، در ۲۵ دسامبر",
+      "source_examples": [
+        "Wir feiern jedes Jahr Weihnachten.",
+        "Ich habe ein Weihnachtsgeschenk bekommen."
+      ],
+      "target_examples": [
+        "ما هر سال کریسمس را جشن می‌گیریم.",
+        "من یک هدیه برای کریسمس گرفتم."
+      ],
+      "synonyms": {
+        "source": [
+          "Weihnachten",
+          "Christfest"
+        ],
+        "target": [
+          "کریسمس",
+          "جشن میلاد"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Ostern",
+          "Karfreitag"
+        ],
+        "target": [
+          "عید پاک",
+          "جمعه نیک"
+        ]
+      },
+      "related_words": [
+        "Christmas tree",
+        "Santa Claus",
+        "holiday"
+      ],
+      "frequency": 54546,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "forever_0793_01__de_fa",
+      "word_id": "forever_0793",
+      "sense_id": "forever_0793_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "für immer",
+      "target_word": "برای همیشه",
+      "phonetic": "/fyːɐ̯ ˈɪmɐ/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "für alle Zeit; ewig",
+      "target_definition": "برای همیشه؛ ابدی",
+      "source_examples": [
+        "Ich werde dich für immer lieben.",
+        "Sie beschwert sich ständig."
+      ],
+      "target_examples": [
+        "من تا ابد تو را دوست خواهم داشت.",
+        "او همیشه شکایت می‌کند."
+      ],
+      "synonyms": {
+        "source": [
+          "ewig",
+          "ständig"
+        ],
+        "target": [
+          "ابداً",
+          "همیشه"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "nie",
+          "vorübergehend"
+        ],
+        "target": [
+          "هرگز",
+          "موقت"
+        ]
+      },
+      "related_words": [
+        "forevermore",
+        "eternal",
+        "always"
+      ],
+      "frequency": 53177,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "present_0841_01__de_fa",
+      "word_id": "present_0841",
+      "sense_id": "present_0841_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "anwesend",
+      "target_word": "حاضر",
+      "phonetic": "/ˈanˌveːzənt/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "an einem bestimmten Ort; jetzt bestehend",
+      "target_definition": "در یک مکان خاص؛ موجود در حال حاضر",
+      "source_examples": [
+        "Alle waren bei der Besprechung anwesend.",
+        "Die gegenwärtige Situation ist schwierig."
+      ],
+      "target_examples": [
+        "همه در جلسه حاضر بودند.",
+        "وضعیت فعلی دشوار است."
+      ],
+      "synonyms": {
+        "source": [
+          "anwesend",
+          "aktuell"
+        ],
+        "target": [
+          "حاضر",
+          "جاری"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "abwesend",
+          "vergangen"
+        ],
+        "target": [
+          "غایب",
+          "گذشته"
+        ]
+      },
+      "related_words": [
+        "presence",
+        "presentation"
+      ],
+      "frequency": 49997,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "present_0841_02__de_fa",
+      "word_id": "present_0841",
+      "sense_id": "present_0841_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Geschenk",
+      "target_word": "هدیه",
+      "phonetic": "/ɡəˈʃɛŋk/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "ein Geschenk, das zu einem besonderen Anlass gegeben wird",
+      "target_definition": "هدیه‌ای که در یک مناسبت خاص داده می‌شود",
+      "source_examples": [
+        "Ich habe ein Geschenk für meine Mutter gekauft.",
+        "Er machte ihr ein Geburtstagsgeschenk."
+      ],
+      "target_examples": [
+        "من برای مادرم یک هدیه خریدم.",
+        "او به او یک هدیه تولد داد."
+      ],
+      "synonyms": {
+        "source": [
+          "Geschenk",
+          "Gabe"
+        ],
+        "target": [
+          "هدیه",
+          "تحفه"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Fluch",
+          "Strafe"
+        ],
+        "target": [
+          "نفرین",
+          "مجازات"
+        ]
+      },
+      "related_words": [
+        "presence",
+        "presentation"
+      ],
+      "frequency": 49997,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "present_0841_03__de_fa",
+      "word_id": "present_0841",
+      "sense_id": "present_0841_03",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "präsentieren",
+      "target_word": "ارائه دادن",
+      "phonetic": "/pʁɛzɛnˈtiːʁən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "jemandem etwas geben oder zeigen",
+      "target_definition": "به دیگران چیزی دادن یا نشان دادن",
+      "source_examples": [
+        "Sie präsentierte ihren Bericht dem Team.",
+        "Sie überreichten den Preis dem Gewinner."
+      ],
+      "target_examples": [
+        "او گزارش خود را به تیم ارائه داد.",
+        "آنها جایزه را به برنده اهدا کردند."
+      ],
+      "synonyms": {
+        "source": [
+          "vorlegen",
+          "darbieten"
+        ],
+        "target": [
+          "پیشنهاد دادن",
+          "معرفی کردن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "zurückziehen",
+          "verbergen"
+        ],
+        "target": [
+          "پس گرفتن",
+          "پنهان کردن"
+        ]
+      },
+      "related_words": [
+        "presence",
+        "presentation"
+      ],
+      "frequency": 49997,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "afternoon_0917_01__de_fa",
+      "word_id": "afternoon_0917",
+      "sense_id": "afternoon_0917_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Nachmittag",
+      "target_word": "بعدازظهر",
+      "phonetic": "/ˈnaːxmɪtaːk/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "die Zeit von Mittag bis Abend",
+      "target_definition": "زمان از ظهر تا عصر",
+      "source_examples": [
+        "Ich habe heute Nachmittag ein Meeting.",
+        "Wir verbrachten den Nachmittag im Park."
+      ],
+      "target_examples": [
+        "امروز بعدازظهر یک جلسه دارم.",
+        "ما بعدازظهر را در پارک گذراندیم."
+      ],
+      "synonyms": {
+        "source": [
+          "Nachmittag",
+          "Mittag"
+        ],
+        "target": [
+          "بعدازظهر",
+          "عصر"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Morgen",
+          "Abend"
+        ],
+        "target": [
+          "صبح",
+          "عصر"
+        ]
+      },
+      "related_words": [
+        "morning",
+        "evening",
+        "noon",
+        "today"
+      ],
+      "frequency": 45843,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "beginning_1049_01__de_fa",
+      "word_id": "beginning_1049",
+      "sense_id": "beginning_1049_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Anfang",
+      "target_word": "آغاز",
+      "phonetic": "/ˈanfaŋ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "der Anfang oder der erste Teil von etwas",
+      "target_definition": "شروع یا بخش اول چیزی",
+      "source_examples": [
+        "Zu Beginn des Jahres haben wir einen Plan gemacht.",
+        "Das ist erst der Anfang."
+      ],
+      "target_examples": [
+        "در ابتدای سال، ما یک برنامه ریختیم.",
+        "این فقط آغاز است."
+      ],
+      "synonyms": {
+        "source": [
+          "Anfang",
+          "Beginn"
+        ],
+        "target": [
+          "آغاز",
+          "شروع"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Ende",
+          "Schluss"
+        ],
+        "target": [
+          "پایان",
+          "خاتمه"
+        ]
+      },
+      "related_words": [
+        "begin",
+        "began",
+        "commence"
+      ],
+      "frequency": 38454,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "seconds_1064_01__de_fa",
+      "word_id": "seconds_1064",
+      "sense_id": "seconds_1064_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Sekunden",
+      "target_word": "ثانیه‌ها",
+      "phonetic": "/zeˈkʊndən/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "Plural von 'Sekunde' – Zeiteinheiten, die 1/60 einer Minute entsprechen",
+      "target_definition": "جمع 'ثانیه' – واحدهای زمانی برابر با ۱/۶۰ دقیقه",
+      "source_examples": [
+        "Ich bin in ein paar Sekunden da.",
+        "Der Timer zählt Sekunden herunter."
+      ],
+      "target_examples": [
+        "چند ثانیه دیگر آنجا خواهم بود.",
+        "تایمر ثانیه‌ها را شمارش می‌کند."
+      ],
+      "synonyms": {
+        "source": [
+          "Momente",
+          "Augenblicke"
+        ],
+        "target": [
+          "لحظات"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Stunden",
+          "Tage"
+        ],
+        "target": [
+          "ساعت‌ها",
+          "روزها"
+        ]
+      },
+      "related_words": [
+        "second",
+        "secondly",
+        "time"
+      ],
+      "frequency": 37490,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "immediately_1088_01__de_fa",
+      "word_id": "immediately_1088",
+      "sense_id": "immediately_1088_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "sofort",
+      "target_word": "بلافاصله",
+      "phonetic": "/zoˈfɔʁt/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "ohne Verzögerung; sofort",
+      "target_definition": "بدون تاخیر؛ بلافاصله",
+      "source_examples": [
+        "Bitte kommen Sie sofort.",
+        "Sie ging unmittelbar nach dem Meeting."
+      ],
+      "target_examples": [
+        "لطفاً بلافاصله بیا.",
+        "او بلافاصله بعد از جلسه رفت."
+      ],
+      "synonyms": {
+        "source": [
+          "sofort",
+          "augenblicklich",
+          "unmittelbar"
+        ],
+        "target": [
+          "بلافاصله",
+          "فوراً"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "später",
+          "schließlich",
+          "verzögert"
+        ],
+        "target": [
+          "بعداً",
+          "با تأخیر"
+        ]
+      },
+      "related_words": [
+        "immediate",
+        "prompt",
+        "now"
+      ],
+      "frequency": 36657,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "usually_1098_01__de_fa",
+      "word_id": "usually_1098",
+      "sense_id": "usually_1098_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "normalerweise",
+      "target_word": "معمولاً",
+      "phonetic": "/nɔʁmaˈleːɐ̯vaɪzə/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "in den meisten Fällen; normalerweise",
+      "target_definition": "در بیشتر موارد؛ معمولاً",
+      "source_examples": [
+        "Ich wache normalerweise um 7 Uhr auf.",
+        "Sie nimmt normalerweise den Zug."
+      ],
+      "target_examples": [
+        "من معمولاً ساعت ۷ بیدار می‌شوم.",
+        "او معمولاً قطار می‌گیرد."
+      ],
+      "synonyms": {
+        "source": [
+          "normalerweise",
+          "gewöhnlich",
+          "üblicherweise"
+        ],
+        "target": [
+          "معمولاً",
+          "اغلب"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "selten",
+          "nie",
+          "gelegentlich"
+        ],
+        "target": [
+          "به ندرت",
+          "هرگز",
+          "گاهی"
+        ]
+      },
+      "related_words": [
+        "usual",
+        "unusual",
+        "normally"
+      ],
+      "frequency": 35968,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "summer_1100_01__de_fa",
+      "word_id": "summer_1100",
+      "sense_id": "summer_1100_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Sommer",
+      "target_word": "تابستان",
+      "phonetic": "/ˈzɔmɐ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "die wärmste Jahreszeit des Jahres, zwischen Frühling und Herbst",
+      "target_definition": "گرم‌ترین فصل سال، بین بهار و پاییز",
+      "source_examples": [
+        "Wir gehen im Sommer an den Strand.",
+        "Der Sommer ist heiß."
+      ],
+      "target_examples": [
+        "ما در تابستان به ساحل می‌رویم.",
+        "تابستان گرم است."
+      ],
+      "synonyms": {
+        "source": [
+          "Sommer"
+        ],
+        "target": [
+          "تابستان"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Winter"
+        ],
+        "target": [
+          "زمستان"
+        ]
+      },
+      "related_words": [
+        "summertime",
+        "summerhouse",
+        "sunny"
+      ],
+      "frequency": 35881,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "final_1133_01__de_fa",
+      "word_id": "final_1133",
+      "sense_id": "final_1133_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "final",
+      "target_word": "نهایی",
+      "phonetic": "/fiˈnaːl/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "letzt; abschließend; nicht zu ändern",
+      "target_definition": "آخرین؛ پایانی؛ قابل تغییر نیست",
+      "source_examples": [
+        "Das ist das letzte Kapitel.",
+        "Meine endgültige Entscheidung ist getroffen."
+      ],
+      "target_examples": [
+        "این فصل آخر است.",
+        "تصمیم نهایی من گرفته شده است."
+      ],
+      "synonyms": {
+        "source": [
+          "letzt",
+          "endgültig"
+        ],
+        "target": [
+          "آخرین",
+          "قطعی"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "erste",
+          "anfänglich"
+        ],
+        "target": [
+          "اولین",
+          "ابتدایی"
+        ]
+      },
+      "related_words": [
+        "finally",
+        "finalize",
+        "last"
+      ],
+      "frequency": 34739,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "final_1133_02__de_fa",
+      "word_id": "final_1133",
+      "sense_id": "final_1133_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Abschlussprüfung",
+      "target_word": "امتحان نهایی",
+      "phonetic": "/ˈapʃlʊsˌpʁyːfʊŋ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "die letzte Prüfung eines Kurses (oft Plural)",
+      "target_definition": "آخرین امتحان یک دوره (اغلب جمع)",
+      "source_examples": [
+        "Ich habe nächste Woche Abschlussprüfungen.",
+        "Sie bestand ihre Abschlussprüfungen."
+      ],
+      "target_examples": [
+        "من هفته آینده امتحان نهایی دارم.",
+        "او امتحان نهایی خود را قبول شد."
+      ],
+      "synonyms": {
+        "source": [
+          "Prüfung",
+          "Test"
+        ],
+        "target": [
+          "امتحان",
+          "آزمون"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Zwischenprüfung",
+          "Probeprüfung"
+        ],
+        "target": [
+          "امتحان میان‌ترم",
+          "آزمون آزمایشی"
+        ]
+      },
+      "related_words": [
+        "finally",
+        "finalize",
+        "last"
+      ],
+      "frequency": 34739,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "earlier_1220_01__de_fa",
+      "word_id": "earlier_1220",
+      "sense_id": "earlier_1220_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "früher",
+      "target_word": "قبلاً",
+      "phonetic": "/ˈfʁyːɐ/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "vor der gegenwärtigen Zeit; vor etwas anderem",
+      "target_definition": "قبل از زمان حال؛ قبل از چیز دیگر",
+      "source_examples": [
+        "Ich wachte früher als gewöhnlich auf.",
+        "Wir haben uns heute früher getroffen."
+      ],
+      "target_examples": [
+        "من زودتر از همیشه بیدار شدم.",
+        "ما امروز زودتر همدیگر را دیدیم."
+      ],
+      "synonyms": {
+        "source": [
+          "vorher",
+          "zuvor"
+        ],
+        "target": [
+          "پیش‌تر",
+          "قبل از این"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "später",
+          "nachher"
+        ],
+        "target": [
+          "بعداً",
+          "پس از"
+        ]
+      },
+      "related_words": [
+        "early",
+        "sooner",
+        "before"
+      ],
+      "frequency": 32077,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "weekend_1359_01__de_fa",
+      "word_id": "weekend_1359",
+      "sense_id": "weekend_1359_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Wochenende",
+      "target_word": "آخر هفته",
+      "phonetic": "/ˈvɔxənˌɛndə/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "die Zeit von Samstag bis Sonntag, oft eine Zeit der Freizeit",
+      "target_definition": "دوره از شنبه تا یکشنبه، اغلب وقت فراغت",
+      "source_examples": [
+        "Ich gehe am Wochenende an den Strand."
+      ],
+      "target_examples": [
+        "آخر هفته به ساحل می‌روم."
+      ],
+      "synonyms": {
+        "source": [
+          "Wochenende",
+          "Auszeit"
+        ],
+        "target": [
+          "آخر هفته",
+          "تعطیلات"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Werktag",
+          "Arbeitstag"
+        ],
+        "target": [
+          "روز هفته",
+          "روز کاری"
+        ]
+      },
+      "related_words": [
+        "week",
+        "holiday",
+        "leisure"
+      ],
+      "frequency": 28585,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

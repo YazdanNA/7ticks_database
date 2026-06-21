@@ -1,0 +1,68 @@
+{
+  "box_id": "box_001821",
+  "title": "Senses B1",
+  "language_pair": "fa_en",
+  "category": "by_topic_level",
+  "level": "B1",
+  "topic": "Senses",
+  "part_number": 1,
+  "card_count": 1,
+  "created_at": "2026-06-21T10:39:59.892268+00:00",
+  "cards": [
+    {
+      "card_id": "sound_0592_03__fa_en",
+      "word_id": "sound_0592",
+      "sense_id": "sound_0592_03",
+      "source_language": "fa",
+      "target_language": "en",
+      "source_word": "سالم",
+      "target_word": "sound",
+      "phonetic": "/sɑlem/, /mohkem/",
+      "part_of_speech": "adjective",
+      "level": "B1",
+      "topic": "Senses",
+      "source_definition": "در وضعیت خوب؛ محکم یا قابل اعتماد",
+      "target_definition": "in good condition; stable or reliable",
+      "source_examples": [
+        "او یک متفکر محکم است.",
+        "ساختمان از نظر ساختاری سالم است."
+      ],
+      "target_examples": [
+        "He is a sound thinker.",
+        "The building is structurally sound."
+      ],
+      "synonyms": {
+        "source": [
+          "محکم",
+          "با دوام"
+        ],
+        "target": [
+          "solid",
+          "stable"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ضعیف",
+          "ناپایدار"
+        ],
+        "target": [
+          "weak",
+          "unstable"
+        ]
+      },
+      "related_words": [
+        "soundly",
+        "soundproof",
+        "soundtrack"
+      ],
+      "frequency": 80575,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

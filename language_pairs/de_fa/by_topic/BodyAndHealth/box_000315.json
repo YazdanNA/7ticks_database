@@ -1,0 +1,123 @@
+{
+  "box_id": "box_000315",
+  "title": "Body & Health Part 3",
+  "language_pair": "de_fa",
+  "category": "by_topic",
+  "level": null,
+  "topic": "Body & Health",
+  "part_number": 3,
+  "card_count": 2,
+  "created_at": "2026-06-21T10:39:58.369700+00:00",
+  "cards": [
+    {
+      "card_id": "suicide_1539_01__de_fa",
+      "word_id": "suicide_1539",
+      "sense_id": "suicide_1539_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Selbstmord",
+      "target_word": "خودکشی",
+      "phonetic": "/ˈzɛlpstmɔʁt/",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Body & Health",
+      "source_definition": "die Handlung, sich selbst absichtlich zu töten",
+      "target_definition": "عمل کشتن عمدی خود",
+      "source_examples": [
+        "Selbstmord ist ein ernstes Problem.",
+        "Er versuchte Selbstmord zu begehen."
+      ],
+      "target_examples": [
+        "خودکشی یک مسئله جدی است.",
+        "او سعی به خودکشی کرد."
+      ],
+      "synonyms": {
+        "source": [
+          "Selbstmord",
+          "Freitod"
+        ],
+        "target": [
+          "خودکشی",
+          "مرگ خودخواسته"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Überleben",
+          "Leben"
+        ],
+        "target": [
+          "زندگی",
+          "بقا"
+        ]
+      },
+      "related_words": [
+        "suicidal",
+        "suicidally",
+        "self-harm"
+      ],
+      "frequency": 24206,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "heads_1550_01__de_fa",
+      "word_id": "heads_1550",
+      "sense_id": "heads_1550_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Köpfe",
+      "target_word": "سرها",
+      "phonetic": "/ˈkœpfə/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "Plural von 'Kopf' – der obere Teil des Körpers; der vordere oder obere Teil von etwas",
+      "target_definition": "جمع 'سر' – قسمت بالای بدن؛ قسمت جلو یا بالای چیزی",
+      "source_examples": [
+        "Köpfe drehten sich, als sie eintrat.",
+        "Sie warfen eine Münze und sie landete auf Kopf."
+      ],
+      "target_examples": [
+        "وقتی وارد شد، سرها چرخید.",
+        "آنها سکه انداختند و روی شیر افتاد."
+      ],
+      "synonyms": {
+        "source": [
+          "Schädel",
+          "Oberseiten"
+        ],
+        "target": [
+          "جمجمه‌ها",
+          "بالا"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Zahl",
+          "Füße"
+        ],
+        "target": [
+          "خط",
+          "پاها"
+        ]
+      },
+      "related_words": [
+        "head",
+        "heading",
+        "leader"
+      ],
+      "frequency": 23986,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

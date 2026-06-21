@@ -1,0 +1,119 @@
+{
+  "box_id": "box_000866",
+  "title": "Communication B1",
+  "language_pair": "en_de",
+  "category": "by_topic_level",
+  "level": "B1",
+  "topic": "Communication",
+  "part_number": 1,
+  "card_count": 2,
+  "created_at": "2026-06-21T10:39:58.919081+00:00",
+  "cards": [
+    {
+      "card_id": "welcome_0496_03__en_de",
+      "word_id": "welcome_0496",
+      "sense_id": "welcome_0496_03",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "welcome",
+      "target_word": "willkommen",
+      "phonetic": "/ˈwɛlkəm/",
+      "part_of_speech": "adjective",
+      "level": "B1",
+      "topic": "Communication",
+      "source_definition": "pleasing or gladly received",
+      "target_definition": "erfreulich oder gerne gesehen",
+      "source_examples": [
+        "Your help is welcome."
+      ],
+      "target_examples": [
+        "Deine Hilfe ist willkommen."
+      ],
+      "synonyms": {
+        "source": [
+          "appreciated",
+          "pleasing"
+        ],
+        "target": [
+          "erwünscht",
+          "geschätzt"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "unwelcome",
+          "unpleasant"
+        ],
+        "target": [
+          "unwillkommen",
+          "unangenehm"
+        ]
+      },
+      "related_words": [
+        "welcoming",
+        "welcome mat",
+        "greeting"
+      ],
+      "frequency": 107033,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "bullshit_1391_01__en_de",
+      "word_id": "bullshit_1391",
+      "sense_id": "bullshit_1391_01",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "bullshit",
+      "target_word": "Blödsinn",
+      "phonetic": "/ˈbʊlʃɪt/",
+      "part_of_speech": "noun (informal, offensive)",
+      "level": "B1",
+      "topic": "Communication",
+      "source_definition": "nonsense; untrue or foolish talk",
+      "target_definition": "Unsinn; unwahre oder törichte Reden",
+      "source_examples": [
+        "That's a bunch of bullshit."
+      ],
+      "target_examples": [
+        "Das ist eine Menge Blödsinn."
+      ],
+      "synonyms": {
+        "source": [
+          "nonsense",
+          "rubbish"
+        ],
+        "target": [
+          "Unsinn",
+          "Quatsch"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "truth",
+          "fact"
+        ],
+        "target": [
+          "Wahrheit",
+          "Tatsache"
+        ]
+      },
+      "related_words": [
+        "bull",
+        "nonsense",
+        "lie"
+      ],
+      "frequency": 27636,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

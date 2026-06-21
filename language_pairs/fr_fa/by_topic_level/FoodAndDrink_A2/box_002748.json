@@ -1,0 +1,224 @@
+{
+  "box_id": "box_002748",
+  "title": "Food & Drink A2",
+  "language_pair": "fr_fa",
+  "category": "by_topic_level",
+  "level": "A2",
+  "topic": "Food & Drink",
+  "part_number": 1,
+  "card_count": 4,
+  "created_at": "2026-06-21T10:40:00.767214+00:00",
+  "cards": [
+    {
+      "card_id": "honey_0502_02__fr_fa",
+      "word_id": "honey_0502",
+      "sense_id": "honey_0502_02",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "chéri",
+      "target_word": "عزیزم",
+      "phonetic": "/ʃe.ʁi/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Food & Drink",
+      "source_definition": "un terme d'affection pour un être cher",
+      "target_definition": "یک اصطلاح محبت‌آمیز برای یک عزیز",
+      "source_examples": [
+        "Peux-tu me passer le sel, chéri ?",
+        "Je t'aime, chéri."
+      ],
+      "target_examples": [
+        "عزیزم، می‌تونی نمک رو به من بدی؟",
+        "عزیزم، دوستت دارم."
+      ],
+      "synonyms": {
+        "source": [
+          "chéri",
+          "amour"
+        ],
+        "target": [
+          "عزیزم",
+          "جانم"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "étranger",
+          "ennemi"
+        ],
+        "target": [
+          "غریبه",
+          "دشمن"
+        ]
+      },
+      "related_words": [
+        "honeybee",
+        "honeymoon",
+        "sweetener"
+      ],
+      "frequency": 104949,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "helping_1231_01__fr_fa",
+      "word_id": "helping_1231",
+      "sense_id": "helping_1231_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "portion",
+      "target_word": "پرس غذا",
+      "phonetic": "/pɔʁ.sjɔ̃/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Food & Drink",
+      "source_definition": "une portion de nourriture servie à une personne; l'acte d'aider",
+      "target_definition": "یک وعده غذا که به یک نفر سرو می‌شود؛ عمل کمک کردن",
+      "source_examples": [
+        "Elle a pris une deuxième portion de pommes de terre.",
+        "Merci pour votre aide."
+      ],
+      "target_examples": [
+        "او یک پرس دیگر سیب‌زمینی برداشت.",
+        "از کمک شما متشکرم."
+      ],
+      "synonyms": {
+        "source": [
+          "portion",
+          "assistance"
+        ],
+        "target": [
+          "بخش",
+          "کمک"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "affamant",
+          "entravant"
+        ],
+        "target": [
+          "گرسنه",
+          "مزاحمت"
+        ]
+      },
+      "related_words": [
+        "help",
+        "helper",
+        "portion"
+      ],
+      "frequency": 31754,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "breakfast_1256_02__fr_fa",
+      "word_id": "breakfast_1256",
+      "sense_id": "breakfast_1256_02",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "déjeuner",
+      "target_word": "صبحانه خوردن",
+      "phonetic": "/de.ʒœ.ne/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Food & Drink",
+      "source_definition": "prendre le petit-déjeuner",
+      "target_definition": "صبحانه خوردن",
+      "source_examples": [
+        "Nous avons déjeuné à l'hôtel."
+      ],
+      "target_examples": [
+        "ما در هتل صبحانه خوردیم."
+      ],
+      "synonyms": {
+        "source": [
+          "prendre le petit-déjeuner"
+        ],
+        "target": [
+          "صبحانه خوردن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "sauter le petit-déjeuner"
+        ],
+        "target": [
+          "صبحانه نخوردن"
+        ]
+      },
+      "related_words": [
+        "breakfast time",
+        "brunch"
+      ],
+      "frequency": 31116,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "milk_1438_02__fr_fa",
+      "word_id": "milk_1438",
+      "sense_id": "milk_1438_02",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "traire",
+      "target_word": "شیر دوشیدن",
+      "phonetic": "/tʁɛʁ/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Food & Drink",
+      "source_definition": "traire une vache ou un autre animal",
+      "target_definition": "شیر گرفتن از گاو یا حیوان دیگر",
+      "source_examples": [
+        "Le fermier trait les vaches tous les matins."
+      ],
+      "target_examples": [
+        "کشاورز هر روز صبح گاوها را می‌دوشد."
+      ],
+      "synonyms": {
+        "source": [
+          "extraire",
+          "tirer"
+        ],
+        "target": [
+          "دوشیدن",
+          "استخراج"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "pasteuriser",
+          "mettre en bouteille"
+        ],
+        "target": [
+          "پاستوریزه کردن",
+          "بطری کردن"
+        ]
+      },
+      "related_words": [
+        "milky",
+        "dairy",
+        "cow"
+      ],
+      "frequency": 26678,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

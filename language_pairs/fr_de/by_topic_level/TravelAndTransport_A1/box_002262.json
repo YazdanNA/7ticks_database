@@ -1,0 +1,1382 @@
+{
+  "box_id": "box_002262",
+  "title": "Travel & Transport A1",
+  "language_pair": "fr_de",
+  "category": "by_topic_level",
+  "level": "A1",
+  "topic": "Travel & Transport",
+  "part_number": 1,
+  "card_count": 25,
+  "created_at": "2026-06-21T10:40:00.309328+00:00",
+  "cards": [
+    {
+      "card_id": "car_0241_01__fr_de",
+      "word_id": "car_0241",
+      "sense_id": "car_0241_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "voiture",
+      "target_word": "Auto",
+      "phonetic": "/vwa.tyʁ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "un véhicule motorisé à quatre roues pour le transport personnel",
+      "target_definition": "ein motorisiertes Fahrzeug mit vier Rädern für den persönlichen Transport",
+      "source_examples": [
+        "Je conduis une voiture rouge.",
+        "La voiture est dans le garage."
+      ],
+      "target_examples": [
+        "Ich fahre ein rotes Auto.",
+        "Das Auto steht in der Garage."
+      ],
+      "synonyms": {
+        "source": [
+          "automobile",
+          "véhicule"
+        ],
+        "target": [
+          "Automobil",
+          "Fahrzeug",
+          "Wagen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "vélo",
+          "moto"
+        ],
+        "target": [
+          "Fahrrad",
+          "Motorrad"
+        ]
+      },
+      "related_words": [
+        "driver",
+        "driving",
+        "automobile"
+      ],
+      "frequency": 258312,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "road_0673_01__fr_de",
+      "word_id": "road_0673",
+      "sense_id": "road_0673_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "route",
+      "target_word": "Straße",
+      "phonetic": "/ʁut/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "une voie pavée pour les véhicules et les piétons",
+      "target_definition": "eine gepflasterte Straße für Fahrzeuge und Menschen",
+      "source_examples": [
+        "La route est fermée à cause de la neige.",
+        "Nous avons roulé sur la route sinueuse."
+      ],
+      "target_examples": [
+        "Die Straße ist wegen Schnee gesperrt.",
+        "Wir fuhren die kurvenreiche Straße entlang."
+      ],
+      "synonyms": {
+        "source": [
+          "route",
+          "chemin",
+          "rue"
+        ],
+        "target": [
+          "Straße",
+          "Weg",
+          "Allee"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "chemin",
+          "sentier"
+        ],
+        "target": [
+          "Weg",
+          "Pfad"
+        ]
+      },
+      "related_words": [
+        "roadside",
+        "roadway",
+        "street"
+      ],
+      "frequency": 66885,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "ship_0726_01__fr_de",
+      "word_id": "ship_0726",
+      "sense_id": "ship_0726_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "navire",
+      "target_word": "Schiff",
+      "phonetic": "/na.viʁ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "un grand bateau utilisé pour transporter des personnes ou des marchandises en mer",
+      "target_definition": "ein großes Boot, das zum Transport von Menschen oder Gütern über das Meer verwendet wird",
+      "source_examples": [
+        "Le navire navigue vers l'Amérique.",
+        "Nous avons vu un grand navire dans le port."
+      ],
+      "target_examples": [
+        "Das Schiff segelt nach Amerika.",
+        "Wir sahen ein großes Schiff im Hafen."
+      ],
+      "synonyms": {
+        "source": [
+          "bateau",
+          "navire"
+        ],
+        "target": [
+          "Schiff",
+          "Boot"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "voiture",
+          "avion"
+        ],
+        "target": [
+          "Auto",
+          "Flugzeug"
+        ]
+      },
+      "related_words": [
+        "shipment",
+        "shipping",
+        "shipwreck"
+      ],
+      "frequency": 59648,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "train_0767_01__fr_de",
+      "word_id": "train_0767",
+      "sense_id": "train_0767_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "train",
+      "target_word": "Zug",
+      "phonetic": "/tʁɛ̃/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "une série de wagons de chemin de fer reliés, tirés par une locomotive",
+      "target_definition": "eine Reihe von verbundenen Eisenbahnwagen, die von einer Lokomotive bewegt werden",
+      "source_examples": [
+        "Je prends le train pour aller au travail.",
+        "Le train est arrivé à l'heure."
+      ],
+      "target_examples": [
+        "Ich nehme den Zug zur Arbeit.",
+        "Der Zug kam pünktlich an."
+      ],
+      "synonyms": {
+        "source": [
+          "train",
+          "locomotive"
+        ],
+        "target": [
+          "Eisenbahn",
+          "Zug"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "bus",
+          "voiture"
+        ],
+        "target": [
+          "Bus",
+          "Auto"
+        ]
+      },
+      "related_words": [
+        "training",
+        "trainer",
+        "railway"
+      ],
+      "frequency": 55828,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "train_0767_02__fr_de",
+      "word_id": "train_0767",
+      "sense_id": "train_0767_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "entraîner",
+      "target_word": "trainieren",
+      "phonetic": "/ɑ̃.tʁe.ne/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "enseigner ou pratiquer des compétences pour un sport, un métier, etc.",
+      "target_definition": "Fähigkeiten für einen Sport, Beruf usw. lehren oder üben",
+      "source_examples": [
+        "Il s'entraîne tous les jours pour la course.",
+        "Elle forme les nouveaux employés."
+      ],
+      "target_examples": [
+        "Er trainiert jeden Tag für das Rennen.",
+        "Sie bildet neue Mitarbeiter aus."
+      ],
+      "synonyms": {
+        "source": [
+          "entraîner",
+          "exercer"
+        ],
+        "target": [
+          "trainieren",
+          "üben"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "négliger",
+          "ignorer"
+        ],
+        "target": [
+          "vernachlässigen",
+          "ignorieren"
+        ]
+      },
+      "related_words": [
+        "training",
+        "trainer",
+        "railway"
+      ],
+      "frequency": 55828,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "hotel_0772_01__fr_de",
+      "word_id": "hotel_0772",
+      "sense_id": "hotel_0772_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "hôtel",
+      "target_word": "Hotel",
+      "phonetic": "/o.tɛl/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "un bâtiment où les voyageurs peuvent payer pour un logement et des repas",
+      "target_definition": "ein Gebäude, in dem Reisende gegen Bezahlung Unterkunft und Mahlzeiten erhalten",
+      "source_examples": [
+        "Nous avons séjourné dans un hôtel près de la plage.",
+        "L'hôtel a une piscine."
+      ],
+      "target_examples": [
+        "Wir wohnten in einem Hotel am Strand.",
+        "Das Hotel hat einen Swimmingpool."
+      ],
+      "synonyms": {
+        "source": [
+          "auberge",
+          "logis"
+        ],
+        "target": [
+          "Gasthof",
+          "Herberge"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "chambre d'hôte",
+          "camping"
+        ],
+        "target": [
+          "Privatunterkunft",
+          "Camping"
+        ]
+      },
+      "related_words": [
+        "hotelier",
+        "lodging",
+        "inn"
+      ],
+      "frequency": 55227,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "station_0795_01__fr_de",
+      "word_id": "station_0795",
+      "sense_id": "station_0795_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "gare",
+      "target_word": "Bahnhof",
+      "phonetic": "/ɡaʁ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "un endroit où les trains, bus ou autres transports s'arrêtent",
+      "target_definition": "ein Ort, an dem Züge, Busse oder andere Verkehrsmittel halten",
+      "source_examples": [
+        "La gare est animée.",
+        "Attends-moi à la station de bus."
+      ],
+      "target_examples": [
+        "Der Bahnhof ist belebt.",
+        "Warte auf mich an der Bushaltestelle."
+      ],
+      "synonyms": {
+        "source": [
+          "gare",
+          "terminus"
+        ],
+        "target": [
+          "Bahnhof",
+          "Terminal"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "arrêt",
+          "abri"
+        ],
+        "target": [
+          "Haltestelle",
+          "Unterstand"
+        ]
+      },
+      "related_words": [
+        "stationary",
+        "stationmaster",
+        "depot"
+      ],
+      "frequency": 52910,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "boat_0856_01__fr_de",
+      "word_id": "boat_0856",
+      "sense_id": "boat_0856_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "bateau",
+      "target_word": "Boot",
+      "phonetic": "/ba.to/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "un petit véhicule utilisé pour voyager sur l'eau",
+      "target_definition": "ein kleines Fahrzeug für die Fahrt auf dem Wasser",
+      "source_examples": [
+        "Nous sommes allés en bateau à l'île.",
+        "Le bateau est sur le lac."
+      ],
+      "target_examples": [
+        "Wir fuhren mit dem Boot zur Insel.",
+        "Das Boot ist auf dem See."
+      ],
+      "synonyms": {
+        "source": [
+          "bateau",
+          "navire"
+        ],
+        "target": [
+          "Schiff",
+          "Fahrzeug"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "voiture",
+          "avion"
+        ],
+        "target": [
+          "Auto",
+          "Flugzeug"
+        ]
+      },
+      "related_words": [
+        "boating",
+        "boatman",
+        "ship"
+      ],
+      "frequency": 49201,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "trip_0901_01__fr_de",
+      "word_id": "trip_0901",
+      "sense_id": "trip_0901_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "voyage",
+      "target_word": "Reise",
+      "phonetic": "/vwa.jaʒ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "un voyage ou une visite à un endroit",
+      "target_definition": "eine Reise oder ein Besuch an einem Ort",
+      "source_examples": [
+        "Nous avons fait un voyage à la montagne.",
+        "Elle planifie un voyage en Europe."
+      ],
+      "target_examples": [
+        "Wir machten eine Reise in die Berge.",
+        "Sie plant eine Reise nach Europa."
+      ],
+      "synonyms": {
+        "source": [
+          "voyage",
+          "excursion"
+        ],
+        "target": [
+          "Reise",
+          "Ausflug"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "séjour",
+          "reste"
+        ],
+        "target": [
+          "Aufenthalt",
+          "Verweilen"
+        ]
+      },
+      "related_words": [
+        "travel",
+        "journey",
+        "tour",
+        "trip up"
+      ],
+      "frequency": 46466,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "visit_0966_01__fr_de",
+      "word_id": "visit_0966",
+      "sense_id": "visit_0966_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "visiter",
+      "target_word": "besuchen",
+      "phonetic": "/vi.zi.te/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "aller voir et passer du temps avec quelqu'un ou quelque part",
+      "target_definition": "zu jemandem oder an einen Ort gehen, um Zeit zu verbringen",
+      "source_examples": [
+        "Je rends visite à ma grand-mère chaque semaine.",
+        "Ils ont visité Paris l'été dernier."
+      ],
+      "target_examples": [
+        "Ich besuche meine Großmutter jede Woche.",
+        "Sie besuchten Paris letzten Sommer."
+      ],
+      "synonyms": {
+        "source": [
+          "rendre visite",
+          "explorer"
+        ],
+        "target": [
+          "besuchen",
+          "aufragen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ignorer",
+          "éviter"
+        ],
+        "target": [
+          "ignorieren",
+          "meiden"
+        ]
+      },
+      "related_words": [
+        "visitor",
+        "visiting"
+      ],
+      "frequency": 43110,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "visit_0966_02__fr_de",
+      "word_id": "visit_0966",
+      "sense_id": "visit_0966_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "visite",
+      "target_word": "Besuch",
+      "phonetic": "/vi.zit/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "un acte de visite; un séjour",
+      "target_definition": "ein Besuch; ein Aufenthalt",
+      "source_examples": [
+        "Nous avons fait une belle visite chez eux.",
+        "Sa visite a duré une semaine."
+      ],
+      "target_examples": [
+        "Wir hatten einen schönen Besuch bei ihnen.",
+        "Sein Besuch dauerte eine Woche."
+      ],
+      "synonyms": {
+        "source": [
+          "séjour",
+          "visite"
+        ],
+        "target": [
+          "Besuch",
+          "Aufenthalt"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "départ",
+          "absence"
+        ],
+        "target": [
+          "Abreise",
+          "Abwesenheit"
+        ]
+      },
+      "related_words": [
+        "visitor",
+        "visiting"
+      ],
+      "frequency": 43110,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "plane_1039_01__fr_de",
+      "word_id": "plane_1039",
+      "sense_id": "plane_1039_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "avion",
+      "target_word": "Flugzeug",
+      "phonetic": "/a.vjɔ̃/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "un aéronef avec des ailes et des moteurs",
+      "target_definition": "ein Flugzeug mit Tragflächen und Motoren",
+      "source_examples": [
+        "J'ai voyagé en avion.",
+        "L'avion décolle."
+      ],
+      "target_examples": [
+        "Ich reiste mit dem Flugzeug.",
+        "Das Flugzeug startet."
+      ],
+      "synonyms": {
+        "source": [
+          "avion",
+          "aéronef"
+        ],
+        "target": [
+          "Flugzeug",
+          "Flieger"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "bateau",
+          "voiture"
+        ],
+        "target": [
+          "Schiff",
+          "Auto"
+        ]
+      },
+      "related_words": [
+        "airplane",
+        "planar",
+        "aeroplane"
+      ],
+      "frequency": 38874,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "bus_1063_01__fr_de",
+      "word_id": "bus_1063",
+      "sense_id": "bus_1063_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "bus",
+      "target_word": "Bus",
+      "phonetic": "/bys/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "un grand véhicule qui transporte des passagers sur un itinéraire fixe",
+      "target_definition": "ein großes Fahrzeug, das Fahrgäste auf einer festen Route befördert",
+      "source_examples": [
+        "Je prends le bus pour aller au travail.",
+        "Le bus est en retard aujourd'hui."
+      ],
+      "target_examples": [
+        "Ich nehme den Bus zur Arbeit.",
+        "Der Bus kommt heute zu spät."
+      ],
+      "synonyms": {
+        "source": [
+          "autobus",
+          "car"
+        ],
+        "target": [
+          "Bus",
+          "Omnibus"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "voiture",
+          "vélo"
+        ],
+        "target": [
+          "Auto",
+          "Fahrrad"
+        ]
+      },
+      "related_words": [
+        "bus stop",
+        "bus driver",
+        "coach"
+      ],
+      "frequency": 37528,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "truck_1071_01__fr_de",
+      "word_id": "truck_1071",
+      "sense_id": "truck_1071_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "camion",
+      "target_word": "LKW",
+      "phonetic": "/ka.mjɔ̃/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "un grand véhicule motorisé lourd pour le transport de marchandises",
+      "target_definition": "ein großes, schweres Kraftfahrzeug für den Warentransport",
+      "source_examples": [
+        "Le camion transporte de la nourriture.",
+        "Il conduit un camion."
+      ],
+      "target_examples": [
+        "Der LKW transportiert Lebensmittel.",
+        "Er fährt einen Lastwagen."
+      ],
+      "synonyms": {
+        "source": [
+          "camion",
+          "poids lourd"
+        ],
+        "target": [
+          "LKW",
+          "Transporter"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "voiture",
+          "vélo"
+        ],
+        "target": [
+          "Auto",
+          "Fahrrad"
+        ]
+      },
+      "related_words": [
+        "trucker",
+        "truckload",
+        "lorry"
+      ],
+      "frequency": 37301,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "arrived_1156_01__fr_de",
+      "word_id": "arrived_1156",
+      "sense_id": "arrived_1156_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "est arrivé",
+      "target_word": "kam an",
+      "phonetic": "/ɛ a.ʁi.ve/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "passé de 'arriver' – a atteint une destination",
+      "target_definition": "Vergangenheit von 'ankommen' – ein Ziel erreicht",
+      "source_examples": [
+        "Nous sommes arrivés à l'aéroport.",
+        "Elle est arrivée en retard."
+      ],
+      "target_examples": [
+        "Wir kamen am Flughafen an.",
+        "Sie kam zu spät an."
+      ],
+      "synonyms": {
+        "source": [
+          "arrivé",
+          "parvenu"
+        ],
+        "target": [
+          "angekommen",
+          "erreicht"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "parti",
+          "quitté"
+        ],
+        "target": [
+          "abgereist",
+          "verlassen"
+        ]
+      },
+      "related_words": [
+        "arrive",
+        "arrival",
+        "reach"
+      ],
+      "frequency": 33817,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "track_1263_01__fr_de",
+      "word_id": "track_1263",
+      "sense_id": "track_1263_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "piste",
+      "target_word": "Gleis",
+      "phonetic": "/pist/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "un chemin ou une route; voie ferrée; une piste de course",
+      "target_definition": "ein Pfad oder eine Route; Eisenbahnlinie; eine Rennstrecke",
+      "source_examples": [
+        "Nous avons marché sur le sentier à travers la forêt.",
+        "Le train est sur la voie 3."
+      ],
+      "target_examples": [
+        "Wir gingen den Weg durch den Wald entlang.",
+        "Der Zug steht auf Gleis 3."
+      ],
+      "synonyms": {
+        "source": [
+          "chemin",
+          "piste"
+        ],
+        "target": [
+          "Weg",
+          "Route"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "route",
+          "hors-piste"
+        ],
+        "target": [
+          "Straße",
+          "abseits"
+        ]
+      },
+      "related_words": [
+        "tracker",
+        "tracking",
+        "trace"
+      ],
+      "frequency": 30900,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "flight_1282_01__fr_de",
+      "word_id": "flight_1282",
+      "sense_id": "flight_1282_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "vol",
+      "target_word": "Flug",
+      "phonetic": "/vɔl/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "l'acte de voler; un voyage en avion",
+      "target_definition": "der Akt des Fliegens; eine Reise in einem Flugzeug",
+      "source_examples": [
+        "Nous avons pris un vol pour Paris.",
+        "Le vol a été retardé."
+      ],
+      "target_examples": [
+        "Wir nahmen einen Flug nach Paris.",
+        "Der Flug hatte Verspätung."
+      ],
+      "synonyms": {
+        "source": [
+          "vol",
+          "voyage aérien"
+        ],
+        "target": [
+          "Flug",
+          "Flugreise"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "voyage terrestre",
+          "atterrissage"
+        ],
+        "target": [
+          "Bodenreise",
+          "Landung"
+        ]
+      },
+      "related_words": [
+        "flight attendant",
+        "airport",
+        "fly"
+      ],
+      "frequency": 30300,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "flight_1282_02__fr_de",
+      "word_id": "flight_1282",
+      "sense_id": "flight_1282_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "fuite",
+      "target_word": "Flucht",
+      "phonetic": "/fɥit/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "l'action de s'enfuir ou de s'échapper",
+      "target_definition": "der Akt des Weglaufens oder Fliehens",
+      "source_examples": [
+        "Le prisonnier a tenté de s'enfuir.",
+        "Ils étaient en fuite devant la police."
+      ],
+      "target_examples": [
+        "Der Gefangene versuchte zu fliehen.",
+        "Sie waren auf der Flucht vor der Polizei."
+      ],
+      "synonyms": {
+        "source": [
+          "fuite",
+          "retraite"
+        ],
+        "target": [
+          "Flucht",
+          "Rückzug"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "capture",
+          "reddition"
+        ],
+        "target": [
+          "Festnahme",
+          "Kapitulation"
+        ]
+      },
+      "related_words": [
+        "flight attendant",
+        "airport",
+        "fly"
+      ],
+      "frequency": 30300,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "van_1297_01__fr_de",
+      "word_id": "van_1297",
+      "sense_id": "van_1297_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "fourgonnette",
+      "target_word": "Transporter",
+      "phonetic": "/fuʁ.ɡɔ.nɛt/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "un véhicule motorisé de taille moyenne pour le transport de marchandises ou de personnes",
+      "target_definition": "ein mittelgroßes Kraftfahrzeug für den Transport von Gütern oder Personen",
+      "source_examples": [
+        "Nous avons déménagé les meubles dans une fourgonnette.",
+        "Il conduit une camionnette de livraison."
+      ],
+      "target_examples": [
+        "Wir transportierten die Möbel in einem Transporter.",
+        "Er fährt einen Lieferwagen."
+      ],
+      "synonyms": {
+        "source": [
+          "camionnette",
+          "minibus"
+        ],
+        "target": [
+          "Lieferwagen",
+          "Kleinbus"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "voiture",
+          "vélo"
+        ],
+        "target": [
+          "Auto",
+          "Fahrrad"
+        ]
+      },
+      "related_words": [
+        "van driver",
+        "caravan",
+        "delivery"
+      ],
+      "frequency": 30024,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "driver_1321_01__fr_de",
+      "word_id": "driver_1321",
+      "sense_id": "driver_1321_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "conducteur",
+      "target_word": "Fahrer",
+      "phonetic": "/kɔ̃.dyk.tœʁ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "une personne qui conduit un véhicule",
+      "target_definition": "eine Person, die ein Fahrzeug fährt",
+      "source_examples": [
+        "Le conducteur attend dehors.",
+        "Elle est conductrice de bus."
+      ],
+      "target_examples": [
+        "Der Fahrer wartet draußen.",
+        "Sie ist Busfahrerin."
+      ],
+      "synonyms": {
+        "source": [
+          "automobiliste",
+          "chauffeur"
+        ],
+        "target": [
+          "Autofahrer",
+          "Chauffeur"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "passager",
+          "piéton"
+        ],
+        "target": [
+          "Passagier",
+          "Fußgänger"
+        ]
+      },
+      "related_words": [
+        "drive",
+        "driving",
+        "vehicle"
+      ],
+      "frequency": 29401,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "flying_1375_01__fr_de",
+      "word_id": "flying_1375",
+      "sense_id": "flying_1375_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "volant",
+      "target_word": "fliegend",
+      "phonetic": "/vɔ.lɑ̃/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "participe présent de 'voler' – se déplacer dans l'air",
+      "target_definition": "Partizip Präsens von 'fliegen' – sich durch die Luft bewegen",
+      "source_examples": [
+        "Les oiseaux volent vers le sud."
+      ],
+      "target_examples": [
+        "Die Vögel fliegen nach Süden."
+      ],
+      "synonyms": {
+        "source": [
+          "planant",
+          "voletant"
+        ],
+        "target": [
+          "gleitend",
+          "schwebend"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "atterrissant",
+          "au sol"
+        ],
+        "target": [
+          "landend",
+          "geerdet"
+        ]
+      },
+      "related_words": [
+        "fly",
+        "flight",
+        "airplane"
+      ],
+      "frequency": 28203,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "flying_1375_02__fr_de",
+      "word_id": "flying_1375",
+      "sense_id": "flying_1375_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "volant",
+      "target_word": "fliegend",
+      "phonetic": "/vɔ.lɑ̃/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "capable de voler; se déplaçant rapidement",
+      "target_definition": "fliegend; sich schnell bewegend",
+      "source_examples": [
+        "Il a peur des insectes volants."
+      ],
+      "target_examples": [
+        "Er hat Angst vor fliegenden Insekten."
+      ],
+      "synonyms": {
+        "source": [
+          "ailé",
+          "aérien"
+        ],
+        "target": [
+          "geflügelt",
+          "in der Luft"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "terrestre",
+          "sans ailes"
+        ],
+        "target": [
+          "geerdet",
+          "flügellos"
+        ]
+      },
+      "related_words": [
+        "fly",
+        "flight",
+        "airplane"
+      ],
+      "frequency": 28203,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "cars_1394_01__fr_de",
+      "word_id": "cars_1394",
+      "sense_id": "cars_1394_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "voitures",
+      "target_word": "Autos",
+      "phonetic": "/vwa.tyʁ/",
+      "part_of_speech": "noun (plural)",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "pluriel de voiture – véhicules motorisés à quatre roues",
+      "target_definition": "Plural von Auto – motorisierte Fahrzeuge mit vier Rädern",
+      "source_examples": [
+        "Il y a beaucoup de voitures dans la rue."
+      ],
+      "target_examples": [
+        "Es gibt viele Autos auf der Straße."
+      ],
+      "synonyms": {
+        "source": [
+          "automobiles",
+          "véhicules"
+        ],
+        "target": [
+          "Kraftfahrzeuge",
+          "Fahrzeuge"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "vélos",
+          "motos"
+        ],
+        "target": [
+          "Fahrräder",
+          "Motorräder"
+        ]
+      },
+      "related_words": [
+        "car",
+        "automobile",
+        "driving"
+      ],
+      "frequency": 27568,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "travel_1520_01__fr_de",
+      "word_id": "travel_1520",
+      "sense_id": "travel_1520_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "voyager",
+      "target_word": "reisen",
+      "phonetic": "/vwa.ja.ʒe/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "faire un voyage ou se déplacer d'un endroit à un autre",
+      "target_definition": "eine Reise unternehmen oder sich von einem Ort zum anderen bewegen",
+      "source_examples": [
+        "J'adore voyager.",
+        "Elle se rend au travail en train."
+      ],
+      "target_examples": [
+        "Ich liebe es zu reisen.",
+        "Sie fährt mit dem Zug zur Arbeit."
+      ],
+      "synonyms": {
+        "source": [
+          "voyager",
+          "se déplacer"
+        ],
+        "target": [
+          "reisen",
+          "fahren"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "rester",
+          "demeurer"
+        ],
+        "target": [
+          "bleiben",
+          "verweilen"
+        ]
+      },
+      "related_words": [
+        "traveler",
+        "travelling",
+        "journey"
+      ],
+      "frequency": 24674,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "travel_1520_02__fr_de",
+      "word_id": "travel_1520",
+      "sense_id": "travel_1520_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "voyage",
+      "target_word": "Reise",
+      "phonetic": "/vwa.jaʒ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "l'action de voyager ; les voyages",
+      "target_definition": "die Handlung des Reisens; Reisen",
+      "source_examples": [
+        "Le voyage ouvre l'esprit."
+      ],
+      "target_examples": [
+        "Reisen erweitert den Horizont."
+      ],
+      "synonyms": {
+        "source": [
+          "voyage",
+          "trajet"
+        ],
+        "target": [
+          "Reise",
+          "Fahrt"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "maison",
+          "séjour chez soi"
+        ],
+        "target": [
+          "Zuhause",
+          "Urlaub zu Hause"
+        ]
+      },
+      "related_words": [
+        "traveler",
+        "travelling",
+        "journey"
+      ],
+      "frequency": 24674,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

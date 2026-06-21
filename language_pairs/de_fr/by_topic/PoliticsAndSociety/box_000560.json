@@ -1,0 +1,2266 @@
+{
+  "box_id": "box_000560",
+  "title": "Politics & Society",
+  "language_pair": "de_fr",
+  "category": "by_topic",
+  "level": null,
+  "topic": "Politics & Society",
+  "part_number": 1,
+  "card_count": 41,
+  "created_at": "2026-06-21T10:39:58.618721+00:00",
+  "cards": [
+    {
+      "card_id": "police_0346_01__de_fr",
+      "word_id": "police_0346",
+      "sense_id": "police_0346_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Polizei",
+      "target_word": "police",
+      "phonetic": "/poliˈtsaɪ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Politics & Society",
+      "source_definition": "eine zivile Streitmacht zur Aufrechterhaltung der öffentlichen Ordnung",
+      "target_definition": "une force civile chargée du maintien de l'ordre public",
+      "source_examples": [
+        "Ruf die Polizei!",
+        "Die Polizei ermittelt."
+      ],
+      "target_examples": [
+        "Appelez la police !",
+        "La police enquête."
+      ],
+      "synonyms": {
+        "source": [
+          "Polizei",
+          "Ordnungshüter"
+        ],
+        "target": [
+          "forces de l'ordre",
+          "gendarmes"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Verbrecher",
+          "Gesetzesbrecher"
+        ],
+        "target": [
+          "criminels",
+          "hors-la-loi"
+        ]
+      },
+      "related_words": [
+        "policeman",
+        "police officer",
+        "law"
+      ],
+      "frequency": 169874,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "war_0474_01__de_fr",
+      "word_id": "war_0474",
+      "sense_id": "war_0474_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Krieg",
+      "target_word": "guerre",
+      "phonetic": "/kʁiːk/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Politics & Society",
+      "source_definition": "bewaffneter Konflikt zwischen Nationen oder Gruppen",
+      "target_definition": "conflit armé entre nations ou groupes",
+      "source_examples": [
+        "Der Krieg dauerte fünf Jahre.",
+        "Sie kämpften im Krieg."
+      ],
+      "target_examples": [
+        "La guerre a duré cinq ans.",
+        "Ils se sont battus pendant la guerre."
+      ],
+      "synonyms": {
+        "source": [
+          "Konflikt",
+          "Schlacht"
+        ],
+        "target": [
+          "conflit",
+          "bataille"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Frieden",
+          "Waffenstillstand"
+        ],
+        "target": [
+          "paix",
+          "trêve"
+        ]
+      },
+      "related_words": [
+        "warfare",
+        "warrior",
+        "wartime"
+      ],
+      "frequency": 112177,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "war_0474_02__de_fr",
+      "word_id": "war_0474",
+      "sense_id": "war_0474_02",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "kämpfen",
+      "target_word": "guerroyer",
+      "phonetic": "/ˈkɛmpfən/, /kʁiːk ˈfyːʁən/",
+      "part_of_speech": "verb (informal)",
+      "level": "B2",
+      "topic": "Politics & Society",
+      "source_definition": "Krieg führen (oft in der Redewendung 'to war against')",
+      "target_definition": "faire la guerre (souvent dans l'expression 'to war against')",
+      "source_examples": [
+        "Die beiden Länder führten Krieg um Gebiet."
+      ],
+      "target_examples": [
+        "Les deux pays ont guerroyé pour le territoire."
+      ],
+      "synonyms": {
+        "source": [
+          "kämpfen",
+          "streiten"
+        ],
+        "target": [
+          "combattre",
+          "se battre"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Frieden schließen",
+          "versöhnen"
+        ],
+        "target": [
+          "faire la paix",
+          "se réconcilier"
+        ]
+      },
+      "related_words": [
+        "warfare",
+        "warrior",
+        "wartime"
+      ],
+      "frequency": 112177,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "gun_0514_01__de_fr",
+      "word_id": "gun_0514",
+      "sense_id": "gun_0514_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Pistole",
+      "target_word": "arme à feu",
+      "phonetic": "/pɪsˈtoːlə/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Politics & Society",
+      "source_definition": "eine Waffe mit einem Metallrohr, aus dem Geschosse abgefeuert werden",
+      "target_definition": "une arme avec un tube métallique d'où l'on tire des balles",
+      "source_examples": [
+        "Er trug eine Pistole.",
+        "Waffen sind gefährlich."
+      ],
+      "target_examples": [
+        "Il portait une arme à feu.",
+        "Les armes à feu sont dangereuses."
+      ],
+      "synonyms": {
+        "source": [
+          "Feuerwaffe",
+          "Pistole",
+          "Gewehr"
+        ],
+        "target": [
+          "arme",
+          "révolver",
+          "fusil"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Spielzeug",
+          "Frieden"
+        ],
+        "target": [
+          "jouet",
+          "paix"
+        ]
+      },
+      "related_words": [
+        "gunman",
+        "gunfire",
+        "shoot"
+      ],
+      "frequency": 102393,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "lord_0526_01__de_fr",
+      "word_id": "lord_0526",
+      "sense_id": "lord_0526_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Herr",
+      "target_word": "seigneur",
+      "phonetic": "/hɛʁ/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Politics & Society",
+      "source_definition": "eine Person mit hohem sozialem Rang oder Autorität; ein Herr",
+      "target_definition": "une personne de haut rang social ou d'autorité; un seigneur",
+      "source_examples": [
+        "Der Herr des Herrenhauses.",
+        "Er benahm sich wie ein Herr."
+      ],
+      "target_examples": [
+        "Le seigneur du manoir.",
+        "Il s'est comporté comme un seigneur."
+      ],
+      "synonyms": {
+        "source": [
+          "Edelmann",
+          "Herr",
+          "Herrscher"
+        ],
+        "target": [
+          "seigneur",
+          "maître",
+          "souverain"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Diener",
+          "Untertan"
+        ],
+        "target": [
+          "serviteur",
+          "sujet"
+        ]
+      },
+      "related_words": [
+        "lordly",
+        "lordship",
+        "landlord"
+      ],
+      "frequency": 99419,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "lord_0526_02__de_fr",
+      "word_id": "lord_0526",
+      "sense_id": "lord_0526_02",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Herr",
+      "target_word": "Seigneur",
+      "phonetic": "/hɛʁ/",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Politics & Society",
+      "source_definition": "Gott (oft als 'der Herr' verwendet) in religiösen Kontexten",
+      "target_definition": "Dieu (souvent utilisé comme 'le Seigneur') dans des contextes religieux",
+      "source_examples": [
+        "Lobet den Herrn!",
+        "Wir vertrauen auf den Herrn."
+      ],
+      "target_examples": [
+        "Louez le Seigneur !",
+        "Nous avons confiance en le Seigneur."
+      ],
+      "synonyms": {
+        "source": [
+          "Gott",
+          "Allmächtiger",
+          "Schöpfer"
+        ],
+        "target": [
+          "Dieu",
+          "Tout-Puissant",
+          "Créateur"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Teufel",
+          "Satan"
+        ],
+        "target": [
+          "diable",
+          "satan"
+        ]
+      },
+      "related_words": [
+        "lordly",
+        "lordship",
+        "landlord"
+      ],
+      "frequency": 99419,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "murder_0622_01__de_fr",
+      "word_id": "murder_0622",
+      "sense_id": "murder_0622_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Mord",
+      "target_word": "meurtre",
+      "phonetic": "/mɔʁt/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Politics & Society",
+      "source_definition": "die absichtliche Tötung eines anderen Menschen",
+      "target_definition": "le meurtre intentionnel d'une autre personne",
+      "source_examples": [
+        "Die Polizei untersucht einen Mord.",
+        "Er wurde wegen Mordes verurteilt."
+      ],
+      "target_examples": [
+        "La police enquête sur un meurtre.",
+        "Il a été reconnu coupable de meurtre."
+      ],
+      "synonyms": {
+        "source": [
+          "Tötung",
+          "Mord",
+          "Ermordung"
+        ],
+        "target": [
+          "meurtre",
+          "assassinat",
+          "homicide"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Selbstverteidigung",
+          "Unfall"
+        ],
+        "target": [
+          "légitime défense",
+          "accident"
+        ]
+      },
+      "related_words": [
+        "murderer",
+        "murderous",
+        "kill"
+      ],
+      "frequency": 75724,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "murder_0622_02__de_fr",
+      "word_id": "murder_0622",
+      "sense_id": "murder_0622_02",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "ermorden",
+      "target_word": "assassiner",
+      "phonetic": "/ɛɐ̯ˈmɔʁdən/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Politics & Society",
+      "source_definition": "jemanden absichtlich töten",
+      "target_definition": "tuer intentionnellement quelqu'un",
+      "source_examples": [
+        "Er wurde von seinem eigenen Bruder ermordet.",
+        "Der Mörder tötete sein Opfer."
+      ],
+      "target_examples": [
+        "Il a été assassiné par son propre frère.",
+        "Le tueur a assassiné sa victime."
+      ],
+      "synonyms": {
+        "source": [
+          "töten",
+          "ermorden",
+          "umbringen"
+        ],
+        "target": [
+          "tuer",
+          "assassiner",
+          "supprimer"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "retten",
+          "schützen"
+        ],
+        "target": [
+          "sauver",
+          "protéger"
+        ]
+      },
+      "related_words": [
+        "murderer",
+        "murderous",
+        "kill"
+      ],
+      "frequency": 75724,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "president_0697_01__de_fr",
+      "word_id": "president_0697",
+      "sense_id": "president_0697_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Präsident",
+      "target_word": "président",
+      "phonetic": "/pʁɛziˈdɛnt/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Politics & Society",
+      "source_definition": "der gewählte Führer einer Republik oder Organisation",
+      "target_definition": "le dirigeant élu d'une république ou d'une organisation",
+      "source_examples": [
+        "Der Präsident hielt eine Rede.",
+        "Er möchte eines Tages Präsident werden."
+      ],
+      "target_examples": [
+        "Le président a fait un discours.",
+        "Il veut être président un jour."
+      ],
+      "synonyms": {
+        "source": [
+          "Präsident",
+          "Vorsitzender",
+          "Führer"
+        ],
+        "target": [
+          "président",
+          "directeur",
+          "chef"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Bürger",
+          "Anhänger"
+        ],
+        "target": [
+          "citoyen",
+          "suiveur"
+        ]
+      },
+      "related_words": [
+        "presidential",
+        "presidency",
+        "leader"
+      ],
+      "frequency": 63295,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "state_0704_01__de_fr",
+      "word_id": "state_0704",
+      "sense_id": "state_0704_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Staat",
+      "target_word": "État",
+      "phonetic": "/ʃtaːt/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Politics & Society",
+      "source_definition": "eine Nation oder ein Territorium, das als organisierte politische Gemeinschaft betrachtet wird",
+      "target_definition": "une nation ou un territoire considéré comme une communauté politique organisée",
+      "source_examples": [
+        "Die Vereinigten Staaten sind ein großes Land.",
+        "Der Staat bietet Bildung an."
+      ],
+      "target_examples": [
+        "Les États-Unis sont un grand pays.",
+        "L'État fournit l'éducation."
+      ],
+      "synonyms": {
+        "source": [
+          "Land",
+          "Nation"
+        ],
+        "target": [
+          "pays",
+          "nation"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Stadt",
+          "Region"
+        ],
+        "target": [
+          "ville",
+          "région"
+        ]
+      },
+      "related_words": [
+        "statement",
+        "statesman",
+        "stater"
+      ],
+      "frequency": 62264,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "state_0704_02__de_fr",
+      "word_id": "state_0704",
+      "sense_id": "state_0704_02",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Zustand",
+      "target_word": "état",
+      "phonetic": "/ˈtsuːʃtant/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Politics & Society",
+      "source_definition": "der Zustand von etwas zu einem bestimmten Zeitpunkt",
+      "target_definition": "l'état de quelque chose à un moment donné",
+      "source_examples": [
+        "Das Haus ist in einem schlechten Zustand.",
+        "Er ist in einem Schockzustand."
+      ],
+      "target_examples": [
+        "La maison est en mauvais état.",
+        "Il est en état de choc."
+      ],
+      "synonyms": {
+        "source": [
+          "Zustand",
+          "Lage"
+        ],
+        "target": [
+          "état",
+          "situation"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Chaos",
+          "Unordnung"
+        ],
+        "target": [
+          "désordre",
+          "chaos"
+        ]
+      },
+      "related_words": [
+        "statement",
+        "statesman",
+        "stater"
+      ],
+      "frequency": 62264,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "state_0704_03__de_fr",
+      "word_id": "state_0704",
+      "sense_id": "state_0704_03",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "erklären",
+      "target_word": "déclarer",
+      "phonetic": "/ɛɐ̯ˈklɛːʁən/, /ˈdaːɐ̯leːɡən/",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Politics & Society",
+      "source_definition": "etwas in Wort oder Schrift deutlich ausdrücken",
+      "target_definition": "exprimer clairement quelque chose à l'oral ou à l'écrit",
+      "source_examples": [
+        "Sie äußerte ihre Meinung klar."
+      ],
+      "target_examples": [
+        "Elle a clairement exprimé son opinion."
+      ],
+      "synonyms": {
+        "source": [
+          "erklären",
+          "sagen"
+        ],
+        "target": [
+          "déclarer",
+          "exprimer"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "verheimlichen",
+          "zurückhalten"
+        ],
+        "target": [
+          "cacher",
+          "retenir"
+        ]
+      },
+      "related_words": [
+        "statement",
+        "statesman",
+        "stater"
+      ],
+      "frequency": 62264,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "law_0714_01__de_fr",
+      "word_id": "law_0714",
+      "sense_id": "law_0714_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Gesetz",
+      "target_word": "loi",
+      "phonetic": "/ɡəˈzɛts/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Politics & Society",
+      "source_definition": "das System von Regeln, das ein Land oder eine Gemeinschaft als verbindlich für seine Mitglieder anerkennt",
+      "target_definition": "le système de règles qu'un pays ou une communauté reconnaît comme régissant ses membres",
+      "source_examples": [
+        "Es ist gegen das Gesetz zu stehlen.",
+        "Sie studiert Jura an der Universität."
+      ],
+      "target_examples": [
+        "C'est illégal de voler.",
+        "Elle étudie le droit à l'université."
+      ],
+      "synonyms": {
+        "source": [
+          "Gesetz",
+          "Regel"
+        ],
+        "target": [
+          "loi",
+          "réglementation"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Anarchie",
+          "Chaos"
+        ],
+        "target": [
+          "anarchie",
+          "chaos"
+        ]
+      },
+      "related_words": [
+        "lawful",
+        "lawyer",
+        "legal"
+      ],
+      "frequency": 61017,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "security_0774_01__de_fr",
+      "word_id": "security_0774",
+      "sense_id": "security_0774_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Sicherheit",
+      "target_word": "sécurité",
+      "phonetic": "/ˈzɪçɐhaɪt/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Politics & Society",
+      "source_definition": "der Zustand der Sicherheit und des Schutzes",
+      "target_definition": "l'état d'être en sécurité et protégé",
+      "source_examples": [
+        "Wir brauchen bessere Sicherheit in unserem Gebäude.",
+        "Sie arbeitet als Sicherheitsbeamte."
+      ],
+      "target_examples": [
+        "Nous avons besoin de meilleure sécurité dans notre immeuble.",
+        "Elle travaille comme agent de sécurité."
+      ],
+      "synonyms": {
+        "source": [
+          "Sicherheit",
+          "Geborgenheit"
+        ],
+        "target": [
+          "sûreté",
+          "protection"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Gefahr",
+          "Verletzlichkeit"
+        ],
+        "target": [
+          "danger",
+          "vulnérabilité"
+        ]
+      },
+      "related_words": [
+        "secure",
+        "safety",
+        "protection"
+      ],
+      "frequency": 55163,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "army_0811_01__de_fr",
+      "word_id": "army_0811",
+      "sense_id": "army_0811_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Armee",
+      "target_word": "armée",
+      "phonetic": "/aʁˈmeː/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Politics & Society",
+      "source_definition": "eine große organisierte Gruppe von Soldaten, die für den Krieg ausgebildet ist",
+      "target_definition": "un grand groupe organisé de soldats entraînés pour la guerre",
+      "source_examples": [
+        "Er trat der Armee bei.",
+        "Die Armee verteidigt die Grenze."
+      ],
+      "target_examples": [
+        "Il a rejoint l'armée.",
+        "L'armée défend la frontière."
+      ],
+      "synonyms": {
+        "source": [
+          "Militär",
+          "Streitkräfte"
+        ],
+        "target": [
+          "militaire",
+          "forces armées"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Zivilist",
+          "Polizei"
+        ],
+        "target": [
+          "civil",
+          "police"
+        ]
+      },
+      "related_words": [
+        "army officer",
+        "military"
+      ],
+      "frequency": 51696,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "crime_0859_01__de_fr",
+      "word_id": "crime_0859",
+      "sense_id": "crime_0859_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Verbrechen",
+      "target_word": "crime",
+      "phonetic": "/fɛɐ̯ˈbʁɛçən/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Politics & Society",
+      "source_definition": "eine illegale Handlung oder Tat, die gesetzlich bestraft wird",
+      "target_definition": "une activité ou action illégale punissable par la loi",
+      "source_examples": [
+        "Er wurde wegen eines Verbrechens verhaftet.",
+        "Die Kriminalitätsrate steigt."
+      ],
+      "target_examples": [
+        "Il a été arrêté pour un crime.",
+        "Les taux de criminalité augmentent."
+      ],
+      "synonyms": {
+        "source": [
+          "Straftat",
+          "Übertretung"
+        ],
+        "target": [
+          "délit",
+          "infraction"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Tugend",
+          "gute Tat"
+        ],
+        "target": [
+          "vertu",
+          "bonne action"
+        ]
+      },
+      "related_words": [
+        "criminal",
+        "criminally",
+        "offense"
+      ],
+      "frequency": 49076,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "government_0880_01__de_fr",
+      "word_id": "government_0880",
+      "sense_id": "government_0880_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Regierung",
+      "target_word": "gouvernement",
+      "phonetic": "/ʁeˈɡiːʁʊŋ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Politics & Society",
+      "source_definition": "die Gruppe von Menschen, die ein Land oder einen Staat kontrollieren",
+      "target_definition": "le groupe de personnes qui contrôlent un pays ou un état",
+      "source_examples": [
+        "Die Regierung hat ein neues Gesetz erlassen.",
+        "Sie arbeitet für die Regierung."
+      ],
+      "target_examples": [
+        "Le gouvernement a fait une nouvelle loi.",
+        "Elle travaille pour le gouvernement."
+      ],
+      "synonyms": {
+        "source": [
+          "Regierung",
+          "Verwaltung"
+        ],
+        "target": [
+          "gouvernement",
+          "administration"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Opposition",
+          "Anarchie"
+        ],
+        "target": [
+          "opposition",
+          "anarchie"
+        ]
+      },
+      "related_words": [
+        "governmental",
+        "govern",
+        "state"
+      ],
+      "frequency": 47416,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "prison_0910_01__de_fr",
+      "word_id": "prison_0910",
+      "sense_id": "prison_0910_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Gefängnis",
+      "target_word": "prison",
+      "phonetic": "/ɡəˈfɛŋnɪs/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Politics & Society",
+      "source_definition": "ein Ort, an dem Kriminelle als Strafe festgehalten werden",
+      "target_definition": "un lieu où les criminels sont détenus comme punition",
+      "source_examples": [
+        "Er verbrachte fünf Jahre im Gefängnis.",
+        "Der Gefangene floh aus dem Gefängnis."
+      ],
+      "target_examples": [
+        "Il a passé cinq ans en prison.",
+        "Le prisonnier s'est évadé de prison."
+      ],
+      "synonyms": {
+        "source": [
+          "Gefängnis",
+          "Haftanstalt"
+        ],
+        "target": [
+          "prison",
+          "pénitencier"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Freiheit",
+          "Freilassung"
+        ],
+        "target": [
+          "liberté",
+          "libération"
+        ]
+      },
+      "related_words": [
+        "prisoner",
+        "jail",
+        "captivity",
+        "jailbreak"
+      ],
+      "frequency": 46131,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "public_0926_01__de_fr",
+      "word_id": "public_0926",
+      "sense_id": "public_0926_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "öffentlich",
+      "target_word": "public",
+      "phonetic": "/ˈœfəntlɪç/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Politics & Society",
+      "source_definition": "die Allgemeinheit betreffend oder für alle zugänglich",
+      "target_definition": "relatif ou accessible à tous",
+      "source_examples": [
+        "Das ist ein öffentlicher Park.",
+        "Die öffentlichen Verkehrsmittel sind sehr effizient."
+      ],
+      "target_examples": [
+        "C'est un parc public.",
+        "Les transports publics sont très efficaces."
+      ],
+      "synonyms": {
+        "source": [
+          "öffentlich",
+          "allgemein"
+        ],
+        "target": [
+          "public",
+          "commun"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "privat",
+          "eingeschränkt"
+        ],
+        "target": [
+          "privé",
+          "restreint"
+        ]
+      },
+      "related_words": [
+        "publicity",
+        "publicly",
+        "common",
+        "civil"
+      ],
+      "frequency": 45291,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "public_0926_02__de_fr",
+      "word_id": "public_0926",
+      "sense_id": "public_0926_02",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Öffentlichkeit",
+      "target_word": "public",
+      "phonetic": "/ˈœfəntlɪçkaɪt/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Politics & Society",
+      "source_definition": "die Allgemeinheit",
+      "target_definition": "le public en général",
+      "source_examples": [
+        "Die Öffentlichkeit ist zur Veranstaltung eingeladen."
+      ],
+      "target_examples": [
+        "Le public est invité à l'événement."
+      ],
+      "synonyms": {
+        "source": [
+          "Bevölkerung",
+          "Gesellschaft"
+        ],
+        "target": [
+          "peuple",
+          "société"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Einzelperson",
+          "Privatperson"
+        ],
+        "target": [
+          "individu",
+          "privé"
+        ]
+      },
+      "related_words": [
+        "publicity",
+        "publicly",
+        "common",
+        "civil"
+      ],
+      "frequency": 45291,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "judge_0979_01__de_fr",
+      "word_id": "judge_0979",
+      "sense_id": "judge_0979_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Richter",
+      "target_word": "juge",
+      "phonetic": "/ˈʁɪçtɐ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Politics & Society",
+      "source_definition": "eine Person, die das Ergebnis in einem Gericht oder Wettbewerb entscheidet",
+      "target_definition": "une personne qui décide du résultat dans un tribunal ou une compétition",
+      "source_examples": [
+        "Der Richter verurteilte ihn zu einer Haftstrafe.",
+        "Sie war eine Jurorin bei dem Wettbewerb."
+      ],
+      "target_examples": [
+        "Le juge l'a condamné à la prison.",
+        "Elle était juge à la compétition."
+      ],
+      "synonyms": {
+        "source": [
+          "Richter",
+          "Schiedsrichter"
+        ],
+        "target": [
+          "juge",
+          "arbitre"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Angeklagter",
+          "Beklagter"
+        ],
+        "target": [
+          "accusé",
+          "défendeur"
+        ]
+      },
+      "related_words": [
+        "judgment",
+        "judicial"
+      ],
+      "frequency": 42135,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "judge_0979_02__de_fr",
+      "word_id": "judge_0979",
+      "sense_id": "judge_0979_02",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "beurteilen",
+      "target_word": "juger",
+      "phonetic": "/bəˈʔʊʁtaɪlən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Politics & Society",
+      "source_definition": "eine Meinung über etwas oder jemanden bilden",
+      "target_definition": "former une opinion sur quelque chose ou quelqu'un",
+      "source_examples": [
+        "Beurteile Menschen nicht nach ihrem Aussehen.",
+        "Es ist schwer, die Entfernung zu schätzen."
+      ],
+      "target_examples": [
+        "Ne juge pas les gens sur leur apparence.",
+        "Il est difficile de juger la distance."
+      ],
+      "synonyms": {
+        "source": [
+          "einschätzen",
+          "bewerten"
+        ],
+        "target": [
+          "évaluer",
+          "apprécier"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "raten",
+          "zweifeln"
+        ],
+        "target": [
+          "deviner",
+          "douter"
+        ]
+      },
+      "related_words": [
+        "judgment",
+        "judicial"
+      ],
+      "frequency": 42135,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "jail_1016_01__de_fr",
+      "word_id": "jail_1016",
+      "sense_id": "jail_1016_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Gefängnis",
+      "target_word": "prison",
+      "phonetic": "/ɡəˈfɛŋnɪs/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Politics & Society",
+      "source_definition": "ein Ort, an dem Kriminelle als Strafe oder während des Verfahrens aufbewahrt werden",
+      "target_definition": "un lieu où les criminels sont détenus comme punition ou en attendant leur procès",
+      "source_examples": [
+        "Er wurde wegen Diebstahls ins Gefängnis geschickt.",
+        "Das Gefängnis ist überfüllt."
+      ],
+      "target_examples": [
+        "Il a été envoyé en prison pour vol.",
+        "La prison est surpeuplée."
+      ],
+      "synonyms": {
+        "source": [
+          "Gefängnis",
+          "Justizvollzugsanstalt"
+        ],
+        "target": [
+          "prison",
+          "pénitencier"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Freiheit",
+          "Freilassung"
+        ],
+        "target": [
+          "liberté",
+          "libération"
+        ]
+      },
+      "related_words": [
+        "jailer",
+        "jailbreak",
+        "prison"
+      ],
+      "frequency": 40107,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "jail_1016_02__de_fr",
+      "word_id": "jail_1016",
+      "sense_id": "jail_1016_02",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "einsperren",
+      "target_word": "emprisonner",
+      "phonetic": "/ˈaɪnˌʃpɛʁən/",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Politics & Society",
+      "source_definition": "jemanden ins Gefängnis stecken",
+      "target_definition": "mettre quelqu'un en prison",
+      "source_examples": [
+        "Die Polizei sperrte den Verdächtigen ein."
+      ],
+      "target_examples": [
+        "La police a emprisonné le suspect."
+      ],
+      "synonyms": {
+        "source": [
+          "inhaftieren",
+          "einsperren"
+        ],
+        "target": [
+          "emprisonner",
+          "incarcérer"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "befreien",
+          "freilassen"
+        ],
+        "target": [
+          "libérer",
+          "relâcher"
+        ]
+      },
+      "related_words": [
+        "jailer",
+        "jailbreak",
+        "prison"
+      ],
+      "frequency": 40107,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "victim_1068_01__de_fr",
+      "word_id": "victim_1068",
+      "sense_id": "victim_1068_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Opfer",
+      "target_word": "victime",
+      "phonetic": "/ˈɔpfɐ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Politics & Society",
+      "source_definition": "eine Person, die infolge eines Verbrechens, Unfalls oder anderen Ereignisses geschädigt, verletzt oder getötet wurde",
+      "target_definition": "une personne qui a été blessée, blessée ou tuée à la suite d'un crime, d'un accident ou d'un autre événement",
+      "source_examples": [
+        "Die Polizei half dem Opfer.",
+        "Er war ein Opfer des Unfalls."
+      ],
+      "target_examples": [
+        "La police a aidé la victime.",
+        "Il a été victime de l'accident."
+      ],
+      "synonyms": {
+        "source": [
+          "Opfer",
+          "Geschädigter",
+          "Verletzter"
+        ],
+        "target": [
+          "victime",
+          "souffrant",
+          "blessé"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Täter",
+          "Schuldiger"
+        ],
+        "target": [
+          "criminel",
+          "agresseur"
+        ]
+      },
+      "related_words": [
+        "victimize",
+        "victimhood",
+        "casualty"
+      ],
+      "frequency": 37430,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "arrest_1090_01__de_fr",
+      "word_id": "arrest_1090",
+      "sense_id": "arrest_1090_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "verhaften",
+      "target_word": "arrêter",
+      "phonetic": "/fɛɐ̯ˈhaftən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Politics & Society",
+      "source_definition": "jemanden wegen eines Verbrechens in Gewahrsam nehmen",
+      "target_definition": "placer quelqu'un en garde à vue pour un crime",
+      "source_examples": [
+        "Die Polizei verhaftete den Verdächtigen.",
+        "Er wurde wegen Diebstahls verhaftet."
+      ],
+      "target_examples": [
+        "La police a arrêté le suspect.",
+        "Il a été arrêté pour vol."
+      ],
+      "synonyms": {
+        "source": [
+          "verhaften",
+          "festnehmen",
+          "inhaftieren"
+        ],
+        "target": [
+          "arrêter",
+          "appréhender",
+          "capturer"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "freilassen",
+          "entlassen"
+        ],
+        "target": [
+          "libérer",
+          "relâcher"
+        ]
+      },
+      "related_words": [
+        "arresting",
+        "arrestee",
+        "detain"
+      ],
+      "frequency": 36522,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "arrest_1090_02__de_fr",
+      "word_id": "arrest_1090",
+      "sense_id": "arrest_1090_02",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Verhaftung",
+      "target_word": "arrestation",
+      "phonetic": "/fɛɐ̯ˈhaftʊŋ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Politics & Society",
+      "source_definition": "der Akt des Ingewahrsamnehmens",
+      "target_definition": "l'acte de placer quelqu'un en garde à vue",
+      "source_examples": [
+        "Die Festnahme erfolgte im Morgengrauen."
+      ],
+      "target_examples": [
+        "L'arrestation a eu lieu à l'aube."
+      ],
+      "synonyms": {
+        "source": [
+          "Verhaftung",
+          "Festnahme",
+          "Inhaftierung"
+        ],
+        "target": [
+          "arrestation",
+          "détention",
+          "capture"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Freilassung",
+          "Freiheit"
+        ],
+        "target": [
+          "libération",
+          "liberté"
+        ]
+      },
+      "related_words": [
+        "arresting",
+        "arrestee",
+        "detain"
+      ],
+      "frequency": 36522,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "weapon_1242_01__de_fr",
+      "word_id": "weapon_1242",
+      "sense_id": "weapon_1242_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Waffe",
+      "target_word": "arme",
+      "phonetic": "/ˈvafə/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Politics & Society",
+      "source_definition": "ein Instrument oder Gerät, das zum Angriff oder zur Verteidigung verwendet wird",
+      "target_definition": "un instrument ou dispositif utilisé pour attaquer ou se défendre",
+      "source_examples": [
+        "Die Polizei fand eine Waffe am Tatort.",
+        "Er trug eine gefährliche Waffe."
+      ],
+      "target_examples": [
+        "La police a trouvé une arme sur les lieux.",
+        "Il portait une arme dangereuse."
+      ],
+      "synonyms": {
+        "source": [
+          "Waffe",
+          "Schusswaffe"
+        ],
+        "target": [
+          "arme",
+          "arme à feu"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Werkzeug",
+          "Spielzeug"
+        ],
+        "target": [
+          "outil",
+          "jouet"
+        ]
+      },
+      "related_words": [
+        "weaponry",
+        "armament",
+        "gun"
+      ],
+      "frequency": 31517,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "witness_1273_01__de_fr",
+      "word_id": "witness_1273",
+      "sense_id": "witness_1273_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Zeuge",
+      "target_word": "témoin",
+      "phonetic": "/ˈt͡sɔʏ̯ɡə/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Politics & Society",
+      "source_definition": "eine Person, die ein Ereignis sieht, besonders ein Verbrechen oder einen Unfall",
+      "target_definition": "une personne qui voit un événement, en particulier un crime ou un accident",
+      "source_examples": [
+        "Der Zeuge sah den Raubüberfall.",
+        "Er ist ein Schlüsselzeuge im Prozess."
+      ],
+      "target_examples": [
+        "Le témoin a vu le vol.",
+        "Il est un témoin clé dans le procès."
+      ],
+      "synonyms": {
+        "source": [
+          "Beobachter",
+          "Augenzeuge"
+        ],
+        "target": [
+          "observateur",
+          "témoin oculaire"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Täter",
+          "Täter"
+        ],
+        "target": [
+          "coupable",
+          "auteur"
+        ]
+      },
+      "related_words": [
+        "witness box",
+        "eyewitness"
+      ],
+      "frequency": 30628,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "witness_1273_02__de_fr",
+      "word_id": "witness_1273",
+      "sense_id": "witness_1273_02",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "bezeugen",
+      "target_word": "témoigner",
+      "phonetic": "/bəˈt͡sɔʏ̯ɡən/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Politics & Society",
+      "source_definition": "etwas geschehen sehen; beobachten",
+      "target_definition": "voir quelque chose se produire; observer",
+      "source_examples": [
+        "Wir sahen den Unfall mit an.",
+        "Die Stadt hat viele Veränderungen erlebt."
+      ],
+      "target_examples": [
+        "Nous avons été témoins de l'accident.",
+        "La ville a connu de nombreux changements."
+      ],
+      "synonyms": {
+        "source": [
+          "beobachten",
+          "sehen"
+        ],
+        "target": [
+          "observer",
+          "voir"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "verpassen",
+          "ignorieren"
+        ],
+        "target": [
+          "rater",
+          "ignorer"
+        ]
+      },
+      "related_words": [
+        "witness box",
+        "eyewitness"
+      ],
+      "frequency": 30628,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "bomb_1280_01__de_fr",
+      "word_id": "bomb_1280",
+      "sense_id": "bomb_1280_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Bombe",
+      "target_word": "bombe",
+      "phonetic": "/ˈbɔmbə/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Politics & Society",
+      "source_definition": "eine Waffe, die explodiert und Schaden verursacht",
+      "target_definition": "une arme qui explose, causant des dégâts",
+      "source_examples": [
+        "Die Bombe explodierte im Stadtzentrum.",
+        "Die Polizei fand eine Bombe unter dem Auto."
+      ],
+      "target_examples": [
+        "La bombe a explosé au centre-ville.",
+        "La police a trouvé une bombe sous la voiture."
+      ],
+      "synonyms": {
+        "source": [
+          "Sprengstoff",
+          "Granate"
+        ],
+        "target": [
+          "explosif",
+          "obus"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Frieden",
+          "Ruhe"
+        ],
+        "target": [
+          "paix",
+          "calme"
+        ]
+      },
+      "related_words": [
+        "bomber",
+        "bombing",
+        "explosive"
+      ],
+      "frequency": 30420,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "bomb_1280_02__de_fr",
+      "word_id": "bomb_1280",
+      "sense_id": "bomb_1280_02",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "bomben",
+      "target_word": "bombarder",
+      "phonetic": "/ˈbɔmbən/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Politics & Society",
+      "source_definition": "mit Bomben angreifen; schlecht abschneiden (informell)",
+      "target_definition": "attaquer avec des bombes; échouer lamentablement (familier)",
+      "source_examples": [
+        "Die Stadt wurde während des Krieges bombardiert.",
+        "Er ist bei dem Test durchgefallen."
+      ],
+      "target_examples": [
+        "La ville a été bombardée pendant la guerre.",
+        "Il a raté le test."
+      ],
+      "synonyms": {
+        "source": [
+          "bombardieren",
+          "versagen"
+        ],
+        "target": [
+          "exploser",
+          "échouer"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "schützen",
+          "erfolgreich sein"
+        ],
+        "target": [
+          "protéger",
+          "réussir"
+        ]
+      },
+      "related_words": [
+        "bomber",
+        "bombing",
+        "explosive"
+      ],
+      "frequency": 30420,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "guns_1316_01__de_fr",
+      "word_id": "guns_1316",
+      "sense_id": "guns_1316_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Waffen",
+      "target_word": "armes",
+      "phonetic": "/ˈvafən/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Politics & Society",
+      "source_definition": "Plural von 'Gewehr' – Waffen, die Geschosse abfeuern",
+      "target_definition": "pluriel de 'arme' – armes qui tirent des balles",
+      "source_examples": [
+        "Die Soldaten trugen Waffen.",
+        "Waffen sind gefährlich."
+      ],
+      "target_examples": [
+        "Les soldats portaient des armes.",
+        "Les armes sont dangereuses."
+      ],
+      "synonyms": {
+        "source": [
+          "Feuerwaffen",
+          "Schusswaffen"
+        ],
+        "target": [
+          "armes à feu",
+          "revolvers"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Spielzeug",
+          "Werkzeuge"
+        ],
+        "target": [
+          "jouets",
+          "outils"
+        ]
+      },
+      "related_words": [
+        "gun",
+        "firearm",
+        "weapon"
+      ],
+      "frequency": 29501,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "military_1363_01__de_fr",
+      "word_id": "military_1363",
+      "sense_id": "military_1363_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Militär",
+      "target_word": "militaire",
+      "phonetic": "/miliˈtɛːɐ̯/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Politics & Society",
+      "source_definition": "die Streitkräfte eines Landes",
+      "target_definition": "les forces armées d'un pays",
+      "source_examples": [
+        "Er trat dem Militär bei."
+      ],
+      "target_examples": [
+        "Il a rejoint l'armée."
+      ],
+      "synonyms": {
+        "source": [
+          "Armee",
+          "Streitkräfte"
+        ],
+        "target": [
+          "armée",
+          "forces"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Zivilist",
+          "zivil"
+        ],
+        "target": [
+          "civil",
+          "civil"
+        ]
+      },
+      "related_words": [
+        "soldier",
+        "army",
+        "navy"
+      ],
+      "frequency": 28494,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "military_1363_02__de_fr",
+      "word_id": "military_1363",
+      "sense_id": "military_1363_02",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "militärisch",
+      "target_word": "militaire",
+      "phonetic": "/miliˈtɛːʁɪʃ/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Politics & Society",
+      "source_definition": "die Streitkräfte oder den Krieg betreffend",
+      "target_definition": "relatif aux forces armées ou à la guerre",
+      "source_examples": [
+        "Das Land hat eine starke militärische Macht."
+      ],
+      "target_examples": [
+        "Le pays a une force militaire puissante."
+      ],
+      "synonyms": {
+        "source": [
+          "militärisch",
+          "kriegsmäßig"
+        ],
+        "target": [
+          "martial",
+          "armé"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "zivil",
+          "nichtmilitärisch"
+        ],
+        "target": [
+          "civil",
+          "non militaire"
+        ]
+      },
+      "related_words": [
+        "soldier",
+        "army",
+        "navy"
+      ],
+      "frequency": 28494,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "justice_1400_01__de_fr",
+      "word_id": "justice_1400",
+      "sense_id": "justice_1400_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Justiz",
+      "target_word": "justice",
+      "phonetic": "/jʊsˈtiːts/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Politics & Society",
+      "source_definition": "Fairness und moralische Richtigkeit; das Rechtssystem",
+      "target_definition": "équité et justesse morale; le système judiciaire",
+      "source_examples": [
+        "Jeder verdient Gerechtigkeit."
+      ],
+      "target_examples": [
+        "Tout le monde mérite la justice."
+      ],
+      "synonyms": {
+        "source": [
+          "Gerechtigkeit",
+          "Billigkeit"
+        ],
+        "target": [
+          "équité",
+          "droit"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Ungerechtigkeit",
+          "Unbilligkeit"
+        ],
+        "target": [
+          "injustice",
+          "iniquité"
+        ]
+      },
+      "related_words": [
+        "just",
+        "judge",
+        "fairness"
+      ],
+      "frequency": 27455,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "weapons_1415_01__de_fr",
+      "word_id": "weapons_1415",
+      "sense_id": "weapons_1415_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Waffen",
+      "target_word": "armes",
+      "phonetic": "/ˈvafən/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Politics & Society",
+      "source_definition": "Plural von 'Waffe' – Werkzeuge zum Kämpfen oder Verteidigen",
+      "target_definition": "pluriel de 'arme' – outils utilisés pour se battre ou se défendre",
+      "source_examples": [
+        "Die Soldaten trugen Waffen.",
+        "Sie wurden mit illegalen Waffen gefunden."
+      ],
+      "target_examples": [
+        "Les soldats portaient des armes.",
+        "Ils ont été trouvés avec des armes illégales."
+      ],
+      "synonyms": {
+        "source": [
+          "Waffen",
+          "Schusswaffen"
+        ],
+        "target": [
+          "armes",
+          "armes à feu"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Frieden",
+          "Werkzeuge"
+        ],
+        "target": [
+          "paix",
+          "outils"
+        ]
+      },
+      "related_words": [
+        "weaponry",
+        "armory",
+        "gun"
+      ],
+      "frequency": 27187,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "united_1530_01__de_fr",
+      "word_id": "united_1530",
+      "sense_id": "united_1530_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "vereint",
+      "target_word": "uni",
+      "phonetic": "/fɛɐ̯ˈaɪnt/",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Politics & Society",
+      "source_definition": "als eine einzige Gruppe zusammengeschlossen; einig",
+      "target_definition": "réuni en un seul groupe ; d'accord",
+      "source_examples": [
+        "Wir stehen als Team vereint.",
+        "Die Vereinigten Staaten sind ein Land in Nordamerika."
+      ],
+      "target_examples": [
+        "Nous sommes unis en équipe.",
+        "Les États-Unis sont un pays d'Amérique du Nord."
+      ],
+      "synonyms": {
+        "source": [
+          "verbündet",
+          "vereinigt"
+        ],
+        "target": [
+          "uni",
+          "solidaire"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "geteilt",
+          "getrennt"
+        ],
+        "target": [
+          "divisé",
+          "séparé"
+        ]
+      },
+      "related_words": [
+        "unite",
+        "unity",
+        "together"
+      ],
+      "frequency": 24432,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "investigation_1541_01__de_fr",
+      "word_id": "investigation_1541",
+      "sense_id": "investigation_1541_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Untersuchung",
+      "target_word": "enquête",
+      "phonetic": "/ʊntɐˈzuːχʊŋ/",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Politics & Society",
+      "source_definition": "eine formelle Untersuchung oder Prüfung, um die Wahrheit herauszufinden",
+      "target_definition": "une enquête formelle ou un examen pour découvrir la vérité",
+      "source_examples": [
+        "Die Polizei leitete eine Untersuchung ein.",
+        "Die Untersuchung dauerte mehrere Monate."
+      ],
+      "target_examples": [
+        "La police a ouvert une enquête.",
+        "L'enquête a duré plusieurs mois."
+      ],
+      "synonyms": {
+        "source": [
+          "Ermittlung",
+          "Prüfung"
+        ],
+        "target": [
+          "enquête",
+          "examen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Vernachlässigung",
+          "Unwissenheit"
+        ],
+        "target": [
+          "négligence",
+          "ignorance"
+        ]
+      },
+      "related_words": [
+        "investigate",
+        "investigator",
+        "inquiry"
+      ],
+      "frequency": 24184,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "criminal_1544_01__de_fr",
+      "word_id": "criminal_1544",
+      "sense_id": "criminal_1544_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Krimineller",
+      "target_word": "criminel",
+      "phonetic": "/kʁimiˈnɛlɐ/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Politics & Society",
+      "source_definition": "eine Person, die ein Verbrechen begangen hat",
+      "target_definition": "une personne qui a commis un crime",
+      "source_examples": [
+        "Die Polizei verhaftete den Kriminellen.",
+        "Er ist ein gefährlicher Krimineller."
+      ],
+      "target_examples": [
+        "La police a arrêté le criminel.",
+        "C'est un dangereux criminel."
+      ],
+      "synonyms": {
+        "source": [
+          "Täter",
+          "Gesetzesbrecher"
+        ],
+        "target": [
+          "délinquant",
+          "hors-la-loi"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Opfer",
+          "Unschuldiger"
+        ],
+        "target": [
+          "victime",
+          "innocent"
+        ]
+      },
+      "related_words": [
+        "crime",
+        "criminally",
+        "law"
+      ],
+      "frequency": 24129,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "criminal_1544_02__de_fr",
+      "word_id": "criminal_1544",
+      "sense_id": "criminal_1544_02",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "kriminell",
+      "target_word": "criminel",
+      "phonetic": "/kʁimiˈnɛl/",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Politics & Society",
+      "source_definition": "in Bezug auf Verbrechen",
+      "target_definition": "relatif au crime",
+      "source_examples": [
+        "Er hat eine kriminelle Vorgeschichte."
+      ],
+      "target_examples": [
+        "Il a un casier judiciaire."
+      ],
+      "synonyms": {
+        "source": [
+          "illegal",
+          "gesetzwidrig"
+        ],
+        "target": [
+          "illégal",
+          "illicite"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "legal",
+          "rechtmäßig"
+        ],
+        "target": [
+          "légal",
+          "licite"
+        ]
+      },
+      "related_words": [
+        "crime",
+        "criminally",
+        "law"
+      ],
+      "frequency": 24129,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

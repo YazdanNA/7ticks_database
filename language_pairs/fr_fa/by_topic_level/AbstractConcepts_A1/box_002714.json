@@ -1,0 +1,2762 @@
+{
+  "box_id": "box_002714",
+  "title": "Abstract Concepts A1 Part 1",
+  "language_pair": "fr_fa",
+  "category": "by_topic_level",
+  "level": "A1",
+  "topic": "Abstract Concepts",
+  "part_number": 1,
+  "card_count": 50,
+  "created_at": "2026-06-21T10:40:00.736424+00:00",
+  "cards": [
+    {
+      "card_id": "think_0061_01__fr_fa",
+      "word_id": "think_0061",
+      "sense_id": "think_0061_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "penser",
+      "target_word": "فکر کردن",
+      "phonetic": "/pɑ̃.se/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "avoir une opinion ou une idée; utiliser son esprit pour raisonner",
+      "target_definition": "نظر یا ایده داشتن؛ از ذهن برای استدلال استفاده کردن",
+      "source_examples": [
+        "Je pense que c'est une bonne idée.",
+        "Qu'en penses-tu ?"
+      ],
+      "target_examples": [
+        "فکر می‌کنم ایده خوبی است.",
+        "تو چه فکر می‌کنی؟"
+      ],
+      "synonyms": {
+        "source": [
+          "croire",
+          "considérer",
+          "imaginer"
+        ],
+        "target": [
+          "باور کردن",
+          "تأمل کردن",
+          "تصور کردن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "douter",
+          "ne pas croire"
+        ],
+        "target": [
+          "تردید کردن",
+          "باور نکردن"
+        ]
+      },
+      "related_words": [
+        "thought",
+        "thinking",
+        "belief"
+      ],
+      "frequency": 1416770,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "really_0095_01__fr_fa",
+      "word_id": "really_0095",
+      "sense_id": "really_0095_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "vraiment",
+      "target_word": "واقعاً",
+      "phonetic": "/vʁɛ.mɑ̃/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "en vérité; très; utilisé pour souligner",
+      "target_definition": "در حقیقت؛ بسیار؛ برای تأکید استفاده می‌شود",
+      "source_examples": [
+        "J'aime vraiment cette musique.",
+        "Est-ce vraiment vrai ?"
+      ],
+      "target_examples": [
+        "من واقعاً این موسیقی را دوست دارم.",
+        "آیا واقعاً درست است؟"
+      ],
+      "synonyms": {
+        "source": [
+          "vraiment",
+          "très",
+          "réellement"
+        ],
+        "target": [
+          "واقعاً",
+          "خیلی",
+          "در حقیقت"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "à peine",
+          "presque pas"
+        ],
+        "target": [
+          "به سختی",
+          "کم"
+        ]
+      },
+      "related_words": [
+        "real",
+        "reality",
+        "true"
+      ],
+      "frequency": 898387,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "way_0106_01__fr_fa",
+      "word_id": "way_0106",
+      "sense_id": "way_0106_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "chemin",
+      "target_word": "راه",
+      "phonetic": "/ʃə.mɛ̃/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "une route ou direction pour atteindre un lieu",
+      "target_definition": "مسیر یا جهت برای رسیدن به یک مکان",
+      "source_examples": [
+        "Par quel chemin va-t-on à la gare ?",
+        "Elle a perdu son chemin."
+      ],
+      "target_examples": [
+        "ایستگاه از کدام راه است؟",
+        "او راه را گم کرد."
+      ],
+      "synonyms": {
+        "source": [
+          "route",
+          "voie",
+          "direction"
+        ],
+        "target": [
+          "مسیر",
+          "جهت"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "mauvaise direction"
+        ],
+        "target": [
+          "راه اشتباه"
+        ]
+      },
+      "related_words": [
+        "pathway",
+        "method",
+        "direction",
+        "manner"
+      ],
+      "frequency": 768867,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "way_0106_02__fr_fa",
+      "word_id": "way_0106",
+      "sense_id": "way_0106_02",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "manière",
+      "target_word": "روش",
+      "phonetic": "/ma.njɛʁ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "une méthode ou manière de faire quelque chose",
+      "target_definition": "روش یا شیوه انجام کاری",
+      "source_examples": [
+        "Fais-le de cette façon.",
+        "Il y a plusieurs façons de résoudre ce problème."
+      ],
+      "target_examples": [
+        "این کار را به این روش انجام بده.",
+        "راه‌های زیادی برای حل این مشکل وجود دارد."
+      ],
+      "synonyms": {
+        "source": [
+          "méthode",
+          "moyen",
+          "procédé"
+        ],
+        "target": [
+          "روش",
+          "شیوه",
+          "طریقه"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "inefficacité"
+        ],
+        "target": [
+          "بی‌روشی"
+        ]
+      },
+      "related_words": [
+        "pathway",
+        "method",
+        "direction",
+        "manner"
+      ],
+      "frequency": 768867,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "life_0140_01__fr_fa",
+      "word_id": "life_0140",
+      "sense_id": "life_0140_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "vie",
+      "target_word": "زندگی",
+      "phonetic": "/vi/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "l'existence d'un être vivant; la période de vie",
+      "target_definition": "وجود یک موجود زنده؛ دوره زندگی",
+      "source_examples": [
+        "La vie est belle.",
+        "J'aime ma vie."
+      ],
+      "target_examples": [
+        "زندگی زیبا است.",
+        "من زندگی‌ام را دوست دارم."
+      ],
+      "synonyms": {
+        "source": [
+          "existence",
+          "être"
+        ],
+        "target": [
+          "وجود",
+          "زیست"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "mort",
+          "inexistence"
+        ],
+        "target": [
+          "مرگ",
+          "عدم"
+        ]
+      },
+      "related_words": [
+        "live",
+        "living",
+        "lifelong",
+        "existence"
+      ],
+      "frequency": 490450,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "god_0143_01__fr_fa",
+      "word_id": "god_0143",
+      "sense_id": "god_0143_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "Dieu",
+      "target_word": "خدا",
+      "phonetic": "/djø/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "un être suprême ou une divinité vénérée dans la religion",
+      "target_definition": "یک وجود برتر یا الوهیت که در دین پرستش می‌شود",
+      "source_examples": [
+        "Beaucoup de gens croient en Dieu.",
+        "Priez Dieu."
+      ],
+      "target_examples": [
+        "بسیاری از مردم به خدا اعتقاد دارند.",
+        "به خدا دعا کن."
+      ],
+      "synonyms": {
+        "source": [
+          "divinité",
+          "créateur",
+          "seigneur"
+        ],
+        "target": [
+          "خداوند",
+          "اله",
+          "پروردگار"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "diable",
+          "démon"
+        ],
+        "target": [
+          "شیطان",
+          "اهریمن"
+        ]
+      },
+      "related_words": [
+        "godly",
+        "goddess",
+        "faith",
+        "divine"
+      ],
+      "frequency": 483327,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "thought_0163_01__fr_fa",
+      "word_id": "thought_0163",
+      "sense_id": "thought_0163_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "pensée",
+      "target_word": "فکر",
+      "phonetic": "/pɑ̃.se/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "une idée ou opinion produite par la réflexion",
+      "target_definition": "ایده یا نظری که از طریق تفکر تولید می‌شود",
+      "source_examples": [
+        "J'ai eu une pensée à ce sujet.",
+        "Elle a partagé ses pensées avec moi."
+      ],
+      "target_examples": [
+        "من درباره آن فکری داشتم.",
+        "او افکارش را با من در میان گذاشت."
+      ],
+      "synonyms": {
+        "source": [
+          "idée",
+          "concept",
+          "opinion"
+        ],
+        "target": [
+          "ایده",
+          "مفهوم",
+          "نظر"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "action",
+          "ignorance"
+        ],
+        "target": [
+          "عمل",
+          "نادانی"
+        ]
+      },
+      "related_words": [
+        "think",
+        "thinking",
+        "thoughtful"
+      ],
+      "frequency": 430366,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "understand_0223_01__fr_fa",
+      "word_id": "understand_0223",
+      "sense_id": "understand_0223_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "comprendre",
+      "target_word": "فهمیدن",
+      "phonetic": "/kɔ̃.pʁɑ̃dʁ/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "saisir le sens de quelque chose",
+      "target_definition": "معنی چیزی را درک کردن",
+      "source_examples": [
+        "Comprends-tu la question ?",
+        "Je ne comprends pas ce que tu veux dire."
+      ],
+      "target_examples": [
+        "آیا سوال را می‌فهمی؟",
+        "نمی‌فهمم چه می‌گویی."
+      ],
+      "synonyms": {
+        "source": [
+          "comprendre",
+          "saisir"
+        ],
+        "target": [
+          "درک کردن",
+          "پی بردن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "mécomprendre",
+          "confondre"
+        ],
+        "target": [
+          "اشتباه فهمیدن",
+          "گیج شدن"
+        ]
+      },
+      "related_words": [
+        "understanding",
+        "understood",
+        "comprehend"
+      ],
+      "frequency": 286339,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "remember_0229_01__fr_fa",
+      "word_id": "remember_0229",
+      "sense_id": "remember_0229_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "se souvenir",
+      "target_word": "به یاد آوردن",
+      "phonetic": "/sə su.və.niʁ/, /ʁa.ple/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "se remémorer; se souvenir",
+      "target_definition": "به ذهن آوردن؛ به یاد آوردن",
+      "source_examples": [
+        "Je me souviens de toi.",
+        "Tu te souviens de son nom ?"
+      ],
+      "target_examples": [
+        "تو را به یاد دارم.",
+        "اسمش را به یاد داری؟"
+      ],
+      "synonyms": {
+        "source": [
+          "se souvenir",
+          "rappeler"
+        ],
+        "target": [
+          "به خاطر آوردن",
+          "یادآوری کردن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "oublier",
+          "ignorer"
+        ],
+        "target": [
+          "فراموش کردن",
+          "نادیده گرفتن"
+        ]
+      },
+      "related_words": [
+        "memory",
+        "remembrance",
+        "recall"
+      ],
+      "frequency": 278873,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "mind_0252_01__fr_fa",
+      "word_id": "mind_0252",
+      "sense_id": "mind_0252_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "esprit",
+      "target_word": "ذهن",
+      "phonetic": "/ɛs.pʁi/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "l'élément d'une personne qui permet la pensée et la conscience",
+      "target_definition": "عنصری از انسان که تفکر و آگاهی را ممکن می‌سازد",
+      "source_examples": [
+        "J'ai un esprit créatif.",
+        "Elle a changé d'avis."
+      ],
+      "target_examples": [
+        "من ذهنی خلاق دارم.",
+        "او نظر خود را عوض کرد."
+      ],
+      "synonyms": {
+        "source": [
+          "cerveau",
+          "intellect"
+        ],
+        "target": [
+          "مغز",
+          "عقل"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "instinct",
+          "ignorance"
+        ],
+        "target": [
+          "غریزه",
+          "نادانی"
+        ]
+      },
+      "related_words": [
+        "mental",
+        "mindful",
+        "remind"
+      ],
+      "frequency": 243163,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "hell_0253_01__fr_fa",
+      "word_id": "hell_0253",
+      "sense_id": "hell_0253_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "enfer",
+      "target_word": "جهنم",
+      "phonetic": "/ɑ̃.fɛʁ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "un lieu de châtiment éternel dans certaines religions",
+      "target_definition": "محل عذاب ابدی در برخی ادیان",
+      "source_examples": [
+        "Certaines personnes croient en l'enfer.",
+        "C'était l'enfer sur terre."
+      ],
+      "target_examples": [
+        "بعضی مردم به جهنم اعتقاد دارند.",
+        "جهنم روی زمین بود."
+      ],
+      "synonyms": {
+        "source": [
+          "enfer",
+          "géhenne"
+        ],
+        "target": [
+          "دوزخ",
+          "آتش"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "paradis",
+          "ciel"
+        ],
+        "target": [
+          "بهشت",
+          "فردوس"
+        ]
+      },
+      "related_words": [
+        "hellish",
+        "damn",
+        "underworld"
+      ],
+      "frequency": 240825,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "real_0265_01__fr_fa",
+      "word_id": "real_0265",
+      "sense_id": "real_0265_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "réel",
+      "target_word": "واقعی",
+      "phonetic": "/ʁe.ɛl/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "existant réellement; pas imaginaire",
+      "target_definition": "واقعاً موجود؛ تصور نشده",
+      "source_examples": [
+        "Est-ce de l'or véritable ?",
+        "Je veux un vrai ami."
+      ],
+      "target_examples": [
+        "آیا این طلای واقعی است؟",
+        "من یک دوست واقعی می‌خواهم."
+      ],
+      "synonyms": {
+        "source": [
+          "véritable",
+          "authentique"
+        ],
+        "target": [
+          "واقعی",
+          "حقیقی"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "faux",
+          "imaginaire"
+        ],
+        "target": [
+          "جعلی",
+          "خیالی"
+        ]
+      },
+      "related_words": [
+        "really",
+        "reality",
+        "realistic"
+      ],
+      "frequency": 226082,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "knew_0290_01__fr_fa",
+      "word_id": "knew_0290",
+      "sense_id": "knew_0290_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "savait",
+      "target_word": "می‌دانست (گذشته)",
+      "phonetic": "/sa.vɛ/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "passé de 'savoir/connaître' – était conscient ou familier",
+      "target_definition": "گذشتهٔ 'دانستن' – آگاه یا آشنا بود",
+      "source_examples": [
+        "Je savais la réponse.",
+        "Elle le connaissait bien."
+      ],
+      "target_examples": [
+        "من جواب را می‌دانستم.",
+        "او او را خوب می‌شناخت."
+      ],
+      "synonyms": {
+        "source": [
+          "comprit",
+          "reconnut"
+        ],
+        "target": [
+          "فهمید",
+          "تشخیص داد"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ignora",
+          "oublia"
+        ],
+        "target": [
+          "نادیده گرفت",
+          "فراموش کرد"
+        ]
+      },
+      "related_words": [
+        "know",
+        "known",
+        "knowledge"
+      ],
+      "frequency": 203092,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "idea_0293_01__fr_fa",
+      "word_id": "idea_0293",
+      "sense_id": "idea_0293_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "idée",
+      "target_word": "ایده",
+      "phonetic": "/i.de/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "une pensée ou suggestion concernant un plan d'action possible",
+      "target_definition": "یک فکر یا پیشنهاد در مورد یک اقدام احتمالی",
+      "source_examples": [
+        "J'ai une excellente idée.",
+        "C'est une bonne idée."
+      ],
+      "target_examples": [
+        "من یک ایده عالی دارم.",
+        "این ایده خوبی است."
+      ],
+      "synonyms": {
+        "source": [
+          "concept",
+          "pensée"
+        ],
+        "target": [
+          "مفهوم",
+          "اندیشه"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "réalité",
+          "fait"
+        ],
+        "target": [
+          "واقعیت",
+          "حقیقت"
+        ]
+      },
+      "related_words": [
+        "ideal",
+        "ideate",
+        "thought"
+      ],
+      "frequency": 201867,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "matter_0309_01__fr_fa",
+      "word_id": "matter_0309",
+      "sense_id": "matter_0309_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "affaire",
+      "target_word": "موضوع",
+      "phonetic": "/a.fɛʁ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "un sujet ou une situation; importance",
+      "target_definition": "یک موضوع یا وضعیت؛ اهمیت",
+      "source_examples": [
+        "Qu'est-ce qui ne va pas ?",
+        "Ce n'est pas grave."
+      ],
+      "target_examples": [
+        "مسئله چیست؟",
+        "مهم نیست."
+      ],
+      "synonyms": {
+        "source": [
+          "problème",
+          "préoccupation"
+        ],
+        "target": [
+          "موضوع",
+          "دغدغه"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "solution",
+          "réponse"
+        ],
+        "target": [
+          "راه‌حل",
+          "پاسخ"
+        ]
+      },
+      "related_words": [
+        "matter of",
+        "subject",
+        "issue"
+      ],
+      "frequency": 193243,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "matter_0309_02__fr_fa",
+      "word_id": "matter_0309",
+      "sense_id": "matter_0309_02",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "importer",
+      "target_word": "اهمیت داشتن",
+      "phonetic": "/ɛ̃.pɔʁ.te/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "être important",
+      "target_definition": "مهم بودن",
+      "source_examples": [
+        "Ce que tu dis compte.",
+        "Peu importe ce que tu portes."
+      ],
+      "target_examples": [
+        "آنچه می‌گویی اهمیت دارد.",
+        "مهم نیست چه می‌پوشی."
+      ],
+      "synonyms": {
+        "source": [
+          "compter",
+          "signifier"
+        ],
+        "target": [
+          "ارزش داشتن",
+          "معنی دادن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "sans importance"
+        ],
+        "target": [
+          "بی‌اهمیت"
+        ]
+      },
+      "related_words": [
+        "matter of",
+        "subject",
+        "issue"
+      ],
+      "frequency": 193243,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "problem_0323_01__fr_fa",
+      "word_id": "problem_0323",
+      "sense_id": "problem_0323_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "problème",
+      "target_word": "مشکل",
+      "phonetic": "/pʁɔ.blɛm/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "une affaire qui cause des difficultés ou des préoccupations",
+      "target_definition": "یک موضوع که باعث مشکل یا نگرانی می‌شود",
+      "source_examples": [
+        "Nous avons un problème.",
+        "Peux-tu résoudre ce problème ?"
+      ],
+      "target_examples": [
+        "ما یک مشکل داریم.",
+        "آیا می‌توانی این مشکل را حل کنی؟"
+      ],
+      "synonyms": {
+        "source": [
+          "problème",
+          "difficulté"
+        ],
+        "target": [
+          "مسئله",
+          "دشواری"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "solution",
+          "réponse"
+        ],
+        "target": [
+          "راه‌حل",
+          "پاسخ"
+        ]
+      },
+      "related_words": [
+        "problematic",
+        "trouble",
+        "issue"
+      ],
+      "frequency": 182547,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "true_0350_01__fr_fa",
+      "word_id": "true_0350",
+      "sense_id": "true_0350_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "vrai",
+      "target_word": "درست",
+      "phonetic": "/vʁɛ/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "conforme aux faits ou à la réalité",
+      "target_definition": "مطابق با واقعیت یا حقیقت",
+      "source_examples": [
+        "Est-ce vrai que tu pars ?",
+        "L'histoire est vraie."
+      ],
+      "target_examples": [
+        "آیا درست است که می‌روی؟",
+        "داستان درست است."
+      ],
+      "synonyms": {
+        "source": [
+          "exact",
+          "correct"
+        ],
+        "target": [
+          "صحیح",
+          "درست"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "faux",
+          "erroné"
+        ],
+        "target": [
+          "نادرست",
+          "غلط"
+        ]
+      },
+      "related_words": [
+        "truth",
+        "truly",
+        "real"
+      ],
+      "frequency": 167457,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "case_0354_01__fr_fa",
+      "word_id": "case_0354",
+      "sense_id": "case_0354_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "cas",
+      "target_word": "مورد",
+      "phonetic": "/ka/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "un exemple ou une situation; un cas",
+      "target_definition": "یک نمونه یا مثال از چیزی؛ یک موقعیت",
+      "source_examples": [
+        "Dans ce cas, je reste.",
+        "C'est un cas de fraude."
+      ],
+      "target_examples": [
+        "در آن صورت، من می‌مانم.",
+        "این یک مورد کلاهبرداری است."
+      ],
+      "synonyms": {
+        "source": [
+          "cas",
+          "situation"
+        ],
+        "target": [
+          "نمونه",
+          "وضعیت"
+        ]
+      },
+      "antonyms": {
+        "source": [],
+        "target": []
+      },
+      "related_words": [
+        "case study",
+        "in case",
+        "situation"
+      ],
+      "frequency": 164274,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "case_0354_02__fr_fa",
+      "word_id": "case_0354",
+      "sense_id": "case_0354_02",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "étui",
+      "target_word": "قاب",
+      "phonetic": "/e.tɥi/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "un contenant ou une enveloppe protectrice",
+      "target_definition": "ظرف یا پوشش محافظ",
+      "source_examples": [
+        "Mets tes lunettes dans l'étui."
+      ],
+      "target_examples": [
+        "عینک خود را در قاب بگذار."
+      ],
+      "synonyms": {
+        "source": [
+          "boîte",
+          "coffret"
+        ],
+        "target": [
+          "جعبه",
+          "کیف"
+        ]
+      },
+      "antonyms": {
+        "source": [],
+        "target": []
+      },
+      "related_words": [
+        "case study",
+        "in case",
+        "situation"
+      ],
+      "frequency": 164274,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "thinking_0366_01__fr_fa",
+      "word_id": "thinking_0366",
+      "sense_id": "thinking_0366_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "pensée",
+      "target_word": "تفکر",
+      "phonetic": "/pɑ̃.se/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "le processus d'utilisation de son esprit pour réfléchir ou raisonner",
+      "target_definition": "فرآیند استفاده از ذهن برای تفکر یا استدلال",
+      "source_examples": [
+        "Quelle est votre réflexion sur ce sujet ?",
+        "La pensée positive est importante."
+      ],
+      "target_examples": [
+        "نظر شما در مورد این موضوع چیست؟",
+        "تفکر مثبت مهم است."
+      ],
+      "synonyms": {
+        "source": [
+          "réflexion",
+          "raisonnement"
+        ],
+        "target": [
+          "اندیشه",
+          "استدلال"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ignorance",
+          "négligence"
+        ],
+        "target": [
+          "نادانی",
+          "بی‌توجهی"
+        ]
+      },
+      "related_words": [
+        "think",
+        "thought",
+        "reasoning"
+      ],
+      "frequency": 152259,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "thinking_0366_02__fr_fa",
+      "word_id": "thinking_0366",
+      "sense_id": "thinking_0366_02",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "pensant",
+      "target_word": "فکر کردن (حال)",
+      "phonetic": "/pɑ̃.sɑ̃/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "participe présent de 'penser' – utilisant l'esprit",
+      "target_definition": "حال استمراری 'فکر کردن' – استفاده از ذهن",
+      "source_examples": [
+        "Je pense à toi."
+      ],
+      "target_examples": [
+        "به تو فکر می‌کنم."
+      ],
+      "synonyms": {
+        "source": [
+          "réfléchissant",
+          "méditant"
+        ],
+        "target": [
+          "تفکر کردن",
+          "اندیشیدن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ignorant",
+          "négligeant"
+        ],
+        "target": [
+          "نادیده گرفتن",
+          "بی‌توجهی"
+        ]
+      },
+      "related_words": [
+        "think",
+        "thought",
+        "reasoning"
+      ],
+      "frequency": 152259,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "forget_0368_01__fr_fa",
+      "word_id": "forget_0368",
+      "sense_id": "forget_0368_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "oublier",
+      "target_word": "فراموش کردن",
+      "phonetic": "/u.bli.je/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "ne pas réussir à se souvenir de quelque chose",
+      "target_definition": "ناتوانی در به خاطر آوردن چیزی",
+      "source_examples": [
+        "N'oublie pas tes clés.",
+        "J'ai oublié son nom."
+      ],
+      "target_examples": [
+        "کلیدهایت را فراموش نکن.",
+        "اسمش را فراموش کردم."
+      ],
+      "synonyms": {
+        "source": [
+          "oublier",
+          "négliger"
+        ],
+        "target": [
+          "از یاد بردن",
+          "غفلت کردن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "se souvenir",
+          "se rappeler"
+        ],
+        "target": [
+          "به یاد آوردن",
+          "یادآوری کردن"
+        ]
+      },
+      "related_words": [
+        "forgetful",
+        "forgotten",
+        "remember"
+      ],
+      "frequency": 150563,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "part_0381_01__fr_fa",
+      "word_id": "part_0381",
+      "sense_id": "part_0381_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "partie",
+      "target_word": "قسمت",
+      "phonetic": "/paʁ.ti/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "un morceau ou une section de quelque chose",
+      "target_definition": "یک تکه یا بخش از چیزی",
+      "source_examples": [
+        "C'est la meilleure partie du film.",
+        "J'ai besoin d'une nouvelle pièce pour ma voiture."
+      ],
+      "target_examples": [
+        "این بهترین قسمت فیلم است.",
+        "به یک قطعه جدید برای ماشینم نیاز دارم."
+      ],
+      "synonyms": {
+        "source": [
+          "morceau",
+          "section"
+        ],
+        "target": [
+          "قطعه",
+          "بخش"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "tout",
+          "totalité"
+        ],
+        "target": [
+          "کل",
+          "تمام"
+        ]
+      },
+      "related_words": [
+        "partial",
+        "partly",
+        "piece"
+      ],
+      "frequency": 146235,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "part_0381_02__fr_fa",
+      "word_id": "part_0381",
+      "sense_id": "part_0381_02",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "séparer",
+      "target_word": "جدا کردن",
+      "phonetic": "/se.pa.ʁe/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "séparer ou s'éloigner",
+      "target_definition": "جدا کردن یا از هم جدا شدن",
+      "source_examples": [
+        "Nous nous sommes séparés à l'aéroport."
+      ],
+      "target_examples": [
+        "ما در فرودگاه از هم جدا شدیم."
+      ],
+      "synonyms": {
+        "source": [
+          "séparer",
+          "diviser"
+        ],
+        "target": [
+          "جدا کردن",
+          "تقسیم کردن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "joindre",
+          "unir"
+        ],
+        "target": [
+          "اتصال",
+          "متحد کردن"
+        ]
+      },
+      "related_words": [
+        "partial",
+        "partly",
+        "piece"
+      ],
+      "frequency": 146235,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "knows_0392_01__fr_fa",
+      "word_id": "knows_0392",
+      "sense_id": "knows_0392_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "sait",
+      "target_word": "می‌داند",
+      "phonetic": "/sɛ/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "troisième personne du singulier de 'savoir' – est conscient ou familier",
+      "target_definition": "سوم شخص مفرد 'دانستن' – آگاه یا آشنا است",
+      "source_examples": [
+        "Elle sait la réponse.",
+        "Il la connaît bien."
+      ],
+      "target_examples": [
+        "او جواب را می‌داند.",
+        "او او را خوب می‌شناسد."
+      ],
+      "synonyms": {
+        "source": [
+          "comprend",
+          "reconnaît"
+        ],
+        "target": [
+          "می‌فهمد",
+          "تشخیص می‌دهد"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ignore",
+          "oublie"
+        ],
+        "target": [
+          "نادیده می‌گیرد",
+          "فراموش می‌کند"
+        ]
+      },
+      "related_words": [
+        "know",
+        "known",
+        "knowledge"
+      ],
+      "frequency": 142057,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "different_0412_01__fr_fa",
+      "word_id": "different_0412",
+      "sense_id": "different_0412_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "différent",
+      "target_word": "متفاوت",
+      "phonetic": "/di.fe.ʁɑ̃/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "pas le même; différent",
+      "target_definition": "یکسان نیست؛ متفاوت",
+      "source_examples": [
+        "Ceci est différent de cela.",
+        "Ils ont des opinions différentes."
+      ],
+      "target_examples": [
+        "این با آن متفاوت است.",
+        "آنها نظرات متفاوتی دارند."
+      ],
+      "synonyms": {
+        "source": [
+          "distinct",
+          "varié"
+        ],
+        "target": [
+          "گوناگون",
+          "متنوع"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "même",
+          "similaire"
+        ],
+        "target": [
+          "یکسان",
+          "مشابه"
+        ]
+      },
+      "related_words": [
+        "difference",
+        "differently",
+        "unique"
+      ],
+      "frequency": 133204,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "point_0415_01__fr_fa",
+      "word_id": "point_0415",
+      "sense_id": "point_0415_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "point",
+      "target_word": "نقطه",
+      "phonetic": "/pwɛ̃/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "un détail ou un aspect; une extrémité pointue",
+      "target_definition": "یک جزئیات یا جنبه؛ یک نوک تیز",
+      "source_examples": [
+        "Quel est votre point ?",
+        "Le crayon a une pointe acérée."
+      ],
+      "target_examples": [
+        "نظر شما چیست؟",
+        "مداد نوک تیزی دارد."
+      ],
+      "synonyms": {
+        "source": [
+          "aspect",
+          "pointe"
+        ],
+        "target": [
+          "جنبه",
+          "نوک"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "tout",
+          "émoussé"
+        ],
+        "target": [
+          "کل",
+          "کندی"
+        ]
+      },
+      "related_words": [
+        "pointer",
+        "pointless",
+        "sharp"
+      ],
+      "frequency": 132432,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "point_0415_02__fr_fa",
+      "word_id": "point_0415",
+      "sense_id": "point_0415_02",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "montrer",
+      "target_word": "نشان دادن",
+      "phonetic": "/mɔ̃.tʁe/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "montrer ou indiquer avec le doigt ou un objet",
+      "target_definition": "با انگشت یا جسم نشان دادن یا اشاره کردن",
+      "source_examples": [
+        "Elle a montré la carte.",
+        "Peux-tu montrer le chemin ?"
+      ],
+      "target_examples": [
+        "او به نقشه اشاره کرد.",
+        "آیا می‌توانی راه را نشان بدهی؟"
+      ],
+      "synonyms": {
+        "source": [
+          "indiquer",
+          "diriger"
+        ],
+        "target": [
+          "اشاره کردن",
+          "راهنمایی کردن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "cacher",
+          "dissimuler"
+        ],
+        "target": [
+          "پنهان کردن",
+          "مخفی کردن"
+        ]
+      },
+      "related_words": [
+        "pointer",
+        "pointless",
+        "sharp"
+      ],
+      "frequency": 132432,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "chance_0423_01__fr_fa",
+      "word_id": "chance_0423",
+      "sense_id": "chance_0423_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "chance",
+      "target_word": "شانس",
+      "phonetic": "/ʃɑ̃s/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "une possibilité ou opportunité; chance",
+      "target_definition": "یک امکان یا فرصت؛ شانس",
+      "source_examples": [
+        "J'ai eu l'occasion de lui parler.",
+        "Il y a un risque de pluie."
+      ],
+      "target_examples": [
+        "من فرصت صحبت با او را داشتم.",
+        "احتمال باران وجود دارد."
+      ],
+      "synonyms": {
+        "source": [
+          "opportunité",
+          "possibilité"
+        ],
+        "target": [
+          "فرصت",
+          "احتمال"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "certitude",
+          "impossibilité"
+        ],
+        "target": [
+          "قطعیت",
+          "عدم امکان"
+        ]
+      },
+      "related_words": [
+        "chances",
+        "chancy",
+        "opportunity"
+      ],
+      "frequency": 129266,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "important_0441_01__fr_fa",
+      "word_id": "important_0441",
+      "sense_id": "important_0441_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "important",
+      "target_word": "مهم",
+      "phonetic": "/ɛ̃.pɔʁ.tɑ̃/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "d'une grande importance ou valeur",
+      "target_definition": "با اهمیت یا ارزش زیاد",
+      "source_examples": [
+        "C'est une décision importante.",
+        "Il est important d'étudier."
+      ],
+      "target_examples": [
+        "این یک تصمیم مهم است.",
+        "مطالعه کردن مهم است."
+      ],
+      "synonyms": {
+        "source": [
+          "significatif",
+          "essentiel"
+        ],
+        "target": [
+          "با اهمیت",
+          "ضروری"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "insignifiant",
+          "trivial"
+        ],
+        "target": [
+          "بی‌اهمیت",
+          "جزئی"
+        ]
+      },
+      "related_words": [
+        "importance",
+        "importantly",
+        "significant"
+      ],
+      "frequency": 125420,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "truth_0467_01__fr_fa",
+      "word_id": "truth_0467",
+      "sense_id": "truth_0467_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "vérité",
+      "target_word": "حقیقت",
+      "phonetic": "/ve.ʁi.te/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "la qualité ou l'état de ce qui est vrai ; fait",
+      "target_definition": "کیفیت یا حالت درست بودن؛ واقعیت",
+      "source_examples": [
+        "Dis-moi la vérité.",
+        "La vérité est importante."
+      ],
+      "target_examples": [
+        "حقیقت را به من بگو.",
+        "حقیقت مهم است."
+      ],
+      "synonyms": {
+        "source": [
+          "réalité",
+          "véracité"
+        ],
+        "target": [
+          "واقعیت",
+          "درستی"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "mensonge",
+          "fausseté"
+        ],
+        "target": [
+          "دروغ",
+          "نادرستی"
+        ]
+      },
+      "related_words": [
+        "true",
+        "truthful",
+        "truly"
+      ],
+      "frequency": 115691,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "able_0478_01__fr_fa",
+      "word_id": "able_0478",
+      "sense_id": "able_0478_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "capable",
+      "target_word": "قادر",
+      "phonetic": "/ka.pabl/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "avoir le pouvoir, la compétence ou les moyens de faire quelque chose",
+      "target_definition": "داشتن قدرت، مهارت یا وسیله برای انجام کاری",
+      "source_examples": [
+        "Je suis capable de nager.",
+        "Elle ne peut pas venir."
+      ],
+      "target_examples": [
+        "من قادر به شنا کردن هستم.",
+        "او نمی‌تواند بیاید."
+      ],
+      "synonyms": {
+        "source": [
+          "compétent",
+          "qualifié"
+        ],
+        "target": [
+          "ماهر",
+          "توانا"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "incapable",
+          "incompétent"
+        ],
+        "target": [
+          "ناتوان",
+          "غیرقادر"
+        ]
+      },
+      "related_words": [
+        "ability",
+        "ably",
+        "enable"
+      ],
+      "frequency": 110547,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "reason_0479_01__fr_fa",
+      "word_id": "reason_0479",
+      "sense_id": "reason_0479_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "raison",
+      "target_word": "دلیل",
+      "phonetic": "/ʁɛ.zɔ̃/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "une cause ou une justification pour une action ou un événement",
+      "target_definition": "یک علت یا توجیه برای یک عمل یا رویداد",
+      "source_examples": [
+        "Quelle est la raison de votre décision ?",
+        "Il n'y a pas de raison de s'inquiéter."
+      ],
+      "target_examples": [
+        "دلیل تصمیم شما چیست؟",
+        "دلیلی برای نگرانی وجود ندارد."
+      ],
+      "synonyms": {
+        "source": [
+          "cause",
+          "mobile"
+        ],
+        "target": [
+          "علت",
+          "انگیزه"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "effet",
+          "résultat"
+        ],
+        "target": [
+          "نتیجه",
+          "اثر"
+        ]
+      },
+      "related_words": [
+        "reasonable",
+        "reasoning",
+        "unreasonable"
+      ],
+      "frequency": 110475,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "trouble_0480_01__fr_fa",
+      "word_id": "trouble_0480",
+      "sense_id": "trouble_0480_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "souci",
+      "target_word": "مشکل",
+      "phonetic": "/su.si/, /ɑ̃.nɥi/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "difficulté, problèmes ou détresse",
+      "target_definition": "مشکل، سختی یا پریشانی",
+      "source_examples": [
+        "J'ai des problèmes avec mon ordinateur.",
+        "Il a causé beaucoup de soucis."
+      ],
+      "target_examples": [
+        "با کامپیوترم مشکل دارم.",
+        "او دردسر زیادی ایجاد کرد."
+      ],
+      "synonyms": {
+        "source": [
+          "problème",
+          "difficulté"
+        ],
+        "target": [
+          "مشکل",
+          "معضل"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "facilité",
+          "paix"
+        ],
+        "target": [
+          "آسانی",
+          "آرامش"
+        ]
+      },
+      "related_words": [
+        "troublesome",
+        "troubled",
+        "troublemaker"
+      ],
+      "frequency": 110339,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "high_0493_01__fr_fa",
+      "word_id": "high_0493",
+      "sense_id": "high_0493_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "haut",
+      "target_word": "بلند",
+      "phonetic": "/o/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "grand ou élevé ; au-dessus du sol",
+      "target_definition": "بلند یا مرتفع؛ بالای زمین",
+      "source_examples": [
+        "La montagne est très haute.",
+        "Il a sauté d'un endroit élevé."
+      ],
+      "target_examples": [
+        "کوه بسیار بلند است.",
+        "او از یک جای بلند پرید."
+      ],
+      "synonyms": {
+        "source": [
+          "haut",
+          "élevé"
+        ],
+        "target": [
+          "مرتفع",
+          "بالا"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "bas",
+          "court"
+        ],
+        "target": [
+          "پایین",
+          "کوتاه"
+        ]
+      },
+      "related_words": [
+        "height",
+        "highly",
+        "highlight"
+      ],
+      "frequency": 107472,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "free_0494_01__fr_fa",
+      "word_id": "free_0494",
+      "sense_id": "free_0494_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "libre",
+      "target_word": "آزاد",
+      "phonetic": "/libʁ/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "non emprisonné ou confiné ; ayant la liberté",
+      "target_definition": "زندانی یا محبوس نبودن؛ آزاد",
+      "source_examples": [
+        "L'oiseau est libre.",
+        "Il se sentait libre après l'examen."
+      ],
+      "target_examples": [
+        "پرنده آزاد است.",
+        "او بعد از امتحان احساس آزادی کرد."
+      ],
+      "synonyms": {
+        "source": [
+          "libre",
+          "indépendant"
+        ],
+        "target": [
+          "آزاد",
+          "رها"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "captif",
+          "emprisonné"
+        ],
+        "target": [
+          "اسیر",
+          "زندانی"
+        ]
+      },
+      "related_words": [
+        "freedom",
+        "freely",
+        "freebie"
+      ],
+      "frequency": 107167,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "free_0494_02__fr_fa",
+      "word_id": "free_0494",
+      "sense_id": "free_0494_02",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "gratuit",
+      "target_word": "رایگان",
+      "phonetic": "/ɡʁa.tɥi/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "ne coûtant rien ; sans frais",
+      "target_definition": "رایگان؛ بدون هزینه",
+      "source_examples": [
+        "Cette application est gratuite.",
+        "L'entrée est gratuite."
+      ],
+      "target_examples": [
+        "این برنامه رایگان است.",
+        "ورود رایگان است."
+      ],
+      "synonyms": {
+        "source": [
+          "gratuit",
+          "offer"
+        ],
+        "target": [
+          "رایگان",
+          "مجانی"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "payant",
+          "cher"
+        ],
+        "target": [
+          "گران",
+          "پولی"
+        ]
+      },
+      "related_words": [
+        "freedom",
+        "freely",
+        "freebie"
+      ],
+      "frequency": 107167,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "full_0521_01__fr_fa",
+      "word_id": "full_0521",
+      "sense_id": "full_0521_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "plein",
+      "target_word": "پر",
+      "phonetic": "/plɛ̃/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "contenant autant que possible; complet",
+      "target_definition": "حداکثر ممکن را در بر داشتن؛ کامل",
+      "source_examples": [
+        "Le verre est plein d'eau.",
+        "Je suis rassasié."
+      ],
+      "target_examples": [
+        "لیوان پر از آب است.",
+        "سیر هستم."
+      ],
+      "synonyms": {
+        "source": [
+          "plein",
+          "rempli",
+          "complet"
+        ],
+        "target": [
+          "پر",
+          "کامل",
+          "انباشته"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "vide",
+          "partiel"
+        ],
+        "target": [
+          "خالی",
+          "ناقص"
+        ]
+      },
+      "related_words": [
+        "fullness",
+        "fully",
+        "fill"
+      ],
+      "frequency": 100468,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "clear_0535_01__fr_fa",
+      "word_id": "clear_0535",
+      "sense_id": "clear_0535_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "clair",
+      "target_word": "واضح",
+      "phonetic": "/klɛʁ/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "facile à comprendre; évident; pas nuageux",
+      "target_definition": "آسان برای درک؛ آشکار؛ نه ابری",
+      "source_examples": [
+        "Les instructions sont claires.",
+        "Le ciel est dégagé aujourd'hui."
+      ],
+      "target_examples": [
+        "دستورالعمل‌ها واضح است.",
+        "آسمان امروز صاف است."
+      ],
+      "synonyms": {
+        "source": [
+          "clair",
+          "évident",
+          "transparent"
+        ],
+        "target": [
+          "شفاف",
+          "روشن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "vague",
+          "trouble",
+          "obscur"
+        ],
+        "target": [
+          "مبهم",
+          "ابری"
+        ]
+      },
+      "related_words": [
+        "clearly",
+        "clearance",
+        "clarity"
+      ],
+      "frequency": 96753,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "needs_0536_01__fr_fa",
+      "word_id": "needs_0536",
+      "sense_id": "needs_0536_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "a besoin",
+      "target_word": "نیاز دارد",
+      "phonetic": "/a bə.zɛ̃/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "troisième personne du singulier de 'need' – requiert quelque chose",
+      "target_definition": "سوم شخص مفرد 'نیاز داشتن' – چیزی را نیاز داشتن",
+      "source_examples": [
+        "Il a besoin d'aide.",
+        "La voiture a besoin de pneus neufs."
+      ],
+      "target_examples": [
+        "او به کمک نیاز دارد.",
+        "ماشین به لاستیک جدید نیاز دارد."
+      ],
+      "synonyms": {
+        "source": [
+          "requiert",
+          "exige"
+        ],
+        "target": [
+          "نیازمند است",
+          "لازم دارد"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "a",
+          "possède"
+        ],
+        "target": [
+          "دارد",
+          "در اختیار دارد"
+        ]
+      },
+      "related_words": [
+        "need",
+        "needful",
+        "necessary"
+      ],
+      "frequency": 96695,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "fact_0542_01__fr_fa",
+      "word_id": "fact_0542",
+      "sense_id": "fact_0542_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "fait",
+      "target_word": "واقعیت",
+      "phonetic": "/fɛ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "quelque chose qui est connu pour être vrai; réalité",
+      "target_definition": "چیزی که شناخته شده است که درست است؛ واقعیت",
+      "source_examples": [
+        "C'est un fait que l'eau bout à 100°C.",
+        "Nous devons faire face aux faits."
+      ],
+      "target_examples": [
+        "این یک واقعیت است که آب در ۱۰۰ درجه می‌جوشد.",
+        "ما باید با واقعیات روبرو شویم."
+      ],
+      "synonyms": {
+        "source": [
+          "réalité",
+          "vérité"
+        ],
+        "target": [
+          "حقیقت",
+          "واقعیت"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "fiction",
+          "mensonge",
+          "opinion"
+        ],
+        "target": [
+          "خیال",
+          "دروغ",
+          "نظر"
+        ]
+      },
+      "related_words": [
+        "factual",
+        "factually",
+        "true"
+      ],
+      "frequency": 94924,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "cause_0550_01__fr_fa",
+      "word_id": "cause_0550",
+      "sense_id": "cause_0550_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "causer",
+      "target_word": "سبب شدن",
+      "phonetic": "/ko.ze/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "faire arriver quelque chose, surtout quelque chose de mauvais",
+      "target_definition": "باعث شدن چیزی، به ویژه چیز بد",
+      "source_examples": [
+        "L'accident a causé des embouteillages.",
+        "Le stress peut causer des problèmes de santé."
+      ],
+      "target_examples": [
+        "تصادف باعث ترافیک شد.",
+        "استرس می‌تواند باعث مشکلات سلامتی شود."
+      ],
+      "synonyms": {
+        "source": [
+          "provoquer",
+          "engendrer",
+          "occasionner"
+        ],
+        "target": [
+          "باعث شدن",
+          "ایجاد کردن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "prévenir",
+          "stopper",
+          "éviter"
+        ],
+        "target": [
+          "جلوگیری کردن",
+          "متوقف کردن"
+        ]
+      },
+      "related_words": [
+        "causal",
+        "causation",
+        "because"
+      ],
+      "frequency": 91820,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "sort_0558_01__fr_fa",
+      "word_id": "sort_0558",
+      "sense_id": "sort_0558_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "sorte",
+      "target_word": "نوع",
+      "phonetic": "/sɔʁt/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "un type ou genre de quelque chose",
+      "target_definition": "یک نوع یا دسته از چیزی",
+      "source_examples": [
+        "Quel genre de musique aimes-tu ?",
+        "J'ai toutes sortes de livres."
+      ],
+      "target_examples": [
+        "چه نوع موسیقی دوست داری؟",
+        "من انواع کتاب‌ها را دارم."
+      ],
+      "synonyms": {
+        "source": [
+          "type",
+          "genre"
+        ],
+        "target": [
+          "نوع",
+          "گونه"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "aucun",
+          "unique"
+        ],
+        "target": [
+          "هیچ",
+          "منحصر به فرد"
+        ]
+      },
+      "related_words": [
+        "sorter",
+        "sorting",
+        "assort"
+      ],
+      "frequency": 88633,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "small_0565_01__fr_fa",
+      "word_id": "small_0565",
+      "sense_id": "small_0565_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "petit",
+      "target_word": "کوچک",
+      "phonetic": "/pə.ti/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "pas grand en taille, quantité ou degré",
+      "target_definition": "در اندازه، مقدار یا درجه بزرگ نیست",
+      "source_examples": [
+        "Cette pièce est très petite.",
+        "J'ai un petit chien."
+      ],
+      "target_examples": [
+        "این اتاق خیلی کوچک است.",
+        "من یک سگ کوچک دارم."
+      ],
+      "synonyms": {
+        "source": [
+          "petit",
+          "minuscule"
+        ],
+        "target": [
+          "کوچک",
+          "ریز"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "grand",
+          "énorme"
+        ],
+        "target": [
+          "بزرگ",
+          "درشت"
+        ]
+      },
+      "related_words": [
+        "smallness",
+        "smallish",
+        "small-scale"
+      ],
+      "frequency": 87194,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "safe_0571_01__fr_fa",
+      "word_id": "safe_0571",
+      "sense_id": "safe_0571_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "sûr",
+      "target_word": "ایمن",
+      "phonetic": "/syʁ/, /ɑ̃ se.ky.ʁi.te/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "protégé contre le danger ou le mal",
+      "target_definition": "محافظت شده در برابر خطر یا آسیب",
+      "source_examples": [
+        "Nous sommes en sécurité ici.",
+        "Garde ton argent dans un endroit sûr."
+      ],
+      "target_examples": [
+        "ما اینجا در امنیت هستیم.",
+        "پولت را در جای امن نگه دار."
+      ],
+      "synonyms": {
+        "source": [
+          "sûr",
+          "protégé"
+        ],
+        "target": [
+          "امن",
+          "محافظت‌شده"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "dangereux",
+          "dangereux"
+        ],
+        "target": [
+          "خطرناک",
+          "ناامن"
+        ]
+      },
+      "related_words": [
+        "safely",
+        "safety",
+        "safeguard"
+      ],
+      "frequency": 85940,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "perfect_0572_01__fr_fa",
+      "word_id": "perfect_0572",
+      "sense_id": "perfect_0572_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "parfait",
+      "target_word": "کامل",
+      "phonetic": "/paʁ.fɛ/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "complètement bon ; sans aucun défaut ou erreur",
+      "target_definition": "کاملاً خوب؛ بدون هیچ عیب یا اشتباهی",
+      "source_examples": [
+        "Elle a donné une réponse parfaite.",
+        "Le temps est parfait."
+      ],
+      "target_examples": [
+        "او پاسخ کاملی داد.",
+        "هوا عالی است."
+      ],
+      "synonyms": {
+        "source": [
+          "impeccable",
+          "excellent"
+        ],
+        "target": [
+          "بی‌نقص",
+          "عالی"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "imparfait",
+          "défectueux"
+        ],
+        "target": [
+          "ناقص",
+          "معیوب"
+        ]
+      },
+      "related_words": [
+        "perfection",
+        "perfectly",
+        "imperfect"
+      ],
+      "frequency": 85759,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "poor_0573_01__fr_fa",
+      "word_id": "poor_0573",
+      "sense_id": "poor_0573_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "pauvre",
+      "target_word": "فقیر",
+      "phonetic": "/povʁ/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "ayant peu d'argent ou peu de biens",
+      "target_definition": "داشتن پول کم یا دارایی کم",
+      "source_examples": [
+        "C'est un homme pauvre.",
+        "Beaucoup de gens sont pauvres."
+      ],
+      "target_examples": [
+        "او یک مرد فقیر است.",
+        "بسیاری از مردم فقیر هستند."
+      ],
+      "synonyms": {
+        "source": [
+          "nécessiteux",
+          "indigent"
+        ],
+        "target": [
+          "نیازمند",
+          "تهی‌دست"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "riche",
+          "aisé"
+        ],
+        "target": [
+          "ثروتمند",
+          "پولدار"
+        ]
+      },
+      "related_words": [
+        "poverty",
+        "poorly",
+        "poorness"
+      ],
+      "frequency": 85630,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "special_0577_01__fr_fa",
+      "word_id": "special_0577",
+      "sense_id": "special_0577_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "spécial",
+      "target_word": "خاص",
+      "phonetic": "/spe.sjal/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "différent de ce qui est normal ; inhabituel ou important",
+      "target_definition": "متفاوت از حالت عادی؛ غیرمعمول یا مهم",
+      "source_examples": [
+        "C'est un jour spécial.",
+        "Il a un talent spécial."
+      ],
+      "target_examples": [
+        "امروز یک روز خاص است.",
+        "او استعداد خاصی دارد."
+      ],
+      "synonyms": {
+        "source": [
+          "unique",
+          "extraordinaire"
+        ],
+        "target": [
+          "منحصر به فرد",
+          "استثنایی"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ordinaire",
+          "commun"
+        ],
+        "target": [
+          "عادی",
+          "معمولی"
+        ]
+      },
+      "related_words": [
+        "specially",
+        "specialist",
+        "specialty"
+      ],
+      "frequency": 84912,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "serious_0578_01__fr_fa",
+      "word_id": "serious_0578",
+      "sense_id": "serious_0578_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "sérieux",
+      "target_word": "جدی",
+      "phonetic": "/se.ʁjø/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "grave ou solennel ; ne plaisantant pas",
+      "target_definition": "جدی یا باوقار؛ شوخی نکردن",
+      "source_examples": [
+        "Il a l'air très sérieux.",
+        "C'est un problème sérieux."
+      ],
+      "target_examples": [
+        "او خیلی جدی به نظر می‌رسد.",
+        "این یک مشکل جدی است."
+      ],
+      "synonyms": {
+        "source": [
+          "sérieux",
+          "grave"
+        ],
+        "target": [
+          "جدی",
+          "باوقار"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "drôle",
+          "enjoué"
+        ],
+        "target": [
+          "خنده‌دار",
+          "شوخ"
+        ]
+      },
+      "related_words": [
+        "seriously",
+        "seriousness",
+        "earnest"
+      ],
+      "frequency": 84813,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

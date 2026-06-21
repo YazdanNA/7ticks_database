@@ -1,0 +1,1339 @@
+{
+  "box_id": "box_002022",
+  "title": "Work & Career A1",
+  "language_pair": "fa_fr",
+  "category": "by_topic_level",
+  "level": "A1",
+  "topic": "Work & Career",
+  "part_number": 1,
+  "card_count": 24,
+  "created_at": "2026-06-21T10:40:00.089012+00:00",
+  "cards": [
+    {
+      "card_id": "work_0145_01__fa_fr",
+      "word_id": "work_0145",
+      "sense_id": "work_0145_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "کار کردن",
+      "target_word": "travailler",
+      "phonetic": "/kɑr kærdæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Work & Career",
+      "source_definition": "انجام یک شغل یا فعالیت؛ کار کردن",
+      "target_definition": "exercer un emploi ou une activité; fonctionner",
+      "source_examples": [
+        "من در بیمارستان کار می‌کنم.",
+        "گوشی من کار نمی‌کند."
+      ],
+      "target_examples": [
+        "Je travaille dans un hôpital.",
+        "Mon téléphone ne fonctionne pas."
+      ],
+      "synonyms": {
+        "source": [
+          "کار کردن",
+          "فعال بودن"
+        ],
+        "target": [
+          "travailler",
+          "fonctionner",
+          "opérer"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "استراحت کردن",
+          "بیکار بودن"
+        ],
+        "target": [
+          "reposer",
+          "chômer"
+        ]
+      },
+      "related_words": [
+        "worker",
+        "working",
+        "job",
+        "labor",
+        "function"
+      ],
+      "frequency": 470130,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "work_0145_02__fa_fr",
+      "word_id": "work_0145",
+      "sense_id": "work_0145_02",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "کار",
+      "target_word": "travail",
+      "phonetic": "/kɑr/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Work & Career",
+      "source_definition": "فعالیتی که شامل تلاش ذهنی یا جسمی برای رسیدن به نتیجه است",
+      "target_definition": "activité impliquant un effort mental ou physique pour obtenir un résultat",
+      "source_examples": [
+        "من کار زیادی دارم.",
+        "این کار سختی است."
+      ],
+      "target_examples": [
+        "J'ai beaucoup de travail.",
+        "C'est un travail difficile."
+      ],
+      "synonyms": {
+        "source": [
+          "کار",
+          "شغل",
+          "وظیفه"
+        ],
+        "target": [
+          "travail",
+          "emploi",
+          "tâche"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "استراحت",
+          "تفریح",
+          "بازی"
+        ],
+        "target": [
+          "repos",
+          "loisir",
+          "jeu"
+        ]
+      },
+      "related_words": [
+        "worker",
+        "working",
+        "job",
+        "labor",
+        "function"
+      ],
+      "frequency": 470130,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "job_0263_01__fa_fr",
+      "word_id": "job_0263",
+      "sense_id": "job_0263_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "شغل",
+      "target_word": "emploi",
+      "phonetic": "/ʃoɣl/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Work & Career",
+      "source_definition": "یک موقعیت شغلی با حقوق",
+      "target_definition": "un poste rémunéré",
+      "source_examples": [
+        "من یک شغل پاره‌وقت دارم.",
+        "او به دنبال شغل جدید است."
+      ],
+      "target_examples": [
+        "J'ai un emploi à temps partiel.",
+        "Il cherche un nouvel emploi."
+      ],
+      "synonyms": {
+        "source": [
+          "کار",
+          "پیشه"
+        ],
+        "target": [
+          "travail",
+          "profession"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بیکاری",
+          "بیکاری"
+        ],
+        "target": [
+          "chômage",
+          "oisiveté"
+        ]
+      },
+      "related_words": [
+        "jobless",
+        "career",
+        "employment"
+      ],
+      "frequency": 230173,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "business_0353_01__fa_fr",
+      "word_id": "business_0353",
+      "sense_id": "business_0353_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "کسب و کار",
+      "target_word": "affaire",
+      "phonetic": "/kæsbo kɑr/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Work & Career",
+      "source_definition": "فعالیت خرید و فروش کالا یا خدمات",
+      "target_definition": "l'activité d'achat et de vente de biens ou de services",
+      "source_examples": [
+        "او یک کسب و کار کوچک اداره می‌کند.",
+        "امسال کسب و کار خوب است."
+      ],
+      "target_examples": [
+        "Elle dirige une petite entreprise.",
+        "Les affaires sont bonnes cette année."
+      ],
+      "synonyms": {
+        "source": [
+          "تجارت",
+          "بازرگانی"
+        ],
+        "target": [
+          "commerce",
+          "entreprise"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "تفریح",
+          "سرگرمی"
+        ],
+        "target": [
+          "plaisir",
+          "loisir"
+        ]
+      },
+      "related_words": [
+        "businessman",
+        "businesswoman",
+        "company"
+      ],
+      "frequency": 165777,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "business_0353_02__fa_fr",
+      "word_id": "business_0353",
+      "sense_id": "business_0353_02",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "کار",
+      "target_word": "affaire",
+      "phonetic": "/kɑr/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Work & Career",
+      "source_definition": "یک موضوع یا مسئله",
+      "target_definition": "une affaire ou une préoccupation",
+      "source_examples": [
+        "این به تو مربوط نیست."
+      ],
+      "target_examples": [
+        "Ça ne te regarde pas."
+      ],
+      "synonyms": {
+        "source": [
+          "موضوع",
+          "مسئله"
+        ],
+        "target": [
+          "affaire",
+          "sujet"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "اوقات فراغت",
+          "بازی"
+        ],
+        "target": [
+          "loisir",
+          "jeu"
+        ]
+      },
+      "related_words": [
+        "businessman",
+        "businesswoman",
+        "company"
+      ],
+      "frequency": 165777,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "working_0377_01__fa_fr",
+      "word_id": "working_0377",
+      "sense_id": "working_0377_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "کار کردن",
+      "target_word": "travailleur",
+      "phonetic": "/kɑr kærdæn/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Work & Career",
+      "source_definition": "درگیر کار؛ عملکردی",
+      "target_definition": "engagé dans le travail; en fonctionnement",
+      "source_examples": [
+        "او یک مادر شاغل است.",
+        "آیا کامپیوتر کار می‌کند؟"
+      ],
+      "target_examples": [
+        "Elle est une mère qui travaille.",
+        "Est-ce que l'ordinateur fonctionne ?"
+      ],
+      "synonyms": {
+        "source": [
+          "فعال",
+          "عملیاتی"
+        ],
+        "target": [
+          "opérationnel",
+          "actif"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "خراب",
+          "بیکار"
+        ],
+        "target": [
+          "en panne",
+          "inactif"
+        ]
+      },
+      "related_words": [
+        "work",
+        "worker",
+        "job"
+      ],
+      "frequency": 147548,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "working_0377_02__fa_fr",
+      "word_id": "working_0377",
+      "sense_id": "working_0377_02",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "کار کردن (حال)",
+      "target_word": "travaillant",
+      "phonetic": "/kɑr kærdæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Work & Career",
+      "source_definition": "حال استمراری 'کار کردن' – انجام یک شغل یا فعالیت",
+      "target_definition": "participe présent de 'travailler' – faisant un travail ou une activité",
+      "source_examples": [
+        "روی یک پروژه کار می‌کنم."
+      ],
+      "target_examples": [
+        "Je travaille sur un projet."
+      ],
+      "synonyms": {
+        "source": [
+          "کار کردن",
+          "فعال"
+        ],
+        "target": [
+          "travaillant",
+          "actif"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "استراحت کردن",
+          "بیکار"
+        ],
+        "target": [
+          "reposant",
+          "inactif"
+        ]
+      },
+      "related_words": [
+        "work",
+        "worker",
+        "job"
+      ],
+      "frequency": 147548,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "office_0490_01__fa_fr",
+      "word_id": "office_0490",
+      "sense_id": "office_0490_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "دفتر",
+      "target_word": "bureau",
+      "phonetic": "/dæftær/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Work & Career",
+      "source_definition": "یک اتاق یا ساختمان که افراد در آن پشت میز کار می‌کنند",
+      "target_definition": "une pièce ou un bâtiment où les gens travaillent à des bureaux",
+      "source_examples": [
+        "من در یک دفتر کار می‌کنم.",
+        "دفتر من در طبقه دوم است."
+      ],
+      "target_examples": [
+        "Je travaille dans un bureau.",
+        "Mon bureau est au deuxième étage."
+      ],
+      "synonyms": {
+        "source": [
+          "محل کار",
+          "اتاق مطالعه"
+        ],
+        "target": [
+          "lieu de travail",
+          "cabinet"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "خانه",
+          "زمین"
+        ],
+        "target": [
+          "maison",
+          "terrain"
+        ]
+      },
+      "related_words": [
+        "officer",
+        "official",
+        "office worker"
+      ],
+      "frequency": 107711,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "boss_0545_01__fa_fr",
+      "word_id": "boss_0545",
+      "sense_id": "boss_0545_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "رئیس",
+      "target_word": "patron",
+      "phonetic": "/rejis/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Work & Career",
+      "source_definition": "شخص مسئول یک محل کار یا تیم",
+      "target_definition": "la personne responsable d'un lieu de travail ou d'une équipe",
+      "source_examples": [
+        "رئیس من خیلی سخت‌گیر است.",
+        "باید با رئیس صحبت کنم."
+      ],
+      "target_examples": [
+        "Mon patron est très strict.",
+        "Je dois parler au patron."
+      ],
+      "synonyms": {
+        "source": [
+          "مدیر",
+          "سرپرست"
+        ],
+        "target": [
+          "chef",
+          "directeur",
+          "supérieur"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "کارمند",
+          "کارگر"
+        ],
+        "target": [
+          "employé",
+          "subordonné"
+        ]
+      },
+      "related_words": [
+        "bossy",
+        "bossiness",
+        "manager"
+      ],
+      "frequency": 93897,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "company_0586_01__fa_fr",
+      "word_id": "company_0586",
+      "sense_id": "company_0586_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "شرکت",
+      "target_word": "société",
+      "phonetic": "/ʃerkæt/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Work & Career",
+      "source_definition": "یک سازمان تجاری که کالا یا خدمات می‌فروشد",
+      "target_definition": "une organisation commerciale qui vend des biens ou des services",
+      "source_examples": [
+        "او برای یک شرکت نرم‌افزاری کار می‌کند.",
+        "او شرکت خود را راه‌اندازی کرد."
+      ],
+      "target_examples": [
+        "Elle travaille pour une entreprise de logiciels.",
+        "Il a fondé sa propre entreprise."
+      ],
+      "synonyms": {
+        "source": [
+          "بنگاه",
+          "کسب و کار"
+        ],
+        "target": [
+          "entreprise",
+          "firme"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "تک‌نفره",
+          "خوداشتغال"
+        ],
+        "target": [
+          "auto-entreprise",
+          "indépendant"
+        ]
+      },
+      "related_words": [
+        "companion",
+        "accompany",
+        "corporate"
+      ],
+      "frequency": 82284,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "meeting_0629_01__fa_fr",
+      "word_id": "meeting_0629",
+      "sense_id": "meeting_0629_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "جلسه",
+      "target_word": "réunion",
+      "phonetic": "/dʒælse/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Work & Career",
+      "source_definition": "رویدادی که در آن افراد برای بحث یا تجارت گرد هم می‌آیند",
+      "target_definition": "un événement où les gens se réunissent pour discuter ou pour des affaires",
+      "source_examples": [
+        "ما ساعت ۱۰ جلسه داریم.",
+        "جلسه دو ساعت طول کشید."
+      ],
+      "target_examples": [
+        "Nous avons une réunion à 10 heures.",
+        "La réunion a duré deux heures."
+      ],
+      "synonyms": {
+        "source": [
+          "گردهمایی",
+          "همایش"
+        ],
+        "target": [
+          "assemblée",
+          "conférence",
+          "rassemblement"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "تنهایی",
+          "کار فردی"
+        ],
+        "target": [
+          "solitude",
+          "travail individuel"
+        ]
+      },
+      "related_words": [
+        "meet",
+        "meeting room",
+        "conference"
+      ],
+      "frequency": 74477,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "worked_0658_01__fa_fr",
+      "word_id": "worked_0658",
+      "sense_id": "worked_0658_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "کار کرد",
+      "target_word": "travaillé",
+      "phonetic": "/kɑr kærd/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Work & Career",
+      "source_definition": "گذشتهٔ 'کار کردن' – انجام کار یا وظیفه؛ درست کار کرد",
+      "target_definition": "passé de 'travailler' – a effectué un emploi ou une tâche; a bien fonctionné",
+      "source_examples": [
+        "او تمام شب کار کرد.",
+        "طرح کار کرد."
+      ],
+      "target_examples": [
+        "Elle a travaillé toute la nuit.",
+        "Le plan a fonctionné."
+      ],
+      "synonyms": {
+        "source": [
+          "کار کرد",
+          "عمل کرد"
+        ],
+        "target": [
+          "travaillé",
+          "fonctionné"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "استراحت کرد",
+          "شکست خورد"
+        ],
+        "target": [
+          "reposé",
+          "échoué"
+        ]
+      },
+      "related_words": [
+        "work",
+        "working",
+        "labor"
+      ],
+      "frequency": 69312,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "works_0716_01__fa_fr",
+      "word_id": "works_0716",
+      "sense_id": "works_0716_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "کار می‌کند",
+      "target_word": "travaille",
+      "phonetic": "/kɑr mi konæd/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Work & Career",
+      "source_definition": "سوم شخص مفرد 'کار کردن' – انجام شغل یا عملکرد صحیح",
+      "target_definition": "troisième personne du singulier de 'travailler' – exerce un métier ou fonctionne correctement",
+      "source_examples": [
+        "او در بیمارستان کار می‌کند.",
+        "تلفن الان کار می‌کند."
+      ],
+      "target_examples": [
+        "Elle travaille dans un hôpital.",
+        "Le téléphone fonctionne maintenant."
+      ],
+      "synonyms": {
+        "source": [
+          "کار می‌کند",
+          "فعال است"
+        ],
+        "target": [
+          "fonctionne",
+          "marche"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "خراب می‌شود",
+          "از کار می‌افتد"
+        ],
+        "target": [
+          "cassee",
+          "échoue"
+        ]
+      },
+      "related_words": [
+        "work",
+        "worker",
+        "working"
+      ],
+      "frequency": 60984,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "officer_0732_01__fa_fr",
+      "word_id": "officer_0732",
+      "sense_id": "officer_0732_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "افسر",
+      "target_word": "officier",
+      "phonetic": "/æfsær/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Work & Career",
+      "source_definition": "شخصی که دارای مقام مسئولیت در نیروهای مسلح، پلیس یا سازمان دیگر است",
+      "target_definition": "une personne occupant un poste d'autorité dans les forces armées, la police ou une autre organisation",
+      "source_examples": [
+        "او یک افسر پلیس است.",
+        "افسر دستوراتی صادر کرد."
+      ],
+      "target_examples": [
+        "Il est officier de police.",
+        "L'officier a donné des ordres."
+      ],
+      "synonyms": {
+        "source": [
+          "افسر",
+          "فرمانده"
+        ],
+        "target": [
+          "officier",
+          "commandant"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "سرباز",
+          "نظامی"
+        ],
+        "target": [
+          "soldat",
+          "troupier"
+        ]
+      },
+      "related_words": [
+        "official",
+        "office",
+        "officially"
+      ],
+      "frequency": 58999,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "busy_0735_01__fa_fr",
+      "word_id": "busy_0735",
+      "sense_id": "busy_0735_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "مشغول",
+      "target_word": "occupé",
+      "phonetic": "/mæʃɣul/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Work & Career",
+      "source_definition": "کار زیاد داشتن؛ مشغول",
+      "target_definition": "ayant beaucoup à faire ; occupé",
+      "source_examples": [
+        "الان مشغولم.",
+        "او مشغول کارش است."
+      ],
+      "target_examples": [
+        "Je suis occupé en ce moment.",
+        "Elle est occupée par son travail."
+      ],
+      "synonyms": {
+        "source": [
+          "مشغول",
+          "درگیر"
+        ],
+        "target": [
+          "occupé",
+          "pris"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بیکار",
+          "آزاد"
+        ],
+        "target": [
+          "libre",
+          "oisif"
+        ]
+      },
+      "related_words": [
+        "busily",
+        "business",
+        "busyness"
+      ],
+      "frequency": 58776,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "service_0899_01__fa_fr",
+      "word_id": "service_0899",
+      "sense_id": "service_0899_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "خدمت",
+      "target_word": "service",
+      "phonetic": "/xedmæt/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Work & Career",
+      "source_definition": "کاری که برای دیگران به عنوان شغل یا وظیفه انجام می‌شود؛ کمک یا مساعدت",
+      "target_definition": "travail effectué pour d'autres en tant que métier ou devoir; aide ou assistance",
+      "source_examples": [
+        "خدمات این هتل خوب است.",
+        "او در خدمات عمومی کار می‌کند."
+      ],
+      "target_examples": [
+        "Le service dans cet hôtel est bon.",
+        "Il travaille dans le service public."
+      ],
+      "synonyms": {
+        "source": [
+          "کمک",
+          "پشتیبانی"
+        ],
+        "target": [
+          "soutien",
+          "aide"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بی‌خدمتی",
+          "آسیب"
+        ],
+        "target": [
+          "mauvais service",
+          "préjudice"
+        ]
+      },
+      "related_words": [
+        "serve",
+        "servant",
+        "server"
+      ],
+      "frequency": 46509,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "lieutenant_0963_01__fa_fr",
+      "word_id": "lieutenant_0963",
+      "sense_id": "lieutenant_0963_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "سروان",
+      "target_word": "lieutenant",
+      "phonetic": "/særvɑn/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Work & Career",
+      "source_definition": "یک افسر در ارتش یا نیروی دریایی، پایین‌تر از سروان",
+      "target_definition": "un officier dans l'armée ou la marine, en dessous d'un capitaine",
+      "source_examples": [
+        "او به درجه سروانی ارتقا یافت.",
+        "سروان نیروها را رهبری کرد."
+      ],
+      "target_examples": [
+        "Il a été promu lieutenant.",
+        "Le lieutenant a dirigé les troupes."
+      ],
+      "synonyms": {
+        "source": [
+          "افسر",
+          "جانباز"
+        ],
+        "target": [
+          "officier",
+          "sous-officier"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "سرباز",
+          "درجه‌دار"
+        ],
+        "target": [
+          "soldat",
+          "simple"
+        ]
+      },
+      "related_words": [
+        "commission",
+        "officer"
+      ],
+      "frequency": 43153,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "lawyer_1021_01__fa_fr",
+      "word_id": "lawyer_1021",
+      "sense_id": "lawyer_1021_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "وکیل",
+      "target_word": "avocat",
+      "phonetic": "/vækil/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Work & Career",
+      "source_definition": "شخصی که حقوق را تمرین یا مطالعه می‌کند؛ وکیل",
+      "target_definition": "une personne qui pratique ou étudie le droit ; un avocat",
+      "source_examples": [
+        "وکیل من پرونده را مدیریت خواهد کرد.",
+        "او می‌خواهد وکیل شود."
+      ],
+      "target_examples": [
+        "Mon avocat s'occupera de l'affaire.",
+        "Elle veut devenir avocate."
+      ],
+      "synonyms": {
+        "source": [
+          "وکیل",
+          "حقوقدان"
+        ],
+        "target": [
+          "avocat",
+          "conseil"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "موکل",
+          "متهم"
+        ],
+        "target": [
+          "client",
+          "accusé"
+        ]
+      },
+      "related_words": [
+        "law",
+        "legal",
+        "attorney"
+      ],
+      "frequency": 39889,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "professor_1031_01__fa_fr",
+      "word_id": "professor_1031",
+      "sense_id": "professor_1031_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "استاد",
+      "target_word": "professeur",
+      "phonetic": "/ostɑd/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Work & Career",
+      "source_definition": "یک معلم دانشگاه با بالاترین درجه",
+      "target_definition": "un enseignant universitaire de rang le plus élevé",
+      "source_examples": [
+        "او استاد تاریخ است.",
+        "استاد یک سخنرانی کرد."
+      ],
+      "target_examples": [
+        "Elle est professeur d'histoire.",
+        "Le professeur a donné un cours."
+      ],
+      "synonyms": {
+        "source": [
+          "استاد دانشگاه",
+          "معلم"
+        ],
+        "target": [
+          "professeur",
+          "enseignant"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "دانشجو",
+          "شاگرد"
+        ],
+        "target": [
+          "étudiant",
+          "élève"
+        ]
+      },
+      "related_words": [
+        "professorship",
+        "academic",
+        "lecturer"
+      ],
+      "frequency": 39559,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "colonel_1060_01__fa_fr",
+      "word_id": "colonel_1060",
+      "sense_id": "colonel_1060_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "سرهنگ",
+      "target_word": "colonel",
+      "phonetic": "/særæhæng/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Work & Career",
+      "source_definition": "یک افسر ارشد در ارتش، نیروی هوایی یا تفنگداران دریایی",
+      "target_definition": "un officier supérieur dans l'armée, l'armée de l'air ou les marines",
+      "source_examples": [
+        "سرهنگ دستورات را صادر کرد.",
+        "او به درجه سرهنگی ارتقا یافت."
+      ],
+      "target_examples": [
+        "Le colonel a donné des ordres.",
+        "Il a été promu colonel."
+      ],
+      "synonyms": {
+        "source": [
+          "فرمانده",
+          "سروان"
+        ],
+        "target": [
+          "commandant",
+          "capitaine"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "سرباز",
+          "نظامی"
+        ],
+        "target": [
+          "soldat",
+          "simple"
+        ]
+      },
+      "related_words": [
+        "colonelcy",
+        "lieutenant colonel",
+        "officer"
+      ],
+      "frequency": 37670,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "director_1181_01__fa_fr",
+      "word_id": "director_1181",
+      "sense_id": "director_1181_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "مدیر",
+      "target_word": "directeur",
+      "phonetic": "/modir/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Work & Career",
+      "source_definition": "شخصی که یک سازمان یا فیلم را مدیریت یا کارگردانی می‌کند",
+      "target_definition": "une personne qui gère ou dirige une organisation ou un film",
+      "source_examples": [
+        "او مدیر شرکت است.",
+        "کارگردان فیلم جایزه برد."
+      ],
+      "target_examples": [
+        "Elle est la directrice de l'entreprise.",
+        "Le réalisateur a remporté un prix."
+      ],
+      "synonyms": {
+        "source": [
+          "مدیر",
+          "سرپرست"
+        ],
+        "target": [
+          "directeur",
+          "chef"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "کارمند",
+          "زیردست"
+        ],
+        "target": [
+          "employé",
+          "subordonné"
+        ]
+      },
+      "related_words": [
+        "direct",
+        "direction",
+        "management"
+      ],
+      "frequency": 33105,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "department_1203_01__fa_fr",
+      "word_id": "department_1203",
+      "sense_id": "department_1203_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "بخش",
+      "target_word": "département",
+      "phonetic": "/bæxʃ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Work & Career",
+      "source_definition": "یک بخش از یک سازمان بزرگ، مانند دولت، دانشگاه یا کسب و کار",
+      "target_definition": "une division d'une grande organisation, comme un gouvernement, une université ou une entreprise",
+      "source_examples": [
+        "او در بخش بازاریابی کار می‌کند.",
+        "وزارت آموزش و پرورش سیاست‌های جدیدی دارد."
+      ],
+      "target_examples": [
+        "Elle travaille dans le service marketing.",
+        "Le département de l'éducation a de nouvelles politiques."
+      ],
+      "synonyms": {
+        "source": [
+          "بخش",
+          "واحد"
+        ],
+        "target": [
+          "division",
+          "section"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "کل",
+          "سازمان"
+        ],
+        "target": [
+          "ensemble",
+          "organisation"
+        ]
+      },
+      "related_words": [
+        "departmental",
+        "depart",
+        "division"
+      ],
+      "frequency": 32555,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "project_1528_01__fa_fr",
+      "word_id": "project_1528",
+      "sense_id": "project_1528_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "پروژه",
+      "target_word": "projet",
+      "phonetic": "/proʒe/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Work & Career",
+      "source_definition": "یک کار برنامه‌ریزی شده، اغلب شامل تحقیق یا طراحی",
+      "target_definition": "un travail planifié, impliquant souvent de la recherche ou de la conception",
+      "source_examples": [
+        "ما یک پروژه بزرگ در محل کار داریم.",
+        "او روی یک پروژه علمی کار می‌کند."
+      ],
+      "target_examples": [
+        "Nous avons un grand projet au travail.",
+        "Elle travaille sur un projet scientifique."
+      ],
+      "synonyms": {
+        "source": [
+          "طرح",
+          "وظیفه"
+        ],
+        "target": [
+          "plan",
+          "tâche"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "روال",
+          "فراغت"
+        ],
+        "target": [
+          "routine",
+          "loisir"
+        ]
+      },
+      "related_words": [
+        "projector",
+        "project management",
+        "plan"
+      ],
+      "frequency": 24517,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "nurse_1542_01__fa_fr",
+      "word_id": "nurse_1542",
+      "sense_id": "nurse_1542_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "پرستار",
+      "target_word": "infirmier",
+      "phonetic": "/pæræstɑr/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Work & Career",
+      "source_definition": "شخصی که آموزش دیده تا از افراد بیمار یا مجروح مراقبت کند",
+      "target_definition": "une personne formée pour soigner les malades ou les blessés",
+      "source_examples": [
+        "پرستار دمای بدنم را بررسی کرد.",
+        "او به عنوان پرستار در یک بیمارستان کار می‌کند."
+      ],
+      "target_examples": [
+        "L'infirmier a pris ma température.",
+        "Elle travaille comme infirmière dans un hôpital."
+      ],
+      "synonyms": {
+        "source": [
+          "مراقب",
+          "بهیار"
+        ],
+        "target": [
+          "soignant",
+          "aide-soignant"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بیمار",
+          "پزشک"
+        ],
+        "target": [
+          "patient",
+          "médecin"
+        ]
+      },
+      "related_words": [
+        "nursing",
+        "medical",
+        "care"
+      ],
+      "frequency": 24168,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

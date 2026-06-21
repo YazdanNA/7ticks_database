@@ -1,0 +1,288 @@
+{
+  "box_id": "box_001975",
+  "title": "Senses",
+  "language_pair": "fa_fr",
+  "category": "by_topic",
+  "level": null,
+  "topic": "Senses",
+  "part_number": 1,
+  "card_count": 5,
+  "created_at": "2026-06-21T10:40:00.046062+00:00",
+  "cards": [
+    {
+      "card_id": "sounds_0585_01__fa_fr",
+      "word_id": "sounds_0585",
+      "sense_id": "sounds_0585_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "به نظر می‌رسد",
+      "target_word": "semble",
+      "phonetic": "/be nezar mi ræsæd/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Senses",
+      "source_definition": "سوم شخص مفرد 'به نظر رسیدن' – به نظر می‌رسد یا احساس خاصی می‌دهد",
+      "target_definition": "troisième personne du singulier de 'sembler' – semble ou donne une impression particulière",
+      "source_examples": [
+        "این عالی به نظر می‌رسد.",
+        "به نظر یک ایده خوب می‌رسد."
+      ],
+      "target_examples": [
+        "Ça semble génial.",
+        "Cela semble être une bonne idée."
+      ],
+      "synonyms": {
+        "source": [
+          "به نظر می‌رسد",
+          "ظاهر دارد"
+        ],
+        "target": [
+          "semble",
+          "paraît"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "متفاوت است",
+          "تطابق ندارد"
+        ],
+        "target": [
+          "diffère",
+          "contredit"
+        ]
+      },
+      "related_words": [
+        "sound",
+        "noise",
+        "audible"
+      ],
+      "frequency": 82399,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "sounds_0585_02__fa_fr",
+      "word_id": "sounds_0585",
+      "sense_id": "sounds_0585_02",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "صداها",
+      "target_word": "sons",
+      "phonetic": "/sedɑhɑ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Senses",
+      "source_definition": "جمع صدا – چیزهایی که می‌شنوید",
+      "target_definition": "pluriel de son – les choses que l'on entend",
+      "source_examples": [
+        "صداهای عجیبی شنیدم.",
+        "صداهای طبیعت آرامش‌بخش هستند."
+      ],
+      "target_examples": [
+        "J'ai entendu des bruits étranges.",
+        "Les bruits de la nature sont relaxants."
+      ],
+      "synonyms": {
+        "source": [
+          "صداها",
+          "آواها"
+        ],
+        "target": [
+          "bruits",
+          "sons"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "سکوت",
+          "آرامش"
+        ],
+        "target": [
+          "silence",
+          "calme"
+        ]
+      },
+      "related_words": [
+        "sound",
+        "noise",
+        "audible"
+      ],
+      "frequency": 82399,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "sound_0592_01__fa_fr",
+      "word_id": "sound_0592",
+      "sense_id": "sound_0592_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "صدا",
+      "target_word": "son",
+      "phonetic": "/sedɑ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Senses",
+      "source_definition": "چیزی که می‌شنوید؛ یک صدا",
+      "target_definition": "quelque chose que l'on entend ; un bruit",
+      "source_examples": [
+        "یک صدای عجیب شنیدم.",
+        "صدا در آب سریع‌تر حرکت می‌کند."
+      ],
+      "target_examples": [
+        "J'ai entendu un bruit étrange.",
+        "Le son se déplace plus vite dans l'eau."
+      ],
+      "synonyms": {
+        "source": [
+          "صدا",
+          "آوا"
+        ],
+        "target": [
+          "bruit",
+          "son"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "سکوت",
+          "آرامش"
+        ],
+        "target": [
+          "silence",
+          "calme"
+        ]
+      },
+      "related_words": [
+        "soundly",
+        "soundproof",
+        "soundtrack"
+      ],
+      "frequency": 80575,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "sound_0592_02__fa_fr",
+      "word_id": "sound_0592",
+      "sense_id": "sound_0592_02",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "به نظر رسیدن",
+      "target_word": "sembler",
+      "phonetic": "/be nezar ræsidæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Senses",
+      "source_definition": "به نظر رسیدن (اغلب با 'like')",
+      "target_definition": "sembler ou paraître (souvent avec 'like')",
+      "source_examples": [
+        "این جالب به نظر می‌رسد.",
+        "به نظر باران می‌آید."
+      ],
+      "target_examples": [
+        "Ça semble intéressant.",
+        "Il ressemble à de la pluie."
+      ],
+      "synonyms": {
+        "source": [
+          "به نظر رسیدن",
+          "ظاهر شدن"
+        ],
+        "target": [
+          "sembler",
+          "paraître"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "متفاوت بودن",
+          "هماهنگ نبودن"
+        ],
+        "target": [
+          "différer",
+          "contredire"
+        ]
+      },
+      "related_words": [
+        "soundly",
+        "soundproof",
+        "soundtrack"
+      ],
+      "frequency": 80575,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "sound_0592_03__fa_fr",
+      "word_id": "sound_0592",
+      "sense_id": "sound_0592_03",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "سالم",
+      "target_word": "sain",
+      "phonetic": "/sɑlem/, /mohkem/",
+      "part_of_speech": "adjective",
+      "level": "B1",
+      "topic": "Senses",
+      "source_definition": "در وضعیت خوب؛ محکم یا قابل اعتماد",
+      "target_definition": "en bon état ; stable ou fiable",
+      "source_examples": [
+        "او یک متفکر محکم است.",
+        "ساختمان از نظر ساختاری سالم است."
+      ],
+      "target_examples": [
+        "C'est un penseur solide.",
+        "Le bâtiment est structurellement sain."
+      ],
+      "synonyms": {
+        "source": [
+          "محکم",
+          "با دوام"
+        ],
+        "target": [
+          "solide",
+          "stable"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ضعیف",
+          "ناپایدار"
+        ],
+        "target": [
+          "faible",
+          "instable"
+        ]
+      },
+      "related_words": [
+        "soundly",
+        "soundproof",
+        "soundtrack"
+      ],
+      "frequency": 80575,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

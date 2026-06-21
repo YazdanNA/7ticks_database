@@ -1,0 +1,1595 @@
+{
+  "box_id": "box_001966",
+  "title": "Travel & Transport",
+  "language_pair": "fa_fr",
+  "category": "by_topic",
+  "level": null,
+  "topic": "Travel & Transport",
+  "part_number": 1,
+  "card_count": 29,
+  "created_at": "2026-06-21T10:40:00.037086+00:00",
+  "cards": [
+    {
+      "card_id": "car_0241_01__fa_fr",
+      "word_id": "car_0241",
+      "sense_id": "car_0241_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "ماشین",
+      "target_word": "voiture",
+      "phonetic": "/mɑʃin/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "وسیله نقلیه موتوری با چهار چرخ برای حمل و نقل شخصی",
+      "target_definition": "un véhicule motorisé à quatre roues pour le transport personnel",
+      "source_examples": [
+        "من یک ماشین قرمز می‌رانم.",
+        "ماشین در گاراژ است."
+      ],
+      "target_examples": [
+        "Je conduis une voiture rouge.",
+        "La voiture est dans le garage."
+      ],
+      "synonyms": {
+        "source": [
+          "خودرو",
+          "وسیله نقلیه"
+        ],
+        "target": [
+          "automobile",
+          "véhicule"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "دوچرخه",
+          "موتورسیکلت"
+        ],
+        "target": [
+          "vélo",
+          "moto"
+        ]
+      },
+      "related_words": [
+        "driver",
+        "driving",
+        "automobile"
+      ],
+      "frequency": 258312,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "road_0673_01__fa_fr",
+      "word_id": "road_0673",
+      "sense_id": "road_0673_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "جاده",
+      "target_word": "route",
+      "phonetic": "/dʒɑde/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "یک راه آسفالت شده برای تردد وسایل نقلیه و افراد",
+      "target_definition": "une voie pavée pour les véhicules et les piétons",
+      "source_examples": [
+        "جاده به دلیل برف بسته است.",
+        "ما در جاده پیچ‌درپیچ رانندگی کردیم."
+      ],
+      "target_examples": [
+        "La route est fermée à cause de la neige.",
+        "Nous avons roulé sur la route sinueuse."
+      ],
+      "synonyms": {
+        "source": [
+          "خیابان",
+          "بزرگراه"
+        ],
+        "target": [
+          "route",
+          "chemin",
+          "rue"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "مسیر",
+          "پیاده‌رو"
+        ],
+        "target": [
+          "chemin",
+          "sentier"
+        ]
+      },
+      "related_words": [
+        "roadside",
+        "roadway",
+        "street"
+      ],
+      "frequency": 66885,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "ship_0726_01__fa_fr",
+      "word_id": "ship_0726",
+      "sense_id": "ship_0726_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "کشتی",
+      "target_word": "navire",
+      "phonetic": "/keʃti/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "یک قایق بزرگ برای حمل و نقل مردم یا کالاها در دریا",
+      "target_definition": "un grand bateau utilisé pour transporter des personnes ou des marchandises en mer",
+      "source_examples": [
+        "کشتی به سمت آمریکا در حال حرکت است.",
+        "یک کشتی بزرگ در بندر دیدیم."
+      ],
+      "target_examples": [
+        "Le navire navigue vers l'Amérique.",
+        "Nous avons vu un grand navire dans le port."
+      ],
+      "synonyms": {
+        "source": [
+          "کشتی",
+          "قایق"
+        ],
+        "target": [
+          "bateau",
+          "navire"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ماشین",
+          "هواپیما"
+        ],
+        "target": [
+          "voiture",
+          "avion"
+        ]
+      },
+      "related_words": [
+        "shipment",
+        "shipping",
+        "shipwreck"
+      ],
+      "frequency": 59648,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "ship_0726_02__fa_fr",
+      "word_id": "ship_0726",
+      "sense_id": "ship_0726_02",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "فرستادن",
+      "target_word": "expédier",
+      "phonetic": "/ferestɑdæn/, /hæml kærdæn/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Travel & Transport",
+      "source_definition": "ارسال یا حمل کالا با کشتی یا وسایل دیگر",
+      "target_definition": "expédier ou transporter des marchandises par bateau ou autre moyen",
+      "source_examples": [
+        "ما محصولاتمان را به سراسر جهان ارسال می‌کنیم."
+      ],
+      "target_examples": [
+        "Nous expédions nos produits dans le monde entier."
+      ],
+      "synonyms": {
+        "source": [
+          "ارسال کردن",
+          "انتقال دادن"
+        ],
+        "target": [
+          "expédier",
+          "transporter"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "دریافت کردن",
+          "نگه داشتن"
+        ],
+        "target": [
+          "recevoir",
+          "retenir"
+        ]
+      },
+      "related_words": [
+        "shipment",
+        "shipping",
+        "shipwreck"
+      ],
+      "frequency": 59648,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "train_0767_01__fa_fr",
+      "word_id": "train_0767",
+      "sense_id": "train_0767_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "قطار",
+      "target_word": "train",
+      "phonetic": "/ɣɑtɑr/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "مجموعه‌ای از واگن‌های راه‌آهن متصل که توسط لوکوموتیو حرکت می‌کنند",
+      "target_definition": "une série de wagons de chemin de fer reliés, tirés par une locomotive",
+      "source_examples": [
+        "من با قطار به سر کار می‌روم.",
+        "قطار سر وقت رسید."
+      ],
+      "target_examples": [
+        "Je prends le train pour aller au travail.",
+        "Le train est arrivé à l'heure."
+      ],
+      "synonyms": {
+        "source": [
+          "راه‌آهن",
+          "لوکوموتیو"
+        ],
+        "target": [
+          "train",
+          "locomotive"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "اتوبوس",
+          "ماشین"
+        ],
+        "target": [
+          "bus",
+          "voiture"
+        ]
+      },
+      "related_words": [
+        "training",
+        "trainer",
+        "railway"
+      ],
+      "frequency": 55828,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "train_0767_02__fa_fr",
+      "word_id": "train_0767",
+      "sense_id": "train_0767_02",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "تمرین کردن",
+      "target_word": "entraîner",
+      "phonetic": "/tæmrin kærdæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "آموزش دادن یا تمرین مهارت‌ها برای ورزش، کار و غیره",
+      "target_definition": "enseigner ou pratiquer des compétences pour un sport, un métier, etc.",
+      "source_examples": [
+        "او هر روز برای مسابقه تمرین می‌کند.",
+        "او کارمندان جدید را آموزش می‌دهد."
+      ],
+      "target_examples": [
+        "Il s'entraîne tous les jours pour la course.",
+        "Elle forme les nouveaux employés."
+      ],
+      "synonyms": {
+        "source": [
+          "تمرین دادن",
+          "آموزش"
+        ],
+        "target": [
+          "entraîner",
+          "exercer"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "غفلت کردن",
+          "نادیده گرفتن"
+        ],
+        "target": [
+          "négliger",
+          "ignorer"
+        ]
+      },
+      "related_words": [
+        "training",
+        "trainer",
+        "railway"
+      ],
+      "frequency": 55828,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "hotel_0772_01__fa_fr",
+      "word_id": "hotel_0772",
+      "sense_id": "hotel_0772_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "هتل",
+      "target_word": "hôtel",
+      "phonetic": "/hotel/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "ساختمانی که مسافران می‌توانند برای اقامت و غذا هزینه کنند",
+      "target_definition": "un bâtiment où les voyageurs peuvent payer pour un logement et des repas",
+      "source_examples": [
+        "ما در یک هتل کنار ساحل اقامت کردیم.",
+        "هتل یک استخر شنا دارد."
+      ],
+      "target_examples": [
+        "Nous avons séjourné dans un hôtel près de la plage.",
+        "L'hôtel a une piscine."
+      ],
+      "synonyms": {
+        "source": [
+          "مسافرخانه",
+          "مهمانخانه"
+        ],
+        "target": [
+          "auberge",
+          "logis"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "اقامتگاه خصوصی",
+          "کمپینگ"
+        ],
+        "target": [
+          "chambre d'hôte",
+          "camping"
+        ]
+      },
+      "related_words": [
+        "hotelier",
+        "lodging",
+        "inn"
+      ],
+      "frequency": 55227,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "station_0795_01__fa_fr",
+      "word_id": "station_0795",
+      "sense_id": "station_0795_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "ایستگاه",
+      "target_word": "gare",
+      "phonetic": "/istɡɑh/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "محلی که قطارها، اتوبوس‌ها یا وسایل نقلیه دیگر توقف می‌کنند",
+      "target_definition": "un endroit où les trains, bus ou autres transports s'arrêtent",
+      "source_examples": [
+        "ایستگاه قطار شلوغ است.",
+        "در ایستگاه اتوبوس منتظر من باش."
+      ],
+      "target_examples": [
+        "La gare est animée.",
+        "Attends-moi à la station de bus."
+      ],
+      "synonyms": {
+        "source": [
+          "پایانه",
+          "ترمینال"
+        ],
+        "target": [
+          "gare",
+          "terminus"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ایستگاه کوچک",
+          "سرپناه"
+        ],
+        "target": [
+          "arrêt",
+          "abri"
+        ]
+      },
+      "related_words": [
+        "stationary",
+        "stationmaster",
+        "depot"
+      ],
+      "frequency": 52910,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "boat_0856_01__fa_fr",
+      "word_id": "boat_0856",
+      "sense_id": "boat_0856_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "قایق",
+      "target_word": "bateau",
+      "phonetic": "/ɣɑjeɣ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "یک وسیله نقلیه کوچک برای سفر روی آب",
+      "target_definition": "un petit véhicule utilisé pour voyager sur l'eau",
+      "source_examples": [
+        "ما با قایق به جزیره رفتیم.",
+        "قایق روی دریاچه است."
+      ],
+      "target_examples": [
+        "Nous sommes allés en bateau à l'île.",
+        "Le bateau est sur le lac."
+      ],
+      "synonyms": {
+        "source": [
+          "کشتی",
+          "ناو"
+        ],
+        "target": [
+          "bateau",
+          "navire"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ماشین",
+          "هواپیما"
+        ],
+        "target": [
+          "voiture",
+          "avion"
+        ]
+      },
+      "related_words": [
+        "boating",
+        "boatman",
+        "ship"
+      ],
+      "frequency": 49201,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "trip_0901_01__fa_fr",
+      "word_id": "trip_0901",
+      "sense_id": "trip_0901_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "سفر",
+      "target_word": "voyage",
+      "phonetic": "/sæfær/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "سفر یا بازدید از یک مکان",
+      "target_definition": "un voyage ou une visite à un endroit",
+      "source_examples": [
+        "ما به کوهستان سفر کردیم.",
+        "او برنامه سفر به اروپا را دارد."
+      ],
+      "target_examples": [
+        "Nous avons fait un voyage à la montagne.",
+        "Elle planifie un voyage en Europe."
+      ],
+      "synonyms": {
+        "source": [
+          "سفر",
+          "گشت"
+        ],
+        "target": [
+          "voyage",
+          "excursion"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "اقامت",
+          "ماندن"
+        ],
+        "target": [
+          "séjour",
+          "reste"
+        ]
+      },
+      "related_words": [
+        "travel",
+        "journey",
+        "tour",
+        "trip up"
+      ],
+      "frequency": 46466,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "trip_0901_02__fa_fr",
+      "word_id": "trip_0901",
+      "sense_id": "trip_0901_02",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "لغزیدن",
+      "target_word": "trébucher",
+      "phonetic": "/læɣzidæn/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Travel & Transport",
+      "source_definition": "پا به چیزی گیر کردن و تعادل را از دست دادن",
+      "target_definition": "accrocher son pied à quelque chose et perdre l'équilibre",
+      "source_examples": [
+        "روی یک سنگ لغزیدم."
+      ],
+      "target_examples": [
+        "J'ai trébuché sur une pierre."
+      ],
+      "synonyms": {
+        "source": [
+          "افتادن",
+          "لنگیدن"
+        ],
+        "target": [
+          "trébucher",
+          "tomber"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ایستادن",
+          "پابرجا"
+        ],
+        "target": [
+          "se tenir",
+          "stable"
+        ]
+      },
+      "related_words": [
+        "travel",
+        "journey",
+        "tour",
+        "trip up"
+      ],
+      "frequency": 46466,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "visit_0966_01__fa_fr",
+      "word_id": "visit_0966",
+      "sense_id": "visit_0966_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "بازدید کردن",
+      "target_word": "visiter",
+      "phonetic": "/bɑzdid kærdæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "رفتن برای دیدن و وقت گذراندن با کسی یا جایی",
+      "target_definition": "aller voir et passer du temps avec quelqu'un ou quelque part",
+      "source_examples": [
+        "من هر هفته به دیدن مادربزرگم می‌روم.",
+        "آنها تابستان گذشته از پاریس بازدید کردند."
+      ],
+      "target_examples": [
+        "Je rends visite à ma grand-mère chaque semaine.",
+        "Ils ont visité Paris l'été dernier."
+      ],
+      "synonyms": {
+        "source": [
+          "ملاقات کردن",
+          "سرزدن"
+        ],
+        "target": [
+          "rendre visite",
+          "explorer"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "نادیده گرفتن",
+          "اجتناب کردن"
+        ],
+        "target": [
+          "ignorer",
+          "éviter"
+        ]
+      },
+      "related_words": [
+        "visitor",
+        "visiting"
+      ],
+      "frequency": 43110,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "visit_0966_02__fa_fr",
+      "word_id": "visit_0966",
+      "sense_id": "visit_0966_02",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "بازدید",
+      "target_word": "visite",
+      "phonetic": "/bɑzdid/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "یک عمل بازدید؛ یک اقامت",
+      "target_definition": "un acte de visite; un séjour",
+      "source_examples": [
+        "ما بازدید خوبی از آنها داشتیم.",
+        "بازدید او یک هفته طول کشید."
+      ],
+      "target_examples": [
+        "Nous avons fait une belle visite chez eux.",
+        "Sa visite a duré une semaine."
+      ],
+      "synonyms": {
+        "source": [
+          "اقامت",
+          "ملاقات"
+        ],
+        "target": [
+          "séjour",
+          "visite"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ترک",
+          "غیبت"
+        ],
+        "target": [
+          "départ",
+          "absence"
+        ]
+      },
+      "related_words": [
+        "visitor",
+        "visiting"
+      ],
+      "frequency": 43110,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "plane_1039_01__fa_fr",
+      "word_id": "plane_1039",
+      "sense_id": "plane_1039_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "هواپیما",
+      "target_word": "avion",
+      "phonetic": "/hævɑpejmɑ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "یک هواپیما با بال و موتور",
+      "target_definition": "un aéronef avec des ailes et des moteurs",
+      "source_examples": [
+        "من با هواپیما سفر کردم.",
+        "هواپیما در حال بلند شدن است."
+      ],
+      "target_examples": [
+        "J'ai voyagé en avion.",
+        "L'avion décolle."
+      ],
+      "synonyms": {
+        "source": [
+          "هواپیما",
+          "طیاره"
+        ],
+        "target": [
+          "avion",
+          "aéronef"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "کشتی",
+          "ماشین"
+        ],
+        "target": [
+          "bateau",
+          "voiture"
+        ]
+      },
+      "related_words": [
+        "airplane",
+        "planar",
+        "aeroplane"
+      ],
+      "frequency": 38874,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "plane_1039_02__fa_fr",
+      "word_id": "plane_1039",
+      "sense_id": "plane_1039_02",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "صفحه",
+      "target_word": "plan",
+      "phonetic": "/sæfe/",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Travel & Transport",
+      "source_definition": "یک سطح صاف، به ویژه در ریاضیات",
+      "target_definition": "une surface plane, surtout en mathématiques",
+      "source_examples": [
+        "یک خط روی یک صفحه قرار دارد."
+      ],
+      "target_examples": [
+        "Une ligne se trouve sur un plan."
+      ],
+      "synonyms": {
+        "source": [
+          "سطح",
+          "مسطح"
+        ],
+        "target": [
+          "surface",
+          "niveau"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "منحنی",
+          "خمیده"
+        ],
+        "target": [
+          "courbe",
+          "tordu"
+        ]
+      },
+      "related_words": [
+        "airplane",
+        "planar",
+        "aeroplane"
+      ],
+      "frequency": 38874,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "bus_1063_01__fa_fr",
+      "word_id": "bus_1063",
+      "sense_id": "bus_1063_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "اتوبوس",
+      "target_word": "bus",
+      "phonetic": "/otobus/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "یک وسیله نقلیه بزرگ که مسافران را در مسیری مشخص حمل می‌کند",
+      "target_definition": "un grand véhicule qui transporte des passagers sur un itinéraire fixe",
+      "source_examples": [
+        "من برای رفتن به سر کار اتوبوس سوار می‌شوم.",
+        "اتوبوس امروز دیر می‌رسد."
+      ],
+      "target_examples": [
+        "Je prends le bus pour aller au travail.",
+        "Le bus est en retard aujourd'hui."
+      ],
+      "synonyms": {
+        "source": [
+          "اتوبوس",
+          "مینی‌بوس"
+        ],
+        "target": [
+          "autobus",
+          "car"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ماشین",
+          "دوچرخه"
+        ],
+        "target": [
+          "voiture",
+          "vélo"
+        ]
+      },
+      "related_words": [
+        "bus stop",
+        "bus driver",
+        "coach"
+      ],
+      "frequency": 37528,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "truck_1071_01__fa_fr",
+      "word_id": "truck_1071",
+      "sense_id": "truck_1071_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "کامیون",
+      "target_word": "camion",
+      "phonetic": "/kɒmijon/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "یک وسیله نقلیه موتوری بزرگ و سنگین برای حمل کالا",
+      "target_definition": "un grand véhicule motorisé lourd pour le transport de marchandises",
+      "source_examples": [
+        "کامیون مواد غذایی حمل می‌کند.",
+        "او کامیون رانندگی می‌کند."
+      ],
+      "target_examples": [
+        "Le camion transporte de la nourriture.",
+        "Il conduit un camion."
+      ],
+      "synonyms": {
+        "source": [
+          "کامیون",
+          "وانت"
+        ],
+        "target": [
+          "camion",
+          "poids lourd"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ماشین",
+          "دوچرخه"
+        ],
+        "target": [
+          "voiture",
+          "vélo"
+        ]
+      },
+      "related_words": [
+        "trucker",
+        "truckload",
+        "lorry"
+      ],
+      "frequency": 37301,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "arrived_1156_01__fa_fr",
+      "word_id": "arrived_1156",
+      "sense_id": "arrived_1156_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "رسید",
+      "target_word": "est arrivé",
+      "phonetic": "/ræsid/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "گذشتهٔ 'رسیدن' – به مقصد رسید",
+      "target_definition": "passé de 'arriver' – a atteint une destination",
+      "source_examples": [
+        "ما به فرودگاه رسیدیم.",
+        "او دیر رسید."
+      ],
+      "target_examples": [
+        "Nous sommes arrivés à l'aéroport.",
+        "Elle est arrivée en retard."
+      ],
+      "synonyms": {
+        "source": [
+          "رسید",
+          "واصل شد"
+        ],
+        "target": [
+          "arrivé",
+          "parvenu"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ترک کرد",
+          "رفت"
+        ],
+        "target": [
+          "parti",
+          "quitté"
+        ]
+      },
+      "related_words": [
+        "arrive",
+        "arrival",
+        "reach"
+      ],
+      "frequency": 33817,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "track_1263_01__fa_fr",
+      "word_id": "track_1263",
+      "sense_id": "track_1263_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "مسیر",
+      "target_word": "piste",
+      "phonetic": "/mæsir/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "یک مسیر یا راه؛ خط آهن؛ یک پیست مسابقه",
+      "target_definition": "un chemin ou une route; voie ferrée; une piste de course",
+      "source_examples": [
+        "ما در مسیر جنگل قدم زدیم.",
+        "قطار روی ریل شماره ۳ است."
+      ],
+      "target_examples": [
+        "Nous avons marché sur le sentier à travers la forêt.",
+        "Le train est sur la voie 3."
+      ],
+      "synonyms": {
+        "source": [
+          "راه",
+          "جاده"
+        ],
+        "target": [
+          "chemin",
+          "piste"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "جاده",
+          "خارج از مسیر"
+        ],
+        "target": [
+          "route",
+          "hors-piste"
+        ]
+      },
+      "related_words": [
+        "tracker",
+        "tracking",
+        "trace"
+      ],
+      "frequency": 30900,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "track_1263_02__fa_fr",
+      "word_id": "track_1263",
+      "sense_id": "track_1263_02",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "ردیابی کردن",
+      "target_word": "suivre",
+      "phonetic": "/rædjɑbi kærdæn/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Travel & Transport",
+      "source_definition": "ردیابی کردن حرکت یا مسیر چیزی",
+      "target_definition": "suivre le mouvement ou le parcours de quelque chose",
+      "source_examples": [
+        "پلیس مجرم را ردیابی کرد.",
+        "ما هر ماه هزینه‌های خود را ردیابی می‌کنیم."
+      ],
+      "target_examples": [
+        "La police a pisté le criminel.",
+        "Nous suivons nos dépenses chaque mois."
+      ],
+      "synonyms": {
+        "source": [
+          "دنبال کردن",
+          "پیگیری"
+        ],
+        "target": [
+          "suivre",
+          "tracer"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "نادیده گرفتن",
+          "گم کردن"
+        ],
+        "target": [
+          "ignorer",
+          "perdre"
+        ]
+      },
+      "related_words": [
+        "tracker",
+        "tracking",
+        "trace"
+      ],
+      "frequency": 30900,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "flight_1282_01__fa_fr",
+      "word_id": "flight_1282",
+      "sense_id": "flight_1282_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "پرواز",
+      "target_word": "vol",
+      "phonetic": "/pær vɑz/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "عمل پرواز؛ یک سفر با هواپیما",
+      "target_definition": "l'acte de voler; un voyage en avion",
+      "source_examples": [
+        "ما یک پرواز به پاریس رفتیم.",
+        "پرواز تأخیر داشت."
+      ],
+      "target_examples": [
+        "Nous avons pris un vol pour Paris.",
+        "Le vol a été retardé."
+      ],
+      "synonyms": {
+        "source": [
+          "سفر هوایی",
+          "پرواز"
+        ],
+        "target": [
+          "vol",
+          "voyage aérien"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "سفر زمینی",
+          "فرود"
+        ],
+        "target": [
+          "voyage terrestre",
+          "atterrissage"
+        ]
+      },
+      "related_words": [
+        "flight attendant",
+        "airport",
+        "fly"
+      ],
+      "frequency": 30300,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "flight_1282_02__fa_fr",
+      "word_id": "flight_1282",
+      "sense_id": "flight_1282_02",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "فرار",
+      "target_word": "fuite",
+      "phonetic": "/færɑr/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "عمل فرار کردن یا گریختن",
+      "target_definition": "l'action de s'enfuir ou de s'échapper",
+      "source_examples": [
+        "زندانی تلاش به فرار کرد.",
+        "آنها در حال فرار از پلیس بودند."
+      ],
+      "target_examples": [
+        "Le prisonnier a tenté de s'enfuir.",
+        "Ils étaient en fuite devant la police."
+      ],
+      "synonyms": {
+        "source": [
+          "گریز",
+          "عقب‌نشینی"
+        ],
+        "target": [
+          "fuite",
+          "retraite"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "دستگیری",
+          "تسلیم"
+        ],
+        "target": [
+          "capture",
+          "reddition"
+        ]
+      },
+      "related_words": [
+        "flight attendant",
+        "airport",
+        "fly"
+      ],
+      "frequency": 30300,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "van_1297_01__fa_fr",
+      "word_id": "van_1297",
+      "sense_id": "van_1297_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "وانت",
+      "target_word": "fourgonnette",
+      "phonetic": "/vɑnt/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "یک وسیله نقلیه موتوری متوسط برای حمل کالا یا افراد",
+      "target_definition": "un véhicule motorisé de taille moyenne pour le transport de marchandises ou de personnes",
+      "source_examples": [
+        "ما اثاثیه را با یک وانت جابجا کردیم.",
+        "او یک وانت تحویل رانندگی می‌کند."
+      ],
+      "target_examples": [
+        "Nous avons déménagé les meubles dans une fourgonnette.",
+        "Il conduit une camionnette de livraison."
+      ],
+      "synonyms": {
+        "source": [
+          "وانت",
+          "مینی‌بوس"
+        ],
+        "target": [
+          "camionnette",
+          "minibus"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ماشین",
+          "دوچرخه"
+        ],
+        "target": [
+          "voiture",
+          "vélo"
+        ]
+      },
+      "related_words": [
+        "van driver",
+        "caravan",
+        "delivery"
+      ],
+      "frequency": 30024,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "driver_1321_01__fa_fr",
+      "word_id": "driver_1321",
+      "sense_id": "driver_1321_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "راننده",
+      "target_word": "conducteur",
+      "phonetic": "/rɑnænde/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "شخصی که وسیله نقلیه می‌راند",
+      "target_definition": "une personne qui conduit un véhicule",
+      "source_examples": [
+        "راننده بیرون منتظر است.",
+        "او راننده اتوبوس است."
+      ],
+      "target_examples": [
+        "Le conducteur attend dehors.",
+        "Elle est conductrice de bus."
+      ],
+      "synonyms": {
+        "source": [
+          "راندن‌کننده",
+          "شوفر"
+        ],
+        "target": [
+          "automobiliste",
+          "chauffeur"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "مسافر",
+          "عابر پیاده"
+        ],
+        "target": [
+          "passager",
+          "piéton"
+        ]
+      },
+      "related_words": [
+        "drive",
+        "driving",
+        "vehicle"
+      ],
+      "frequency": 29401,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "flying_1375_01__fa_fr",
+      "word_id": "flying_1375",
+      "sense_id": "flying_1375_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "در حال پرواز",
+      "target_word": "volant",
+      "phonetic": "/dær hɒle parvɒz/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "حال استمراری 'پرواز کردن' – حرکت در هوا",
+      "target_definition": "participe présent de 'voler' – se déplacer dans l'air",
+      "source_examples": [
+        "پرندگان به سمت جنوب در حال پرواز هستند."
+      ],
+      "target_examples": [
+        "Les oiseaux volent vers le sud."
+      ],
+      "synonyms": {
+        "source": [
+          "اوج‌گیرنده",
+          "سرنده"
+        ],
+        "target": [
+          "planant",
+          "voletant"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "فرود",
+          "زمین‌گیر"
+        ],
+        "target": [
+          "atterrissant",
+          "au sol"
+        ]
+      },
+      "related_words": [
+        "fly",
+        "flight",
+        "airplane"
+      ],
+      "frequency": 28203,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "flying_1375_02__fa_fr",
+      "word_id": "flying_1375",
+      "sense_id": "flying_1375_02",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "پرنده",
+      "target_word": "volant",
+      "phonetic": "/pærænde/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "قابل پرواز؛ سریع حرکت‌کننده",
+      "target_definition": "capable de voler; se déplaçant rapidement",
+      "source_examples": [
+        "او از حشرات پرنده می‌ترسد."
+      ],
+      "target_examples": [
+        "Il a peur des insectes volants."
+      ],
+      "synonyms": {
+        "source": [
+          "بال‌دار",
+          "هوایی"
+        ],
+        "target": [
+          "ailé",
+          "aérien"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "زمین‌گیر",
+          "بی‌بال"
+        ],
+        "target": [
+          "terrestre",
+          "sans ailes"
+        ]
+      },
+      "related_words": [
+        "fly",
+        "flight",
+        "airplane"
+      ],
+      "frequency": 28203,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "cars_1394_01__fa_fr",
+      "word_id": "cars_1394",
+      "sense_id": "cars_1394_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "ماشین‌ها",
+      "target_word": "voitures",
+      "phonetic": "/mɒʃin hɒ/",
+      "part_of_speech": "noun (plural)",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "جمع ماشین – وسایل نقلیه موتوری با چهار چرخ",
+      "target_definition": "pluriel de voiture – véhicules motorisés à quatre roues",
+      "source_examples": [
+        "ماشین‌های زیادی در خیابان هستند."
+      ],
+      "target_examples": [
+        "Il y a beaucoup de voitures dans la rue."
+      ],
+      "synonyms": {
+        "source": [
+          "خودروها",
+          "وسایل نقلیه"
+        ],
+        "target": [
+          "automobiles",
+          "véhicules"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "دوچرخه‌ها",
+          "موتورسیکلت‌ها"
+        ],
+        "target": [
+          "vélos",
+          "motos"
+        ]
+      },
+      "related_words": [
+        "car",
+        "automobile",
+        "driving"
+      ],
+      "frequency": 27568,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "travel_1520_01__fa_fr",
+      "word_id": "travel_1520",
+      "sense_id": "travel_1520_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "سفر کردن",
+      "target_word": "voyager",
+      "phonetic": "/sæfær kærdæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "به سفر رفتن یا از جایی به جای دیگر حرکت کردن",
+      "target_definition": "faire un voyage ou se déplacer d'un endroit à un autre",
+      "source_examples": [
+        "من عاشق سفر کردن هستم.",
+        "او با قطار به سر کار می‌رود."
+      ],
+      "target_examples": [
+        "J'adore voyager.",
+        "Elle se rend au travail en train."
+      ],
+      "synonyms": {
+        "source": [
+          "سفر کردن",
+          "مسافرت کردن"
+        ],
+        "target": [
+          "voyager",
+          "se déplacer"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ماندن",
+          "توقف کردن"
+        ],
+        "target": [
+          "rester",
+          "demeurer"
+        ]
+      },
+      "related_words": [
+        "traveler",
+        "travelling",
+        "journey"
+      ],
+      "frequency": 24674,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "travel_1520_02__fa_fr",
+      "word_id": "travel_1520",
+      "sense_id": "travel_1520_02",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "سفر",
+      "target_word": "voyage",
+      "phonetic": "/sæfær/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travel & Transport",
+      "source_definition": "عمل سفر کردن؛ مسافرت‌ها",
+      "target_definition": "l'action de voyager ; les voyages",
+      "source_examples": [
+        "سفر افق دید را باز می‌کند."
+      ],
+      "target_examples": [
+        "Le voyage ouvre l'esprit."
+      ],
+      "synonyms": {
+        "source": [
+          "سفر",
+          "مسافرت"
+        ],
+        "target": [
+          "voyage",
+          "trajet"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "خانه",
+          "تعطیلات در خانه"
+        ],
+        "target": [
+          "maison",
+          "séjour chez soi"
+        ]
+      },
+      "related_words": [
+        "traveler",
+        "travelling",
+        "journey"
+      ],
+      "frequency": 24674,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

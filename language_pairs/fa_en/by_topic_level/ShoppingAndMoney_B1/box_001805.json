@@ -1,0 +1,172 @@
+{
+  "box_id": "box_001805",
+  "title": "Shopping & Money B1",
+  "language_pair": "fa_en",
+  "category": "by_topic_level",
+  "level": "B1",
+  "topic": "Shopping & Money",
+  "part_number": 1,
+  "card_count": 3,
+  "created_at": "2026-06-21T10:39:59.880853+00:00",
+  "cards": [
+    {
+      "card_id": "buy_0489_02__fa_en",
+      "word_id": "buy_0489",
+      "sense_id": "buy_0489_02",
+      "source_language": "fa",
+      "target_language": "en",
+      "source_word": "خرید",
+      "target_word": "buy",
+      "phonetic": "/xærid/, /moɑmele/",
+      "part_of_speech": "noun (informal)",
+      "level": "B1",
+      "topic": "Shopping & Money",
+      "source_definition": "یک خرید یا یک معامله خوب",
+      "target_definition": "a purchase or a bargain",
+      "source_examples": [
+        "این یک خرید خوب بود."
+      ],
+      "target_examples": [
+        "That was a good buy."
+      ],
+      "synonyms": {
+        "source": [
+          "خرید",
+          "معامله خوب"
+        ],
+        "target": [
+          "purchase",
+          "bargain"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "فروش",
+          "کلاهبرداری"
+        ],
+        "target": [
+          "sell",
+          "rip-off"
+        ]
+      },
+      "related_words": [
+        "buyer",
+        "buying",
+        "purchase"
+      ],
+      "frequency": 108052,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "cash_1040_02__fa_en",
+      "word_id": "cash_1040",
+      "sense_id": "cash_1040_02",
+      "source_language": "fa",
+      "target_language": "en",
+      "source_word": "نقد کردن",
+      "target_word": "cash",
+      "phonetic": "/næɣd kærdæn/",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Shopping & Money",
+      "source_definition": "چک را به پول تبدیل کردن",
+      "target_definition": "to exchange a check for money",
+      "source_examples": [
+        "باید این چک را نقد کنم."
+      ],
+      "target_examples": [
+        "I need to cash this check."
+      ],
+      "synonyms": {
+        "source": [
+          "تبدیل کردن",
+          "دریافت"
+        ],
+        "target": [
+          "exchange",
+          "convert"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "چک نوشتن",
+          "اعتبار"
+        ],
+        "target": [
+          "write check",
+          "credit"
+        ]
+      },
+      "related_words": [
+        "cashier",
+        "cashless",
+        "payment"
+      ],
+      "frequency": 38862,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "owe_1094_02__fa_en",
+      "word_id": "owe_1094",
+      "sense_id": "owe_1094_02",
+      "source_language": "fa",
+      "target_language": "en",
+      "source_word": "مدیون بودن",
+      "target_word": "owe",
+      "phonetic": "/mædjun budæn/",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Shopping & Money",
+      "source_definition": "چیزی را به خاطر چیز دیگری داشتن",
+      "target_definition": "to have something because of something else",
+      "source_examples": [
+        "من موفقیت خود را مدیون خانواده‌ام هستم."
+      ],
+      "target_examples": [
+        "I owe my success to my family."
+      ],
+      "synonyms": {
+        "source": [
+          "مدیون بودن",
+          "سپاسگزار بودن"
+        ],
+        "target": [
+          "be indebted",
+          "be grateful"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "مقصر دانستن",
+          "انکار"
+        ],
+        "target": [
+          "blame",
+          "disown"
+        ]
+      },
+      "related_words": [
+        "owing",
+        "debt",
+        "obligation"
+      ],
+      "frequency": 36280,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

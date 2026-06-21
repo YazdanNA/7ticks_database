@@ -1,0 +1,59 @@
+{
+  "box_id": "box_001831",
+  "title": "Other B1",
+  "language_pair": "fa_en",
+  "category": "by_topic_level",
+  "level": "B1",
+  "topic": "Other",
+  "part_number": 1,
+  "card_count": 1,
+  "created_at": "2026-06-21T10:39:59.899334+00:00",
+  "cards": [
+    {
+      "card_id": "de_1102_02__fa_en",
+      "word_id": "de_1102",
+      "sense_id": "de_1102_02",
+      "source_language": "fa",
+      "target_language": "en",
+      "source_word": "دو (در عبارات خارجی)",
+      "target_word": "de",
+      "phonetic": "/do/",
+      "part_of_speech": "preposition (in foreign phrases)",
+      "level": "B1",
+      "topic": "Other",
+      "source_definition": "یک حرف اضافه به معنای 'از' یا 'به' در برخی عبارات خارجی (مثلاً 'دوفاکتو')",
+      "target_definition": "a preposition meaning 'of' or 'from' in some foreign phrases (e.g., 'de facto')",
+      "source_examples": [
+        "دو فاکتو به معنای در واقع است."
+      ],
+      "target_examples": [
+        "De facto means in fact."
+      ],
+      "synonyms": {
+        "source": [
+          "از"
+        ],
+        "target": [
+          "of",
+          "from"
+        ]
+      },
+      "antonyms": {
+        "source": [],
+        "target": []
+      },
+      "related_words": [
+        "solfege",
+        "note",
+        "do"
+      ],
+      "frequency": 35843,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

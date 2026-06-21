@@ -1,0 +1,2194 @@
+{
+  "box_id": "box_000375",
+  "title": "Materials & Objects A1",
+  "language_pair": "de_fa",
+  "category": "by_topic_level",
+  "level": "A1",
+  "topic": "Materials & Objects",
+  "part_number": 1,
+  "card_count": 40,
+  "created_at": "2026-06-21T10:39:58.433751+00:00",
+  "cards": [
+    {
+      "card_id": "thing_0132_01__de_fa",
+      "word_id": "thing_0132",
+      "sense_id": "thing_0132_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Ding",
+      "target_word": "چیز",
+      "phonetic": "/dɪŋ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Materials & Objects",
+      "source_definition": "ein Gegenstand, ein Objekt oder ein Konzept; eine Angelegenheit",
+      "target_definition": "یک شیء، مورد یا مفهوم؛ یک مسئله",
+      "source_examples": [
+        "Was ist das für ein Ding?",
+        "Ich habe viele Dinge zu tun."
+      ],
+      "target_examples": [
+        "آن چیز چیست؟",
+        "کارهای زیادی برای انجام دادن دارم."
+      ],
+      "synonyms": {
+        "source": [
+          "Objekt",
+          "Gegenstand",
+          "Angelegenheit"
+        ],
+        "target": [
+          "شیء",
+          "مورد",
+          "موضوع"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "nichts",
+          "Abwesenheit"
+        ],
+        "target": [
+          "هیچ",
+          "عدم"
+        ]
+      },
+      "related_words": [
+        "anything",
+        "something",
+        "nothing",
+        "object"
+      ],
+      "frequency": 535354,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "things_0173_01__de_fa",
+      "word_id": "things_0173",
+      "sense_id": "things_0173_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Dinge",
+      "target_word": "چیزها",
+      "phonetic": "/ˈdɪŋə/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Materials & Objects",
+      "source_definition": "mehrere Gegenstände, Dinge oder Angelegenheiten",
+      "target_definition": "چندین شیء، مورد یا موضوع",
+      "source_examples": [
+        "Ich habe viele Dinge zu tun.",
+        "Räum deine Sachen weg."
+      ],
+      "target_examples": [
+        "کارهای زیادی برای انجام دادن دارم.",
+        "چیزهایت را جمع کن."
+      ],
+      "synonyms": {
+        "source": [
+          "Sachen",
+          "Objekte",
+          "Gegenstände"
+        ],
+        "target": [
+          "اشیاء",
+          "وسایل"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "nichts"
+        ],
+        "target": [
+          "هیچ"
+        ]
+      },
+      "related_words": [
+        "thing",
+        "anything",
+        "everything"
+      ],
+      "frequency": 387833,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "stuff_0379_01__de_fa",
+      "word_id": "stuff_0379",
+      "sense_id": "stuff_0379_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Zeug",
+      "target_word": "چیز",
+      "phonetic": "/tsɔʏk/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Materials & Objects",
+      "source_definition": "eine Substanz, ein Material oder eine Sammlung von Dingen (informell)",
+      "target_definition": "یک ماده، مواد یا مجموعه‌ای از چیزها (عامیانه)",
+      "source_examples": [
+        "Was ist das für ein Zeug?",
+        "Ich habe viel Zeug zu tun."
+      ],
+      "target_examples": [
+        "این چیز چیست؟",
+        "کارهای زیادی برای انجام دادن دارم."
+      ],
+      "synonyms": {
+        "source": [
+          "Sachen",
+          "Material"
+        ],
+        "target": [
+          "اشیاء",
+          "وسایل"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "nichts",
+          "Leere"
+        ],
+        "target": [
+          "هیچ",
+          "خلأ"
+        ]
+      },
+      "related_words": [
+        "stuffed",
+        "things",
+        "material"
+      ],
+      "frequency": 146452,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "stuff_0379_02__de_fa",
+      "word_id": "stuff_0379",
+      "sense_id": "stuff_0379_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "stopfen",
+      "target_word": "پر کردن",
+      "phonetic": "/ˈʃtɔpfən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Materials & Objects",
+      "source_definition": "fest füllen oder packen",
+      "target_definition": "پر کردن یا بسته‌بندی محکم",
+      "source_examples": [
+        "Er stopfte die Tasche mit Kleidern."
+      ],
+      "target_examples": [
+        "کیف را با لباس پر کرد."
+      ],
+      "synonyms": {
+        "source": [
+          "packen",
+          "stopfen"
+        ],
+        "target": [
+          "پر کردن",
+          "جاسازی"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "leeren",
+          "auspacken"
+        ],
+        "target": [
+          "خالی کردن",
+          "باز کردن"
+        ]
+      },
+      "related_words": [
+        "stuffed",
+        "things",
+        "material"
+      ],
+      "frequency": 146452,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "piece_0688_01__de_fa",
+      "word_id": "piece_0688",
+      "sense_id": "piece_0688_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Stück",
+      "target_word": "تکه",
+      "phonetic": "/ʃtʏk/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Materials & Objects",
+      "source_definition": "ein Teil oder Abschnitt von etwas Größerem",
+      "target_definition": "یک بخش یا قسمتی از چیزی بزرگتر",
+      "source_examples": [
+        "Er aß ein Stück Kuchen.",
+        "Ich brauche ein Blatt Papier."
+      ],
+      "target_examples": [
+        "او یک تکه کیک خورد.",
+        "یک تکه کاغذ نیاز دارم."
+      ],
+      "synonyms": {
+        "source": [
+          "Teil",
+          "Stück",
+          "Abschnitt"
+        ],
+        "target": [
+          "بخش",
+          "قسمت"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Ganzes",
+          "Gesamtheit"
+        ],
+        "target": [
+          "کل",
+          "تمام"
+        ]
+      },
+      "related_words": [
+        "piecemeal",
+        "piecework",
+        "part"
+      ],
+      "frequency": 64504,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "bag_0781_01__de_fa",
+      "word_id": "bag_0781",
+      "sense_id": "bag_0781_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Tasche",
+      "target_word": "کیف",
+      "phonetic": "/ˈtaʃə/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Materials & Objects",
+      "source_definition": "ein Behälter aus flexiblem Material zum Tragen von Dingen",
+      "target_definition": "یک ظرف ساخته شده از مواد منعطف برای حمل اشیاء",
+      "source_examples": [
+        "Ich lege meine Bücher in meine Tasche.",
+        "Sie trug eine Einkaufstasche."
+      ],
+      "target_examples": [
+        "کتاب‌هایم را در کیفم گذاشتم.",
+        "او یک کیف خرید حمل می‌کرد."
+      ],
+      "synonyms": {
+        "source": [
+          "Tasche",
+          "Beutel"
+        ],
+        "target": [
+          "کیسه",
+          "بار"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Kiste",
+          "Behälter"
+        ],
+        "target": [
+          "جعبه",
+          "میز"
+        ]
+      },
+      "related_words": [
+        "baggage",
+        "handbag",
+        "backpack"
+      ],
+      "frequency": 54398,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "ring_0804_01__de_fa",
+      "word_id": "ring_0804",
+      "sense_id": "ring_0804_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Ring",
+      "target_word": "انگشتر",
+      "phonetic": "/ʁɪŋ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Materials & Objects",
+      "source_definition": "ein kleiner kreisförmiger Band, der am Finger getragen wird",
+      "target_definition": "یک حلقه کوچک دایره‌ای که روی انگشت پوشیده می‌شود",
+      "source_examples": [
+        "Sie trägt einen goldenen Ring.",
+        "Er machte einen Heiratsantrag mit einem Diamantring."
+      ],
+      "target_examples": [
+        "او یک انگشتر طلا دارد.",
+        "او با یک حلقه الماس خواستگاری کرد."
+      ],
+      "synonyms": {
+        "source": [
+          "Ring",
+          "Reif"
+        ],
+        "target": [
+          "حلقه",
+          "چنبر"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Armband",
+          "Halskette"
+        ],
+        "target": [
+          "دستبند",
+          "گردنبند"
+        ]
+      },
+      "related_words": [
+        "ringtone",
+        "ringer"
+      ],
+      "frequency": 52026,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "ring_0804_02__de_fa",
+      "word_id": "ring_0804",
+      "sense_id": "ring_0804_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Klingeln",
+      "target_word": "زنگ",
+      "phonetic": "/ˈklɪŋəln/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Materials & Objects",
+      "source_definition": "ein von einer Glocke oder einem Telefon erzeugtes Geräusch",
+      "target_definition": "صدای زنگ یا تلفن",
+      "source_examples": [
+        "Ich hörte das Klingeln des Telefons.",
+        "Die Glocke gab ein lautes Läuten von sich."
+      ],
+      "target_examples": [
+        "صدای زنگ تلفن را شنیدم.",
+        "زنگ صدای بلندی داد."
+      ],
+      "synonyms": {
+        "source": [
+          "Klang",
+          "Schall"
+        ],
+        "target": [
+          "آهنگ",
+          "نوا"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Stille"
+        ],
+        "target": [
+          "سکوت"
+        ]
+      },
+      "related_words": [
+        "ringtone",
+        "ringer"
+      ],
+      "frequency": 52026,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "ring_0804_03__de_fa",
+      "word_id": "ring_0804",
+      "sense_id": "ring_0804_03",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "klingeln",
+      "target_word": "زنگ زدن",
+      "phonetic": "/ˈklɪŋəln/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Materials & Objects",
+      "source_definition": "einen Klang wie eine Glocke erzeugen; telefonisch anrufen",
+      "target_definition": "صدای زنگ تولید کردن؛ تلفن کردن",
+      "source_examples": [
+        "Das Telefon klingelt.",
+        "Ich rufe dich später an."
+      ],
+      "target_examples": [
+        "تلفن زنگ می‌زند.",
+        "بعداً به تو زنگ می‌زنم."
+      ],
+      "synonyms": {
+        "source": [
+          "klingeln",
+          "anrufen"
+        ],
+        "target": [
+          "زنگ خوردن",
+          "تماس گرفتن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "schweigen",
+          "ignorieren"
+        ],
+        "target": [
+          "سکوت کردن",
+          "نادیده گرفتن"
+        ]
+      },
+      "related_words": [
+        "ringtone",
+        "ringer"
+      ],
+      "frequency": 52026,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "handle_0810_01__de_fa",
+      "word_id": "handle_0810",
+      "sense_id": "handle_0810_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "handhaben",
+      "target_word": "مدیریت کردن",
+      "phonetic": "/ˈhanthaːbən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Materials & Objects",
+      "source_definition": "sich mit etwas befassen oder etwas verwalten",
+      "target_definition": "رسیدگی یا مدیریت کردن چیزی",
+      "source_examples": [
+        "Er kann die Situation bewältigen.",
+        "Sie bearbeitet Kundenbeschwerden."
+      ],
+      "target_examples": [
+        "او می‌تواند شرایط را مدیریت کند.",
+        "او شکایات مشتریان را رسیدگی می‌کند."
+      ],
+      "synonyms": {
+        "source": [
+          "handhaben",
+          "umgehen mit"
+        ],
+        "target": [
+          "کنترل کردن",
+          "رسیدگی کردن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ignorieren",
+          "vernachlässigen"
+        ],
+        "target": [
+          "نادیده گرفتن",
+          "غفلت کردن"
+        ]
+      },
+      "related_words": [
+        "handler",
+        "handling"
+      ],
+      "frequency": 51724,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "handle_0810_02__de_fa",
+      "word_id": "handle_0810",
+      "sense_id": "handle_0810_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Griff",
+      "target_word": "دسته",
+      "phonetic": "/ɡʁɪf/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Materials & Objects",
+      "source_definition": "der Teil eines Objekts, der zum Halten mit der Hand bestimmt ist",
+      "target_definition": "قسمتی از یک شی که برای نگه‌داشتن با دست طراحی شده است",
+      "source_examples": [
+        "Der Türgriff ist kaputt.",
+        "Ich öffnete den Koffer am Griff."
+      ],
+      "target_examples": [
+        "دسته در شکسته است.",
+        "چمدان را از دسته باز کردم."
+      ],
+      "synonyms": {
+        "source": [
+          "Griff",
+          "Handgriff"
+        ],
+        "target": [
+          "دستگیره",
+          "قبضه"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Rand",
+          "Oberfläche"
+        ],
+        "target": [
+          "لبه",
+          "سطح"
+        ]
+      },
+      "related_words": [
+        "handler",
+        "handling"
+      ],
+      "frequency": 51724,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "box_0847_01__de_fa",
+      "word_id": "box_0847",
+      "sense_id": "box_0847_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Kiste",
+      "target_word": "جعبه",
+      "phonetic": "/ˈkɪstə/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Materials & Objects",
+      "source_definition": "ein Behälter mit flachen Seiten und einem Deckel",
+      "target_definition": "یک ظرف با طرف‌های تخت و درب",
+      "source_examples": [
+        "Ich legte die Spielzeuge in die Kiste.",
+        "Die Schachtel ist aus Pappe."
+      ],
+      "target_examples": [
+        "اسباب‌بازی‌ها را در جعبه گذاشتم.",
+        "جعبه از مقوا ساخته شده است."
+      ],
+      "synonyms": {
+        "source": [
+          "Karton",
+          "Behälter"
+        ],
+        "target": [
+          "کارتن",
+          "محفظه"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Tasche",
+          "Sack"
+        ],
+        "target": [
+          "کیسه",
+          "کیف"
+        ]
+      },
+      "related_words": [
+        "boxer",
+        "boxing"
+      ],
+      "frequency": 49705,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "box_0847_02__de_fa",
+      "word_id": "box_0847",
+      "sense_id": "box_0847_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "boxen",
+      "target_word": "بوکس کردن",
+      "phonetic": "/ˈbɔksən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Materials & Objects",
+      "source_definition": "in einem Sport kämpfen oder wettstreiten, bei dem die Fäuste verwendet werden",
+      "target_definition": "مبارزه کردن یا رقابت در ورزشی که از مشت استفاده می‌کند",
+      "source_examples": [
+        "Er boxt als Hobby.",
+        "Sie boxten im Ring."
+      ],
+      "target_examples": [
+        "او به عنوان سرگرمی بوکس می‌کند.",
+        "آنها در رینگ بوکس کردند."
+      ],
+      "synonyms": {
+        "source": [
+          "boxen",
+          "kämpfen"
+        ],
+        "target": [
+          "مشت‌زنی کردن",
+          "جنگیدن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ausweichen",
+          "fliehen"
+        ],
+        "target": [
+          "اجتناب کردن",
+          "فرار کردن"
+        ]
+      },
+      "related_words": [
+        "boxer",
+        "boxing"
+      ],
+      "frequency": 49705,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "ball_0850_01__de_fa",
+      "word_id": "ball_0850",
+      "sense_id": "ball_0850_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Ball",
+      "target_word": "توپ",
+      "phonetic": "/bal/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Materials & Objects",
+      "source_definition": "ein runder Gegenstand, der bei Spielen und Sportarten verwendet wird",
+      "target_definition": "یک شیء گرد که در بازی‌ها و ورزش‌ها استفاده می‌شود",
+      "source_examples": [
+        "Er schoss den Ball ins Tor.",
+        "Sie warf den Ball zu ihrem Freund."
+      ],
+      "target_examples": [
+        "او توپ را به دروازه زد.",
+        "او توپ را به سمت دوستش پرتاب کرد."
+      ],
+      "synonyms": {
+        "source": [
+          "Kugel",
+          "Sportball"
+        ],
+        "target": [
+          "گوی",
+          "کره"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Würfel",
+          "Kasten"
+        ],
+        "target": [
+          "مکعب",
+          "جعبه"
+        ]
+      },
+      "related_words": [
+        "ballroom",
+        "basketball"
+      ],
+      "frequency": 49594,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "ball_0850_02__de_fa",
+      "word_id": "ball_0850",
+      "sense_id": "ball_0850_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Ball",
+      "target_word": "رسمی",
+      "phonetic": "/bal/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Materials & Objects",
+      "source_definition": "ein formeller Tanz oder eine Party",
+      "target_definition": "یک رقص رسمی یا مهمانی",
+      "source_examples": [
+        "Sie besuchten einen Ball im Palast.",
+        "Der Maskenball war lustig."
+      ],
+      "target_examples": [
+        "آنها در یک مهمانی در کاخ شرکت کردند.",
+        "مراسم بالماسکه سرگرم‌کننده بود."
+      ],
+      "synonyms": {
+        "source": [
+          "Ball",
+          "Tanzveranstaltung"
+        ],
+        "target": [
+          "رقص",
+          "جشن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Versammlung",
+          "Konferenz"
+        ],
+        "target": [
+          "جلسه",
+          "کنفرانس"
+        ]
+      },
+      "related_words": [
+        "ballroom",
+        "basketball"
+      ],
+      "frequency": 49594,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "key_0860_01__de_fa",
+      "word_id": "key_0860",
+      "sense_id": "key_0860_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Schlüssel",
+      "target_word": "کلید",
+      "phonetic": "/ˈʃlʏsl̩/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Materials & Objects",
+      "source_definition": "ein kleines Werkzeug aus Metall zum Öffnen oder Schließen von Türen usw.; eine Taste auf einer Tastatur",
+      "target_definition": "یک ابزار فلزی کوچک برای باز یا قفل کردن درها و غیره؛ یک دکمه روی صفحه کلید",
+      "source_examples": [
+        "Ich kann meinen Hausschlüssel nicht finden.",
+        "Drücke die Eingabetaste."
+      ],
+      "target_examples": [
+        "کلید خانه‌ام را پیدا نمی‌کنم.",
+        "کلید enter را بزن."
+      ],
+      "synonyms": {
+        "source": [
+          "Schlossöffner",
+          "Knopf"
+        ],
+        "target": [
+          "بازکننده قفل",
+          "دکمه"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Schloss",
+          "Siegel"
+        ],
+        "target": [
+          "قفل",
+          "مهر"
+        ]
+      },
+      "related_words": [
+        "keyboard",
+        "keychain",
+        "essential"
+      ],
+      "frequency": 48732,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "paper_0866_01__de_fa",
+      "word_id": "paper_0866",
+      "sense_id": "paper_0866_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Papier",
+      "target_word": "کاغذ",
+      "phonetic": "/paˈpiːʁ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Materials & Objects",
+      "source_definition": "ein Material aus Holzstoff, das zum Schreiben, Drucken usw. verwendet wird; eine Zeitung",
+      "target_definition": "موادی از خمیر چوب که برای نوشتن، چاپ و غیره استفاده می‌شود؛ روزنامه",
+      "source_examples": [
+        "Ich brauche ein Blatt Papier.",
+        "Ich lese jeden Morgen die Zeitung."
+      ],
+      "target_examples": [
+        "من یک ورق کاغذ نیاز دارم.",
+        "من هر روز صبح روزنامه می‌خوانم."
+      ],
+      "synonyms": {
+        "source": [
+          "Blatt",
+          "Tageszeitung"
+        ],
+        "target": [
+          "ورق",
+          "جریده"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "digital",
+          "Kunststoff"
+        ],
+        "target": [
+          "دیجیتال",
+          "پلاستیک"
+        ]
+      },
+      "related_words": [
+        "paperwork",
+        "newspaper",
+        "notebook"
+      ],
+      "frequency": 48430,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "stick_0890_01__de_fa",
+      "word_id": "stick_0890",
+      "sense_id": "stick_0890_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Stock",
+      "target_word": "چوب",
+      "phonetic": "/ʃtɔk/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Materials & Objects",
+      "source_definition": "ein dünnes Stück Holz; ein langer, dünner Gegenstand",
+      "target_definition": "یک تکه چوب نازک؛ یک شیء بلند و نازک",
+      "source_examples": [
+        "Er hob einen Stock auf.",
+        "Sie zeichnet mit einem Stab."
+      ],
+      "target_examples": [
+        "او یک چوب برداشت.",
+        "او با چوب نقاشی می‌کشد."
+      ],
+      "synonyms": {
+        "source": [
+          "Ast",
+          "Stange"
+        ],
+        "target": [
+          "شاخه",
+          "میله"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Stein",
+          "Blatt"
+        ],
+        "target": [
+          "سنگ",
+          "برگ"
+        ]
+      },
+      "related_words": [
+        "sticky",
+        "stickiness",
+        "adhere"
+      ],
+      "frequency": 46973,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "stick_0890_02__de_fa",
+      "word_id": "stick_0890",
+      "sense_id": "stick_0890_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "kleben",
+      "target_word": "چسباندن",
+      "phonetic": "/ˈkleːbən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Materials & Objects",
+      "source_definition": "anheften oder haften bleiben; etwas Spitzes in etwas stecken",
+      "target_definition": "چسباندن یا چسبیدن؛ چیزی تیز را به چیزی فرو کردن",
+      "source_examples": [
+        "Kleb das Papier an die Wand.",
+        "Die Nadel steckte in meinem Finger."
+      ],
+      "target_examples": [
+        "کاغذ را به دیوار بچسبان.",
+        "سوزن به انگشتم فرو رفت."
+      ],
+      "synonyms": {
+        "source": [
+          "kleben",
+          "stoßen"
+        ],
+        "target": [
+          "چسبیدن",
+          "فرو کردن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ablösen",
+          "entfernen"
+        ],
+        "target": [
+          "جدا کردن",
+          "برداشتن"
+        ]
+      },
+      "related_words": [
+        "sticky",
+        "stickiness",
+        "adhere"
+      ],
+      "frequency": 46973,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "list_0915_01__de_fa",
+      "word_id": "list_0915",
+      "sense_id": "list_0915_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Liste",
+      "target_word": "فهرست",
+      "phonetic": "/ˈlɪstə/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Materials & Objects",
+      "source_definition": "eine Reihe von Elementen, die zusammen geschrieben oder gedruckt sind",
+      "target_definition": "مجموعه‌ای از موارد که با هم نوشته یا چاپ شده‌اند",
+      "source_examples": [
+        "Ich muss eine Einkaufsliste machen.",
+        "Ihr Name steht ganz oben auf der Liste."
+      ],
+      "target_examples": [
+        "باید یک لیست خرید تهیه کنم.",
+        "اسم او در بالای فهرست است."
+      ],
+      "synonyms": {
+        "source": [
+          "Verzeichnis",
+          "Aufstellung"
+        ],
+        "target": [
+          "فهرست",
+          "سیاهه"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Einzelstück",
+          "einzeln"
+        ],
+        "target": [
+          "تک",
+          "فردی"
+        ]
+      },
+      "related_words": [
+        "listing",
+        "catalog",
+        "inventory",
+        "enumerate"
+      ],
+      "frequency": 45953,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "gold_0916_01__de_fa",
+      "word_id": "gold_0916",
+      "sense_id": "gold_0916_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Gold",
+      "target_word": "طلا",
+      "phonetic": "/ɡɔlt/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Materials & Objects",
+      "source_definition": "ein wertvolles gelbes Metall; goldene Farbe",
+      "target_definition": "یک فلز زرد گرانبها؛ رنگ طلایی",
+      "source_examples": [
+        "Sie trägt einen goldenen Ring.",
+        "Die Uhr ist aus Gold."
+      ],
+      "target_examples": [
+        "او یک انگشتر طلا می‌پوشد.",
+        "ساعت از طلا ساخته شده است."
+      ],
+      "synonyms": {
+        "source": [
+          "golden",
+          "vergoldet"
+        ],
+        "target": [
+          "طلایی",
+          "زرین"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Silber",
+          "Eisen"
+        ],
+        "target": [
+          "نقره",
+          "آهن"
+        ]
+      },
+      "related_words": [
+        "golden",
+        "gold medal",
+        "precious",
+        "goldmine"
+      ],
+      "frequency": 45948,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "gold_0916_02__de_fa",
+      "word_id": "gold_0916",
+      "sense_id": "gold_0916_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "golden",
+      "target_word": "طلایی",
+      "phonetic": "/ˈɡɔldən/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Materials & Objects",
+      "source_definition": "aus Gold bestehend; die Farbe von Gold habend",
+      "target_definition": "ساخته شده از طلا؛ دارای رنگ طلا",
+      "source_examples": [
+        "Ich kaufte eine goldene Halskette."
+      ],
+      "target_examples": [
+        "من یک گردنبند طلایی خریدم."
+      ],
+      "synonyms": {
+        "source": [
+          "golden",
+          "vergoldet"
+        ],
+        "target": [
+          "طلایی",
+          "زرین"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "silbern",
+          "hölzern"
+        ],
+        "target": [
+          "نقره‌ای",
+          "چوبی"
+        ]
+      },
+      "related_words": [
+        "golden",
+        "gold medal",
+        "precious",
+        "goldmine"
+      ],
+      "frequency": 45948,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "card_0944_01__de_fa",
+      "word_id": "card_0944",
+      "sense_id": "card_0944_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Karte",
+      "target_word": "کارت",
+      "phonetic": "/ˈkaʁtə/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Materials & Objects",
+      "source_definition": "ein Stück dickes Papier; eine Spielkarte; eine Grußkarte",
+      "target_definition": "یک تکه کاغذ ضخیم؛ کارت بازی؛ کارت تبریک",
+      "source_examples": [
+        "Ich schickte ihr eine Geburtstagskarte.",
+        "Lass uns ein Kartenspiel spielen."
+      ],
+      "target_examples": [
+        "برای او یک کارت تولد فرستادم.",
+        "بیا یک بازی ورق بزنیم."
+      ],
+      "synonyms": {
+        "source": [
+          "Pappe",
+          "Spielkarte"
+        ],
+        "target": [
+          "مقوا",
+          "کارت بازی"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Bargeld",
+          "Münze"
+        ],
+        "target": [
+          "پول نقد",
+          "سکه"
+        ]
+      },
+      "related_words": [
+        "cardboard",
+        "postcard",
+        "credit card",
+        "ID card"
+      ],
+      "frequency": 44288,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "glass_1055_01__de_fa",
+      "word_id": "glass_1055",
+      "sense_id": "glass_1055_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Glas",
+      "target_word": "شیشه",
+      "phonetic": "/ɡlaːs/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Materials & Objects",
+      "source_definition": "ein hartes, durchsichtiges Material für Fenster, Flaschen usw.",
+      "target_definition": "یک ماده سخت و شفاف که برای پنجره‌ها، بطری‌ها و غیره استفاده می‌شود",
+      "source_examples": [
+        "Das Fenster ist aus Glas.",
+        "Er zerbrach ein Glas."
+      ],
+      "target_examples": [
+        "پنجره از شیشه ساخته شده است.",
+        "او یک لیوان شکست."
+      ],
+      "synonyms": {
+        "source": [
+          "Glas",
+          "Scheibe"
+        ],
+        "target": [
+          "شیشه",
+          "جام"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Kunststoff",
+          "Holz"
+        ],
+        "target": [
+          "پلاستیک",
+          "چوب"
+        ]
+      },
+      "related_words": [
+        "glassy",
+        "glasses",
+        "crystal"
+      ],
+      "frequency": 38193,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "glass_1055_02__de_fa",
+      "word_id": "glass_1055",
+      "sense_id": "glass_1055_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Glas",
+      "target_word": "لیوان",
+      "phonetic": "/ɡlaːs/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Materials & Objects",
+      "source_definition": "ein Behälter aus Glas zum Trinken, oder die Menge, die er enthält",
+      "target_definition": "یک ظرف شیشه‌ای برای نوشیدن، یا مقداری که در آن جا می‌شود",
+      "source_examples": [
+        "Ich möchte ein Glas Wasser."
+      ],
+      "target_examples": [
+        "یک لیوان آب می‌خواهم."
+      ],
+      "synonyms": {
+        "source": [
+          "Trinkglas",
+          "Becher"
+        ],
+        "target": [
+          "لیوان",
+          "جام"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Flasche",
+          "Krug"
+        ],
+        "target": [
+          "بطری",
+          "کوزه"
+        ]
+      },
+      "related_words": [
+        "glassy",
+        "glasses",
+        "crystal"
+      ],
+      "frequency": 38193,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "board_1076_01__de_fa",
+      "word_id": "board_1076",
+      "sense_id": "board_1076_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Brett",
+      "target_word": "تخته",
+      "phonetic": "/bʁɛt/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Materials & Objects",
+      "source_definition": "ein langes, flaches Stück Holz oder anderes Material",
+      "target_definition": "یک تکه بلند و صاف از چوب یا مواد دیگر",
+      "source_examples": [
+        "Er nagelte Bretter zusammen.",
+        "Der Boden besteht aus Brettern."
+      ],
+      "target_examples": [
+        "او تخته‌ها را به هم میخ کرد.",
+        "کف از تخته ساخته شده است."
+      ],
+      "synonyms": {
+        "source": [
+          "Brett",
+          "Planke",
+          "Paneel"
+        ],
+        "target": [
+          "تخته",
+          "پانل"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Papier",
+          "Pappe"
+        ],
+        "target": [
+          "کاغذ",
+          "مقوا"
+        ]
+      },
+      "related_words": [
+        "boarder",
+        "boarding",
+        "plank"
+      ],
+      "frequency": 37139,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "rings_1197_01__de_fa",
+      "word_id": "rings_1197",
+      "sense_id": "rings_1197_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Ringe",
+      "target_word": "حلقه‌ها",
+      "phonetic": "/ˈʁɪŋə/",
+      "part_of_speech": "noun (plural)",
+      "level": "A1",
+      "topic": "Materials & Objects",
+      "source_definition": "Plural von Ring – kreisförmige Bänder am Finger oder kreisförmige Objekte",
+      "target_definition": "جمع حلقه – حلقه‌های انگشتری یا اشیاء دایره‌ای",
+      "source_examples": [
+        "Sie trägt Ringe an beiden Händen."
+      ],
+      "target_examples": [
+        "او روی هر دو دستش حلقه دارد."
+      ],
+      "synonyms": {
+        "source": [
+          "Ringe",
+          "Kreise"
+        ],
+        "target": [
+          "حلقه‌ها",
+          "چنبره‌ها"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "gerade Linien",
+          "Quadrate"
+        ],
+        "target": [
+          "خطوط مستقیم",
+          "مربع‌ها"
+        ]
+      },
+      "related_words": [
+        "ring",
+        "finger",
+        "circle"
+      ],
+      "frequency": 32635,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "rings_1197_02__de_fa",
+      "word_id": "rings_1197",
+      "sense_id": "rings_1197_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "klingelt",
+      "target_word": "زنگ می‌زند",
+      "phonetic": "/ˈklɪŋəlt/",
+      "part_of_speech": "verb (3rd person singular)",
+      "level": "A1",
+      "topic": "Materials & Objects",
+      "source_definition": "dritte Person Singular von 'klingeln' – einen Glockenton macht; anruft",
+      "target_definition": "سوم شخص مفرد 'زنگ زدن' – صدای زنگ تولید می‌کند؛ تماس می‌گیرد",
+      "source_examples": [
+        "Das Telefon klingelt."
+      ],
+      "target_examples": [
+        "تلفن زنگ می‌زند."
+      ],
+      "synonyms": {
+        "source": [
+          "klingelt",
+          "läutet"
+        ],
+        "target": [
+          "زنگ می‌خورد",
+          "به صدا در می‌آید"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "stumm",
+          "ruhig"
+        ],
+        "target": [
+          "ساکت",
+          "بی‌صدا"
+        ]
+      },
+      "related_words": [
+        "ring",
+        "finger",
+        "circle"
+      ],
+      "frequency": 32635,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "bell_1232_01__de_fa",
+      "word_id": "bell_1232",
+      "sense_id": "bell_1232_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Glocke",
+      "target_word": "زنگ",
+      "phonetic": "/ˈɡlɔkə/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Materials & Objects",
+      "source_definition": "ein hohler Metallgegenstand, der beim Anschlagen ein klingelndes Geräusch macht; ein elektrisches Gerät, das ein Signal gibt",
+      "target_definition": "یک شیء فلزی توخالی که هنگام ضربه صدا می‌دهد؛ یک دستگاه الکتریکی که برای علامت دادن صدا می‌دهد",
+      "source_examples": [
+        "Die Glocke läutete laut.",
+        "Drücke die Klingel, um hereinzukommen."
+      ],
+      "target_examples": [
+        "زنگ به صدا درآمد.",
+        "برای ورود زنگ را بزن."
+      ],
+      "synonyms": {
+        "source": [
+          "Glocke",
+          "Klingel"
+        ],
+        "target": [
+          "زنگ",
+          "ناقوس"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Stille",
+          "Stummschaltung"
+        ],
+        "target": [
+          "سکوت",
+          "خاموش"
+        ]
+      },
+      "related_words": [
+        "bell tower",
+        "doorbell",
+        "ring"
+      ],
+      "frequency": 31721,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "hole_1239_01__de_fa",
+      "word_id": "hole_1239",
+      "sense_id": "hole_1239_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Loch",
+      "target_word": "سوراخ",
+      "phonetic": "/lɔx/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Materials & Objects",
+      "source_definition": "eine Öffnung oder Vertiefung in einem festen Gegenstand oder einer Oberfläche",
+      "target_definition": "یک سوراخ یا گودال در یک جسم جامد یا سطح",
+      "source_examples": [
+        "Meine Socke hat ein Loch.",
+        "Das Kaninchen verschwand in einem Loch."
+      ],
+      "target_examples": [
+        "جورابم سوراخ دارد.",
+        "خرگوش در یک سوراخ ناپدید شد."
+      ],
+      "synonyms": {
+        "source": [
+          "Öffnung",
+          "Vertiefung"
+        ],
+        "target": [
+          "حفره",
+          "منفذ"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "fest",
+          "Versiegelung"
+        ],
+        "target": [
+          "جامد",
+          "مهر"
+        ]
+      },
+      "related_words": [
+        "holey",
+        "pit",
+        "cavity"
+      ],
+      "frequency": 31622,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "lock_1241_01__de_fa",
+      "word_id": "lock_1241",
+      "sense_id": "lock_1241_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Schloss",
+      "target_word": "قفل",
+      "phonetic": "/ʃlɔs/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Materials & Objects",
+      "source_definition": "ein Gerät zum Verschließen einer Tür, Schublade usw.; eine kleine Haarlocke",
+      "target_definition": "وسیله‌ای برای بستن در، کشو و غیره؛ یک دسته مو",
+      "source_examples": [
+        "Sie öffnete das Schloss mit einem Schlüssel.",
+        "Er schnitt eine Locke ihres Haares ab."
+      ],
+      "target_examples": [
+        "او قفل را با کلید باز کرد.",
+        "او یک دسته از موهایش را برید."
+      ],
+      "synonyms": {
+        "source": [
+          "Schloss",
+          "Locke"
+        ],
+        "target": [
+          "قفل",
+          "طره"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Schlüssel",
+          "öffnen"
+        ],
+        "target": [
+          "کلید",
+          "باز کردن"
+        ]
+      },
+      "related_words": [
+        "locker",
+        "lockdown",
+        "secure"
+      ],
+      "frequency": 31524,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "lock_1241_02__de_fa",
+      "word_id": "lock_1241",
+      "sense_id": "lock_1241_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "abschließen",
+      "target_word": "قفل کردن",
+      "phonetic": "/ˈapˌʃliːsən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Materials & Objects",
+      "source_definition": "mit einem Schloss befestigen oder sichern; sich in einer Position festsetzen",
+      "target_definition": "با قفل بستن یا محکم کردن؛ در موقعیت ثابت شدن",
+      "source_examples": [
+        "Vergiss nicht, die Tür abzuschließen.",
+        "Die Räder blockierten und das Auto rutschte."
+      ],
+      "target_examples": [
+        "فراموش نکن در را قفل کنی.",
+        "چرخ‌ها قفل کردند و ماشین لیز خورد."
+      ],
+      "synonyms": {
+        "source": [
+          "sichern",
+          "verriegeln"
+        ],
+        "target": [
+          "محکم کردن",
+          "بستن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "aufschließen",
+          "freigeben"
+        ],
+        "target": [
+          "باز کردن",
+          "آزاد کردن"
+        ]
+      },
+      "related_words": [
+        "locker",
+        "lockdown",
+        "secure"
+      ],
+      "frequency": 31524,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "bottle_1309_01__de_fa",
+      "word_id": "bottle_1309",
+      "sense_id": "bottle_1309_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Flasche",
+      "target_word": "بطری",
+      "phonetic": "/ˈflaʃə/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Materials & Objects",
+      "source_definition": "ein Behälter mit einem schmalen Hals zur Aufbewahrung von Flüssigkeiten",
+      "target_definition": "ظرفی با گردن باریک برای نگهداری مایعات",
+      "source_examples": [
+        "Ich kaufte eine Flasche Wasser.",
+        "Die Flasche ist aus Glas."
+      ],
+      "target_examples": [
+        "یک بطری آب خریدم.",
+        "بطری از شیشه ساخته شده است."
+      ],
+      "synonyms": {
+        "source": [
+          "Behälter",
+          "Flasche"
+        ],
+        "target": [
+          "ظرف",
+          "شیشه"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Dose",
+          "Karton"
+        ],
+        "target": [
+          "قوطی",
+          "کارتن"
+        ]
+      },
+      "related_words": [
+        "bottled",
+        "bottle opener",
+        "container"
+      ],
+      "frequency": 29616,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "keys_1322_01__de_fa",
+      "word_id": "keys_1322",
+      "sense_id": "keys_1322_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Schlüssel",
+      "target_word": "کلیدها",
+      "phonetic": "/ˈʃlʏsl̩/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Materials & Objects",
+      "source_definition": "Plural von 'Schlüssel' – kleine Metallwerkzeuge für Schlösser oder Tasten auf einer Tastatur",
+      "target_definition": "جمع 'کلید' – ابزارهای فلزی کوچک برای قفل‌ها یا دکمه‌های صفحه کلید",
+      "source_examples": [
+        "Ich kann meine Schlüssel nicht finden.",
+        "Sie drückte die Tasten auf dem Klavier."
+      ],
+      "target_examples": [
+        "کلیدهایم را پیدا نمی‌کنم.",
+        "او کلیدهای پیانو را فشار داد."
+      ],
+      "synonyms": {
+        "source": [
+          "Schlüssel",
+          "Tasten"
+        ],
+        "target": [
+          "کلیدها",
+          "دکمه‌ها"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Schlösser",
+          "Siegel"
+        ],
+        "target": [
+          "قفل‌ها",
+          "مهرها"
+        ]
+      },
+      "related_words": [
+        "key",
+        "keychain",
+        "keyboard"
+      ],
+      "frequency": 29382,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "stone_1360_01__de_fa",
+      "word_id": "stone_1360",
+      "sense_id": "stone_1360_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Stein",
+      "target_word": "سنگ",
+      "phonetic": "/ʃtaɪn/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Materials & Objects",
+      "source_definition": "ein hartes, festes Mineral; ein kleiner Fels",
+      "target_definition": "یک ماده معدنی سخت و جامد؛ یک سنگ کوچک",
+      "source_examples": [
+        "Er warf einen Stein ins Wasser."
+      ],
+      "target_examples": [
+        "او یک سنگ به آب پرتاب کرد."
+      ],
+      "synonyms": {
+        "source": [
+          "Stein",
+          "Fels"
+        ],
+        "target": [
+          "سنگ",
+          "ریگ"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Erde",
+          "Sand"
+        ],
+        "target": [
+          "خاک",
+          "ماسه"
+        ]
+      },
+      "related_words": [
+        "stone wall",
+        "gemstone",
+        "rock"
+      ],
+      "frequency": 28548,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "knife_1366_01__de_fa",
+      "word_id": "knife_1366",
+      "sense_id": "knife_1366_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Messer",
+      "target_word": "چاقو",
+      "phonetic": "/ˈmɛsɐ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Materials & Objects",
+      "source_definition": "ein Werkzeug mit einer scharfen Klinge zum Schneiden",
+      "target_definition": "ابزاری با تیغه تیز برای بریدن",
+      "source_examples": [
+        "Ich schneide das Brot mit einem Messer."
+      ],
+      "target_examples": [
+        "من نان را با چاقو بریدم."
+      ],
+      "synonyms": {
+        "source": [
+          "Klinge",
+          "Dolch"
+        ],
+        "target": [
+          "تیغه",
+          "خنجر"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Gabel",
+          "Löffel"
+        ],
+        "target": [
+          "چنگال",
+          "قاشق"
+        ]
+      },
+      "related_words": [
+        "knives",
+        "cut",
+        "blade"
+      ],
+      "frequency": 28455,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "papers_1369_01__de_fa",
+      "word_id": "papers_1369",
+      "sense_id": "papers_1369_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Papiere",
+      "target_word": "کاغذها",
+      "phonetic": "/paˈpiːʁə/",
+      "part_of_speech": "noun (plural)",
+      "level": "A1",
+      "topic": "Materials & Objects",
+      "source_definition": "Plural von Papier – Blätter aus Material zum Schreiben oder Drucken",
+      "target_definition": "جمع کاغذ – ورق‌های ماده برای نوشتن یا چاپ",
+      "source_examples": [
+        "Ich muss meine Papiere ordnen."
+      ],
+      "target_examples": [
+        "باید کاغذهایم را مرتب کنم."
+      ],
+      "synonyms": {
+        "source": [
+          "Dokumente",
+          "Akten"
+        ],
+        "target": [
+          "اسناد",
+          "پرونده‌ها"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "digitale Dateien",
+          "elektronisch"
+        ],
+        "target": [
+          "فایل‌های دیجیتال",
+          "الکترونیکی"
+        ]
+      },
+      "related_words": [
+        "paper",
+        "document",
+        "newspaper"
+      ],
+      "frequency": 28398,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "file_1445_01__de_fa",
+      "word_id": "file_1445",
+      "sense_id": "file_1445_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Datei",
+      "target_word": "پرونده",
+      "phonetic": "/daˈtaɪ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Materials & Objects",
+      "source_definition": "ein Ordner oder eine Box für Papiere; ein Satz von Daten, die auf einem Computer gespeichert sind",
+      "target_definition": "یک پوشه یا جعبه برای نگهداری اوراق؛ مجموعه‌ای از داده‌های ذخیره شده در کامپیوتر",
+      "source_examples": [
+        "Ich muss diese Datei speichern.",
+        "Sie legte die Papiere in die Ablage."
+      ],
+      "target_examples": [
+        "باید این فایل را ذخیره کنم.",
+        "او اوراق را در پرونده قرار داد."
+      ],
+      "synonyms": {
+        "source": [
+          "Dokument",
+          "Ordner"
+        ],
+        "target": [
+          "سند",
+          "پوشه"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Papierkorb",
+          "Abfalleimer"
+        ],
+        "target": [
+          "زباله",
+          "سطل بازیافت"
+        ]
+      },
+      "related_words": [
+        "filing",
+        "filer",
+        "document"
+      ],
+      "frequency": 26441,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "tape_1446_01__de_fa",
+      "word_id": "tape_1446",
+      "sense_id": "tape_1446_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Klebeband",
+      "target_word": "نوار",
+      "phonetic": "/ˈkleːbəˌbant/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Materials & Objects",
+      "source_definition": "ein schmaler Streifen Material zum Binden oder Kleben; eine Aufnahme auf Magnetband",
+      "target_definition": "یک نوار باریک از مواد برای بستن یا چسباندن چیزها؛ ضبط روی نوار مغناطیسی",
+      "source_examples": [
+        "Ich benutzte Klebeband, um das Geschenk zu verpacken.",
+        "Er hörte sich eine alte Tonbandaufnahme an."
+      ],
+      "target_examples": [
+        "برای بسته‌بندی هدیه از نوار چسب استفاده کردم.",
+        "او به یک ضبط نوار قدیمی گوش داد."
+      ],
+      "synonyms": {
+        "source": [
+          "Band",
+          "Aufnahme"
+        ],
+        "target": [
+          "نوار",
+          "ضبط"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "digital",
+          "Streaming"
+        ],
+        "target": [
+          "دیجیتال",
+          "پخش آنلاین"
+        ]
+      },
+      "related_words": [
+        "taping",
+        "sticky",
+        "recording"
+      ],
+      "frequency": 26438,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "tape_1446_02__de_fa",
+      "word_id": "tape_1446",
+      "sense_id": "tape_1446_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "kleben",
+      "target_word": "چسباندن",
+      "phonetic": "/ˈkleːbən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Materials & Objects",
+      "source_definition": "mit Klebeband befestigen oder anbringen; auf Band aufnehmen",
+      "target_definition": "با نوار چسب بستن یا متصل کردن؛ روی نوار ضبط کردن",
+      "source_examples": [
+        "Sie klebte den Zettel an die Tür.",
+        "Er nahm das Interview auf."
+      ],
+      "target_examples": [
+        "او یادداشت را به در چسباند.",
+        "او مصاحبه را ضبط کرد."
+      ],
+      "synonyms": {
+        "source": [
+          "kleben",
+          "aufzeichnen"
+        ],
+        "target": [
+          "چسباندن",
+          "ضبط"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "entfernen",
+          "löschen"
+        ],
+        "target": [
+          "برداشتن",
+          "پاک کردن"
+        ]
+      },
+      "related_words": [
+        "taping",
+        "sticky",
+        "recording"
+      ],
+      "frequency": 26438,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

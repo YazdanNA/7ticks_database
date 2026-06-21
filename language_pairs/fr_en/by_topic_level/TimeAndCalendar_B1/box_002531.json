@@ -1,0 +1,68 @@
+{
+  "box_id": "box_002531",
+  "title": "Time & Calendar B1",
+  "language_pair": "fr_en",
+  "category": "by_topic_level",
+  "level": "B1",
+  "topic": "Time & Calendar",
+  "part_number": 1,
+  "card_count": 1,
+  "created_at": "2026-06-21T10:40:00.550728+00:00",
+  "cards": [
+    {
+      "card_id": "age_0743_02__fr_en",
+      "word_id": "age_0743",
+      "sense_id": "age_0743_02",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "vieillir",
+      "target_word": "age",
+      "phonetic": "/vjɛ.jiʁ/",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Time & Calendar",
+      "source_definition": "vieillir ou donner un air plus âgé à quelqu'un",
+      "target_definition": "to grow old or make someone appear older",
+      "source_examples": [
+        "Le vin vieillit bien.",
+        "Le stress peut vous vieillir rapidement."
+      ],
+      "target_examples": [
+        "The wine ages well.",
+        "Stress can age you quickly."
+      ],
+      "synonyms": {
+        "source": [
+          "mûrir",
+          "vieillir"
+        ],
+        "target": [
+          "mature",
+          "season"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "rajeunir",
+          "jeune"
+        ],
+        "target": [
+          "rejuvenate",
+          "young"
+        ]
+      },
+      "related_words": [
+        "aged",
+        "ageing",
+        "ancient"
+      ],
+      "frequency": 57722,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

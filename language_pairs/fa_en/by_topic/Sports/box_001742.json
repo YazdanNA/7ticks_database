@@ -1,0 +1,172 @@
+{
+  "box_id": "box_001742",
+  "title": "Sports",
+  "language_pair": "fa_en",
+  "category": "by_topic",
+  "level": null,
+  "topic": "Sports",
+  "part_number": 1,
+  "card_count": 3,
+  "created_at": "2026-06-21T10:39:59.816324+00:00",
+  "cards": [
+    {
+      "card_id": "race_1174_01__fa_en",
+      "word_id": "race_1174",
+      "sense_id": "race_1174_01",
+      "source_language": "fa",
+      "target_language": "en",
+      "source_word": "مسابقه",
+      "target_word": "race",
+      "phonetic": "/mosɒbeɣe/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Sports",
+      "source_definition": "یک مسابقه سرعت",
+      "target_definition": "a competition of speed",
+      "source_examples": [
+        "او مسابقه را برد."
+      ],
+      "target_examples": [
+        "He won the race."
+      ],
+      "synonyms": {
+        "source": [
+          "رقابت",
+          "مسابقه"
+        ],
+        "target": [
+          "contest",
+          "competition"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "قدم زدن",
+          "پیاده‌روی"
+        ],
+        "target": [
+          "walk",
+          "stroll"
+        ]
+      },
+      "related_words": [
+        "racer",
+        "racing",
+        "competition"
+      ],
+      "frequency": 33324,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "race_1174_02__fa_en",
+      "word_id": "race_1174",
+      "sense_id": "race_1174_02",
+      "source_language": "fa",
+      "target_language": "en",
+      "source_word": "نژاد",
+      "target_word": "race",
+      "phonetic": "/neʒɒd/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Sports",
+      "source_definition": "گروهی از مردم با ویژگی‌های فیزیکی مشترک (نژاد)",
+      "target_definition": "a group of people sharing common physical characteristics (ethnicity)",
+      "source_examples": [
+        "مردم از همه نژادها خوش‌آمد هستند."
+      ],
+      "target_examples": [
+        "People of all races are welcome."
+      ],
+      "synonyms": {
+        "source": [
+          "قومیت",
+          "تبار"
+        ],
+        "target": [
+          "ethnicity",
+          "origin"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "فرد",
+          "شخص"
+        ],
+        "target": [
+          "individual",
+          "person"
+        ]
+      },
+      "related_words": [
+        "racer",
+        "racing",
+        "competition"
+      ],
+      "frequency": 33324,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "race_1174_03__fa_en",
+      "word_id": "race_1174",
+      "sense_id": "race_1174_03",
+      "source_language": "fa",
+      "target_language": "en",
+      "source_word": "مسابقه دادن",
+      "target_word": "race",
+      "phonetic": "/mosɒbeɣe dɒdæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Sports",
+      "source_definition": "در مسابقه شرکت کردن؛ با سرعت حرکت کردن",
+      "target_definition": "to compete in a race; to move swiftly",
+      "source_examples": [
+        "آن‌ها به سمت خط پایان دویدند."
+      ],
+      "target_examples": [
+        "They raced to the finish line."
+      ],
+      "synonyms": {
+        "source": [
+          "رقابت کردن",
+          "عجله کردن"
+        ],
+        "target": [
+          "compete",
+          "hurry"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "قدم زدن",
+          "آهسته رفتن"
+        ],
+        "target": [
+          "walk",
+          "amble"
+        ]
+      },
+      "related_words": [
+        "racer",
+        "racing",
+        "competition"
+      ],
+      "frequency": 33324,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

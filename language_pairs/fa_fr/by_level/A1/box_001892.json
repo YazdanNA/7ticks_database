@@ -1,0 +1,2782 @@
+{
+  "box_id": "box_001892",
+  "title": "A1 Part 12",
+  "language_pair": "fa_fr",
+  "category": "by_level",
+  "level": "A1",
+  "topic": null,
+  "part_number": 12,
+  "card_count": 50,
+  "created_at": "2026-06-21T10:39:59.959931+00:00",
+  "cards": [
+    {
+      "card_id": "mr_0485_01__fa_fr",
+      "word_id": "mr_0485",
+      "sense_id": "mr_0485_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "آقا",
+      "target_word": "M.",
+      "phonetic": "/ɑɣɑ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "یک عنوان که قبل از نام خانوادگی یا نام کامل یک مرد استفاده می‌شود",
+      "target_definition": "un titre utilisé devant le nom de famille ou le nom complet d'un homme",
+      "source_examples": [
+        "آقای اسمیت معلم من است.",
+        "سلام، آقای جانسون."
+      ],
+      "target_examples": [
+        "M. Smith est mon professeur.",
+        "Bonjour, M. Johnson."
+      ],
+      "synonyms": {
+        "source": [
+          "آقا",
+          "جناب"
+        ],
+        "target": [
+          "Monsieur",
+          "sieur"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "خانم",
+          "دوشیزه"
+        ],
+        "target": [
+          "Mme",
+          "Mlle",
+          "Ms"
+        ]
+      },
+      "related_words": [
+        "mister",
+        "Mrs",
+        "Ms"
+      ],
+      "frequency": 109232,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "brought_0486_01__fa_fr",
+      "word_id": "brought_0486",
+      "sense_id": "brought_0486_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "آورد (گذشته)",
+      "target_word": "a apporté",
+      "phonetic": "/ɑværd/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Actions & Processes",
+      "source_definition": "گذشتهٔ 'آوردن' – همراه آورد",
+      "target_definition": "passé de 'apporter' – a apporté",
+      "source_examples": [
+        "او یک هدیه آورد.",
+        "او کتاب را برای من آورد."
+      ],
+      "target_examples": [
+        "Elle a apporté un cadeau.",
+        "Il m'a apporté le livre."
+      ],
+      "synonyms": {
+        "source": [
+          "آورد",
+          "رساند"
+        ],
+        "target": [
+          "a apporté",
+          "a livré"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "برداشت",
+          "حذف کرد"
+        ],
+        "target": [
+          "a pris",
+          "a enlevé"
+        ]
+      },
+      "related_words": [
+        "bring",
+        "bringing",
+        "bringer"
+      ],
+      "frequency": 108824,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "died_0487_01__fa_fr",
+      "word_id": "died_0487",
+      "sense_id": "died_0487_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "مرد (گذشته)",
+      "target_word": "est mort",
+      "phonetic": "/mord/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Body & Health",
+      "source_definition": "گذشتهٔ 'مردن' – از زندگی باز ایستاد",
+      "target_definition": "passé de 'mourir' – a cessé de vivre",
+      "source_examples": [
+        "پدربزرگش سال گذشته فوت کرد.",
+        "بسیاری از سربازان در جنگ جان باختند."
+      ],
+      "target_examples": [
+        "Son grand-père est mort l'année dernière.",
+        "Beaucoup de soldats sont morts à la guerre."
+      ],
+      "synonyms": {
+        "source": [
+          "فوت کرد",
+          "جان باخت"
+        ],
+        "target": [
+          "est décédé",
+          "a péri"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "زندگی کرد",
+          "زنده ماند"
+        ],
+        "target": [
+          "a vécu",
+          "a survécu"
+        ]
+      },
+      "related_words": [
+        "die",
+        "dying",
+        "death"
+      ],
+      "frequency": 108729,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "question_0488_01__fa_fr",
+      "word_id": "question_0488",
+      "sense_id": "question_0488_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "سوال",
+      "target_word": "question",
+      "phonetic": "/soɑl/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Communication",
+      "source_definition": "یک جمله که برای به دست آوردن اطلاعات استفاده می‌شود",
+      "target_definition": "une phrase formulée pour obtenir des informations",
+      "source_examples": [
+        "می‌توانم یک سوال بپرسم؟",
+        "به سوال پاسخ بده."
+      ],
+      "target_examples": [
+        "Puis-je poser une question ?",
+        "Réponds à la question."
+      ],
+      "synonyms": {
+        "source": [
+          "پرسش",
+          "استعلام"
+        ],
+        "target": [
+          "question",
+          "demande"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "پاسخ",
+          "جواب"
+        ],
+        "target": [
+          "réponse",
+          "réplique"
+        ]
+      },
+      "related_words": [
+        "questionnaire",
+        "questioning",
+        "query"
+      ],
+      "frequency": 108539,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "buy_0489_01__fa_fr",
+      "word_id": "buy_0489",
+      "sense_id": "buy_0489_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "خریدن",
+      "target_word": "acheter",
+      "phonetic": "/xæridæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "چیزی را در ازای پول به دست آوردن",
+      "target_definition": "obtenir quelque chose en échange d'argent",
+      "source_examples": [
+        "باید شیر بخرم.",
+        "او یک ماشین جدید خرید."
+      ],
+      "target_examples": [
+        "Je dois acheter du lait.",
+        "Elle a acheté une nouvelle voiture."
+      ],
+      "synonyms": {
+        "source": [
+          "خرید کردن",
+          "تملک کردن"
+        ],
+        "target": [
+          "acheter",
+          "acquérir"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "فروختن",
+          "دادن"
+        ],
+        "target": [
+          "vendre",
+          "donner"
+        ]
+      },
+      "related_words": [
+        "buyer",
+        "buying",
+        "purchase"
+      ],
+      "frequency": 108052,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "office_0490_01__fa_fr",
+      "word_id": "office_0490",
+      "sense_id": "office_0490_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "دفتر",
+      "target_word": "bureau",
+      "phonetic": "/dæftær/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Work & Career",
+      "source_definition": "یک اتاق یا ساختمان که افراد در آن پشت میز کار می‌کنند",
+      "target_definition": "une pièce ou un bâtiment où les gens travaillent à des bureaux",
+      "source_examples": [
+        "من در یک دفتر کار می‌کنم.",
+        "دفتر من در طبقه دوم است."
+      ],
+      "target_examples": [
+        "Je travaille dans un bureau.",
+        "Mon bureau est au deuxième étage."
+      ],
+      "synonyms": {
+        "source": [
+          "محل کار",
+          "اتاق مطالعه"
+        ],
+        "target": [
+          "lieu de travail",
+          "cabinet"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "خانه",
+          "زمین"
+        ],
+        "target": [
+          "maison",
+          "terrain"
+        ]
+      },
+      "related_words": [
+        "officer",
+        "official",
+        "office worker"
+      ],
+      "frequency": 107711,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "half_0491_01__fa_fr",
+      "word_id": "half_0491",
+      "sense_id": "half_0491_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "نصف",
+      "target_word": "moitié",
+      "phonetic": "/nesf/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "یکی از دو بخش مساوی چیزی",
+      "target_definition": "l'une des deux parties égales de quelque chose",
+      "source_examples": [
+        "نصف سیب‌ها قرمز هستند.",
+        "نیم ساعت دیگر می‌بینمت."
+      ],
+      "target_examples": [
+        "La moitié des pommes sont rouges.",
+        "Je te retrouve dans une demi-heure."
+      ],
+      "synonyms": {
+        "source": [
+          "پنجاه درصد",
+          "نیم‌راه"
+        ],
+        "target": [
+          "cinquante pour cent",
+          "à mi-chemin"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "کل",
+          "همه"
+        ],
+        "target": [
+          "tout",
+          "entier"
+        ]
+      },
+      "related_words": [
+        "halve",
+        "halfway",
+        "half-time"
+      ],
+      "frequency": 107665,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "half_0491_02__fa_fr",
+      "word_id": "half_0491",
+      "sense_id": "half_0491_02",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "نصف",
+      "target_word": "demi",
+      "phonetic": "/nesf/",
+      "part_of_speech": "determiner",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "معادل ۵۰٪ از چیزی",
+      "target_definition": "égal à 50 % de quelque chose",
+      "source_examples": [
+        "نصف کیلو شکر، لطفاً."
+      ],
+      "target_examples": [
+        "Un demi-kilo de sucre, s'il vous plaît."
+      ],
+      "synonyms": {
+        "source": [
+          "۵۰٪",
+          "نیمی از"
+        ],
+        "target": [
+          "50 %",
+          "la moitié de"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "تمام",
+          "کامل"
+        ],
+        "target": [
+          "entier",
+          "plein"
+        ]
+      },
+      "related_words": [
+        "halve",
+        "halfway",
+        "half-time"
+      ],
+      "frequency": 107665,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "bye_0492_01__fa_fr",
+      "word_id": "bye_0492",
+      "sense_id": "bye_0492_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "خداحافظ",
+      "target_word": "salut",
+      "phonetic": "/xodɑhɑfez/",
+      "part_of_speech": "interjection",
+      "level": "A1",
+      "topic": "Communication",
+      "source_definition": "روش غیررسمی برای گفتن 'خداحافظ'",
+      "target_definition": "façon informelle de dire 'au revoir'",
+      "source_examples": [
+        "خداحافظ! فردا می‌بینمت.",
+        "او خداحافظی کرد و رفت."
+      ],
+      "target_examples": [
+        "Salut ! À demain.",
+        "Elle a dit au revoir et est partie."
+      ],
+      "synonyms": {
+        "source": [
+          "خداحافظ",
+          "بدرود"
+        ],
+        "target": [
+          "au revoir",
+          "à bientôt"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "سلام",
+          "درود"
+        ],
+        "target": [
+          "bonjour",
+          "salut"
+        ]
+      },
+      "related_words": [
+        "goodbye",
+        "bye-bye",
+        "see you"
+      ],
+      "frequency": 107546,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "high_0493_01__fa_fr",
+      "word_id": "high_0493",
+      "sense_id": "high_0493_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "بلند",
+      "target_word": "haut",
+      "phonetic": "/bolænd/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "بلند یا مرتفع؛ بالای زمین",
+      "target_definition": "grand ou élevé ; au-dessus du sol",
+      "source_examples": [
+        "کوه بسیار بلند است.",
+        "او از یک جای بلند پرید."
+      ],
+      "target_examples": [
+        "La montagne est très haute.",
+        "Il a sauté d'un endroit élevé."
+      ],
+      "synonyms": {
+        "source": [
+          "مرتفع",
+          "بالا"
+        ],
+        "target": [
+          "haut",
+          "élevé"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "پایین",
+          "کوتاه"
+        ],
+        "target": [
+          "bas",
+          "court"
+        ]
+      },
+      "related_words": [
+        "height",
+        "highly",
+        "highlight"
+      ],
+      "frequency": 107472,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "free_0494_01__fa_fr",
+      "word_id": "free_0494",
+      "sense_id": "free_0494_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "آزاد",
+      "target_word": "libre",
+      "phonetic": "/ɑzɑd/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "زندانی یا محبوس نبودن؛ آزاد",
+      "target_definition": "non emprisonné ou confiné ; ayant la liberté",
+      "source_examples": [
+        "پرنده آزاد است.",
+        "او بعد از امتحان احساس آزادی کرد."
+      ],
+      "target_examples": [
+        "L'oiseau est libre.",
+        "Il se sentait libre après l'examen."
+      ],
+      "synonyms": {
+        "source": [
+          "آزاد",
+          "رها"
+        ],
+        "target": [
+          "libre",
+          "indépendant"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "اسیر",
+          "زندانی"
+        ],
+        "target": [
+          "captif",
+          "emprisonné"
+        ]
+      },
+      "related_words": [
+        "freedom",
+        "freely",
+        "freebie"
+      ],
+      "frequency": 107167,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "free_0494_02__fa_fr",
+      "word_id": "free_0494",
+      "sense_id": "free_0494_02",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "رایگان",
+      "target_word": "gratuit",
+      "phonetic": "/rɑjiɡɑn/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "رایگان؛ بدون هزینه",
+      "target_definition": "ne coûtant rien ; sans frais",
+      "source_examples": [
+        "این برنامه رایگان است.",
+        "ورود رایگان است."
+      ],
+      "target_examples": [
+        "Cette application est gratuite.",
+        "L'entrée est gratuite."
+      ],
+      "synonyms": {
+        "source": [
+          "رایگان",
+          "مجانی"
+        ],
+        "target": [
+          "gratuit",
+          "offer"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "گران",
+          "پولی"
+        ],
+        "target": [
+          "payant",
+          "cher"
+        ]
+      },
+      "related_words": [
+        "freedom",
+        "freely",
+        "freebie"
+      ],
+      "frequency": 107167,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "s_0495_01__fa_fr",
+      "word_id": "s_0495",
+      "sense_id": "s_0495_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "است",
+      "target_word": "est",
+      "phonetic": "/æst/, /dɑræd/",
+      "part_of_speech": "contraction",
+      "level": "A1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "مخفف 'is' یا 'has' (همچنین نشان‌دهنده مالکیت)",
+      "target_definition": "contraction de 'is' ou 'has' (aussi marque de possession)",
+      "source_examples": [
+        "باران می‌بارد. (هست)",
+        "او به لندن رفته است. (دارد)",
+        "ماشین پدرم."
+      ],
+      "target_examples": [
+        "Il pleut. (il est)",
+        "Elle est allée à Londres. (elle a)",
+        "La voiture de mon père."
+      ],
+      "synonyms": {
+        "source": [
+          "است",
+          "دارد",
+          "از"
+        ],
+        "target": [
+          "est",
+          "a",
+          "de"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "نیست",
+          "ندارد"
+        ],
+        "target": [
+          "n'est pas",
+          "n'a pas"
+        ]
+      },
+      "related_words": [
+        "'s",
+        "is",
+        "has",
+        "apostrophe"
+      ],
+      "frequency": 107111,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "welcome_0496_01__fa_fr",
+      "word_id": "welcome_0496",
+      "sense_id": "welcome_0496_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "خوش آمدید",
+      "target_word": "bienvenue",
+      "phonetic": "/xoʃ ɑmædid/",
+      "part_of_speech": "interjection",
+      "level": "A1",
+      "topic": "Communication",
+      "source_definition": "برای خوش‌آمد گفتن به کسی به هنگام ورود استفاده می‌شود",
+      "target_definition": "utilisé pour accueillir quelqu'un de manière amicale à son arrivée",
+      "source_examples": [
+        "به خانه ما خوش آمدید.",
+        "خوش آمدید!"
+      ],
+      "target_examples": [
+        "Bienvenue chez nous.",
+        "Bienvenue de retour !"
+      ],
+      "synonyms": {
+        "source": [
+          "سلام",
+          "درود"
+        ],
+        "target": [
+          "bonjour",
+          "salut"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "خداحافظ",
+          "بدرود"
+        ],
+        "target": [
+          "au revoir",
+          "adieu"
+        ]
+      },
+      "related_words": [
+        "welcoming",
+        "welcome mat",
+        "greeting"
+      ],
+      "frequency": 107033,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "couple_0497_01__fa_fr",
+      "word_id": "couple_0497",
+      "sense_id": "couple_0497_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "زوج",
+      "target_word": "couple",
+      "phonetic": "/zudʒ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "دو نفر که با هم در یک رابطه هستند",
+      "target_definition": "deux personnes qui sont ensemble dans une relation",
+      "source_examples": [
+        "آن‌ها یک زوج دوست‌داشتنی هستند.",
+        "چند نفر را دیدیم که از کنارمان رد می‌شدند."
+      ],
+      "target_examples": [
+        "Ils forment un beau couple.",
+        "Nous avons vu un couple de personnes passer."
+      ],
+      "synonyms": {
+        "source": [
+          "جفت",
+          "شریک"
+        ],
+        "target": [
+          "couple",
+          "partenaire"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "فرد",
+          "مجرد"
+        ],
+        "target": [
+          "célibataire",
+          "individu"
+        ]
+      },
+      "related_words": [
+        "coupling",
+        "pair",
+        "double"
+      ],
+      "frequency": 106808,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "couple_0497_02__fa_fr",
+      "word_id": "couple_0497",
+      "sense_id": "couple_0497_02",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "چند",
+      "target_word": "quelques",
+      "phonetic": "/tʃænd/",
+      "part_of_speech": "determiner",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "تعداد کمی از چیزها (معمولاً دو تا، اما گاهی بیشتر)",
+      "target_definition": "un petit nombre de choses (généralement deux, mais parfois plus)",
+      "source_examples": [
+        "چند دقیقه وقت نیاز دارم.",
+        "او چند کتاب خرید."
+      ],
+      "target_examples": [
+        "J'ai besoin de quelques minutes.",
+        "Elle a acheté quelques livres."
+      ],
+      "synonyms": {
+        "source": [
+          "چند تا",
+          "تعدادی"
+        ],
+        "target": [
+          "quelques",
+          "plusieurs"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بسیاری",
+          "تعداد زیادی"
+        ],
+        "target": [
+          "beaucoup",
+          "une multitude"
+        ]
+      },
+      "related_words": [
+        "coupling",
+        "pair",
+        "double"
+      ],
+      "frequency": 106808,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "either_0498_01__fa_fr",
+      "word_id": "either_0498",
+      "sense_id": "either_0498_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "هر یک از دو",
+      "target_word": "l'un ou l'autre",
+      "phonetic": "/hær jæk æz do/",
+      "part_of_speech": "determiner",
+      "level": "A1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "یکی از دو چیز یا شخص",
+      "target_definition": "l'un ou l'autre de deux choses ou personnes",
+      "source_examples": [
+        "تو می‌توانی در هر یک از دو طرف بنشینی.",
+        "هر دو رنگ خوب هستند."
+      ],
+      "target_examples": [
+        "Tu peux t'asseoir de chaque côté.",
+        "Les deux couleurs conviennent."
+      ],
+      "synonyms": {
+        "source": [
+          "هر کدام",
+          "یکی از دو"
+        ],
+        "target": [
+          "l'un ou l'autre",
+          "n'importe lequel"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "هیچ‌کدام"
+        ],
+        "target": [
+          "ni l'un ni l'autre"
+        ]
+      },
+      "related_words": [
+        "neither",
+        "or",
+        "either...or"
+      ],
+      "frequency": 105767,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "hurry_0499_01__fa_fr",
+      "word_id": "hurry_0499",
+      "sense_id": "hurry_0499_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "عجله کردن",
+      "target_word": "se dépêcher",
+      "phonetic": "/ædʒæle kærdæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Actions & Processes",
+      "source_definition": "سریع حرکت کردن یا عمل کردن",
+      "target_definition": "se déplacer ou agir rapidement",
+      "source_examples": [
+        "باید عجله کنیم.",
+        "او با عجله به ایستگاه رفت."
+      ],
+      "target_examples": [
+        "Nous devons nous dépêcher.",
+        "Elle s'est dépêchée d'aller à la gare."
+      ],
+      "synonyms": {
+        "source": [
+          "شتاب کردن",
+          "تند رفتن"
+        ],
+        "target": [
+          "se presser",
+          "se hâter"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "کند کردن",
+          "تأخیر انداختن"
+        ],
+        "target": [
+          "ralentir",
+          "tarder"
+        ]
+      },
+      "related_words": [
+        "hurried",
+        "hurriedly",
+        "hurry up"
+      ],
+      "frequency": 105446,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "telling_0500_01__fa_fr",
+      "word_id": "telling_0500",
+      "sense_id": "telling_0500_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "گفتن (حال)",
+      "target_word": "disant",
+      "phonetic": "/ɡoftæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Communication",
+      "source_definition": "حال استمراری 'گفتن' – دادن اطلاعات یا دستورات",
+      "target_definition": "participe présent de 'dire' – donnant des informations ou des instructions",
+      "source_examples": [
+        "من حقیقت را به تو می‌گویم.",
+        "او دارد یک داستان می‌گوید."
+      ],
+      "target_examples": [
+        "Je te dis la vérité.",
+        "Elle raconte une histoire."
+      ],
+      "synonyms": {
+        "source": [
+          "گزارش دادن",
+          "تعریف کردن"
+        ],
+        "target": [
+          "racontant",
+          "informant"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "پنهان کردن",
+          "مخفی کردن"
+        ],
+        "target": [
+          "cachant",
+          "dissimulant"
+        ]
+      },
+      "related_words": [
+        "tell",
+        "told",
+        "tellingly"
+      ],
+      "frequency": 105128,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "stupid_0501_01__fa_fr",
+      "word_id": "stupid_0501",
+      "sense_id": "stupid_0501_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "احمق",
+      "target_word": "stupide",
+      "phonetic": "/æhmæɣ/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "نشان‌دهنده کمبود هوش یا قضاوت خوب؛ احمقانه یا بی‌خردانه",
+      "target_definition": "montrant un manque d'intelligence ou de bon jugement; bête ou insensé",
+      "source_examples": [
+        "این یک اشتباه احمقانه بود.",
+        "اینقدر احمق نباش!"
+      ],
+      "target_examples": [
+        "C'était une erreur stupide.",
+        "Ne sois pas si stupide !"
+      ],
+      "synonyms": {
+        "source": [
+          "احمق",
+          "بی‌خرد",
+          "نادان"
+        ],
+        "target": [
+          "bête",
+          "idiot",
+          "sot"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "باهوش",
+          "هوشمند",
+          "عاقل"
+        ],
+        "target": [
+          "intelligent",
+          "sage",
+          "malin"
+        ]
+      },
+      "related_words": [
+        "stupidity",
+        "stupidly",
+        "foolish"
+      ],
+      "frequency": 105060,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "honey_0502_01__fa_fr",
+      "word_id": "honey_0502",
+      "sense_id": "honey_0502_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "عسل",
+      "target_word": "miel",
+      "phonetic": "/æsæl/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "یک ماده شیرین و چسبناک که توسط زنبورها از شهد گل‌ها تولید می‌شود",
+      "target_definition": "une substance sucrée et collante produite par les abeilles à partir du nectar des fleurs",
+      "source_examples": [
+        "من عسل را در چایم دوست دارم.",
+        "عسل خیلی شیرین است."
+      ],
+      "target_examples": [
+        "J'aime le miel dans mon thé.",
+        "Le miel est très sucré."
+      ],
+      "synonyms": {
+        "source": [
+          "شیرین‌کننده",
+          "شهد"
+        ],
+        "target": [
+          "édulcorant",
+          "nectar"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "سرکه",
+          "تلخی"
+        ],
+        "target": [
+          "vinaigre",
+          "amertume"
+        ]
+      },
+      "related_words": [
+        "honeybee",
+        "honeymoon",
+        "sweetener"
+      ],
+      "frequency": 104949,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "wow_0504_01__fa_fr",
+      "word_id": "wow_0504",
+      "sense_id": "wow_0504_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "وای",
+      "target_word": "wow",
+      "phonetic": "/vɑj/",
+      "part_of_speech": "interjection",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "برای ابراز شگفتی، تحسین یا حیرت استفاده می‌شود",
+      "target_definition": "utilisé pour exprimer la surprise, l'admiration ou l'étonnement",
+      "source_examples": [
+        "وای! این شگفت‌انگیز است!",
+        "وای، تو کار رو گرفتی!"
+      ],
+      "target_examples": [
+        "Wow ! C'est incroyable !",
+        "Wow, tu as obtenu le travail !"
+      ],
+      "synonyms": {
+        "source": [
+          "وای",
+          "به به"
+        ],
+        "target": [
+          "oh",
+          "waouh",
+          "ouah"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بابا",
+          "هرچی"
+        ],
+        "target": [
+          "bof",
+          "peu importe"
+        ]
+      },
+      "related_words": [
+        "wow factor",
+        "surprise"
+      ],
+      "frequency": 104619,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "tried_0505_01__fa_fr",
+      "word_id": "tried_0505",
+      "sense_id": "tried_0505_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "تلاش کرد",
+      "target_word": "essayé",
+      "phonetic": "/tælɑʃ kærd/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Actions & Processes",
+      "source_definition": "گذشته و شکل سوم فعل 'تلاش کردن' – تلاش کرد؛ چیزی را امتحان کرد",
+      "target_definition": "passé et participe passé de 'essayer' – a tenté; a testé quelque chose",
+      "source_examples": [
+        "او تلاش کرد در را باز کند.",
+        "دیروز رستوران جدید را امتحان کردم."
+      ],
+      "target_examples": [
+        "Elle a essayé d'ouvrir la porte.",
+        "J'ai essayé le nouveau restaurant hier."
+      ],
+      "synonyms": {
+        "source": [
+          "سعی کرد",
+          "آزمود"
+        ],
+        "target": [
+          "tenté",
+          "testé"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "تسلیم شد",
+          "دست کشید"
+        ],
+        "target": [
+          "abandonné",
+          "renoncé"
+        ]
+      },
+      "related_words": [
+        "try",
+        "trying",
+        "attempt"
+      ],
+      "frequency": 104479,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "bed_0506_01__fa_fr",
+      "word_id": "bed_0506",
+      "sense_id": "bed_0506_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "تخت",
+      "target_word": "lit",
+      "phonetic": "/tæxt/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "House & Home",
+      "source_definition": "یک وسیله مبلمان برای خوابیدن روی آن",
+      "target_definition": "un meuble pour dormir",
+      "source_examples": [
+        "من ساعت ۱۱ شب می‌خوابم.",
+        "او تختش را مرتب کرد."
+      ],
+      "target_examples": [
+        "Je vais au lit à 23 heures.",
+        "Elle a fait son lit."
+      ],
+      "synonyms": {
+        "source": [
+          "تخت",
+          "رخت‌خواب"
+        ],
+        "target": [
+          "lit",
+          "couchette"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "زمین",
+          "مبل"
+        ],
+        "target": [
+          "sol",
+          "canapé"
+        ]
+      },
+      "related_words": [
+        "bedroom",
+        "bedding",
+        "sleep"
+      ],
+      "frequency": 104451,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "front_0507_01__fa_fr",
+      "word_id": "front_0507",
+      "sense_id": "front_0507_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "جلو",
+      "target_word": "devant",
+      "phonetic": "/dʒælo/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Prepositions & Directions",
+      "source_definition": "سمت یا بخشی که به جلو نگاه می‌کند؛ بخش جلویی",
+      "target_definition": "le côté ou la partie qui fait face à l'avant; la partie avant",
+      "source_examples": [
+        "لطفاً جلوی اتوبوس بنشین.",
+        "در جلویی قفل است."
+      ],
+      "target_examples": [
+        "Asseyez-vous à l'avant du bus.",
+        "La porte d'entrée est verrouillée."
+      ],
+      "synonyms": {
+        "source": [
+          "جلو",
+          "پیش"
+        ],
+        "target": [
+          "avant",
+          "devant"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "عقب",
+          "پشت"
+        ],
+        "target": [
+          "arrière",
+          "derrière"
+        ]
+      },
+      "related_words": [
+        "frontier",
+        "frontline",
+        "forefront"
+      ],
+      "frequency": 104372,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "cool_0508_01__fa_fr",
+      "word_id": "cool_0508",
+      "sense_id": "cool_0508_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "خنک",
+      "target_word": "frais",
+      "phonetic": "/xonæk/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Weather & Nature",
+      "source_definition": "کمی سرد؛ در دمای پایین",
+      "target_definition": "légèrement froid; à basse température",
+      "source_examples": [
+        "آب خنک است.",
+        "از نسیم خنک لذت بردیم."
+      ],
+      "target_examples": [
+        "L'eau est fraîche.",
+        "Nous avons profité de la brise fraîche."
+      ],
+      "synonyms": {
+        "source": [
+          "سرد",
+          "خنک"
+        ],
+        "target": [
+          "frais",
+          "rafraîchissant"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "گرم",
+          "داغ"
+        ],
+        "target": [
+          "chaud",
+          "brûlant"
+        ]
+      },
+      "related_words": [
+        "cooler",
+        "coolness",
+        "chill"
+      ],
+      "frequency": 104224,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "answer_0509_01__fa_fr",
+      "word_id": "answer_0509",
+      "sense_id": "answer_0509_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "پاسخ دادن",
+      "target_word": "répondre",
+      "phonetic": "/pɑsox dɑdæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Communication",
+      "source_definition": "در پاسخ به یک سوال یا درخواست چیزی گفتن یا نوشتن",
+      "target_definition": "dire ou écrire quelque chose en réponse à une question ou une demande",
+      "source_examples": [
+        "لطفاً به سوال من پاسخ بده.",
+        "او به تلفن پاسخ داد."
+      ],
+      "target_examples": [
+        "Réponds à ma question, s'il te plaît.",
+        "Elle a répondu au téléphone."
+      ],
+      "synonyms": {
+        "source": [
+          "پاسخ دادن",
+          "جواب دادن"
+        ],
+        "target": [
+          "répondre",
+          "répliquer"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "پرسیدن",
+          "سوال کردن"
+        ],
+        "target": [
+          "demander",
+          "questionner"
+        ]
+      },
+      "related_words": [
+        "answerable",
+        "answering machine",
+        "reply"
+      ],
+      "frequency": 104085,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "answer_0509_02__fa_fr",
+      "word_id": "answer_0509",
+      "sense_id": "answer_0509_02",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "پاسخ",
+      "target_word": "réponse",
+      "phonetic": "/pɑsox/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Communication",
+      "source_definition": "یک پاسخ یا واکنش به یک سوال یا موقعیت",
+      "target_definition": "une réponse ou une réaction à une question ou une situation",
+      "source_examples": [
+        "هنوز پاسخی ندارم.",
+        "این پاسخ درست است."
+      ],
+      "target_examples": [
+        "Je n'ai pas encore de réponse.",
+        "C'est la bonne réponse."
+      ],
+      "synonyms": {
+        "source": [
+          "پاسخ",
+          "راه حل"
+        ],
+        "target": [
+          "réponse",
+          "solution"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "سوال",
+          "پرسش"
+        ],
+        "target": [
+          "question",
+          "interrogation"
+        ]
+      },
+      "related_words": [
+        "answerable",
+        "answering machine",
+        "reply"
+      ],
+      "frequency": 104085,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "playing_0510_01__fa_fr",
+      "word_id": "playing_0510",
+      "sense_id": "playing_0510_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "بازی کردن (حال)",
+      "target_word": "jouant",
+      "phonetic": "/bɑzi kærdæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Hobbies & Entertainment",
+      "source_definition": "حال استمراری 'بازی کردن' – درگیر شدن در یک فعالیت برای سرگرمی یا اجرای موسیقی",
+      "target_definition": "participe présent de 'jouer' – s'adonner à une activité pour le plaisir ou jouer de la musique",
+      "source_examples": [
+        "بچه‌ها بیرون بازی می‌کنند.",
+        "او گیتار می‌نوازد."
+      ],
+      "target_examples": [
+        "Les enfants jouent dehors.",
+        "Il joue de la guitare."
+      ],
+      "synonyms": {
+        "source": [
+          "سرگرم",
+          "نوازنده"
+        ],
+        "target": [
+          "jouant",
+          "interprétant"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "کار کردن",
+          "متوقف کردن"
+        ],
+        "target": [
+          "travaillant",
+          "arrêtant"
+        ]
+      },
+      "related_words": [
+        "play",
+        "player",
+        "game"
+      ],
+      "frequency": 104082,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "seems_0511_01__fa_fr",
+      "word_id": "seems_0511",
+      "sense_id": "seems_0511_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "به نظر می‌رسد",
+      "target_word": "semble",
+      "phonetic": "/be nezer mi ræsæd/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "سوم شخص مفرد 'به نظر رسیدن' – به نظر می‌رسد؛ این تصور را ایجاد می‌کند",
+      "target_definition": "troisième personne du singulier de 'sembler' – paraît; donne l'impression de",
+      "source_examples": [
+        "او به نظر خسته می‌رسد.",
+        "به نظر ایده خوبی می‌رسد."
+      ],
+      "target_examples": [
+        "Elle semble fatiguée.",
+        "Cela semble une bonne idée."
+      ],
+      "synonyms": {
+        "source": [
+          "به نظر می‌رسد",
+          "نمایان است"
+        ],
+        "target": [
+          "paraît",
+          "a l'air"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "هست",
+          "قطعاً است"
+        ],
+        "target": [
+          "est",
+          "est vraiment"
+        ]
+      },
+      "related_words": [
+        "seem",
+        "seeming",
+        "apparent"
+      ],
+      "frequency": 103976,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "boys_0512_01__fa_fr",
+      "word_id": "boys_0512",
+      "sense_id": "boys_0512_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "پسران",
+      "target_word": "garçons",
+      "phonetic": "/pesærɑn/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "جمع 'پسر' – کودکان مذکر یا مردان جوان",
+      "target_definition": "pluriel de 'garçon' – enfants de sexe masculin ou jeunes hommes",
+      "source_examples": [
+        "پسران فوتبال بازی می‌کنند.",
+        "او دو پسر دارد."
+      ],
+      "target_examples": [
+        "Les garçons jouent au football.",
+        "Elle a deux garçons."
+      ],
+      "synonyms": {
+        "source": [
+          "پسرها",
+          "جوانان"
+        ],
+        "target": [
+          "garçons",
+          "jeunes hommes"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "دختران",
+          "زنان"
+        ],
+        "target": [
+          "filles",
+          "femmes"
+        ]
+      },
+      "related_words": [
+        "boy",
+        "boyish",
+        "boyfriend"
+      ],
+      "frequency": 103915,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "send_0513_01__fa_fr",
+      "word_id": "send_0513",
+      "sense_id": "send_0513_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "فرستادن",
+      "target_word": "envoyer",
+      "phonetic": "/ferestɑdæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Communication",
+      "source_definition": "باعث شدن چیزی به یک مکان یا شخص برود",
+      "target_definition": "faire parvenir quelque chose à un endroit ou à une personne",
+      "source_examples": [
+        "برایت ایمیل می‌فرستم.",
+        "او برای دوستش نامه فرستاد."
+      ],
+      "target_examples": [
+        "Je t'enverrai un e-mail.",
+        "Elle a envoyé une lettre à son amie."
+      ],
+      "synonyms": {
+        "source": [
+          "فرستادن",
+          "ارسال کردن"
+        ],
+        "target": [
+          "expédier",
+          "transmettre"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "دریافت کردن",
+          "گرفتن"
+        ],
+        "target": [
+          "recevoir",
+          "obtenir"
+        ]
+      },
+      "related_words": [
+        "sender",
+        "send-off",
+        "transmit"
+      ],
+      "frequency": 103037,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "gun_0514_01__fa_fr",
+      "word_id": "gun_0514",
+      "sense_id": "gun_0514_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "اسلحه",
+      "target_word": "arme à feu",
+      "phonetic": "/æslæhe/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Politics & Society",
+      "source_definition": "یک سلاح با لوله فلزی که از آن گلوله شلیک می‌شود",
+      "target_definition": "une arme avec un tube métallique d'où l'on tire des balles",
+      "source_examples": [
+        "او یک اسلحه حمل می‌کرد.",
+        "اسلحه خطرناک است."
+      ],
+      "target_examples": [
+        "Il portait une arme à feu.",
+        "Les armes à feu sont dangereuses."
+      ],
+      "synonyms": {
+        "source": [
+          "سلاح",
+          "تفنگ"
+        ],
+        "target": [
+          "arme",
+          "révolver",
+          "fusil"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "اسباب‌بازی",
+          "صلح"
+        ],
+        "target": [
+          "jouet",
+          "paix"
+        ]
+      },
+      "related_words": [
+        "gunman",
+        "gunfire",
+        "shoot"
+      ],
+      "frequency": 102393,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "line_0515_01__fa_fr",
+      "word_id": "line_0515",
+      "sense_id": "line_0515_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "خط",
+      "target_word": "ligne",
+      "phonetic": "/xæt/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Colors & Shapes",
+      "source_definition": "یک علامت باریک و بلند روی یک سطح؛ یک مرز یا ردیف",
+      "target_definition": "une marque longue et mince sur une surface; une limite ou une rangée",
+      "source_examples": [
+        "یک خط راست بکش.",
+        "لطفاً در صف بایستید."
+      ],
+      "target_examples": [
+        "Trace une ligne droite.",
+        "Veuillez faire la queue."
+      ],
+      "synonyms": {
+        "source": [
+          "ردیف",
+          "صف",
+          "علامت"
+        ],
+        "target": [
+          "rangée",
+          "queue",
+          "trait"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "منحنی",
+          "دایره"
+        ],
+        "target": [
+          "courbe",
+          "cercle"
+        ]
+      },
+      "related_words": [
+        "linear",
+        "lineup",
+        "border"
+      ],
+      "frequency": 102053,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "team_0516_01__fa_fr",
+      "word_id": "team_0516",
+      "sense_id": "team_0516_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "تیم",
+      "target_word": "équipe",
+      "phonetic": "/tim/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "گروهی از افراد که با هم کار می‌کنند یا با هم ورزش می‌کنند",
+      "target_definition": "un groupe de personnes qui travaillent ensemble ou qui pratiquent un sport ensemble",
+      "source_examples": [
+        "ما یک تیم قوی هستیم.",
+        "او در تیم فوتبال است."
+      ],
+      "target_examples": [
+        "Nous sommes une équipe solide.",
+        "Il est dans l'équipe de football."
+      ],
+      "synonyms": {
+        "source": [
+          "گروه",
+          "همکاران"
+        ],
+        "target": [
+          "équipe",
+          "groupe",
+          "brigade"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "فرد",
+          "حریف"
+        ],
+        "target": [
+          "individu",
+          "adversaire"
+        ]
+      },
+      "related_words": [
+        "teammate",
+        "teamwork",
+        "squad"
+      ],
+      "frequency": 101875,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "news_0517_01__fa_fr",
+      "word_id": "news_0517",
+      "sense_id": "news_0517_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "اخبار",
+      "target_word": "informations",
+      "phonetic": "/æxbɑr/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Communication",
+      "source_definition": "اطلاعات در مورد رویدادهای اخیر، به ویژه آنچه توسط رسانه‌ها گزارش می‌شود",
+      "target_definition": "informations sur des événements récents, notamment rapportées par les médias",
+      "source_examples": [
+        "من هر شب اخبار را نگاه می‌کنم.",
+        "خبر خوب! ما برنده شدیم."
+      ],
+      "target_examples": [
+        "Je regarde les informations tous les soirs.",
+        "Bonne nouvelle ! Nous avons gagné."
+      ],
+      "synonyms": {
+        "source": [
+          "اطلاعات",
+          "گزارش"
+        ],
+        "target": [
+          "informations",
+          "actualités",
+          "reportage"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "اخبار قدیمی",
+          "شایعه"
+        ],
+        "target": [
+          "vieilles nouvelles",
+          "rumeur"
+        ]
+      },
+      "related_words": [
+        "newspaper",
+        "newscast",
+        "media"
+      ],
+      "frequency": 101557,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "months_0518_01__fa_fr",
+      "word_id": "months_0518",
+      "sense_id": "months_0518_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "ماه‌ها",
+      "target_word": "mois",
+      "phonetic": "/mɑhhɑ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "جمع 'ماه' – دوره‌های زمانی حدود ۳۰ روزه",
+      "target_definition": "pluriel de 'mois' – périodes de temps d'environ 30 jours",
+      "source_examples": [
+        "سه ماه طول کشید تا تمام شود.",
+        "ما شش ماه سفر خواهیم کرد."
+      ],
+      "target_examples": [
+        "Il a fallu trois mois pour finir.",
+        "Nous voyagerons pendant six mois."
+      ],
+      "synonyms": {
+        "source": [
+          "ماه‌ها"
+        ],
+        "target": [
+          "mois"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "سال‌ها",
+          "هفته‌ها"
+        ],
+        "target": [
+          "années",
+          "semaines"
+        ]
+      },
+      "related_words": [
+        "month",
+        "monthly",
+        "calendar"
+      ],
+      "frequency": 101166,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "captain_0519_01__fa_fr",
+      "word_id": "captain_0519",
+      "sense_id": "captain_0519_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "کاپیتان",
+      "target_word": "capitaine",
+      "phonetic": "/kɑpitɑn/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "شخصی که مسئول یک کشتی، هواپیما یا تیم ورزشی است",
+      "target_definition": "la personne responsable d'un navire, d'un avion ou d'une équipe sportive",
+      "source_examples": [
+        "کاپیتان حرکت را اعلام کرد.",
+        "او کاپیتان تیم است."
+      ],
+      "target_examples": [
+        "Le capitaine a annoncé le départ.",
+        "Il est le capitaine de l'équipe."
+      ],
+      "synonyms": {
+        "source": [
+          "رهبر",
+          "فرمانده"
+        ],
+        "target": [
+          "commandant",
+          "chef"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "پیرو",
+          "خدمه"
+        ],
+        "target": [
+          "suiveur",
+          "membre d'équipage"
+        ]
+      },
+      "related_words": [
+        "captaincy",
+        "ship captain",
+        "team captain"
+      ],
+      "frequency": 100750,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "save_0520_01__fa_fr",
+      "word_id": "save_0520",
+      "sense_id": "save_0520_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "نجات دادن",
+      "target_word": "sauver",
+      "phonetic": "/neʒɑt dɑdæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Actions & Processes",
+      "source_definition": "نجات دادن یا محافظت از آسیب، خطر یا ضرر",
+      "target_definition": "sauver ou protéger du danger, des dommages ou de la perte",
+      "source_examples": [
+        "آتش‌نشانان کودک را نجات دادند.",
+        "او برای یک ماشین جدید پول پس‌انداز کرد."
+      ],
+      "target_examples": [
+        "Les pompiers ont sauvé l'enfant.",
+        "Il a économisé de l'argent pour une nouvelle voiture."
+      ],
+      "synonyms": {
+        "source": [
+          "نجات",
+          "حفاظت",
+          "نگهداری"
+        ],
+        "target": [
+          "sauver",
+          "protéger",
+          "préserver"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "به خطر انداختن",
+          "خرج کردن"
+        ],
+        "target": [
+          "mettre en danger",
+          "dépenser"
+        ]
+      },
+      "related_words": [
+        "saver",
+        "saving",
+        "rescue"
+      ],
+      "frequency": 100595,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "full_0521_01__fa_fr",
+      "word_id": "full_0521",
+      "sense_id": "full_0521_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "پر",
+      "target_word": "plein",
+      "phonetic": "/por/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "حداکثر ممکن را در بر داشتن؛ کامل",
+      "target_definition": "contenant autant que possible; complet",
+      "source_examples": [
+        "لیوان پر از آب است.",
+        "سیر هستم."
+      ],
+      "target_examples": [
+        "Le verre est plein d'eau.",
+        "Je suis rassasié."
+      ],
+      "synonyms": {
+        "source": [
+          "پر",
+          "کامل",
+          "انباشته"
+        ],
+        "target": [
+          "plein",
+          "rempli",
+          "complet"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "خالی",
+          "ناقص"
+        ],
+        "target": [
+          "vide",
+          "partiel"
+        ]
+      },
+      "related_words": [
+        "fullness",
+        "fully",
+        "fill"
+      ],
+      "frequency": 100468,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "hate_0522_01__fa_fr",
+      "word_id": "hate_0522",
+      "sense_id": "hate_0522_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "متنفر بودن",
+      "target_word": "détester",
+      "phonetic": "/motænefær budæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "به شدت از چیزی یا کسی متنفر بودن",
+      "target_definition": "ne pas aimer du tout quelque chose ou quelqu'un",
+      "source_examples": [
+        "از زود بیدار شدن متنفرم.",
+        "او از عنکبوت متنفر است."
+      ],
+      "target_examples": [
+        "Je déteste me lever tôt.",
+        "Elle déteste les araignées."
+      ],
+      "synonyms": {
+        "source": [
+          "بیزار بودن",
+          "متنفر بودن"
+        ],
+        "target": [
+          "détester",
+          "abhorrer",
+          "haïr"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "دوست داشتن",
+          "عاشق بودن"
+        ],
+        "target": [
+          "aimer",
+          "adorer"
+        ]
+      },
+      "related_words": [
+        "hateful",
+        "hatred",
+        "loath"
+      ],
+      "frequency": 100170,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "sometimes_0523_01__fa_fr",
+      "word_id": "sometimes_0523",
+      "sense_id": "sometimes_0523_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "گاهی",
+      "target_word": "parfois",
+      "phonetic": "/gɑhi/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "گاهی؛ نه همیشه، در بعضی مواقع",
+      "target_definition": "parfois; de temps en temps, pas toujours",
+      "source_examples": [
+        "گاهی پیاده‌روی می‌روم.",
+        "ما گاهی بیرون غذا می‌خوریم."
+      ],
+      "target_examples": [
+        "Parfois, je vais me promener.",
+        "Nous mangeons parfois au restaurant."
+      ],
+      "synonyms": {
+        "source": [
+          "گهگاه",
+          "هر از گاهی"
+        ],
+        "target": [
+          "parfois",
+          "de temps en temps",
+          "occasionnellement"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "هرگز",
+          "همیشه"
+        ],
+        "target": [
+          "jamais",
+          "toujours"
+        ]
+      },
+      "related_words": [
+        "some time",
+        "occasional",
+        "frequency"
+      ],
+      "frequency": 100158,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "become_0524_01__fa_fr",
+      "word_id": "become_0524",
+      "sense_id": "become_0524_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "شدن",
+      "target_word": "devenir",
+      "phonetic": "/ʃodæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Actions & Processes",
+      "source_definition": "شروع به بودن کردن؛ تبدیل شدن به چیزی یا توسعه یافتن",
+      "target_definition": "commencer à être; se transformer en ou devenir",
+      "source_examples": [
+        "او دکتر شد.",
+        "هوا سردتر می‌شود."
+      ],
+      "target_examples": [
+        "Elle est devenue médecin.",
+        "Le temps devient plus froid."
+      ],
+      "synonyms": {
+        "source": [
+          "تبدیل شدن",
+          "گشتن"
+        ],
+        "target": [
+          "devenir",
+          "se transformer en"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ماندن",
+          "باقی ماندن"
+        ],
+        "target": [
+          "rester",
+          "demeurer"
+        ]
+      },
+      "related_words": [
+        "becoming",
+        "became",
+        "turn into"
+      ],
+      "frequency": 100145,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "whoa_0525_01__fa_fr",
+      "word_id": "whoa_0525",
+      "sense_id": "whoa_0525_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "وا",
+      "target_word": "whoa",
+      "phonetic": "/vɑ/",
+      "part_of_speech": "interjection",
+      "level": "A1",
+      "topic": "Communication",
+      "source_definition": "برای ابراز شگفتی، شوک یا برای گفتن به کسی که بایستد استفاده می‌شود",
+      "target_definition": "utilisé pour exprimer la surprise, le choc ou pour dire à quelqu'un de s'arrêter",
+      "source_examples": [
+        "وا! این یک سگ بزرگ است!",
+        "آهسته‌تر!"
+      ],
+      "target_examples": [
+        "Whoa ! C'est un gros chien !",
+        "Whoa, ralentis !"
+      ],
+      "synonyms": {
+        "source": [
+          "ایست",
+          "وای"
+        ],
+        "target": [
+          "holà",
+          "stop",
+          "wow"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "برو",
+          "ادامه بده"
+        ],
+        "target": [
+          "vas-y",
+          "continue"
+        ]
+      },
+      "related_words": [
+        "stop",
+        "hey",
+        "surprise"
+      ],
+      "frequency": 100036,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "along_0527_01__fa_fr",
+      "word_id": "along_0527",
+      "sense_id": "along_0527_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "در امتداد",
+      "target_word": "le long de",
+      "phonetic": "/dær æmtedɑd/",
+      "part_of_speech": "preposition",
+      "level": "A1",
+      "topic": "Prepositions & Directions",
+      "source_definition": "از یک سر تا سر دیگر؛ در یک خط موازی با",
+      "target_definition": "d'une extrémité à l'autre; en ligne parallèle à",
+      "source_examples": [
+        "در امتداد ساحل راه رفتیم.",
+        "در امتداد جاده درختان وجود دارد."
+      ],
+      "target_examples": [
+        "Nous avons marché le long de la plage.",
+        "Il y a des arbres le long de la route."
+      ],
+      "synonyms": {
+        "source": [
+          "کنار",
+          "موازی با"
+        ],
+        "target": [
+          "le long de",
+          "à côté de"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "عرضی",
+          "عمود بر"
+        ],
+        "target": [
+          "en travers",
+          "perpendiculaire à"
+        ]
+      },
+      "related_words": [
+        "alongside",
+        "longitudinal"
+      ],
+      "frequency": 99212,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "dog_0528_01__fa_fr",
+      "word_id": "dog_0528",
+      "sense_id": "dog_0528_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "سگ",
+      "target_word": "chien",
+      "phonetic": "/sæɡ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Animals & Environment",
+      "source_definition": "یک حیوان چهارپا که اغلب به عنوان حیوان خانگی نگهداری می‌شود",
+      "target_definition": "un animal à quatre pattes souvent gardé comme animal de compagnie",
+      "source_examples": [
+        "سگ پارس می‌کند.",
+        "من یک سگ در خانه دارم."
+      ],
+      "target_examples": [
+        "Le chien aboie.",
+        "J'ai un chien à la maison."
+      ],
+      "synonyms": {
+        "source": [
+          "سگ",
+          "کلب"
+        ],
+        "target": [
+          "chien",
+          "canidé"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "گربه",
+          "حیوان وحشی"
+        ],
+        "target": [
+          "chat",
+          "animal sauvage"
+        ]
+      },
+      "related_words": [
+        "doggy",
+        "doghouse",
+        "puppy"
+      ],
+      "frequency": 98545,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "outside_0529_01__fa_fr",
+      "word_id": "outside_0529",
+      "sense_id": "outside_0529_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "بیرون",
+      "target_word": "à l'extérieur de",
+      "phonetic": "/biron/",
+      "part_of_speech": "preposition",
+      "level": "A1",
+      "topic": "Prepositions & Directions",
+      "source_definition": "در بخش بیرونی؛ نه درون",
+      "target_definition": "dans la partie extérieure; pas à l'intérieur",
+      "source_examples": [
+        "لطفاً بیرون ساختمان منتظر بمانید.",
+        "بیرون سرد است."
+      ],
+      "target_examples": [
+        "Veuillez attendre à l'extérieur du bâtiment.",
+        "Il fait froid dehors."
+      ],
+      "synonyms": {
+        "source": [
+          "بیرون",
+          "خارج"
+        ],
+        "target": [
+          "dehors",
+          "extérieurement"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "داخل",
+          "درون"
+        ],
+        "target": [
+          "à l'intérieur",
+          "dedans"
+        ]
+      },
+      "related_words": [
+        "outsider",
+        "outdoor",
+        "exterior"
+      ],
+      "frequency": 98145,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "food_0530_01__fa_fr",
+      "word_id": "food_0530",
+      "sense_id": "food_0530_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "غذا",
+      "target_word": "nourriture",
+      "phonetic": "/ɣæzɑ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "موادی که انسان‌ها یا حیوانات برای زنده ماندن و سالم ماندن می‌خورند",
+      "target_definition": "substances que les humains ou les animaux mangent pour vivre et rester en bonne santé",
+      "source_examples": [
+        "من غذای ایتالیایی را دوست دارم.",
+        "باید برای هفته غذا بخریم."
+      ],
+      "target_examples": [
+        "J'adore la nourriture italienne.",
+        "Nous devons acheter de la nourriture pour la semaine."
+      ],
+      "synonyms": {
+        "source": [
+          "خوراک",
+          "تغذیه"
+        ],
+        "target": [
+          "alimentation",
+          "nourriture"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "نوشیدنی",
+          "آب",
+          "گرسنگی"
+        ],
+        "target": [
+          "boisson",
+          "eau",
+          "faim"
+        ]
+      },
+      "related_words": [
+        "foodie",
+        "foodstuff",
+        "diet"
+      ],
+      "frequency": 97884,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "light_0531_01__fa_fr",
+      "word_id": "light_0531",
+      "sense_id": "light_0531_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "نور",
+      "target_word": "lumière",
+      "phonetic": "/nur/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Weather & Nature",
+      "source_definition": "روشنایی طبیعی که به ما امکان دیدن می‌دهد",
+      "target_definition": "luminosité naturelle qui nous permet de voir",
+      "source_examples": [
+        "نور اتاق روشن است.",
+        "لطفاً چراغ را روشن کن."
+      ],
+      "target_examples": [
+        "La lumière dans la pièce est vive.",
+        "Allume la lumière, s'il te plaît."
+      ],
+      "synonyms": {
+        "source": [
+          "روشنایی",
+          "پرتو"
+        ],
+        "target": [
+          "luminosité",
+          "clarté"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "تاریکی",
+          "سایه"
+        ],
+        "target": [
+          "obscurité",
+          "ombre"
+        ]
+      },
+      "related_words": [
+        "lighten",
+        "lighting",
+        "bright"
+      ],
+      "frequency": 97870,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "order_0532_01__fa_fr",
+      "word_id": "order_0532",
+      "sense_id": "order_0532_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "سفارش",
+      "target_word": "commande",
+      "phonetic": "/sefɑreʃ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "یک درخواست برای خرید یا تهیه چیزی؛ یک دستور",
+      "target_definition": "une demande d'achat ou de fourniture; un ordre",
+      "source_examples": [
+        "می‌خواهم پیتزا سفارش بدهم.",
+        "دستورات این است که اینجا منتظر بمانیم."
+      ],
+      "target_examples": [
+        "Je voudrais passer une commande de pizza.",
+        "Les ordres sont d'attendre ici."
+      ],
+      "synonyms": {
+        "source": [
+          "دستور",
+          "سفارش",
+          "فرمان"
+        ],
+        "target": [
+          "commande",
+          "instruction",
+          "ordre"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بی‌نظمی",
+          "هرج و مرج"
+        ],
+        "target": [
+          "désordre",
+          "chaos"
+        ]
+      },
+      "related_words": [
+        "orderly",
+        "disorder",
+        "commander"
+      ],
+      "frequency": 97797,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

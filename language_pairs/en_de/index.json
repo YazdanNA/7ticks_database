@@ -1,0 +1,851 @@
+{
+  "pair_id": "en_de",
+  "source_language": "en",
+  "target_language": "de",
+  "card_count": 1978,
+  "box_count": 235,
+  "categories": {
+    "by_level": {
+      "folder": "by_level",
+      "groups": [
+        {
+          "key": "A1",
+          "folder": "A1",
+          "box_count": 34,
+          "card_count": 1678
+        },
+        {
+          "key": "A2",
+          "folder": "A2",
+          "box_count": 5,
+          "card_count": 231
+        },
+        {
+          "key": "B1",
+          "folder": "B1",
+          "box_count": 2,
+          "card_count": 63
+        },
+        {
+          "key": "B2",
+          "folder": "B2",
+          "box_count": 1,
+          "card_count": 6
+        }
+      ],
+      "box_count": 42
+    },
+    "by_topic": {
+      "folder": "by_topic",
+      "groups": [
+        {
+          "key": "People & Relationships",
+          "folder": "PeopleAndRelationships",
+          "box_count": 4,
+          "card_count": 172
+        },
+        {
+          "key": "Grammar & Function Words",
+          "folder": "GrammarAndFunctionWords",
+          "box_count": 4,
+          "card_count": 163
+        },
+        {
+          "key": "Prepositions & Directions",
+          "folder": "PrepositionsAndDirections",
+          "box_count": 2,
+          "card_count": 81
+        },
+        {
+          "key": "Communication",
+          "folder": "Communication",
+          "box_count": 3,
+          "card_count": 144
+        },
+        {
+          "key": "Actions & Processes",
+          "folder": "ActionsAndProcesses",
+          "box_count": 8,
+          "card_count": 360
+        },
+        {
+          "key": "Education & Learning",
+          "folder": "EducationAndLearning",
+          "box_count": 1,
+          "card_count": 32
+        },
+        {
+          "key": "Numbers & Measurement",
+          "folder": "NumbersAndMeasurement",
+          "box_count": 2,
+          "card_count": 55
+        },
+        {
+          "key": "Time & Calendar",
+          "folder": "TimeAndCalendar",
+          "box_count": 2,
+          "card_count": 82
+        },
+        {
+          "key": "Places & Buildings",
+          "folder": "PlacesAndBuildings",
+          "box_count": 1,
+          "card_count": 29
+        },
+        {
+          "key": "Feelings & Opinions",
+          "folder": "FeelingsAndOpinions",
+          "box_count": 3,
+          "card_count": 147
+        },
+        {
+          "key": "Colors & Shapes",
+          "folder": "ColorsAndShapes",
+          "box_count": 1,
+          "card_count": 17
+        },
+        {
+          "key": "Abstract Concepts",
+          "folder": "AbstractConcepts",
+          "box_count": 4,
+          "card_count": 190
+        },
+        {
+          "key": "Body & Health",
+          "folder": "BodyAndHealth",
+          "box_count": 3,
+          "card_count": 102
+        },
+        {
+          "key": "Other (Miscellaneous)",
+          "folder": "Other(Miscellaneous)",
+          "box_count": 1,
+          "card_count": 10
+        },
+        {
+          "key": "Materials & Objects",
+          "folder": "MaterialsAndObjects",
+          "box_count": 1,
+          "card_count": 49
+        },
+        {
+          "key": "Work & Career",
+          "folder": "WorkAndCareer",
+          "box_count": 1,
+          "card_count": 30
+        },
+        {
+          "key": "House & Home",
+          "folder": "HouseAndHome",
+          "box_count": 1,
+          "card_count": 19
+        },
+        {
+          "key": "Shopping & Money",
+          "folder": "ShoppingAndMoney",
+          "box_count": 1,
+          "card_count": 37
+        },
+        {
+          "key": "Travel & Transport",
+          "folder": "TravelAndTransport",
+          "box_count": 1,
+          "card_count": 29
+        },
+        {
+          "key": "Clothes & Appearance",
+          "folder": "ClothesAndAppearance",
+          "box_count": 1,
+          "card_count": 12
+        },
+        {
+          "key": "Hobbies & Entertainment",
+          "folder": "HobbiesAndEntertainment",
+          "box_count": 1,
+          "card_count": 42
+        },
+        {
+          "key": "Technology & Digital",
+          "folder": "TechnologyAndDigital",
+          "box_count": 1,
+          "card_count": 13
+        },
+        {
+          "key": "Politics & Society",
+          "folder": "PoliticsAndSociety",
+          "box_count": 1,
+          "card_count": 41
+        },
+        {
+          "key": "Food & Drink",
+          "folder": "FoodAndDrink",
+          "box_count": 1,
+          "card_count": 34
+        },
+        {
+          "key": "Weather & Nature",
+          "folder": "WeatherAndNature",
+          "box_count": 2,
+          "card_count": 52
+        },
+        {
+          "key": "Animals & Environment",
+          "folder": "AnimalsAndEnvironment",
+          "box_count": 1,
+          "card_count": 20
+        },
+        {
+          "key": "Senses",
+          "folder": "Senses",
+          "box_count": 1,
+          "card_count": 5
+        },
+        {
+          "key": "Other",
+          "folder": "Other",
+          "box_count": 1,
+          "card_count": 8
+        },
+        {
+          "key": "Sports",
+          "folder": "Sports",
+          "box_count": 1,
+          "card_count": 3
+        }
+      ],
+      "box_count": 55
+    },
+    "by_topic_level": {
+      "folder": "by_topic_level",
+      "groups": [
+        {
+          "key": "PeopleAndRelationships_A1",
+          "folder": "PeopleAndRelationships_A1",
+          "topic": "People & Relationships",
+          "level": "A1",
+          "box_count": 4,
+          "card_count": 156
+        },
+        {
+          "key": "GrammarAndFunctionWords_A1",
+          "folder": "GrammarAndFunctionWords_A1",
+          "topic": "Grammar & Function Words",
+          "level": "A1",
+          "box_count": 3,
+          "card_count": 149
+        },
+        {
+          "key": "PrepositionsAndDirections_A1",
+          "folder": "PrepositionsAndDirections_A1",
+          "topic": "Prepositions & Directions",
+          "level": "A1",
+          "box_count": 2,
+          "card_count": 67
+        },
+        {
+          "key": "Communication_A1",
+          "folder": "Communication_A1",
+          "topic": "Communication",
+          "level": "A1",
+          "box_count": 3,
+          "card_count": 120
+        },
+        {
+          "key": "ActionsAndProcesses_A1",
+          "folder": "ActionsAndProcesses_A1",
+          "topic": "Actions & Processes",
+          "level": "A1",
+          "box_count": 7,
+          "card_count": 307
+        },
+        {
+          "key": "EducationAndLearning_A1",
+          "folder": "EducationAndLearning_A1",
+          "topic": "Education & Learning",
+          "level": "A1",
+          "box_count": 1,
+          "card_count": 30
+        },
+        {
+          "key": "NumbersAndMeasurement_A1",
+          "folder": "NumbersAndMeasurement_A1",
+          "topic": "Numbers & Measurement",
+          "level": "A1",
+          "box_count": 2,
+          "card_count": 54
+        },
+        {
+          "key": "TimeAndCalendar_A1",
+          "folder": "TimeAndCalendar_A1",
+          "topic": "Time & Calendar",
+          "level": "A1",
+          "box_count": 2,
+          "card_count": 74
+        },
+        {
+          "key": "PlacesAndBuildings_A1",
+          "folder": "PlacesAndBuildings_A1",
+          "topic": "Places & Buildings",
+          "level": "A1",
+          "box_count": 1,
+          "card_count": 29
+        },
+        {
+          "key": "FeelingsAndOpinions_A1",
+          "folder": "FeelingsAndOpinions_A1",
+          "topic": "Feelings & Opinions",
+          "level": "A1",
+          "box_count": 3,
+          "card_count": 123
+        },
+        {
+          "key": "ColorsAndShapes_A1",
+          "folder": "ColorsAndShapes_A1",
+          "topic": "Colors & Shapes",
+          "level": "A1",
+          "box_count": 1,
+          "card_count": 14
+        },
+        {
+          "key": "PrepositionsAndDirections_A2",
+          "folder": "PrepositionsAndDirections_A2",
+          "topic": "Prepositions & Directions",
+          "level": "A2",
+          "box_count": 1,
+          "card_count": 12
+        },
+        {
+          "key": "PrepositionsAndDirections_B1",
+          "folder": "PrepositionsAndDirections_B1",
+          "topic": "Prepositions & Directions",
+          "level": "B1",
+          "box_count": 1,
+          "card_count": 2
+        },
+        {
+          "key": "AbstractConcepts_A1",
+          "folder": "AbstractConcepts_A1",
+          "topic": "Abstract Concepts",
+          "level": "A1",
+          "box_count": 3,
+          "card_count": 139
+        },
+        {
+          "key": "BodyAndHealth_A1",
+          "folder": "BodyAndHealth_A1",
+          "topic": "Body & Health",
+          "level": "A1",
+          "box_count": 2,
+          "card_count": 87
+        },
+        {
+          "key": "Other(Miscellaneous)_A1",
+          "folder": "Other(Miscellaneous)_A1",
+          "topic": "Other (Miscellaneous)",
+          "level": "A1",
+          "box_count": 1,
+          "card_count": 8
+        },
+        {
+          "key": "FeelingsAndOpinions_A2",
+          "folder": "FeelingsAndOpinions_A2",
+          "topic": "Feelings & Opinions",
+          "level": "A2",
+          "box_count": 1,
+          "card_count": 18
+        },
+        {
+          "key": "GrammarAndFunctionWords_B1",
+          "folder": "GrammarAndFunctionWords_B1",
+          "topic": "Grammar & Function Words",
+          "level": "B1",
+          "box_count": 1,
+          "card_count": 3
+        },
+        {
+          "key": "GrammarAndFunctionWords_A2",
+          "folder": "GrammarAndFunctionWords_A2",
+          "topic": "Grammar & Function Words",
+          "level": "A2",
+          "box_count": 1,
+          "card_count": 11
+        },
+        {
+          "key": "PeopleAndRelationships_A2",
+          "folder": "PeopleAndRelationships_A2",
+          "topic": "People & Relationships",
+          "level": "A2",
+          "box_count": 1,
+          "card_count": 9
+        },
+        {
+          "key": "Communication_A2",
+          "folder": "Communication_A2",
+          "topic": "Communication",
+          "level": "A2",
+          "box_count": 1,
+          "card_count": 20
+        },
+        {
+          "key": "MaterialsAndObjects_A1",
+          "folder": "MaterialsAndObjects_A1",
+          "topic": "Materials & Objects",
+          "level": "A1",
+          "box_count": 1,
+          "card_count": 40
+        },
+        {
+          "key": "TimeAndCalendar_A2",
+          "folder": "TimeAndCalendar_A2",
+          "topic": "Time & Calendar",
+          "level": "A2",
+          "box_count": 1,
+          "card_count": 7
+        },
+        {
+          "key": "WorkAndCareer_A1",
+          "folder": "WorkAndCareer_A1",
+          "topic": "Work & Career",
+          "level": "A1",
+          "box_count": 1,
+          "card_count": 24
+        },
+        {
+          "key": "ActionsAndProcesses_A2",
+          "folder": "ActionsAndProcesses_A2",
+          "topic": "Actions & Processes",
+          "level": "A2",
+          "box_count": 1,
+          "card_count": 47
+        },
+        {
+          "key": "HouseAndHome_A1",
+          "folder": "HouseAndHome_A1",
+          "topic": "House & Home",
+          "level": "A1",
+          "box_count": 1,
+          "card_count": 19
+        },
+        {
+          "key": "ShoppingAndMoney_A1",
+          "folder": "ShoppingAndMoney_A1",
+          "topic": "Shopping & Money",
+          "level": "A1",
+          "box_count": 1,
+          "card_count": 28
+        },
+        {
+          "key": "FeelingsAndOpinions_B1",
+          "folder": "FeelingsAndOpinions_B1",
+          "topic": "Feelings & Opinions",
+          "level": "B1",
+          "box_count": 1,
+          "card_count": 6
+        },
+        {
+          "key": "TravelAndTransport_A1",
+          "folder": "TravelAndTransport_A1",
+          "topic": "Travel & Transport",
+          "level": "A1",
+          "box_count": 1,
+          "card_count": 25
+        },
+        {
+          "key": "ClothesAndAppearance_A1",
+          "folder": "ClothesAndAppearance_A1",
+          "topic": "Clothes & Appearance",
+          "level": "A1",
+          "box_count": 1,
+          "card_count": 11
+        },
+        {
+          "key": "HobbiesAndEntertainment_A1",
+          "folder": "HobbiesAndEntertainment_A1",
+          "topic": "Hobbies & Entertainment",
+          "level": "A1",
+          "box_count": 1,
+          "card_count": 36
+        },
+        {
+          "key": "TechnologyAndDigital_A1",
+          "folder": "TechnologyAndDigital_A1",
+          "topic": "Technology & Digital",
+          "level": "A1",
+          "box_count": 1,
+          "card_count": 12
+        },
+        {
+          "key": "PoliticsAndSociety_A1",
+          "folder": "PoliticsAndSociety_A1",
+          "topic": "Politics & Society",
+          "level": "A1",
+          "box_count": 1,
+          "card_count": 26
+        },
+        {
+          "key": "FoodAndDrink_A1",
+          "folder": "FoodAndDrink_A1",
+          "topic": "Food & Drink",
+          "level": "A1",
+          "box_count": 1,
+          "card_count": 29
+        },
+        {
+          "key": "WeatherAndNature_A1",
+          "folder": "WeatherAndNature_A1",
+          "topic": "Weather & Nature",
+          "level": "A1",
+          "box_count": 1,
+          "card_count": 43
+        },
+        {
+          "key": "EducationAndLearning_A2",
+          "folder": "EducationAndLearning_A2",
+          "topic": "Education & Learning",
+          "level": "A2",
+          "box_count": 1,
+          "card_count": 2
+        },
+        {
+          "key": "HobbiesAndEntertainment_B1",
+          "folder": "HobbiesAndEntertainment_B1",
+          "topic": "Hobbies & Entertainment",
+          "level": "B1",
+          "box_count": 1,
+          "card_count": 3
+        },
+        {
+          "key": "AbstractConcepts_A2",
+          "folder": "AbstractConcepts_A2",
+          "topic": "Abstract Concepts",
+          "level": "A2",
+          "box_count": 1,
+          "card_count": 37
+        },
+        {
+          "key": "AbstractConcepts_B1",
+          "folder": "AbstractConcepts_B1",
+          "topic": "Abstract Concepts",
+          "level": "B1",
+          "box_count": 1,
+          "card_count": 14
+        },
+        {
+          "key": "ActionsAndProcesses_B1",
+          "folder": "ActionsAndProcesses_B1",
+          "topic": "Actions & Processes",
+          "level": "B1",
+          "box_count": 1,
+          "card_count": 6
+        },
+        {
+          "key": "PoliticsAndSociety_B2",
+          "folder": "PoliticsAndSociety_B2",
+          "topic": "Politics & Society",
+          "level": "B2",
+          "box_count": 1,
+          "card_count": 1
+        },
+        {
+          "key": "ShoppingAndMoney_B1",
+          "folder": "ShoppingAndMoney_B1",
+          "topic": "Shopping & Money",
+          "level": "B1",
+          "box_count": 1,
+          "card_count": 3
+        },
+        {
+          "key": "Communication_B1",
+          "folder": "Communication_B1",
+          "topic": "Communication",
+          "level": "B1",
+          "box_count": 1,
+          "card_count": 2
+        },
+        {
+          "key": "Communication_B2",
+          "folder": "Communication_B2",
+          "topic": "Communication",
+          "level": "B2",
+          "box_count": 1,
+          "card_count": 2
+        },
+        {
+          "key": "FoodAndDrink_A2",
+          "folder": "FoodAndDrink_A2",
+          "topic": "Food & Drink",
+          "level": "A2",
+          "box_count": 1,
+          "card_count": 4
+        },
+        {
+          "key": "WeatherAndNature_B1",
+          "folder": "WeatherAndNature_B1",
+          "topic": "Weather & Nature",
+          "level": "B1",
+          "box_count": 1,
+          "card_count": 1
+        },
+        {
+          "key": "PoliticsAndSociety_A2",
+          "folder": "PoliticsAndSociety_A2",
+          "topic": "Politics & Society",
+          "level": "A2",
+          "box_count": 1,
+          "card_count": 10
+        },
+        {
+          "key": "PoliticsAndSociety_B1",
+          "folder": "PoliticsAndSociety_B1",
+          "topic": "Politics & Society",
+          "level": "B1",
+          "box_count": 1,
+          "card_count": 4
+        },
+        {
+          "key": "AnimalsAndEnvironment_A1",
+          "folder": "AnimalsAndEnvironment_A1",
+          "topic": "Animals & Environment",
+          "level": "A1",
+          "box_count": 1,
+          "card_count": 14
+        },
+        {
+          "key": "WeatherAndNature_A2",
+          "folder": "WeatherAndNature_A2",
+          "topic": "Weather & Nature",
+          "level": "A2",
+          "box_count": 1,
+          "card_count": 8
+        },
+        {
+          "key": "BodyAndHealth_A2",
+          "folder": "BodyAndHealth_A2",
+          "topic": "Body & Health",
+          "level": "A2",
+          "box_count": 1,
+          "card_count": 10
+        },
+        {
+          "key": "ColorsAndShapes_A2",
+          "folder": "ColorsAndShapes_A2",
+          "topic": "Colors & Shapes",
+          "level": "A2",
+          "box_count": 1,
+          "card_count": 3
+        },
+        {
+          "key": "AnimalsAndEnvironment_A2",
+          "folder": "AnimalsAndEnvironment_A2",
+          "topic": "Animals & Environment",
+          "level": "A2",
+          "box_count": 1,
+          "card_count": 5
+        },
+        {
+          "key": "PeopleAndRelationships_B2",
+          "folder": "PeopleAndRelationships_B2",
+          "topic": "People & Relationships",
+          "level": "B2",
+          "box_count": 1,
+          "card_count": 3
+        },
+        {
+          "key": "Senses_A1",
+          "folder": "Senses_A1",
+          "topic": "Senses",
+          "level": "A1",
+          "box_count": 1,
+          "card_count": 4
+        },
+        {
+          "key": "WorkAndCareer_A2",
+          "folder": "WorkAndCareer_A2",
+          "topic": "Work & Career",
+          "level": "A2",
+          "box_count": 1,
+          "card_count": 6
+        },
+        {
+          "key": "AnimalsAndEnvironment_B1",
+          "folder": "AnimalsAndEnvironment_B1",
+          "topic": "Animals & Environment",
+          "level": "B1",
+          "box_count": 1,
+          "card_count": 1
+        },
+        {
+          "key": "Senses_B1",
+          "folder": "Senses_B1",
+          "topic": "Senses",
+          "level": "B1",
+          "box_count": 1,
+          "card_count": 1
+        },
+        {
+          "key": "Other_A1",
+          "folder": "Other_A1",
+          "topic": "Other",
+          "level": "A1",
+          "box_count": 1,
+          "card_count": 7
+        },
+        {
+          "key": "PeopleAndRelationships_B1",
+          "folder": "PeopleAndRelationships_B1",
+          "topic": "People & Relationships",
+          "level": "B1",
+          "box_count": 1,
+          "card_count": 4
+        },
+        {
+          "key": "MaterialsAndObjects_A2",
+          "folder": "MaterialsAndObjects_A2",
+          "topic": "Materials & Objects",
+          "level": "A2",
+          "box_count": 1,
+          "card_count": 6
+        },
+        {
+          "key": "TravelAndTransport_A2",
+          "folder": "TravelAndTransport_A2",
+          "topic": "Travel & Transport",
+          "level": "A2",
+          "box_count": 1,
+          "card_count": 3
+        },
+        {
+          "key": "TimeAndCalendar_B1",
+          "folder": "TimeAndCalendar_B1",
+          "topic": "Time & Calendar",
+          "level": "B1",
+          "box_count": 1,
+          "card_count": 1
+        },
+        {
+          "key": "BodyAndHealth_B1",
+          "folder": "BodyAndHealth_B1",
+          "topic": "Body & Health",
+          "level": "B1",
+          "box_count": 1,
+          "card_count": 5
+        },
+        {
+          "key": "MaterialsAndObjects_B1",
+          "folder": "MaterialsAndObjects_B1",
+          "topic": "Materials & Objects",
+          "level": "B1",
+          "box_count": 1,
+          "card_count": 3
+        },
+        {
+          "key": "ShoppingAndMoney_A2",
+          "folder": "ShoppingAndMoney_A2",
+          "topic": "Shopping & Money",
+          "level": "A2",
+          "box_count": 1,
+          "card_count": 6
+        },
+        {
+          "key": "TravelAndTransport_B1",
+          "folder": "TravelAndTransport_B1",
+          "topic": "Travel & Transport",
+          "level": "B1",
+          "box_count": 1,
+          "card_count": 1
+        },
+        {
+          "key": "Other_B1",
+          "folder": "Other_B1",
+          "topic": "Other",
+          "level": "B1",
+          "box_count": 1,
+          "card_count": 1
+        },
+        {
+          "key": "Sports_A1",
+          "folder": "Sports_A1",
+          "topic": "Sports",
+          "level": "A1",
+          "box_count": 1,
+          "card_count": 3
+        },
+        {
+          "key": "ClothesAndAppearance_A2",
+          "folder": "ClothesAndAppearance_A2",
+          "topic": "Clothes & Appearance",
+          "level": "A2",
+          "box_count": 1,
+          "card_count": 1
+        },
+        {
+          "key": "HobbiesAndEntertainment_A2",
+          "folder": "HobbiesAndEntertainment_A2",
+          "topic": "Hobbies & Entertainment",
+          "level": "A2",
+          "box_count": 1,
+          "card_count": 3
+        },
+        {
+          "key": "Other(Miscellaneous)_A2",
+          "folder": "Other(Miscellaneous)_A2",
+          "topic": "Other (Miscellaneous)",
+          "level": "A2",
+          "box_count": 1,
+          "card_count": 1
+        },
+        {
+          "key": "TechnologyAndDigital_A2",
+          "folder": "TechnologyAndDigital_A2",
+          "topic": "Technology & Digital",
+          "level": "A2",
+          "box_count": 1,
+          "card_count": 1
+        },
+        {
+          "key": "Other(Miscellaneous)_B1",
+          "folder": "Other(Miscellaneous)_B1",
+          "topic": "Other (Miscellaneous)",
+          "level": "B1",
+          "box_count": 1,
+          "card_count": 1
+        },
+        {
+          "key": "FoodAndDrink_B1",
+          "folder": "FoodAndDrink_B1",
+          "topic": "Food & Drink",
+          "level": "B1",
+          "box_count": 1,
+          "card_count": 1
+        },
+        {
+          "key": "NumbersAndMeasurement_A2",
+          "folder": "NumbersAndMeasurement_A2",
+          "topic": "Numbers & Measurement",
+          "level": "A2",
+          "box_count": 1,
+          "card_count": 1
+        }
+      ],
+      "box_count": 97
+    },
+    "by_learning_path": {
+      "folder": "by_learning_path",
+      "groups": [
+        {
+          "key": "Beginner",
+          "folder": "Beginner",
+          "box_count": 39,
+          "card_count": 1909
+        },
+        {
+          "key": "Intermediate",
+          "folder": "Intermediate",
+          "box_count": 2,
+          "card_count": 69
+        }
+      ],
+      "box_count": 41
+    }
+  }
+}

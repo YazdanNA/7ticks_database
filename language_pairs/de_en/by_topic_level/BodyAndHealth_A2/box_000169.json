@@ -1,0 +1,557 @@
+{
+  "box_id": "box_000169",
+  "title": "Body & Health A2",
+  "language_pair": "de_en",
+  "category": "by_topic_level",
+  "level": "A2",
+  "topic": "Body & Health",
+  "part_number": 1,
+  "card_count": 10,
+  "created_at": "2026-06-21T10:39:58.224607+00:00",
+  "cards": [
+    {
+      "card_id": "living_0546_02__de_en",
+      "word_id": "living_0546",
+      "sense_id": "living_0546_02",
+      "source_language": "de",
+      "target_language": "en",
+      "source_word": "Lebensunterhalt",
+      "target_word": "living",
+      "phonetic": "/ˈleːbənsˌʊntɐhalt/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Body & Health",
+      "source_definition": "eine Art, Geld zu verdienen; der Lebensunterhalt",
+      "target_definition": "a way of earning money; a livelihood",
+      "source_examples": [
+        "Er verdient seinen Lebensunterhalt als Lehrer.",
+        "Was machst du beruflich?"
+      ],
+      "target_examples": [
+        "He makes a living as a teacher.",
+        "What do you do for a living?"
+      ],
+      "synonyms": {
+        "source": [
+          "Lebensunterhalt",
+          "Einkommen",
+          "Arbeit"
+        ],
+        "target": [
+          "livelihood",
+          "income",
+          "work"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Arbeitslosigkeit",
+          "Tod"
+        ],
+        "target": [
+          "unemployment",
+          "death"
+        ]
+      },
+      "related_words": [
+        "live",
+        "life",
+        "survive"
+      ],
+      "frequency": 93864,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "sick_0567_02__de_en",
+      "word_id": "sick_0567",
+      "sense_id": "sick_0567_02",
+      "source_language": "de",
+      "target_language": "en",
+      "source_word": "leid",
+      "target_word": "sick",
+      "phonetic": "/laɪt/, /yːbɐˈdʁʏsɪç/",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Body & Health",
+      "source_definition": "etwas leid sein; starke Abneigung empfinden",
+      "target_definition": "tired of something; feeling strong dislike",
+      "source_examples": [
+        "Ich habe dieses Wetter satt.",
+        "Er hat es satt, dasselbe Essen zu essen."
+      ],
+      "target_examples": [
+        "I'm sick of this weather.",
+        "He's sick of eating the same food."
+      ],
+      "synonyms": {
+        "source": [
+          "leid",
+          "überdrüssig"
+        ],
+        "target": [
+          "tired",
+          "fed up"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "begeistert",
+          "liebend"
+        ],
+        "target": [
+          "enthusiastic",
+          "fond"
+        ]
+      },
+      "related_words": [
+        "sickness",
+        "sickly",
+        "sickening"
+      ],
+      "frequency": 86304,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "sense_0632_02__de_en",
+      "word_id": "sense_0632",
+      "sense_id": "sense_0632_02",
+      "source_language": "de",
+      "target_language": "en",
+      "source_word": "Gefühl",
+      "target_word": "sense",
+      "phonetic": "/ɡəˈfyːl/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Body & Health",
+      "source_definition": "ein Gefühl oder Verständnis für etwas",
+      "target_definition": "a feeling or understanding of something",
+      "source_examples": [
+        "Ich habe ein Gefühl des Verlustes.",
+        "Er hat keinen Orientierungssinn."
+      ],
+      "target_examples": [
+        "I have a sense of loss.",
+        "He has no sense of direction."
+      ],
+      "synonyms": {
+        "source": [
+          "Gefühl",
+          "Eindruck",
+          "Ahnung"
+        ],
+        "target": [
+          "feeling",
+          "impression",
+          "notion"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Unsinn",
+          "Verwirrung"
+        ],
+        "target": [
+          "nonsense",
+          "confusion"
+        ]
+      },
+      "related_words": [
+        "sensible",
+        "sensitive",
+        "sensory"
+      ],
+      "frequency": 73637,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "tired_0718_02__de_en",
+      "word_id": "tired_0718",
+      "sense_id": "tired_0718_02",
+      "source_language": "de",
+      "target_language": "en",
+      "source_word": "überdrüssig",
+      "target_word": "tired",
+      "phonetic": "/yːbɐˈdʁʏsɪç/, /laɪt/",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Body & Health",
+      "source_definition": "etwas leid sein; das Interesse verloren haben",
+      "target_definition": "bored with something; having lost interest",
+      "source_examples": [
+        "Ich habe es satt, das gleiche Essen zu essen."
+      ],
+      "target_examples": [
+        "I'm tired of eating the same food."
+      ],
+      "synonyms": {
+        "source": [
+          "gelangweilt",
+          "satt"
+        ],
+        "target": [
+          "bored",
+          "fed up"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "interessiert",
+          "begeistert"
+        ],
+        "target": [
+          "interested",
+          "eager"
+        ]
+      },
+      "related_words": [
+        "tire",
+        "tiresome",
+        "tiring"
+      ],
+      "frequency": 60654,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "pain_0719_02__de_en",
+      "word_id": "pain_0719",
+      "sense_id": "pain_0719_02",
+      "source_language": "de",
+      "target_language": "en",
+      "source_word": "Kummer",
+      "target_word": "pain",
+      "phonetic": "/ˈkʊmɐ/, /laɪt/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Body & Health",
+      "source_definition": "seelisches oder emotionales Leiden",
+      "target_definition": "mental or emotional suffering",
+      "source_examples": [
+        "Der Schmerz, einen geliebten Menschen zu verlieren, ist hart."
+      ],
+      "target_examples": [
+        "The pain of losing a loved one is hard."
+      ],
+      "synonyms": {
+        "source": [
+          "Trauer",
+          "Leid"
+        ],
+        "target": [
+          "sorrow",
+          "grief"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Freude",
+          "Glück"
+        ],
+        "target": [
+          "joy",
+          "happiness"
+        ]
+      },
+      "related_words": [
+        "painful",
+        "painless",
+        "pained"
+      ],
+      "frequency": 60448,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "sleeping_1018_02__de_en",
+      "word_id": "sleeping_1018",
+      "sense_id": "sleeping_1018_02",
+      "source_language": "de",
+      "target_language": "en",
+      "source_word": "Schlaf-",
+      "target_word": "sleeping",
+      "phonetic": "/ˈʃlaːf-/",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Body & Health",
+      "source_definition": "zum Schlafen bestimmt oder verwendet",
+      "target_definition": "intended for or used for sleeping",
+      "source_examples": [
+        "Sie kaufte einen Schlafsack."
+      ],
+      "target_examples": [
+        "She bought a sleeping bag."
+      ],
+      "synonyms": {
+        "source": [
+          "Ruhe-",
+          "Nacht-"
+        ],
+        "target": [
+          "resting",
+          "night"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "wach",
+          "aktiv"
+        ],
+        "target": [
+          "waking",
+          "active"
+        ]
+      },
+      "related_words": [
+        "sleep",
+        "sleeper",
+        "sleepy"
+      ],
+      "frequency": 40063,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "arms_1101_02__de_en",
+      "word_id": "arms_1101",
+      "sense_id": "arms_1101_02",
+      "source_language": "de",
+      "target_language": "en",
+      "source_word": "Waffen",
+      "target_word": "arms",
+      "phonetic": "/ˈvafən/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Body & Health",
+      "source_definition": "Waffen, besonders Schusswaffen",
+      "target_definition": "weapons, especially firearms",
+      "source_examples": [
+        "Die Soldaten trugen Waffen.",
+        "Sie wurden mit illegalen Waffen gefunden."
+      ],
+      "target_examples": [
+        "The soldiers carried arms.",
+        "They were found with illegal arms."
+      ],
+      "synonyms": {
+        "source": [
+          "Waffen",
+          "Schusswaffen"
+        ],
+        "target": [
+          "weapons",
+          "firearms"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Frieden",
+          "Abrüstung"
+        ],
+        "target": [
+          "peace",
+          "disarmament"
+        ]
+      },
+      "related_words": [
+        "arm",
+        "armpit",
+        "weapon"
+      ],
+      "frequency": 35862,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "skin_1365_02__de_en",
+      "word_id": "skin_1365",
+      "sense_id": "skin_1365_02",
+      "source_language": "de",
+      "target_language": "en",
+      "source_word": "häuten",
+      "target_word": "skin",
+      "phonetic": "/ˈhɔʏtən/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Body & Health",
+      "source_definition": "die Haut von etwas entfernen",
+      "target_definition": "to remove the skin from something",
+      "source_examples": [
+        "Sie häutete das Kaninchen vor dem Kochen."
+      ],
+      "target_examples": [
+        "She skinned the rabbit before cooking."
+      ],
+      "synonyms": {
+        "source": [
+          "schälen",
+          "häuten"
+        ],
+        "target": [
+          "peel",
+          "flay"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "bedecken",
+          "einwickeln"
+        ],
+        "target": [
+          "cover",
+          "wrap"
+        ]
+      },
+      "related_words": [
+        "skinny",
+        "epidermis",
+        "leather"
+      ],
+      "frequency": 28459,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "blind_1374_02__de_en",
+      "word_id": "blind_1374",
+      "sense_id": "blind_1374_02",
+      "source_language": "de",
+      "target_language": "en",
+      "source_word": "Rollo",
+      "target_word": "blind",
+      "phonetic": "/ˈʁɔlo/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Body & Health",
+      "source_definition": "eine Fensterabdeckung, insbesondere ein Rollo",
+      "target_definition": "a window covering, especially a roller blind",
+      "source_examples": [
+        "Sie zog das Rollo herunter."
+      ],
+      "target_examples": [
+        "She pulled down the blind."
+      ],
+      "synonyms": {
+        "source": [
+          "Vorhang",
+          "Jalousie"
+        ],
+        "target": [
+          "curtain",
+          "shade"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Fenster",
+          "Öffnung"
+        ],
+        "target": [
+          "window",
+          "opening"
+        ]
+      },
+      "related_words": [
+        "blindfold",
+        "blinding",
+        "sight"
+      ],
+      "frequency": 28208,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "operation_1504_01__de_en",
+      "word_id": "operation_1504",
+      "sense_id": "operation_1504_01",
+      "source_language": "de",
+      "target_language": "en",
+      "source_word": "Operation",
+      "target_word": "operation",
+      "phonetic": "/opəʁaˈtsi̯oːn/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Body & Health",
+      "source_definition": "ein medizinischer Eingriff bei einem Patienten; die Art und Weise, wie etwas funktioniert",
+      "target_definition": "a medical procedure on a patient; the way something works",
+      "source_examples": [
+        "Sie hatte eine Operation am Knie.",
+        "Die Bedienung der Maschine ist einfach."
+      ],
+      "target_examples": [
+        "She had an operation on her knee.",
+        "The operation of the machine is simple."
+      ],
+      "synonyms": {
+        "source": [
+          "Eingriff",
+          "Verfahren"
+        ],
+        "target": [
+          "surgery",
+          "procedure"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Untätigkeit",
+          "Ruhe"
+        ],
+        "target": [
+          "inaction",
+          "idleness"
+        ]
+      },
+      "related_words": [
+        "operate",
+        "operational",
+        "surgery"
+      ],
+      "frequency": 24967,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

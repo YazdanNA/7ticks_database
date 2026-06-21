@@ -1,0 +1,123 @@
+{
+  "box_id": "box_000328",
+  "title": "Weather & Nature Part 2",
+  "language_pair": "de_fa",
+  "category": "by_topic",
+  "level": null,
+  "topic": "Weather & Nature",
+  "part_number": 2,
+  "card_count": 2,
+  "created_at": "2026-06-21T10:39:58.383920+00:00",
+  "cards": [
+    {
+      "card_id": "leaves_1403_01__de_fa",
+      "word_id": "leaves_1403",
+      "sense_id": "leaves_1403_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Blätter",
+      "target_word": "برگ‌ها",
+      "phonetic": "/ˈblɛtɐ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Weather & Nature",
+      "source_definition": "Plural von 'Blatt' – die flachen, grünen Teile einer Pflanze, die aus einem Stamm wachsen",
+      "target_definition": "جمع 'برگ' – بخش‌های صاف و سبز گیاه که از ساقه رشد می‌کنند",
+      "source_examples": [
+        "Im Herbst fallen die Blätter.",
+        "Der Baum hat grüne Blätter."
+      ],
+      "target_examples": [
+        "در پاییز برگ‌ها می‌ریزند.",
+        "درخت برگ‌های سبز دارد."
+      ],
+      "synonyms": {
+        "source": [
+          "Laub",
+          "Grün"
+        ],
+        "target": [
+          "شاخ و برگ",
+          "سبزه"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Äste",
+          "Wurzeln"
+        ],
+        "target": [
+          "شاخه‌ها",
+          "ریشه‌ها"
+        ]
+      },
+      "related_words": [
+        "leaf",
+        "leafy",
+        "leave"
+      ],
+      "frequency": 27406,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "leaves_1403_02__de_fa",
+      "word_id": "leaves_1403",
+      "sense_id": "leaves_1403_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "verlässt",
+      "target_word": "ترک می‌کند",
+      "phonetic": "/fɛɐ̯ˈlɛst/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Weather & Nature",
+      "source_definition": "dritte Person Singular von 'verlassen' – geht weg von",
+      "target_definition": "سوم شخص مفرد 'ترک کردن' – از جایی دور می‌شود",
+      "source_examples": [
+        "Sie verlässt das Haus um 8 Uhr zur Arbeit.",
+        "Der Zug fährt um 12 Uhr ab."
+      ],
+      "target_examples": [
+        "او ساعت ۸ برای کار خانه را ترک می‌کند.",
+        "قطار ظهر حرکت می‌کند."
+      ],
+      "synonyms": {
+        "source": [
+          "verlässt",
+          "geht"
+        ],
+        "target": [
+          "ترک می‌کند",
+          "می‌رود"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "kommt an",
+          "bleibt"
+        ],
+        "target": [
+          "می‌رسد",
+          "می‌ماند"
+        ]
+      },
+      "related_words": [
+        "leaf",
+        "leafy",
+        "leave"
+      ],
+      "frequency": 27406,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

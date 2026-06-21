@@ -1,0 +1,168 @@
+{
+  "box_id": "box_000640",
+  "title": "Colors & Shapes A2",
+  "language_pair": "de_fr",
+  "category": "by_topic_level",
+  "level": "A2",
+  "topic": "Colors & Shapes",
+  "part_number": 1,
+  "card_count": 3,
+  "created_at": "2026-06-21T10:39:58.697729+00:00",
+  "cards": [
+    {
+      "card_id": "white_0564_02__de_fr",
+      "word_id": "white_0564",
+      "sense_id": "white_0564_02",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Weiß",
+      "target_word": "blanc",
+      "phonetic": "/vaɪs/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Colors & Shapes",
+      "source_definition": "die Farbe Weiß",
+      "target_definition": "la couleur blanche",
+      "source_examples": [
+        "Ich bevorzuge Weiß gegenüber Schwarz."
+      ],
+      "target_examples": [
+        "Je préfère le blanc au noir."
+      ],
+      "synonyms": {
+        "source": [
+          "Weiße"
+        ],
+        "target": [
+          "blancheur"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Schwarz"
+        ],
+        "target": [
+          "noir"
+        ]
+      },
+      "related_words": [
+        "whiteness",
+        "whiten",
+        "whitewash"
+      ],
+      "frequency": 87357,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "red_0580_02__de_fr",
+      "word_id": "red_0580",
+      "sense_id": "red_0580_02",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Rot",
+      "target_word": "rouge",
+      "phonetic": "/ʁoːt/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Colors & Shapes",
+      "source_definition": "die Farbe Rot",
+      "target_definition": "la couleur rouge",
+      "source_examples": [
+        "Rot ist meine Lieblingsfarbe."
+      ],
+      "target_examples": [
+        "Le rouge est ma couleur préférée."
+      ],
+      "synonyms": {
+        "source": [
+          "Karmin"
+        ],
+        "target": [
+          "écarlate"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Grün",
+          "Blau"
+        ],
+        "target": [
+          "vert",
+          "bleu"
+        ]
+      },
+      "related_words": [
+        "reddish",
+        "redness",
+        "blood-red"
+      ],
+      "frequency": 84035,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "green_1003_02__de_fr",
+      "word_id": "green_1003",
+      "sense_id": "green_1003_02",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Grün",
+      "target_word": "vert",
+      "phonetic": "/ɡʁyːn/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Colors & Shapes",
+      "source_definition": "die Farbe Grün; auch eine Grasfläche",
+      "target_definition": "la couleur verte; aussi une zone d'herbe",
+      "source_examples": [
+        "Grün ist meine Lieblingsfarbe.",
+        "Sie saßen auf der Dorfwiese."
+      ],
+      "target_examples": [
+        "Le vert est ma couleur préférée.",
+        "Ils se sont assis sur le vert du village."
+      ],
+      "synonyms": {
+        "source": [
+          "Grünfläche",
+          "Rasen"
+        ],
+        "target": [
+          "pelouse",
+          "espace vert"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "braun",
+          "grau"
+        ],
+        "target": [
+          "marron",
+          "gris"
+        ]
+      },
+      "related_words": [
+        "greenery",
+        "greenish",
+        "greenhouse"
+      ],
+      "frequency": 40940,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

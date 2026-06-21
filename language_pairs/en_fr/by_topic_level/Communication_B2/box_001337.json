@@ -1,0 +1,121 @@
+{
+  "box_id": "box_001337",
+  "title": "Communication B2",
+  "language_pair": "en_fr",
+  "category": "by_topic_level",
+  "level": "B2",
+  "topic": "Communication",
+  "part_number": 1,
+  "card_count": 2,
+  "created_at": "2026-06-21T10:39:59.388916+00:00",
+  "cards": [
+    {
+      "card_id": "telling_0500_02__en_fr",
+      "word_id": "telling_0500",
+      "sense_id": "telling_0500_02",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "telling",
+      "target_word": "révélateur",
+      "phonetic": "/ˈtɛlɪŋ/",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "Communication",
+      "source_definition": "having a striking or revealing effect",
+      "target_definition": "ayant un effet frappant ou révélateur",
+      "source_examples": [
+        "The silence was telling.",
+        "Her reaction was very telling."
+      ],
+      "target_examples": [
+        "Le silence était révélateur.",
+        "Sa réaction était très significative."
+      ],
+      "synonyms": {
+        "source": [
+          "revealing",
+          "significant"
+        ],
+        "target": [
+          "révélateur",
+          "significatif"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "misleading",
+          "unrevealing"
+        ],
+        "target": [
+          "trompeur",
+          "peu révélateur"
+        ]
+      },
+      "related_words": [
+        "tell",
+        "told",
+        "tellingly"
+      ],
+      "frequency": 105128,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "bullshit_1391_02__en_fr",
+      "word_id": "bullshit_1391",
+      "sense_id": "bullshit_1391_02",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "bullshit",
+      "target_word": "dire des conneries",
+      "phonetic": "/ˈbʊlʃɪt/",
+      "part_of_speech": "verb (informal, offensive)",
+      "level": "B2",
+      "topic": "Communication",
+      "source_definition": "to talk nonsense or to deceive",
+      "target_definition": "dire des bêtises ou tromper",
+      "source_examples": [
+        "He's just bullshitting."
+      ],
+      "target_examples": [
+        "Il raconte juste des conneries."
+      ],
+      "synonyms": {
+        "source": [
+          "lie",
+          "fabricate"
+        ],
+        "target": [
+          "mentir",
+          "inventer"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "tell the truth",
+          "be honest"
+        ],
+        "target": [
+          "dire la vérité",
+          "être honnête"
+        ]
+      },
+      "related_words": [
+        "bull",
+        "nonsense",
+        "lie"
+      ],
+      "frequency": 27636,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

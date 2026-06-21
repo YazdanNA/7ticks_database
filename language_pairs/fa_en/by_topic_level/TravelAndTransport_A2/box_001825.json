@@ -1,0 +1,175 @@
+{
+  "box_id": "box_001825",
+  "title": "Travel & Transport A2",
+  "language_pair": "fa_en",
+  "category": "by_topic_level",
+  "level": "A2",
+  "topic": "Travel & Transport",
+  "part_number": 1,
+  "card_count": 3,
+  "created_at": "2026-06-21T10:39:59.895102+00:00",
+  "cards": [
+    {
+      "card_id": "ship_0726_02__fa_en",
+      "word_id": "ship_0726",
+      "sense_id": "ship_0726_02",
+      "source_language": "fa",
+      "target_language": "en",
+      "source_word": "فرستادن",
+      "target_word": "ship",
+      "phonetic": "/ferestɑdæn/, /hæml kærdæn/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Travel & Transport",
+      "source_definition": "ارسال یا حمل کالا با کشتی یا وسایل دیگر",
+      "target_definition": "to send or transport goods by ship or other means",
+      "source_examples": [
+        "ما محصولاتمان را به سراسر جهان ارسال می‌کنیم."
+      ],
+      "target_examples": [
+        "We ship our products worldwide."
+      ],
+      "synonyms": {
+        "source": [
+          "ارسال کردن",
+          "انتقال دادن"
+        ],
+        "target": [
+          "send",
+          "transport"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "دریافت کردن",
+          "نگه داشتن"
+        ],
+        "target": [
+          "receive",
+          "hold"
+        ]
+      },
+      "related_words": [
+        "shipment",
+        "shipping",
+        "shipwreck"
+      ],
+      "frequency": 59648,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "trip_0901_02__fa_en",
+      "word_id": "trip_0901",
+      "sense_id": "trip_0901_02",
+      "source_language": "fa",
+      "target_language": "en",
+      "source_word": "لغزیدن",
+      "target_word": "trip",
+      "phonetic": "/læɣzidæn/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Travel & Transport",
+      "source_definition": "پا به چیزی گیر کردن و تعادل را از دست دادن",
+      "target_definition": "to catch your foot on something and lose balance",
+      "source_examples": [
+        "روی یک سنگ لغزیدم."
+      ],
+      "target_examples": [
+        "I tripped over a stone."
+      ],
+      "synonyms": {
+        "source": [
+          "افتادن",
+          "لنگیدن"
+        ],
+        "target": [
+          "stumble",
+          "fall"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ایستادن",
+          "پابرجا"
+        ],
+        "target": [
+          "stand",
+          "steady"
+        ]
+      },
+      "related_words": [
+        "travel",
+        "journey",
+        "tour",
+        "trip up"
+      ],
+      "frequency": 46466,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "track_1263_02__fa_en",
+      "word_id": "track_1263",
+      "sense_id": "track_1263_02",
+      "source_language": "fa",
+      "target_language": "en",
+      "source_word": "ردیابی کردن",
+      "target_word": "track",
+      "phonetic": "/rædjɑbi kærdæn/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Travel & Transport",
+      "source_definition": "ردیابی کردن حرکت یا مسیر چیزی",
+      "target_definition": "to follow the movement or course of something",
+      "source_examples": [
+        "پلیس مجرم را ردیابی کرد.",
+        "ما هر ماه هزینه‌های خود را ردیابی می‌کنیم."
+      ],
+      "target_examples": [
+        "The police tracked the criminal.",
+        "We track our expenses every month."
+      ],
+      "synonyms": {
+        "source": [
+          "دنبال کردن",
+          "پیگیری"
+        ],
+        "target": [
+          "follow",
+          "trace"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "نادیده گرفتن",
+          "گم کردن"
+        ],
+        "target": [
+          "ignore",
+          "lose"
+        ]
+      },
+      "related_words": [
+        "tracker",
+        "tracking",
+        "trace"
+      ],
+      "frequency": 30900,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

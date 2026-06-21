@@ -1,0 +1,1594 @@
+{
+  "box_id": "box_000857",
+  "title": "Food & Drink A1",
+  "language_pair": "en_de",
+  "category": "by_topic_level",
+  "level": "A1",
+  "topic": "Food & Drink",
+  "part_number": 1,
+  "card_count": 29,
+  "created_at": "2026-06-21T10:39:58.910770+00:00",
+  "cards": [
+    {
+      "card_id": "eat_0363_01__en_de",
+      "word_id": "eat_0363",
+      "sense_id": "eat_0363_01",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "eat",
+      "target_word": "essen",
+      "phonetic": "/iːt/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "to take food into the mouth, chew, and swallow",
+      "target_definition": "Nahrung in den Mund nehmen, kauen und schlucken",
+      "source_examples": [
+        "I eat breakfast at 7 am.",
+        "She eats a lot of fruit."
+      ],
+      "target_examples": [
+        "Ich esse um 7 Uhr Frühstück.",
+        "Sie isst viel Obst."
+      ],
+      "synonyms": {
+        "source": [
+          "consume",
+          "dine"
+        ],
+        "target": [
+          "essen",
+          "verzehren"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "drink",
+          "fast"
+        ],
+        "target": [
+          "trinken",
+          "fasten"
+        ]
+      },
+      "related_words": [
+        "eating",
+        "ate",
+        "meal"
+      ],
+      "frequency": 157103,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "water_0375_01__en_de",
+      "word_id": "water_0375",
+      "sense_id": "water_0375_01",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "water",
+      "target_word": "Wasser",
+      "phonetic": "/ˈwɔːtər/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "a clear liquid that is essential for life",
+      "target_definition": "eine klare Flüssigkeit, die für das Leben unerlässlich ist",
+      "source_examples": [
+        "I drink water every day.",
+        "The water is cold."
+      ],
+      "target_examples": [
+        "Ich trinke jeden Tag Wasser.",
+        "Das Wasser ist kalt."
+      ],
+      "synonyms": {
+        "source": [
+          "liquid",
+          "H2O"
+        ],
+        "target": [
+          "Wasser",
+          "Flüssigkeit"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "fire",
+          "ice"
+        ],
+        "target": [
+          "Feuer",
+          "Eis"
+        ]
+      },
+      "related_words": [
+        "waterfall",
+        "drink",
+        "wet"
+      ],
+      "frequency": 148734,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "water_0375_02__en_de",
+      "word_id": "water_0375",
+      "sense_id": "water_0375_02",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "water",
+      "target_word": "gießen",
+      "phonetic": "/ˈwɔːtər/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "to give water to plants",
+      "target_definition": "Pflanzen mit Wasser versorgen",
+      "source_examples": [
+        "I water the plants every morning."
+      ],
+      "target_examples": [
+        "Ich gieße die Pflanzen jeden Morgen."
+      ],
+      "synonyms": {
+        "source": [
+          "irrigate",
+          "sprinkle"
+        ],
+        "target": [
+          "bewässern",
+          "besprengen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "dry",
+          "dehydrate"
+        ],
+        "target": [
+          "trocknen",
+          "dehydrieren"
+        ]
+      },
+      "related_words": [
+        "waterfall",
+        "drink",
+        "wet"
+      ],
+      "frequency": 148734,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "drink_0385_01__en_de",
+      "word_id": "drink_0385",
+      "sense_id": "drink_0385_01",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "drink",
+      "target_word": "trinken",
+      "phonetic": "/drɪŋk/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "to take liquid into the mouth and swallow",
+      "target_definition": "Flüssigkeit in den Mund nehmen und schlucken",
+      "source_examples": [
+        "I drink coffee every morning.",
+        "She drinks a lot of water."
+      ],
+      "target_examples": [
+        "Ich trinke jeden Morgen Kaffee.",
+        "Sie trinkt viel Wasser."
+      ],
+      "synonyms": {
+        "source": [
+          "sip",
+          "gulp"
+        ],
+        "target": [
+          "trinken",
+          "schlürfen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "eat",
+          "fast"
+        ],
+        "target": [
+          "essen",
+          "fasten"
+        ]
+      },
+      "related_words": [
+        "drinking",
+        "drank",
+        "drunk"
+      ],
+      "frequency": 145213,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "drink_0385_02__en_de",
+      "word_id": "drink_0385",
+      "sense_id": "drink_0385_02",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "drink",
+      "target_word": "Getränk",
+      "phonetic": "/drɪŋk/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "a liquid intended for drinking",
+      "target_definition": "eine zum Trinken bestimmte Flüssigkeit",
+      "source_examples": [
+        "Would you like a drink?"
+      ],
+      "target_examples": [
+        "Möchtest du etwas trinken?"
+      ],
+      "synonyms": {
+        "source": [
+          "beverage",
+          "sip"
+        ],
+        "target": [
+          "Getränk",
+          "Schluck"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "food",
+          "solid"
+        ],
+        "target": [
+          "Essen",
+          "fest"
+        ]
+      },
+      "related_words": [
+        "drinking",
+        "drank",
+        "drunk"
+      ],
+      "frequency": 145213,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "honey_0502_01__en_de",
+      "word_id": "honey_0502",
+      "sense_id": "honey_0502_01",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "honey",
+      "target_word": "Honig",
+      "phonetic": "/ˈhʌni/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "a sweet, sticky substance produced by bees from flower nectar",
+      "target_definition": "eine süße, klebrige Substanz, die von Bienen aus Blütennektar hergestellt wird",
+      "source_examples": [
+        "I like honey in my tea.",
+        "Honey is very sweet."
+      ],
+      "target_examples": [
+        "Ich mag Honig in meinem Tee.",
+        "Honig ist sehr süß."
+      ],
+      "synonyms": {
+        "source": [
+          "sweetener",
+          "nectar"
+        ],
+        "target": [
+          "Süßstoff",
+          "Nektar"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "vinegar",
+          "bitterness"
+        ],
+        "target": [
+          "Essig",
+          "Bitterkeit"
+        ]
+      },
+      "related_words": [
+        "honeybee",
+        "honeymoon",
+        "sweetener"
+      ],
+      "frequency": 104949,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "food_0530_01__en_de",
+      "word_id": "food_0530",
+      "sense_id": "food_0530_01",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "food",
+      "target_word": "Essen",
+      "phonetic": "/fuːd/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "substances that people or animals eat to stay alive and healthy",
+      "target_definition": "Substanzen, die Menschen oder Tiere essen, um zu leben und gesund zu bleiben",
+      "source_examples": [
+        "I love Italian food.",
+        "We need to buy food for the week."
+      ],
+      "target_examples": [
+        "Ich liebe italienisches Essen.",
+        "Wir müssen Essen für die Woche kaufen."
+      ],
+      "synonyms": {
+        "source": [
+          "nutrition",
+          "meals",
+          "sustenance"
+        ],
+        "target": [
+          "Nahrungsmittel",
+          "Mahlzeiten",
+          "Lebensmittel"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "drink",
+          "water",
+          "hunger"
+        ],
+        "target": [
+          "Getränk",
+          "Wasser",
+          "Hunger"
+        ]
+      },
+      "related_words": [
+        "foodie",
+        "foodstuff",
+        "diet"
+      ],
+      "frequency": 97884,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "dinner_0551_01__en_de",
+      "word_id": "dinner_0551",
+      "sense_id": "dinner_0551_01",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "dinner",
+      "target_word": "Abendessen",
+      "phonetic": "/ˈdɪnər/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "the main meal of the day, usually eaten in the evening",
+      "target_definition": "die Hauptmahlzeit des Tages, normalerweise abends gegessen",
+      "source_examples": [
+        "We have dinner at 7 pm.",
+        "What's for dinner tonight?"
+      ],
+      "target_examples": [
+        "Wir essen um 19 Uhr zu Abend.",
+        "Was gibt es heute zum Abendessen?"
+      ],
+      "synonyms": {
+        "source": [
+          "supper",
+          "evening meal"
+        ],
+        "target": [
+          "Abendessen",
+          "Abendbrot"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "breakfast",
+          "lunch"
+        ],
+        "target": [
+          "Frühstück",
+          "Mittagessen"
+        ]
+      },
+      "related_words": [
+        "dine",
+        "diner",
+        "dinnertime"
+      ],
+      "frequency": 91754,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "sweet_0630_01__en_de",
+      "word_id": "sweet_0630",
+      "sense_id": "sweet_0630_01",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "sweet",
+      "target_word": "süß",
+      "phonetic": "/swiːt/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "tasting like sugar; pleasant",
+      "target_definition": "wie Zucker schmeckend; angenehm",
+      "source_examples": [
+        "This cake is very sweet.",
+        "She has a sweet smile."
+      ],
+      "target_examples": [
+        "Dieser Kuchen ist sehr süß.",
+        "Sie hat ein süßes Lächeln."
+      ],
+      "synonyms": {
+        "source": [
+          "sugary",
+          "pleasant",
+          "kind"
+        ],
+        "target": [
+          "süß",
+          "lieb",
+          "freundlich"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "sour",
+          "bitter",
+          "harsh"
+        ],
+        "target": [
+          "sauer",
+          "bitter",
+          "hart"
+        ]
+      },
+      "related_words": [
+        "sweeten",
+        "sweetness",
+        "candy"
+      ],
+      "frequency": 74044,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "coffee_0650_01__en_de",
+      "word_id": "coffee_0650",
+      "sense_id": "coffee_0650_01",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "coffee",
+      "target_word": "Kaffee",
+      "phonetic": "/ˈkɒfi/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "a dark, hot drink made from roasted coffee beans",
+      "target_definition": "ein dunkles, heißes Getränk aus gerösteten Kaffeebohnen",
+      "source_examples": [
+        "I drink coffee every morning.",
+        "Can I have a cup of coffee?"
+      ],
+      "target_examples": [
+        "Ich trinke jeden Morgen Kaffee.",
+        "Kann ich eine Tasse Kaffee haben?"
+      ],
+      "synonyms": {
+        "source": [
+          "java",
+          "espresso",
+          "cappuccino"
+        ],
+        "target": [
+          "Kaffee",
+          "Mokka"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "tea",
+          "water"
+        ],
+        "target": [
+          "Tee",
+          "Wasser"
+        ]
+      },
+      "related_words": [
+        "coffee shop",
+        "coffee bean",
+        "caffeine"
+      ],
+      "frequency": 70440,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "lunch_0863_01__en_de",
+      "word_id": "lunch_0863",
+      "sense_id": "lunch_0863_01",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "lunch",
+      "target_word": "Mittagessen",
+      "phonetic": "/lʌntʃ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "a meal eaten in the middle of the day",
+      "target_definition": "eine Mahlzeit, die am Mittag gegessen wird",
+      "source_examples": [
+        "I eat lunch at 12 pm.",
+        "She had a sandwich for lunch."
+      ],
+      "target_examples": [
+        "Ich esse um 12 Uhr zu Mittag.",
+        "Sie aß ein Sandwich zum Mittagessen."
+      ],
+      "synonyms": {
+        "source": [
+          "luncheon",
+          "brunch"
+        ],
+        "target": [
+          "Mittag",
+          "Lunch"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "breakfast",
+          "dinner"
+        ],
+        "target": [
+          "Frühstück",
+          "Abendessen"
+        ]
+      },
+      "related_words": [
+        "lunchtime",
+        "luncheon",
+        "meal"
+      ],
+      "frequency": 48522,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "tea_0892_01__en_de",
+      "word_id": "tea_0892",
+      "sense_id": "tea_0892_01",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "tea",
+      "target_word": "Tee",
+      "phonetic": "/tiː/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "a hot drink made by pouring boiling water over dried leaves; the dried leaves used for this",
+      "target_definition": "ein heißes Getränk, das durch Übergießen von getrockneten Blättern mit kochendem Wasser zubereitet wird; die getrockneten Blätter dafür",
+      "source_examples": [
+        "I drink tea every morning.",
+        "Would you like some tea?"
+      ],
+      "target_examples": [
+        "Ich trinke jeden Morgen Tee.",
+        "Möchtest du etwas Tee?"
+      ],
+      "synonyms": {
+        "source": [
+          "brew",
+          "herbal tea"
+        ],
+        "target": [
+          "Tee",
+          "Kräutertee"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "coffee",
+          "juice"
+        ],
+        "target": [
+          "Kaffee",
+          "Saft"
+        ]
+      },
+      "related_words": [
+        "teabag",
+        "teacup",
+        "tea time"
+      ],
+      "frequency": 46848,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "wine_1009_01__en_de",
+      "word_id": "wine_1009",
+      "sense_id": "wine_1009_01",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "wine",
+      "target_word": "Wein",
+      "phonetic": "/waɪn/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "an alcoholic drink made from grapes",
+      "target_definition": "ein alkoholisches Getränk aus Trauben",
+      "source_examples": [
+        "Would you like a glass of wine?",
+        "This wine is from France."
+      ],
+      "target_examples": [
+        "Möchten Sie ein Glas Wein?",
+        "Dieser Wein kommt aus Frankreich."
+      ],
+      "synonyms": {
+        "source": [
+          "vino",
+          "grape drink"
+        ],
+        "target": [
+          "Wein",
+          "Rebsaft"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "water",
+          "juice"
+        ],
+        "target": [
+          "Wasser",
+          "Saft"
+        ]
+      },
+      "related_words": [
+        "wineyard",
+        "winery",
+        "vintage"
+      ],
+      "frequency": 40604,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "beer_1046_01__en_de",
+      "word_id": "beer_1046",
+      "sense_id": "beer_1046_01",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "beer",
+      "target_word": "Bier",
+      "phonetic": "/bɪər/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "an alcoholic drink made from malt and hops",
+      "target_definition": "ein alkoholisches Getränk aus Malz und Hopfen",
+      "source_examples": [
+        "Would you like a beer?",
+        "He ordered a glass of beer."
+      ],
+      "target_examples": [
+        "Möchtest du ein Bier?",
+        "Er bestellte ein Glas Bier."
+      ],
+      "synonyms": {
+        "source": [
+          "ale",
+          "brew"
+        ],
+        "target": [
+          "Bier",
+          "Brause"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "wine",
+          "water"
+        ],
+        "target": [
+          "Wein",
+          "Wasser"
+        ]
+      },
+      "related_words": [
+        "brewery",
+        "beer garden",
+        "ale"
+      ],
+      "frequency": 38613,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "eating_1056_01__en_de",
+      "word_id": "eating_1056",
+      "sense_id": "eating_1056_01",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "eating",
+      "target_word": "essend",
+      "phonetic": "/ˈiːtɪŋ/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "present participle of 'eat' – consuming food",
+      "target_definition": "Partizip Präsens von 'essen' – Nahrung zu sich nehmen",
+      "source_examples": [
+        "I am eating an apple.",
+        "She is eating dinner."
+      ],
+      "target_examples": [
+        "Ich esse einen Apfel.",
+        "Sie isst zu Abend."
+      ],
+      "synonyms": {
+        "source": [
+          "consuming",
+          "dining"
+        ],
+        "target": [
+          "essend",
+          "verzehrend"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "starving",
+          "fasting"
+        ],
+        "target": [
+          "hungernd",
+          "fastend"
+        ]
+      },
+      "related_words": [
+        "eat",
+        "eaten",
+        "meal"
+      ],
+      "frequency": 37867,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "drinking_1128_01__en_de",
+      "word_id": "drinking_1128",
+      "sense_id": "drinking_1128_01",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "drinking",
+      "target_word": "trinkend",
+      "phonetic": "/ˈdrɪŋkɪŋ/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "present participle of 'drink' – consuming liquid",
+      "target_definition": "Partizip Präsens von 'trinken' – Flüssigkeit zu sich nehmen",
+      "source_examples": [
+        "She is drinking water.",
+        "They are drinking coffee."
+      ],
+      "target_examples": [
+        "Sie trinkt Wasser.",
+        "Sie trinken Kaffee."
+      ],
+      "synonyms": {
+        "source": [
+          "sipping",
+          "swallowing"
+        ],
+        "target": [
+          "schlürfend",
+          "schluckend"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "eating",
+          "fasting"
+        ],
+        "target": [
+          "essend",
+          "fastend"
+        ]
+      },
+      "related_words": [
+        "drink",
+        "drunk",
+        "alcohol"
+      ],
+      "frequency": 34835,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "drinking_1128_02__en_de",
+      "word_id": "drinking_1128",
+      "sense_id": "drinking_1128_02",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "drinking",
+      "target_word": "Trinken",
+      "phonetic": "/ˈdrɪŋkɪŋ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "the act of consuming alcohol (often used in the context of alcoholism)",
+      "target_definition": "die Handlung des Alkoholkonsums (oft im Zusammenhang mit Alkoholismus verwendet)",
+      "source_examples": [
+        "Drinking can be harmful to health."
+      ],
+      "target_examples": [
+        "Trinken kann gesundheitsschädlich sein."
+      ],
+      "synonyms": {
+        "source": [
+          "alcohol consumption"
+        ],
+        "target": [
+          "Alkoholkonsum"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "sobriety"
+        ],
+        "target": [
+          "Nüchternheit"
+        ]
+      },
+      "related_words": [
+        "drink",
+        "drunk",
+        "alcohol"
+      ],
+      "frequency": 34835,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "taste_1217_01__en_de",
+      "word_id": "taste_1217",
+      "sense_id": "taste_1217_01",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "taste",
+      "target_word": "Geschmack",
+      "phonetic": "/teɪst/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "the sensation of flavor in the mouth; a small amount of food",
+      "target_definition": "das Geschmacksempfinden im Mund; eine kleine Menge Nahrung",
+      "source_examples": [
+        "This soup has a great taste.",
+        "I'll have a taste of your cake."
+      ],
+      "target_examples": [
+        "Diese Suppe hat einen tollen Geschmack.",
+        "Ich werde einen Bissen von deinem Kuchen probieren."
+      ],
+      "synonyms": {
+        "source": [
+          "flavor",
+          "bite"
+        ],
+        "target": [
+          "Geschmack",
+          "Bissen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "disgust",
+          "distaste"
+        ],
+        "target": [
+          "Ekel",
+          "Abneigung"
+        ]
+      },
+      "related_words": [
+        "tasty",
+        "tasteless",
+        "flavor"
+      ],
+      "frequency": 32114,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "taste_1217_02__en_de",
+      "word_id": "taste_1217",
+      "sense_id": "taste_1217_02",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "taste",
+      "target_word": "schmecken",
+      "phonetic": "/teɪst/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "to perceive or experience the flavor of food; to try a small amount",
+      "target_definition": "den Geschmack von Nahrung wahrnehmen oder erfahren; eine kleine Menge probieren",
+      "source_examples": [
+        "I tasted the soup.",
+        "This milk tastes sour."
+      ],
+      "target_examples": [
+        "Ich schmeckte die Suppe.",
+        "Diese Milch schmeckt sauer."
+      ],
+      "synonyms": {
+        "source": [
+          "sample",
+          "sip"
+        ],
+        "target": [
+          "probieren",
+          "kosten"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "dislike",
+          "refrain"
+        ],
+        "target": [
+          "nicht mögen",
+          "verzichten"
+        ]
+      },
+      "related_words": [
+        "tasty",
+        "tasteless",
+        "flavor"
+      ],
+      "frequency": 32114,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "helping_1231_02__en_de",
+      "word_id": "helping_1231",
+      "sense_id": "helping_1231_02",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "helping",
+      "target_word": "helfend",
+      "phonetic": "/ˈhelpɪŋ/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "present participle of 'help' – giving assistance",
+      "target_definition": "Partizip Präsens von 'helfen' – Hilfe leistend",
+      "source_examples": [
+        "They are helping the old man."
+      ],
+      "target_examples": [
+        "Sie helfen dem alten Mann."
+      ],
+      "synonyms": {
+        "source": [
+          "assisting",
+          "supporting"
+        ],
+        "target": [
+          "unterstützend",
+          "behilflich"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "hindering",
+          "obstructing"
+        ],
+        "target": [
+          "behindernd",
+          "blockierend"
+        ]
+      },
+      "related_words": [
+        "help",
+        "helper",
+        "portion"
+      ],
+      "frequency": 31754,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "breakfast_1256_01__en_de",
+      "word_id": "breakfast_1256",
+      "sense_id": "breakfast_1256_01",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "breakfast",
+      "target_word": "Frühstück",
+      "phonetic": "/ˈbrekfəst/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "the first meal of the day, eaten in the morning",
+      "target_definition": "die erste Mahlzeit des Tages, die morgens gegessen wird",
+      "source_examples": [
+        "I eat breakfast at 7 AM.",
+        "She had bread and butter for breakfast."
+      ],
+      "target_examples": [
+        "Ich frühstücke um 7 Uhr.",
+        "Sie aß zum Frühstück Brot mit Butter."
+      ],
+      "synonyms": {
+        "source": [
+          "morning meal"
+        ],
+        "target": [
+          "Frühstück"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "dinner",
+          "supper"
+        ],
+        "target": [
+          "Abendessen",
+          "Mittagessen"
+        ]
+      },
+      "related_words": [
+        "breakfast time",
+        "brunch"
+      ],
+      "frequency": 31116,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "fresh_1261_01__en_de",
+      "word_id": "fresh_1261",
+      "sense_id": "fresh_1261_01",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "fresh",
+      "target_word": "frisch",
+      "phonetic": "/freʃ/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "new; recently made or obtained; not old or stale",
+      "target_definition": "neu; kürzlich gemacht oder erhalten; nicht alt oder abgestanden",
+      "source_examples": [
+        "I bought fresh bread.",
+        "We need fresh air."
+      ],
+      "target_examples": [
+        "Ich habe frisches Brot gekauft.",
+        "Wir brauchen frische Luft."
+      ],
+      "synonyms": {
+        "source": [
+          "new",
+          "recent"
+        ],
+        "target": [
+          "frisch",
+          "neu"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "stale",
+          "old"
+        ],
+        "target": [
+          "alt",
+          "abgestanden"
+        ]
+      },
+      "related_words": [
+        "freshly",
+        "refresh",
+        "freshman"
+      ],
+      "frequency": 30978,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "fresh_1261_02__en_de",
+      "word_id": "fresh_1261",
+      "sense_id": "fresh_1261_02",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "fresh",
+      "target_word": "frisch",
+      "phonetic": "/freʃ/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "clean, cool, or refreshing",
+      "target_definition": "sauber, kühl oder erfrischend",
+      "source_examples": [
+        "The morning air is fresh."
+      ],
+      "target_examples": [
+        "Die Morgenluft ist frisch."
+      ],
+      "synonyms": {
+        "source": [
+          "cool",
+          "refreshing"
+        ],
+        "target": [
+          "kühl",
+          "erfrischend"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "stuffy",
+          "hot"
+        ],
+        "target": [
+          "stickig",
+          "heiß"
+        ]
+      },
+      "related_words": [
+        "freshly",
+        "refresh",
+        "freshman"
+      ],
+      "frequency": 30978,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "cook_1364_01__en_de",
+      "word_id": "cook_1364",
+      "sense_id": "cook_1364_01",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "cook",
+      "target_word": "kochen",
+      "phonetic": "/kʊk/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "to prepare food for eating by heating it",
+      "target_definition": "Lebensmittel zum Essen durch Erhitzen zubereiten",
+      "source_examples": [
+        "I cook dinner every evening."
+      ],
+      "target_examples": [
+        "Ich koche jeden Abend das Abendessen."
+      ],
+      "synonyms": {
+        "source": [
+          "prepare",
+          "bake"
+        ],
+        "target": [
+          "kochen",
+          "backen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "eat raw",
+          "undercook"
+        ],
+        "target": [
+          "roh essen",
+          "nicht garen"
+        ]
+      },
+      "related_words": [
+        "cooker",
+        "cooking",
+        "chef"
+      ],
+      "frequency": 28490,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "cook_1364_02__en_de",
+      "word_id": "cook_1364",
+      "sense_id": "cook_1364_02",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "cook",
+      "target_word": "Koch",
+      "phonetic": "/kʊk/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "a person who prepares food, especially professionally",
+      "target_definition": "eine Person, die Essen zubereitet, besonders beruflich",
+      "source_examples": [
+        "He is a great cook."
+      ],
+      "target_examples": [
+        "Er ist ein großartiger Koch."
+      ],
+      "synonyms": {
+        "source": [
+          "chef",
+          "cooker"
+        ],
+        "target": [
+          "Chefkoch",
+          "Koch"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "diner",
+          "customer"
+        ],
+        "target": [
+          "Gast",
+          "Kunde"
+        ]
+      },
+      "related_words": [
+        "cooker",
+        "cooking",
+        "chef"
+      ],
+      "frequency": 28490,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "cup_1397_01__en_de",
+      "word_id": "cup_1397",
+      "sense_id": "cup_1397_01",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "cup",
+      "target_word": "Tasse",
+      "phonetic": "/kʌp/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "a small container with a handle, used for drinking",
+      "target_definition": "ein kleiner Behälter mit Griff zum Trinken",
+      "source_examples": [
+        "I drink coffee from a cup."
+      ],
+      "target_examples": [
+        "Ich trinke Kaffee aus einer Tasse."
+      ],
+      "synonyms": {
+        "source": [
+          "mug",
+          "glass"
+        ],
+        "target": [
+          "Becher",
+          "Glas"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "bowl",
+          "plate"
+        ],
+        "target": [
+          "Schüssel",
+          "Teller"
+        ]
+      },
+      "related_words": [
+        "cupboard",
+        "coffee cup",
+        "teacup"
+      ],
+      "frequency": 27547,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "restaurant_1413_01__en_de",
+      "word_id": "restaurant_1413",
+      "sense_id": "restaurant_1413_01",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "restaurant",
+      "target_word": "Restaurant",
+      "phonetic": "/ˈrestrɒnt/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "a place where meals are served to customers",
+      "target_definition": "ein Ort, an dem Mahlzeiten serviert werden",
+      "source_examples": [
+        "We ate dinner at a nice restaurant.",
+        "The restaurant is famous for its pizza."
+      ],
+      "target_examples": [
+        "Wir aßen in einem schönen Restaurant zu Abend.",
+        "Das Restaurant ist berühmt für seine Pizza."
+      ],
+      "synonyms": {
+        "source": [
+          "café",
+          "eatery"
+        ],
+        "target": [
+          "Café",
+          "Gaststätte"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "home",
+          "street vendor"
+        ],
+        "target": [
+          "Zuhause",
+          "Straßenverkäufer"
+        ]
+      },
+      "related_words": [
+        "café",
+        "menu",
+        "dining"
+      ],
+      "frequency": 27228,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "milk_1438_01__en_de",
+      "word_id": "milk_1438",
+      "sense_id": "milk_1438_01",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "milk",
+      "target_word": "Milch",
+      "phonetic": "/mɪlk/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "a white liquid produced by female mammals, especially cows, used as food",
+      "target_definition": "eine weiße Flüssigkeit, die von weiblichen Säugetieren, besonders Kühen, produziert und als Nahrung verwendet wird",
+      "source_examples": [
+        "I drink milk every day.",
+        "She bought a carton of milk."
+      ],
+      "target_examples": [
+        "Ich trinke jeden Tag Milch.",
+        "Sie kaufte einen Karton Milch."
+      ],
+      "synonyms": {
+        "source": [
+          "dairy",
+          "lacteal"
+        ],
+        "target": [
+          "Milch",
+          "Kuhmilch"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "water",
+          "juice"
+        ],
+        "target": [
+          "Wasser",
+          "Saft"
+        ]
+      },
+      "related_words": [
+        "milky",
+        "dairy",
+        "cow"
+      ],
+      "frequency": 26678,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "oil_1543_01__en_de",
+      "word_id": "oil_1543",
+      "sense_id": "oil_1543_01",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "oil",
+      "target_word": "Öl",
+      "phonetic": "/ɔɪl/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Food & Drink",
+      "source_definition": "a thick liquid used for cooking, fuel, or lubrication",
+      "target_definition": "eine dicke Flüssigkeit zum Kochen, als Brennstoff oder zur Schmierung",
+      "source_examples": [
+        "Cook the vegetables in oil.",
+        "The car needs an oil change."
+      ],
+      "target_examples": [
+        "Kochen Sie das Gemüse in Öl.",
+        "Das Auto braucht einen Ölwechsel."
+      ],
+      "synonyms": {
+        "source": [
+          "fat",
+          "lubricant"
+        ],
+        "target": [
+          "Fett",
+          "Schmiermittel"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "water",
+          "dryness"
+        ],
+        "target": [
+          "Wasser",
+          "Trockenheit"
+        ]
+      },
+      "related_words": [
+        "oily",
+        "olive oil",
+        "petroleum"
+      ],
+      "frequency": 24139,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

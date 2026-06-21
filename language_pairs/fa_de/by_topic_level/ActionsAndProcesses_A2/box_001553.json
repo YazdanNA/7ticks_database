@@ -1,0 +1,2561 @@
+{
+  "box_id": "box_001553",
+  "title": "Actions & Processes A2",
+  "language_pair": "fa_de",
+  "category": "by_topic_level",
+  "level": "A2",
+  "topic": "Actions & Processes",
+  "part_number": 1,
+  "card_count": 47,
+  "created_at": "2026-06-21T10:39:59.618981+00:00",
+  "cards": [
+    {
+      "card_id": "stop_0150_02__fa_de",
+      "word_id": "stop_0150",
+      "sense_id": "stop_0150_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "ایست",
+      "target_word": "Halt",
+      "phonetic": "/ist/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "عمل توقف؛ محلی که توقف می‌کنید",
+      "target_definition": "eine Handlung des Anhaltens; ein Ort, an dem man anhält",
+      "source_examples": [
+        "ما در کافه توقف کردیم.",
+        "ایستگاه بعدی، ایستگاه راه‌آهن است."
+      ],
+      "target_examples": [
+        "Wir machten einen Halt im Café.",
+        "Die nächste Station ist der Bahnhof."
+      ],
+      "synonyms": {
+        "source": [
+          "توقف",
+          "ایستگاه",
+          "وقف"
+        ],
+        "target": [
+          "Halt",
+          "Pause",
+          "Station"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "شروع",
+          "ادامه"
+        ],
+        "target": [
+          "Start",
+          "Fortsetzung"
+        ]
+      },
+      "related_words": [
+        "stopping",
+        "stopover",
+        "halt",
+        "pause"
+      ],
+      "frequency": 450397,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "stand_0452_02__fa_de",
+      "word_id": "stand_0452",
+      "sense_id": "stand_0452_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "تحمل کردن",
+      "target_word": "aushalten",
+      "phonetic": "/tæhæmol kærdæn/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "تحمل یا پذیرش چیزی ناخوشایند",
+      "target_definition": "etwas Unangenehmes tolerieren oder akzeptieren",
+      "source_examples": [
+        "من سر و صدا را تحمل نمی‌کنم."
+      ],
+      "target_examples": [
+        "Ich kann den Lärm nicht ertragen."
+      ],
+      "synonyms": {
+        "source": [
+          "احتمال دادن",
+          "تاب آوردن"
+        ],
+        "target": [
+          "aushalten",
+          "erdulden"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "لذت بردن",
+          "خوش آمد گفتن"
+        ],
+        "target": [
+          "genießen",
+          "willkommen heißen"
+        ]
+      },
+      "related_words": [
+        "standing",
+        "stand up",
+        "stand by",
+        "standpoint"
+      ],
+      "frequency": 121869,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "stand_0452_03__fa_de",
+      "word_id": "stand_0452",
+      "sense_id": "stand_0452_03",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "غرفه",
+      "target_word": "Stand",
+      "phonetic": "/ɣorfe/, /pɑje/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "یک غرفه یا وسیله‌ی نگهداری اشیاء",
+      "target_definition": "ein Stand, eine Verkaufstheke oder ein Möbelstück zum Aufbewahren",
+      "source_examples": [
+        "او از یک غرفه خیابانی هات داگ خرید.",
+        "گلدان را روی پایه بگذار."
+      ],
+      "target_examples": [
+        "Er kaufte einen Hotdog an einem Straßenstand.",
+        "Stell die Vase auf den Ständer."
+      ],
+      "synonyms": {
+        "source": [
+          "غرفه",
+          "دکه"
+        ],
+        "target": [
+          "Stand",
+          "Bude"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "کف",
+          "زمین"
+        ],
+        "target": [
+          "Boden",
+          "Erde"
+        ]
+      },
+      "related_words": [
+        "standing",
+        "stand up",
+        "stand by",
+        "standpoint"
+      ],
+      "frequency": 121869,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "cut_0454_02__fa_de",
+      "word_id": "cut_0454",
+      "sense_id": "cut_0454_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "بریدگی",
+      "target_word": "Schnitt",
+      "phonetic": "/borideɡi/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "زخم یا شکاف ناشی از برش",
+      "target_definition": "eine Verletzung oder Öffnung, die durch Schneiden entstanden ist",
+      "source_examples": [
+        "او بریدگی عمیقی روی بازو دارد."
+      ],
+      "target_examples": [
+        "Er hat einen tiefen Schnitt am Arm."
+      ],
+      "synonyms": {
+        "source": [
+          "زخم",
+          "شکاف"
+        ],
+        "target": [
+          "Wunde",
+          "Riss"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بخیه",
+          "بهبودی"
+        ],
+        "target": [
+          "Naht",
+          "Heilung"
+        ]
+      },
+      "related_words": [
+        "cutting",
+        "cutter",
+        "cut up"
+      ],
+      "frequency": 121215,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "shot_0472_01__fa_de",
+      "word_id": "shot_0472",
+      "sense_id": "shot_0472_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "شلیک",
+      "target_word": "Schuss",
+      "phonetic": "/ʃelik/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "شلیک اسلحه؛ یک گلوله یا پرتابه",
+      "target_definition": "das Abfeuern einer Waffe; eine Kugel oder ein Geschoss",
+      "source_examples": [
+        "صدای شلیک گلوله شنیدیم.",
+        "شلیک به هدف خورد."
+      ],
+      "target_examples": [
+        "Wir hörten einen Schuss.",
+        "Der Schuss traf das Ziel."
+      ],
+      "synonyms": {
+        "source": [
+          "گلوله",
+          "تیراندازی"
+        ],
+        "target": [
+          "Schuss",
+          "Kugel"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "شلیک ناقص",
+          "خاموش"
+        ],
+        "target": [
+          "Versager",
+          "Fehlzündung"
+        ]
+      },
+      "related_words": [
+        "shoot",
+        "shotgun",
+        "snapshot"
+      ],
+      "frequency": 113597,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "hurry_0499_02__fa_de",
+      "word_id": "hurry_0499",
+      "sense_id": "hurry_0499_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "عجله",
+      "target_word": "Eile",
+      "phonetic": "/ædʒæle/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "وضعیت فوریت یا سرعت",
+      "target_definition": "eine Situation der Dringlichkeit oder Geschwindigkeit",
+      "source_examples": [
+        "عجله‌ای نیست.",
+        "من عجله دارم."
+      ],
+      "target_examples": [
+        "Es eilt nicht.",
+        "Ich habe es eilig."
+      ],
+      "synonyms": {
+        "source": [
+          "شتاب",
+          "تندی"
+        ],
+        "target": [
+          "Eile",
+          "Hast"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "آرامش",
+          "فراغت"
+        ],
+        "target": [
+          "Ruhe",
+          "Muße"
+        ]
+      },
+      "related_words": [
+        "hurried",
+        "hurriedly",
+        "hurry up"
+      ],
+      "frequency": 105446,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "save_0520_02__fa_de",
+      "word_id": "save_0520",
+      "sense_id": "save_0520_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "ذخیره کردن",
+      "target_word": "speichern",
+      "phonetic": "/zæxire kærdæn/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "ذخیره کردن داده‌ها روی کامپیوتر یا دستگاه دیگر",
+      "target_definition": "Daten auf einem Computer oder anderen Gerät speichern",
+      "source_examples": [
+        "فراموش نکن که سندت را ذخیره کنی.",
+        "فایل را روی دسکتاپ ذخیره کن."
+      ],
+      "target_examples": [
+        "Vergiss nicht, dein Dokument zu speichern.",
+        "Speichere die Datei auf dem Desktop."
+      ],
+      "synonyms": {
+        "source": [
+          "ذخیره",
+          "پشتیبان"
+        ],
+        "target": [
+          "speichern",
+          "sichern"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "حذف کردن",
+          "پاک کردن"
+        ],
+        "target": [
+          "löschen",
+          "entfernen"
+        ]
+      },
+      "related_words": [
+        "saver",
+        "saving",
+        "rescue"
+      ],
+      "frequency": 100595,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "lose_0547_02__fa_de",
+      "word_id": "lose_0547",
+      "sense_id": "lose_0547_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "باختن",
+      "target_word": "verlieren",
+      "phonetic": "/bɑxtæn/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "نبردن در یک بازی یا مسابقه",
+      "target_definition": "ein Spiel oder einen Wettbewerb nicht gewinnen",
+      "source_examples": [
+        "تیم ما مسابقه را باخت.",
+        "او از باختن متنفر است."
+      ],
+      "target_examples": [
+        "Unser Team hat das Spiel verloren.",
+        "Er hasst es zu verlieren."
+      ],
+      "synonyms": {
+        "source": [
+          "شکست خوردن",
+          "باختن"
+        ],
+        "target": [
+          "verlieren",
+          "unterliegen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "برنده شدن",
+          "پیروز شدن"
+        ],
+        "target": [
+          "gewinnen",
+          "siegen"
+        ]
+      },
+      "related_words": [
+        "loser",
+        "loss",
+        "lost"
+      ],
+      "frequency": 93066,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "running_0555_02__fa_de",
+      "word_id": "running_0555",
+      "sense_id": "running_0555_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "دویدن",
+      "target_word": "Laufen",
+      "phonetic": "/dævidæn/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "عمل یا ورزش دویدن",
+      "target_definition": "die Handlung oder der Sport des Laufens",
+      "source_examples": [
+        "دویدن برای سلامتی مفید است."
+      ],
+      "target_examples": [
+        "Laufen ist gut für die Gesundheit."
+      ],
+      "synonyms": {
+        "source": [
+          "آهسته دویدن",
+          "دوی سرعت"
+        ],
+        "target": [
+          "Joggen",
+          "Sprint"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "راه رفتن",
+          "بی‌تحرکی"
+        ],
+        "target": [
+          "Gehen",
+          "Untätigkeit"
+        ]
+      },
+      "related_words": [
+        "run",
+        "runner",
+        "runway"
+      ],
+      "frequency": 89284,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "shoot_0575_02__fa_de",
+      "word_id": "shoot_0575",
+      "sense_id": "shoot_0575_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "عکس گرفتن",
+      "target_word": "aufnehmen",
+      "phonetic": "/æks ɡereftæn/, /film ɡereftæn/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "عکس‌برداری یا فیلم‌برداری کردن",
+      "target_definition": "etwas fotografieren oder filmen",
+      "source_examples": [
+        "ما در حال فیلم‌برداری هستیم.",
+        "من چند عکس از منظره گرفتم."
+      ],
+      "target_examples": [
+        "Wir drehen ein Video.",
+        "Ich habe einige Bilder von der Landschaft aufgenommen."
+      ],
+      "synonyms": {
+        "source": [
+          "عکس گرفتن",
+          "فیلم گرفتن"
+        ],
+        "target": [
+          "fotografieren",
+          "filmen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "پاک کردن",
+          "حذف کردن"
+        ],
+        "target": [
+          "löschen",
+          "entfernen"
+        ]
+      },
+      "related_words": [
+        "shot",
+        "shooter",
+        "shooting"
+      ],
+      "frequency": 84975,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "shoot_0575_03__fa_de",
+      "word_id": "shoot_0575",
+      "sense_id": "shoot_0575_03",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "جوانه",
+      "target_word": "Trieb",
+      "phonetic": "/dʒævane/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "یک رشد جدید روی گیاه",
+      "target_definition": "ein neuer Trieb an einer Pflanze",
+      "source_examples": [
+        "گیاه جوانه‌های جدید دارد."
+      ],
+      "target_examples": [
+        "Die Pflanze hat neue Triebe."
+      ],
+      "synonyms": {
+        "source": [
+          "جوانه",
+          "غنچه"
+        ],
+        "target": [
+          "Spross",
+          "Knospe"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ریشه",
+          "پژمرده"
+        ],
+        "target": [
+          "Wurzel",
+          "welk"
+        ]
+      },
+      "related_words": [
+        "shot",
+        "shooter",
+        "shooting"
+      ],
+      "frequency": 84975,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "touch_0582_02__fa_de",
+      "word_id": "touch_0582",
+      "sense_id": "touch_0582_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "حس لامسه",
+      "target_word": "Tastsinn",
+      "phonetic": "/hes lɑmse/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "حسی که با آن چیزها را حس می‌کنی",
+      "target_definition": "der Sinn, mit dem man Dinge fühlt",
+      "source_examples": [
+        "لمس پارچه نرم است."
+      ],
+      "target_examples": [
+        "Die Berührung des Stoffes ist weich."
+      ],
+      "synonyms": {
+        "source": [
+          "احساس",
+          "تماس"
+        ],
+        "target": [
+          "Tastgefühl",
+          "Kontakt"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بینایی",
+          "شنوایی"
+        ],
+        "target": [
+          "Sehen",
+          "Hören"
+        ]
+      },
+      "related_words": [
+        "touchy",
+        "untouched",
+        "touching"
+      ],
+      "frequency": 83756,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "win_0600_02__fa_de",
+      "word_id": "win_0600",
+      "sense_id": "win_0600_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "پیروزی",
+      "target_word": "Sieg",
+      "phonetic": "/piruzi/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "یک پیروزی یا موفقیت",
+      "target_definition": "ein Sieg oder Erfolg",
+      "source_examples": [
+        "این یک پیروزی عالی بود.",
+        "ما پیروزی خود را جشن گرفتیم."
+      ],
+      "target_examples": [
+        "Das war ein großartiger Sieg.",
+        "Wir feierten unseren Sieg."
+      ],
+      "synonyms": {
+        "source": [
+          "پیروزی",
+          "موفقیت"
+        ],
+        "target": [
+          "Sieg",
+          "Erfolg"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "شکست",
+          "باخت"
+        ],
+        "target": [
+          "Niederlage",
+          "Verlust"
+        ]
+      },
+      "related_words": [
+        "winner",
+        "winning",
+        "victory"
+      ],
+      "frequency": 79112,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "lie_0624_02__fa_de",
+      "word_id": "lie_0624",
+      "sense_id": "lie_0624_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "دروغ گفتن",
+      "target_word": "lügen",
+      "phonetic": "/doruɣ ɡoftæn/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "چیزی گفتن که درست نیست",
+      "target_definition": "etwas sagen, das nicht wahr ist",
+      "source_examples": [
+        "او در مورد سنش دروغ گفت.",
+        "به من دروغ نگو."
+      ],
+      "target_examples": [
+        "Sie log über ihr Alter.",
+        "Lüg mich nicht an."
+      ],
+      "synonyms": {
+        "source": [
+          "دروغ گفتن",
+          "فریب دادن"
+        ],
+        "target": [
+          "lügen",
+          "täuschen",
+          "belügen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "راست گفتن",
+          "اعتراف کردن"
+        ],
+        "target": [
+          "die Wahrheit sagen",
+          "gestehen"
+        ]
+      },
+      "related_words": [
+        "liar",
+        "lying",
+        "truth"
+      ],
+      "frequency": 75492,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "fall_0662_02__fa_de",
+      "word_id": "fall_0662",
+      "sense_id": "fall_0662_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "پاییز",
+      "target_word": "Herbst",
+      "phonetic": "/pɑjiz/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "فصل بین تابستان و زمستان (آمریکا)",
+      "target_definition": "die Jahreszeit zwischen Sommer und Winter (US)",
+      "source_examples": [
+        "من رنگ‌های پاییز را دوست دارم.",
+        "پاییز فصل مورد علاقه من است."
+      ],
+      "target_examples": [
+        "Ich liebe die Farben des Herbstes.",
+        "Der Herbst ist meine Lieblingsjahreszeit."
+      ],
+      "synonyms": {
+        "source": [
+          "پاییز"
+        ],
+        "target": [
+          "Herbst"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بهار",
+          "تابستان"
+        ],
+        "target": [
+          "Frühling",
+          "Sommer"
+        ]
+      },
+      "related_words": [
+        "falling",
+        "fallen",
+        "drop"
+      ],
+      "frequency": 68611,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "chuckles_0680_01__fa_de",
+      "word_id": "chuckles_0680",
+      "sense_id": "chuckles_0680_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "پوزخند می‌زند",
+      "target_word": "kichert",
+      "phonetic": "/puzxænd mi zænæd/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "سوم شخص مفرد 'خنده آرام' – آرام یا ملایم خندیدن",
+      "target_definition": "dritte Person Singular von 'kichern' – leise oder sanft lachen",
+      "source_examples": [
+        "او به شوخی پوزخند می‌زند.",
+        "او اغلب هنگام خواندن پوزخند می‌زند."
+      ],
+      "target_examples": [
+        "Sie kichert über den Witz.",
+        "Er kichert oft, wenn er liest."
+      ],
+      "synonyms": {
+        "source": [
+          "پوزخند",
+          "خنده آرام"
+        ],
+        "target": [
+          "kichert",
+          "prustet"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "گریه می‌کند",
+          "ناله می‌کند"
+        ],
+        "target": [
+          "weint",
+          "schluchzt"
+        ]
+      },
+      "related_words": [
+        "chuckle",
+        "laugh",
+        "giggle"
+      ],
+      "frequency": 66058,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "moving_0703_02__fa_de",
+      "word_id": "moving_0703",
+      "sense_id": "moving_0703_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "تأثیرگذار",
+      "target_word": "bewegend",
+      "phonetic": "/tæ'sir gozɑr/, /ehsɑs bærɑnɡiz/",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "برانگیزاننده احساسات شدید، به ویژه غم یا همدردی",
+      "target_definition": "starke Emotionen hervorrufend, besonders Trauer oder Mitgefühl",
+      "source_examples": [
+        "فیلم احساس‌برانگیزی بود.",
+        "سخنرانی او بسیار تأثیرگذار بود."
+      ],
+      "target_examples": [
+        "Es war ein bewegender Film.",
+        "Seine Rede war sehr rührend."
+      ],
+      "synonyms": {
+        "source": [
+          "گیرا",
+          "دل‌نشین"
+        ],
+        "target": [
+          "rührend",
+          "ergreifend"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بی‌تأثیر",
+          "خسته‌کننده"
+        ],
+        "target": [
+          "unbewegend",
+          "langweilig"
+        ]
+      },
+      "related_words": [
+        "move",
+        "mover",
+        "movement"
+      ],
+      "frequency": 62517,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "act_0712_02__fa_de",
+      "word_id": "act_0712",
+      "sense_id": "act_0712_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "بازی کردن",
+      "target_word": "schauspielern",
+      "phonetic": "/bɑzi kærdæn/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "در یک نمایش یا فیلم بازی کردن",
+      "target_definition": "in einem Theaterstück oder Film auftreten",
+      "source_examples": [
+        "او در فیلم‌های زیادی بازی می‌کند.",
+        "او نقش هملت را بازی می‌کند."
+      ],
+      "target_examples": [
+        "Sie spielt in vielen Filmen mit.",
+        "Er spielt die Rolle des Hamlet."
+      ],
+      "synonyms": {
+        "source": [
+          "اجرا کردن",
+          "نقش بازی کردن"
+        ],
+        "target": [
+          "aufführen",
+          "spielen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "تماشا کردن",
+          "نگاه کردن"
+        ],
+        "target": [
+          "zusehen",
+          "beobachten"
+        ]
+      },
+      "related_words": [
+        "action",
+        "active",
+        "actor"
+      ],
+      "frequency": 61137,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "act_0712_03__fa_de",
+      "word_id": "act_0712",
+      "sense_id": "act_0712_03",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "عمل",
+      "target_word": "Handlung",
+      "phonetic": "/æmæl/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "کاری که انجام می‌شود؛ عمل",
+      "target_definition": "eine Tat; eine Handlung",
+      "source_examples": [
+        "کمک به دیگران کار نیکی است."
+      ],
+      "target_examples": [
+        "Anderen zu helfen ist eine gute Tat."
+      ],
+      "synonyms": {
+        "source": [
+          "کار",
+          "اقدام"
+        ],
+        "target": [
+          "Tat",
+          "Handlung"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بی‌عملی",
+          "انفعال"
+        ],
+        "target": [
+          "Untätigkeit",
+          "Passivität"
+        ]
+      },
+      "related_words": [
+        "action",
+        "active",
+        "actor"
+      ],
+      "frequency": 61137,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "pass_0721_03__fa_de",
+      "word_id": "pass_0721",
+      "sense_id": "pass_0721_03",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "گذرنامه",
+      "target_word": "Pass",
+      "phonetic": "/ɡozærnɑme/, /mojævæz/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "یک سند که اجازه دسترسی یا مجوز می‌دهد",
+      "target_definition": "ein Dokument, das Zugang oder Erlaubnis gewährt",
+      "source_examples": [
+        "برای ورود به ساختمان به یک کارت عبور نیاز دارید."
+      ],
+      "target_examples": [
+        "Sie benötigen einen Pass, um das Gebäude zu betreten."
+      ],
+      "synonyms": {
+        "source": [
+          "مجوز",
+          "بلیط"
+        ],
+        "target": [
+          "Genehmigung",
+          "Ticket"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "رد",
+          "ممانعت"
+        ],
+        "target": [
+          "Ablehnung",
+          "Verweigerung"
+        ]
+      },
+      "related_words": [
+        "passing",
+        "passage",
+        "passport"
+      ],
+      "frequency": 60412,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "finish_0748_02__fa_de",
+      "word_id": "finish_0748",
+      "sense_id": "finish_0748_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "پایان",
+      "target_word": "Ende",
+      "phonetic": "/pɑjɑn/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "پایان یا بخش آخر چیزی",
+      "target_definition": "das Ende oder der letzte Teil von etwas",
+      "source_examples": [
+        "پایان مسابقه هیجان‌انگیز بود."
+      ],
+      "target_examples": [
+        "Das Ende des Rennens war aufregend."
+      ],
+      "synonyms": {
+        "source": [
+          "پایان",
+          "نتیجه"
+        ],
+        "target": [
+          "Beendigung",
+          "Abschluss"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "شروع",
+          "آغاز"
+        ],
+        "target": [
+          "Anfang",
+          "Beginn"
+        ]
+      },
+      "related_words": [
+        "finished",
+        "finisher",
+        "finishing"
+      ],
+      "frequency": 57159,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "standing_0938_02__fa_de",
+      "word_id": "standing_0938",
+      "sense_id": "standing_0938_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "اعتبار",
+      "target_word": "Ansehen",
+      "phonetic": "/e'tebɑr/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "وضعیت یا شهرت؛ مدت",
+      "target_definition": "Status oder Ruf; Dauer",
+      "source_examples": [
+        "او فردی با اعتبار بالا در جامعه است."
+      ],
+      "target_examples": [
+        "Er ist eine Person von hohem Ansehen in der Gemeinde."
+      ],
+      "synonyms": {
+        "source": [
+          "جایگاه",
+          "موقعیت"
+        ],
+        "target": [
+          "Status",
+          "Rang"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "گمنامی",
+          "رسوایی"
+        ],
+        "target": [
+          "Unbekanntheit",
+          "Schande"
+        ]
+      },
+      "related_words": [
+        "stand",
+        "standing order",
+        "permanent",
+        "status"
+      ],
+      "frequency": 44678,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "quit_1026_01__fa_de",
+      "word_id": "quit_1026",
+      "sense_id": "quit_1026_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "ترک کردن",
+      "target_word": "aufhören",
+      "phonetic": "/tærk kærdæn/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "انجام کاری را متوقف کردن یا ترک شغل",
+      "target_definition": "aufhören, etwas zu tun, oder eine Arbeitsstelle verlassen",
+      "source_examples": [
+        "او کارش را ترک کرد.",
+        "من سیگار را ترک کردم."
+      ],
+      "target_examples": [
+        "Er kündigte seinen Job.",
+        "Ich habe mit dem Rauchen aufgehört."
+      ],
+      "synonyms": {
+        "source": [
+          "دست کشیدن",
+          "استعفا دادن"
+        ],
+        "target": [
+          "aufhören",
+          "kündigen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "شروع کردن",
+          "ادامه دادن"
+        ],
+        "target": [
+          "anfangen",
+          "fortsetzen"
+        ]
+      },
+      "related_words": [
+        "quitter",
+        "quitting",
+        "resign"
+      ],
+      "frequency": 39590,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "rid_1111_01__fa_de",
+      "word_id": "rid_1111",
+      "sense_id": "rid_1111_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "رهایی بخشیدن",
+      "target_word": "befreien",
+      "phonetic": "/ræhɑi bæxʃidæn/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "رهایی بخشیدن کسی یا چیزی از یک چیز ناخواسته (معمولاً در 'get rid of')",
+      "target_definition": "jemanden oder etwas von einer unerwünschten Sache befreien (normalerweise in 'get rid of')",
+      "source_examples": [
+        "باید از شر این مبلمان قدیمی خلاص شویم.",
+        "او خانه را از شر موش‌ها خلاص کرد."
+      ],
+      "target_examples": [
+        "Wir müssen diese alten Möbel loswerden.",
+        "Er befreite das Haus von Mäusen."
+      ],
+      "synonyms": {
+        "source": [
+          "آزاد کردن",
+          "پاک کردن"
+        ],
+        "target": [
+          "befreien",
+          "säubern"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "نگه داشتن",
+          "حفظ کردن"
+        ],
+        "target": [
+          "behalten",
+          "bewahren"
+        ]
+      },
+      "related_words": [
+        "rid of",
+        "riddance",
+        "free"
+      ],
+      "frequency": 35556,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "favor_1153_02__fa_de",
+      "word_id": "favor_1153",
+      "sense_id": "favor_1153_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "ترجیح دادن",
+      "target_word": "bevorzugen",
+      "phonetic": "/tærjiḥ dɑdæn/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "ترجیح دادن یا حمایت از کسی یا چیزی",
+      "target_definition": "jemanden oder etwas bevorzugen oder unterstützen",
+      "source_examples": [
+        "او رنگ آبی را ترجیح می‌دهد."
+      ],
+      "target_examples": [
+        "Sie bevorzugt die blaue Farbe."
+      ],
+      "synonyms": {
+        "source": [
+          "ترجیح دادن",
+          "حمایت کردن"
+        ],
+        "target": [
+          "bevorzugen",
+          "unterstützen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "مخالفت کردن",
+          "رد کردن"
+        ],
+        "target": [
+          "ablehnen",
+          "opponieren"
+        ]
+      },
+      "related_words": [
+        "favorable",
+        "favorite",
+        "kindness"
+      ],
+      "frequency": 33983,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "notice_1168_02__fa_de",
+      "word_id": "notice_1168",
+      "sense_id": "notice_1168_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "اطلاعیه",
+      "target_word": "Mitteilung",
+      "phonetic": "/etelɒie/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "یک اطلاعیه نوشته یا چاپ شده",
+      "target_definition": "eine schriftliche oder gedruckte Ankündigung",
+      "source_examples": [
+        "روی تخته یک اطلاعیه وجود دارد."
+      ],
+      "target_examples": [
+        "Es gibt einen Aushang am Brett."
+      ],
+      "synonyms": {
+        "source": [
+          "اعلامیه",
+          "پوستر"
+        ],
+        "target": [
+          "Ankündigung",
+          "Plakat"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "سکوت",
+          "محرمانه"
+        ],
+        "target": [
+          "Stille",
+          "Geheimhaltung"
+        ]
+      },
+      "related_words": [
+        "noticeable",
+        "notify",
+        "observe"
+      ],
+      "frequency": 33485,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "cross_1190_03__fa_de",
+      "word_id": "cross_1190",
+      "sense_id": "cross_1190_03",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "عصبانی",
+      "target_word": "verärgert",
+      "phonetic": "/æsæbɒni/",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "عصبانی یا ناراحت",
+      "target_definition": "wütend oder verärgert",
+      "source_examples": [
+        "او از من عصبانی بود."
+      ],
+      "target_examples": [
+        "Sie war sauer auf mich."
+      ],
+      "synonyms": {
+        "source": [
+          "خشمگین",
+          "آزرده"
+        ],
+        "target": [
+          "sauer",
+          "genervt"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "آرام",
+          "خوشحال"
+        ],
+        "target": [
+          "ruhig",
+          "erfreut"
+        ]
+      },
+      "related_words": [
+        "crossing",
+        "crossroad",
+        "angry"
+      ],
+      "frequency": 32890,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "admit_1210_01__fa_de",
+      "word_id": "admit_1210",
+      "sense_id": "admit_1210_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "اعتراف کردن",
+      "target_word": "zugeben",
+      "phonetic": "/e'tɛrɑf kærdæn/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "اعتراف کردن یا حقیقت را پذیرفتن؛ اجازه ورود دادن",
+      "target_definition": "gestehen oder die Wahrheit zugeben; Zutritt gewähren",
+      "source_examples": [
+        "او اشتباه خود را پذیرفت.",
+        "آنها او را در بیمارستان بستری کردند."
+      ],
+      "target_examples": [
+        "Sie gab ihren Fehler zu.",
+        "Sie nahmen ihn im Krankenhaus auf."
+      ],
+      "synonyms": {
+        "source": [
+          "اعتراف کردن",
+          "اقرار کردن"
+        ],
+        "target": [
+          "gestehen",
+          "anerkennen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "انکار کردن",
+          "رد کردن"
+        ],
+        "target": [
+          "leugnen",
+          "verweigern"
+        ]
+      },
+      "related_words": [
+        "admission",
+        "admittance",
+        "confess"
+      ],
+      "frequency": 32336,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "destroy_1211_01__fa_de",
+      "word_id": "destroy_1211",
+      "sense_id": "destroy_1211_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "تخریب کردن",
+      "target_word": "zerstören",
+      "phonetic": "/tæxrib kærdæn/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "به طور کامل خراب کردن یا نابود کردن",
+      "target_definition": "völlig ruinieren oder zerstören",
+      "source_examples": [
+        "زمین‌لرزه بسیاری از ساختمان‌ها را تخریب کرد.",
+        "او مدارک را نابود کرد."
+      ],
+      "target_examples": [
+        "Das Erdbeben zerstörte viele Gebäude.",
+        "Er zerstörte die Beweise."
+      ],
+      "synonyms": {
+        "source": [
+          "نابود کردن",
+          "ویران کردن"
+        ],
+        "target": [
+          "demolieren",
+          "vernichten"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ساختن",
+          "خلق کردن"
+        ],
+        "target": [
+          "bauen",
+          "erschaffen"
+        ]
+      },
+      "related_words": [
+        "destruction",
+        "destructive",
+        "ruin"
+      ],
+      "frequency": 32296,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "waste_1218_01__fa_de",
+      "word_id": "waste_1218",
+      "sense_id": "waste_1218_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "هدر دادن",
+      "target_word": "verschwenden",
+      "phonetic": "/hædær dɑdæn/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "استفاده یا خرج کردن چیزی بی‌دقت یا بی‌ارزش؛ استفاده مؤثر نکردن",
+      "target_definition": "etwas sorglos oder ohne Wert verwenden oder ausgeben; nicht effektiv nutzen",
+      "source_examples": [
+        "غذا را هدر نده.",
+        "او وقت خود را برای کارهای بی‌فایده تلف کرد."
+      ],
+      "target_examples": [
+        "Verschwende kein Essen.",
+        "Sie verschwendete ihre Zeit mit unnützen Aufgaben."
+      ],
+      "synonyms": {
+        "source": [
+          "تلف کردن",
+          "استفاده نادرست"
+        ],
+        "target": [
+          "verschwenden",
+          "missbrauchen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ذخیره کردن",
+          "نگهداری"
+        ],
+        "target": [
+          "sparen",
+          "bewahren"
+        ]
+      },
+      "related_words": [
+        "wasteful",
+        "wasted",
+        "garbage"
+      ],
+      "frequency": 32106,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "waste_1218_02__fa_de",
+      "word_id": "waste_1218",
+      "sense_id": "waste_1218_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "زباله",
+      "target_word": "Abfall",
+      "phonetic": "/zɑbɑle/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "مواد یا مواد ناخواسته؛ زباله",
+      "target_definition": "unerwünschte Materialien oder Substanzen; Abfall",
+      "source_examples": [
+        "کارخانه زباله زیادی تولید می‌کند."
+      ],
+      "target_examples": [
+        "Die Fabrik produziert viel Abfall."
+      ],
+      "synonyms": {
+        "source": [
+          "زباله",
+          "پسماند"
+        ],
+        "target": [
+          "Müll",
+          "Abfall"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "منبع",
+          "محصول"
+        ],
+        "target": [
+          "Ressource",
+          "Produkt"
+        ]
+      },
+      "related_words": [
+        "wasteful",
+        "wasted",
+        "garbage"
+      ],
+      "frequency": 32106,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "battle_1226_01__fa_de",
+      "word_id": "battle_1226",
+      "sense_id": "battle_1226_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "نبرد",
+      "target_word": "Schlacht",
+      "phonetic": "/næbærd/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "یک نبرد خشونت‌آمیز بین نیروهای مسلح؛ یک کشمکش یا مسابقه",
+      "target_definition": "ein gewaltsamer Kampf zwischen bewaffneten Streitkräften; ein Kampf oder Wettkampf",
+      "source_examples": [
+        "نبرد روزها به طول انجامید.",
+        "او با سرطان مبارزه کرد."
+      ],
+      "target_examples": [
+        "Die Schlacht dauerte Tage.",
+        "Er kämpfte einen Kampf gegen Krebs."
+      ],
+      "synonyms": {
+        "source": [
+          "جنگ",
+          "مبارزه"
+        ],
+        "target": [
+          "Kampf",
+          "Konflikt"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "صلح",
+          "آتش‌بس"
+        ],
+        "target": [
+          "Frieden",
+          "Waffenstillstand"
+        ]
+      },
+      "related_words": [
+        "battleground",
+        "warrior",
+        "conflict"
+      ],
+      "frequency": 31795,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "battle_1226_02__fa_de",
+      "word_id": "battle_1226",
+      "sense_id": "battle_1226_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "مبارزه کردن",
+      "target_word": "kämpfen",
+      "phonetic": "/mobɑreze kærdæn/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "جنگیدن یا مبارزه کردن علیه",
+      "target_definition": "gegen kämpfen oder sich bemühen",
+      "source_examples": [
+        "او با باد مبارزه کرد."
+      ],
+      "target_examples": [
+        "Sie kämpfte gegen den Wind."
+      ],
+      "synonyms": {
+        "source": [
+          "جنگیدن",
+          "کشتی گرفتن"
+        ],
+        "target": [
+          "kämpfen",
+          "ringen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "تسلیم شدن",
+          "کنار کشیدن"
+        ],
+        "target": [
+          "aufgeben",
+          "nachgeben"
+        ]
+      },
+      "related_words": [
+        "battleground",
+        "warrior",
+        "conflict"
+      ],
+      "frequency": 31795,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "keeping_1238_01__fa_de",
+      "word_id": "keeping_1238",
+      "sense_id": "keeping_1238_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "نگهداری",
+      "target_word": "Aufbewahrung",
+      "phonetic": "/negæhdɑri/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "عمل نگه داشتن یا حفظ کردن؛ توافق یا هماهنگی (در 'in keeping with')",
+      "target_definition": "die Handlung des Haltens oder Behaltens; Übereinstimmung oder Harmonie (in 'in keeping with')",
+      "source_examples": [
+        "او مسئول نگهداری سوابق است.",
+        "تزیینات با تم هماهنگ است."
+      ],
+      "target_examples": [
+        "Er ist für die Aufbewahrung der Aufzeichnungen verantwortlich.",
+        "Die Dekorationen entsprechen dem Thema."
+      ],
+      "synonyms": {
+        "source": [
+          "حفظ",
+          "نگهداری"
+        ],
+        "target": [
+          "Erhaltung",
+          "Bewahrung"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بی‌توجهی",
+          "دور انداختن"
+        ],
+        "target": [
+          "Vernachlässigung",
+          "Entsorgung"
+        ]
+      },
+      "related_words": [
+        "keep",
+        "keeper",
+        "preserve"
+      ],
+      "frequency": 31636,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "treat_1248_01__fa_de",
+      "word_id": "treat_1248",
+      "sense_id": "treat_1248_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "رفتار کردن",
+      "target_word": "behandeln",
+      "phonetic": "/ræftɑr kærdæn/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "با کسی به روش خاصی رفتار کردن؛ مراقبت پزشکی دادن",
+      "target_definition": "sich gegenüber jemandem auf eine bestimmte Weise verhalten; medizinisch behandeln",
+      "source_examples": [
+        "او با او با احترام رفتار می‌کند.",
+        "دکتر بیمار را معالجه کرد."
+      ],
+      "target_examples": [
+        "Sie behandelt ihn mit Respekt.",
+        "Der Arzt behandelte den Patienten."
+      ],
+      "synonyms": {
+        "source": [
+          "رسیدگی کردن",
+          "مداوا کردن"
+        ],
+        "target": [
+          "behandeln",
+          "versorgen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "غفلت کردن",
+          "نادیده گرفتن"
+        ],
+        "target": [
+          "vernachlässigen",
+          "ignorieren"
+        ]
+      },
+      "related_words": [
+        "treatment",
+        "treatable",
+        "pleasure"
+      ],
+      "frequency": 31412,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "treat_1248_02__fa_de",
+      "word_id": "treat_1248",
+      "sense_id": "treat_1248_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "خوراکی خوشمزه",
+      "target_word": "Leckerbissen",
+      "phonetic": "/xorɑki xeʃmæze/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "چیزی خاص و لذت‌بخش، به ویژه غذا یا فعالیت",
+      "target_definition": "etwas Besonderes und Angenehmes, besonders Essen oder eine Aktivität",
+      "source_examples": [
+        "برای بچه‌ها خوراکی خریدم.",
+        "دیدن شما لذت واقعی است."
+      ],
+      "target_examples": [
+        "Ich kaufte eine Leckerei für die Kinder.",
+        "Es ist eine echte Freude, dich zu sehen."
+      ],
+      "synonyms": {
+        "source": [
+          "لذت",
+          "سرگرمی"
+        ],
+        "target": [
+          "Vergnügen",
+          "Genuss"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "کار طاقت‌فرسا",
+          "ناامیدی"
+        ],
+        "target": [
+          "Pflicht",
+          "Enttäuschung"
+        ]
+      },
+      "related_words": [
+        "treatment",
+        "treatable",
+        "pleasure"
+      ],
+      "frequency": 31412,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "burn_1249_02__fa_de",
+      "word_id": "burn_1249",
+      "sense_id": "burn_1249_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "سوختگی",
+      "target_word": "Verbrennung",
+      "phonetic": "/suxtegi/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "آسیب ناشی از آتش یا گرما",
+      "target_definition": "eine Verletzung durch Feuer oder Hitze",
+      "source_examples": [
+        "او سوختگی شدیدی متحمل شد."
+      ],
+      "target_examples": [
+        "Sie erlitt schwere Verbrennungen."
+      ],
+      "synonyms": {
+        "source": [
+          "سوختگی",
+          "آفتاب‌سوختگی"
+        ],
+        "target": [
+          "Verbrennung",
+          "Brandwunde"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بهبود",
+          "خنکی"
+        ],
+        "target": [
+          "Heilung",
+          "Kälte"
+        ]
+      },
+      "related_words": [
+        "burning",
+        "burnt",
+        "scorch"
+      ],
+      "frequency": 31405,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "hiding_1251_02__fa_de",
+      "word_id": "hiding_1251",
+      "sense_id": "hiding_1251_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "پنهان‌کاری",
+      "target_word": "Versteck",
+      "phonetic": "/pænhɑnkɑri/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "عمل پنهان کردن یا پنهان بودن",
+      "target_definition": "die Handlung des Versteckens oder Verstecktseins",
+      "source_examples": [
+        "گربه در پنهان‌گاه است."
+      ],
+      "target_examples": [
+        "Die Katze ist im Versteck."
+      ],
+      "synonyms": {
+        "source": [
+          "مخفی‌گاه",
+          "پناه"
+        ],
+        "target": [
+          "Versteck",
+          "Tarnung"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "آشکار شدن",
+          "کشف"
+        ],
+        "target": [
+          "Entdeckung",
+          "Offenlegung"
+        ]
+      },
+      "related_words": [
+        "hide",
+        "hidden",
+        "conceal"
+      ],
+      "frequency": 31325,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "build_1279_02__fa_de",
+      "word_id": "build_1279",
+      "sense_id": "build_1279_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "ساختار بدن",
+      "target_word": "Körperbau",
+      "phonetic": "/sɑxtɑre bædæn/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "ساختار فیزیکی یا شکل یک شخص یا حیوان",
+      "target_definition": "die körperliche Struktur oder Form einer Person oder eines Tieres",
+      "source_examples": [
+        "او ساختار بدنی قوی دارد."
+      ],
+      "target_examples": [
+        "Er hat einen kräftigen Körperbau."
+      ],
+      "synonyms": {
+        "source": [
+          "فیزیک بدنی",
+          "قواره"
+        ],
+        "target": [
+          "Körperbau",
+          "Gestalt"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "لاغر",
+          "ضعیف"
+        ],
+        "target": [
+          "schlank",
+          "gebrechlich"
+        ]
+      },
+      "related_words": [
+        "builder",
+        "building",
+        "construction"
+      ],
+      "frequency": 30439,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "raise_1298_02__fa_de",
+      "word_id": "raise_1298",
+      "sense_id": "raise_1298_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "افزایش حقوق",
+      "target_word": "Gehaltserhöhung",
+      "phonetic": "/æfzɑjeʃ hojuɣ/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "افزایش حقوق یا دستمزد",
+      "target_definition": "eine Gehaltserhöhung",
+      "source_examples": [
+        "او درخواست افزایش حقوق کرد.",
+        "او ۵ درصد افزایش حقوق گرفت."
+      ],
+      "target_examples": [
+        "Er bat um eine Gehaltserhöhung.",
+        "Sie bekam eine Gehaltserhöhung von 5%."
+      ],
+      "synonyms": {
+        "source": [
+          "افزایش",
+          "ترفیع"
+        ],
+        "target": [
+          "Erhöhung",
+          "Gehaltszuwachs"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "کاهش",
+          "تخفیف"
+        ],
+        "target": [
+          "Kürzung",
+          "Reduzierung"
+        ]
+      },
+      "related_words": [
+        "raised",
+        "raising",
+        "increase"
+      ],
+      "frequency": 30022,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "ringing_1352_02__fa_de",
+      "word_id": "ringing_1352",
+      "sense_id": "ringing_1352_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "زنگ",
+      "target_word": "Klingeln",
+      "phonetic": "/zæng/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "صدایی مانند زنگ یا صدای زیر ممتد",
+      "target_definition": "ein Glockenton oder ein kontinuierlicher hoher Ton",
+      "source_examples": [
+        "صدای زنگ شروع را اعلام کرد."
+      ],
+      "target_examples": [
+        "Das Läuten der Glocke kündigte den Beginn an."
+      ],
+      "synonyms": {
+        "source": [
+          "ناقوس",
+          "صدای زنگ"
+        ],
+        "target": [
+          "Geläut",
+          "Schall"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "سکوت"
+        ],
+        "target": [
+          "Stille"
+        ]
+      },
+      "related_words": [
+        "ring",
+        "phone",
+        "bell"
+      ],
+      "frequency": 28695,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "hanging_1427_02__fa_de",
+      "word_id": "hanging_1427",
+      "sense_id": "hanging_1427_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "پرده",
+      "target_word": "Hängevorhang",
+      "phonetic": "/pærde/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "چیزی که آویزان است (مانند پرده یا تزئین)",
+      "target_definition": "etwas, das herunterhängt (wie Vorhänge oder eine Dekoration)",
+      "source_examples": [
+        "پرده‌های دیوار زیبا هستند."
+      ],
+      "target_examples": [
+        "Die Wandbehänge sind wunderschön."
+      ],
+      "synonyms": {
+        "source": [
+          "پرده",
+          "پارچه"
+        ],
+        "target": [
+          "Vorhänge",
+          "Gardinen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "کف",
+          "زمین"
+        ],
+        "target": [
+          "Boden",
+          "Boden"
+        ]
+      },
+      "related_words": [
+        "hang",
+        "suspension",
+        "dangle"
+      ],
+      "frequency": 26874,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "gotten_1441_01__fa_de",
+      "word_id": "gotten_1441",
+      "sense_id": "gotten_1441_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "به دست آورده",
+      "target_word": "bekommen",
+      "phonetic": "/be dæst ɑvorde/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "اسم مفعول 'گرفتن' (در انگلیسی آمریکایی) – به دست آورده، دریافت کرده یا شده",
+      "target_definition": "Partizip Perfekt von 'bekommen' (im amerikanischen Englisch) – erhalten, bekommen oder geworden",
+      "source_examples": [
+        "او یک شغل جدید به دست آورده است.",
+        "او خیلی بهتر شده است."
+      ],
+      "target_examples": [
+        "Sie hat einen neuen Job bekommen.",
+        "Er ist viel besser geworden."
+      ],
+      "synonyms": {
+        "source": [
+          "دریافت کرده",
+          "شده"
+        ],
+        "target": [
+          "bekommen",
+          "geworden"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "از دست داده",
+          "داده"
+        ],
+        "target": [
+          "verloren",
+          "gegeben"
+        ]
+      },
+      "related_words": [
+        "get",
+        "got",
+        "obtain"
+      ],
+      "frequency": 26623,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "murdered_1450_01__fa_de",
+      "word_id": "murdered_1450",
+      "sense_id": "murdered_1450_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "قتل شد (گذشته)",
+      "target_word": "ermordete",
+      "phonetic": "/ɣætl ʃod/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "گذشتهٔ 'قتل کردن' – کسی را عمداً کشت",
+      "target_definition": "Vergangenheit von 'ermorden' – jemanden absichtlich getötet",
+      "source_examples": [
+        "او توسط یک قاتل ناشناس به قتل رسید.",
+        "قربانی به قتل رسید."
+      ],
+      "target_examples": [
+        "Er wurde von einem unbekannten Mörder ermordet.",
+        "Das Opfer wurde kaltblütig ermordet."
+      ],
+      "synonyms": {
+        "source": [
+          "به قتل رسید",
+          "کشته شد"
+        ],
+        "target": [
+          "ermordet",
+          "getötet"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "نجات یافت",
+          "آزاد شد"
+        ],
+        "target": [
+          "gerettet",
+          "befreit"
+        ]
+      },
+      "related_words": [
+        "murder",
+        "killer",
+        "victim"
+      ],
+      "frequency": 26251,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "trick_1510_02__fa_de",
+      "word_id": "trick_1510",
+      "sense_id": "trick_1510_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "فریب دادن",
+      "target_word": "austricksen",
+      "phonetic": "/ferib dɑdæn/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "فریب دادن یا گول زدن کسی",
+      "target_definition": "jemanden täuschen oder hereinlegen",
+      "source_examples": [
+        "او مرا فریب داد تا به او پول بدهم."
+      ],
+      "target_examples": [
+        "Er hat mich dazu gebracht, ihm Geld zu geben."
+      ],
+      "synonyms": {
+        "source": [
+          "فریب دادن",
+          "کلاه گذاشتن"
+        ],
+        "target": [
+          "täuschen",
+          "betrügen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "آگاه کردن",
+          "اطلاع دادن"
+        ],
+        "target": [
+          "aufklären",
+          "informieren"
+        ]
+      },
+      "related_words": [
+        "tricky",
+        "trickster",
+        "deceive"
+      ],
+      "frequency": 24795,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "remain_1529_01__fa_de",
+      "word_id": "remain_1529",
+      "sense_id": "remain_1529_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "ماندن",
+      "target_word": "bleiben",
+      "phonetic": "/mɑndæn/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "در همان مکان ماندن؛ ادامه دادن به بودن",
+      "target_definition": "am gleichen Ort bleiben; weiterhin sein",
+      "source_examples": [
+        "ما تمام روز در خانه ماندیم.",
+        "مشکل همچنان حل نشده باقی می‌ماند."
+      ],
+      "target_examples": [
+        "Wir blieben den ganzen Tag zu Hause.",
+        "Das Problem bleibt ungelöst."
+      ],
+      "synonyms": {
+        "source": [
+          "باقی ماندن",
+          "ماندن"
+        ],
+        "target": [
+          "bleiben",
+          "verharren"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ترک کردن",
+          "تغییر کردن"
+        ],
+        "target": [
+          "verlassen",
+          "ändern"
+        ]
+      },
+      "related_words": [
+        "remaining",
+        "remains",
+        "stay"
+      ],
+      "frequency": 24501,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "recognize_1546_01__fa_de",
+      "word_id": "recognize_1546",
+      "sense_id": "recognize_1546_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "تشخیص دادن",
+      "target_word": "erkennen",
+      "phonetic": "/tæʃxis dɑdæn/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Actions & Processes",
+      "source_definition": "تشخیص دادن کسی به دلیل دیدن قبلی",
+      "target_definition": "wissen, wer jemand ist, weil man ihn schon einmal gesehen hat",
+      "source_examples": [
+        "من او را فوراً تشخیص دادم.",
+        "او من را تشخیص نداد."
+      ],
+      "target_examples": [
+        "Ich erkannte ihn sofort.",
+        "Sie erkannte mich nicht."
+      ],
+      "synonyms": {
+        "source": [
+          "شناسایی کردن",
+          "بازشناختن"
+        ],
+        "target": [
+          "identifizieren",
+          "wiedererkennen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "فراموش کردن",
+          "اشتباه گرفتن"
+        ],
+        "target": [
+          "vergessen",
+          "verwechseln"
+        ]
+      },
+      "related_words": [
+        "recognition",
+        "recognizable",
+        "identify"
+      ],
+      "frequency": 24068,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

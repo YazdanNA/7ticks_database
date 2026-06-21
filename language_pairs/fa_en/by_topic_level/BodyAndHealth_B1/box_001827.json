@@ -1,0 +1,280 @@
+{
+  "box_id": "box_001827",
+  "title": "Body & Health B1",
+  "language_pair": "fa_en",
+  "category": "by_topic_level",
+  "level": "B1",
+  "topic": "Body & Health",
+  "part_number": 1,
+  "card_count": 5,
+  "created_at": "2026-06-21T10:39:59.896462+00:00",
+  "cards": [
+    {
+      "card_id": "mouth_0746_02__fa_en",
+      "word_id": "mouth_0746",
+      "sense_id": "mouth_0746_02",
+      "source_language": "fa",
+      "target_language": "en",
+      "source_word": "بدون صدا با لب‌ها گفتن",
+      "target_word": "mouth",
+      "phonetic": "/bedune sedɑ bɑ læb hɑ ɡoftæn/",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Body & Health",
+      "source_definition": "لب‌ها را حرکت دادن انگار که حرف می‌زنی، بدون صدا",
+      "target_definition": "to move your lips as if speaking, without making sound",
+      "source_examples": [
+        "او با لب‌ها 'دوستت دارم' را بدون صدا گفت."
+      ],
+      "target_examples": [
+        "She mouthed the words 'I love you'."
+      ],
+      "synonyms": {
+        "source": [
+          "زیر لب گفتن",
+          "نجوا کردن"
+        ],
+        "target": [
+          "mutter",
+          "whisper"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "فریاد زدن",
+          "صحبت کردن"
+        ],
+        "target": [
+          "shout",
+          "speak"
+        ]
+      },
+      "related_words": [
+        "mouthful",
+        "mouthwash",
+        "oral"
+      ],
+      "frequency": 57306,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "dying_1027_02__fa_en",
+      "word_id": "dying_1027",
+      "sense_id": "dying_1027_02",
+      "source_language": "fa",
+      "target_language": "en",
+      "source_word": "مرگبار",
+      "target_word": "dying",
+      "phonetic": "/mærgbɑr/",
+      "part_of_speech": "adjective",
+      "level": "B1",
+      "topic": "Body & Health",
+      "source_definition": "در زمان مرگ یا نزدیک به آن رخ می‌دهد",
+      "target_definition": "occurring at or near the time of death",
+      "source_examples": [
+        "آرزوی مرگش دیدن خانواده‌اش بود."
+      ],
+      "target_examples": [
+        "His dying wish was to see his family."
+      ],
+      "synonyms": {
+        "source": [
+          "آخرین",
+          "نهایی"
+        ],
+        "target": [
+          "final",
+          "last"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "اولین",
+          "ابتدایی"
+        ],
+        "target": [
+          "first",
+          "initial"
+        ]
+      },
+      "related_words": [
+        "die",
+        "death",
+        "dead"
+      ],
+      "frequency": 39582,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "arm_1191_02__fa_en",
+      "word_id": "arm_1191",
+      "sense_id": "arm_1191_02",
+      "source_language": "fa",
+      "target_language": "en",
+      "source_word": "مسلح کردن",
+      "target_word": "arm",
+      "phonetic": "/mosælæh kærdæn/",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Body & Health",
+      "source_definition": "تجهیز کردن با سلاح یا وسایل",
+      "target_definition": "to provide with weapons or equipment",
+      "source_examples": [
+        "سربازان با تفنگ مسلح بودند."
+      ],
+      "target_examples": [
+        "The soldiers were armed with rifles."
+      ],
+      "synonyms": {
+        "source": [
+          "تجهیز کردن",
+          "مسلح کردن"
+        ],
+        "target": [
+          "equip",
+          "furnish"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "خلع سلاح کردن",
+          "غیرمسلح کردن"
+        ],
+        "target": [
+          "disarm",
+          "unarm"
+        ]
+      },
+      "related_words": [
+        "army",
+        "armchair",
+        "armed"
+      ],
+      "frequency": 32824,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "drug_1370_02__fa_en",
+      "word_id": "drug_1370",
+      "sense_id": "drug_1370_02",
+      "source_language": "fa",
+      "target_language": "en",
+      "source_word": "مخدر دادن",
+      "target_word": "drug",
+      "phonetic": "/moxædder dɒdæn/",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Body & Health",
+      "source_definition": "به کسی دارو دادن تا او را بیهوش یا خواب‌آلود کند",
+      "target_definition": "to give someone a drug to make them unconscious or sleepy",
+      "source_examples": [
+        "آنها به نگهبان دارو دادند."
+      ],
+      "target_examples": [
+        "They drugged the guard."
+      ],
+      "synonyms": {
+        "source": [
+          "بیهوش کردن",
+          "آرام بخش دادن"
+        ],
+        "target": [
+          "sedate",
+          "anesthetize"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بیدار کردن",
+          "تحریک کردن"
+        ],
+        "target": [
+          "wake",
+          "stimulate"
+        ]
+      },
+      "related_words": [
+        "pharmacy",
+        "medication",
+        "addiction"
+      ],
+      "frequency": 28386,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "suicide_1539_01__fa_en",
+      "word_id": "suicide_1539",
+      "sense_id": "suicide_1539_01",
+      "source_language": "fa",
+      "target_language": "en",
+      "source_word": "خودکشی",
+      "target_word": "suicide",
+      "phonetic": "/xodkæʃi/",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Body & Health",
+      "source_definition": "عمل کشتن عمدی خود",
+      "target_definition": "the act of killing yourself intentionally",
+      "source_examples": [
+        "خودکشی یک مسئله جدی است.",
+        "او سعی به خودکشی کرد."
+      ],
+      "target_examples": [
+        "Suicide is a serious issue.",
+        "He tried to commit suicide."
+      ],
+      "synonyms": {
+        "source": [
+          "خودکشی",
+          "مرگ خودخواسته"
+        ],
+        "target": [
+          "self-killing",
+          "self-murder"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "زندگی",
+          "بقا"
+        ],
+        "target": [
+          "survival",
+          "life"
+        ]
+      },
+      "related_words": [
+        "suicidal",
+        "suicidally",
+        "self-harm"
+      ],
+      "frequency": 24206,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

@@ -1,0 +1,2733 @@
+{
+  "box_id": "box_001475",
+  "title": "Numbers & Measurement Part 1",
+  "language_pair": "fa_de",
+  "category": "by_topic",
+  "level": null,
+  "topic": "Numbers & Measurement",
+  "part_number": 1,
+  "card_count": 50,
+  "created_at": "2026-06-21T10:39:59.519403+00:00",
+  "cards": [
+    {
+      "card_id": "all_0033_01__fa_de",
+      "word_id": "all_0033",
+      "sense_id": "all_0033_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "همه",
+      "target_word": "alle",
+      "phonetic": "/hæme/",
+      "part_of_speech": "determiner",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "کل مقدار یا وسعت چیزی",
+      "target_definition": "die gesamte Menge oder das gesamte Ausmaß von etwas",
+      "source_examples": [
+        "همه دانش‌آموزان باید شرکت کنند.",
+        "همه کارهایم را انجام داده‌ام."
+      ],
+      "target_examples": [
+        "Alle Schüler müssen teilnehmen.",
+        "Ich habe all meine Arbeit erledigt."
+      ],
+      "synonyms": {
+        "source": [
+          "هر",
+          "تمام"
+        ],
+        "target": [
+          "jeder",
+          "ganz",
+          "gesamte"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "هیچ",
+          "چند"
+        ],
+        "target": [
+          "keine",
+          "einige"
+        ]
+      },
+      "related_words": [
+        "every",
+        "each",
+        "total"
+      ],
+      "frequency": 2726999,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "one_0051_01__fa_de",
+      "word_id": "one_0051",
+      "sense_id": "one_0051_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "یک",
+      "target_word": "eins",
+      "phonetic": "/jɛk/",
+      "part_of_speech": "number",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "عدد ۱؛ یک فرد یا چیز",
+      "target_definition": "die Zahl 1; eine einzelne Person oder Sache",
+      "source_examples": [
+        "من یک برادر دارم.",
+        "یک سیب کافی است."
+      ],
+      "target_examples": [
+        "Ich habe einen Bruder.",
+        "Ein Apfel reicht."
+      ],
+      "synonyms": {
+        "source": [
+          "یگانه",
+          "تنها"
+        ],
+        "target": [
+          "eins",
+          "einzig"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "صفر",
+          "بسیار"
+        ],
+        "target": [
+          "null",
+          "viele"
+        ]
+      },
+      "related_words": [
+        "first",
+        "once",
+        "only"
+      ],
+      "frequency": 1757361,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "some_0093_01__fa_de",
+      "word_id": "some_0093",
+      "sense_id": "some_0093_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "چند",
+      "target_word": "einige",
+      "phonetic": "/tʃænd/",
+      "part_of_speech": "determiner",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "مقدار یا تعداد نامشخصی از چیزی",
+      "target_definition": "eine nicht näher bestimmte Menge oder Anzahl von etwas",
+      "source_examples": [
+        "به کمی آب نیاز دارم.",
+        "بعضی افراد آن را دوست دارند."
+      ],
+      "target_examples": [
+        "Ich brauche etwas Wasser.",
+        "Einige Leute mögen es."
+      ],
+      "synonyms": {
+        "source": [
+          "چند",
+          "کمی",
+          "هر"
+        ],
+        "target": [
+          "ein paar",
+          "ein bisschen",
+          "irgendein"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "هیچ",
+          "هیچ‌کدام"
+        ],
+        "target": [
+          "keine",
+          "nichts"
+        ]
+      },
+      "related_words": [
+        "somebody",
+        "something",
+        "somewhere"
+      ],
+      "frequency": 903823,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "more_0105_01__fa_de",
+      "word_id": "more_0105",
+      "sense_id": "more_0105_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "بیشتر",
+      "target_word": "mehr",
+      "phonetic": "/biʃtær/",
+      "part_of_speech": "determiner",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "مقدار یا تعداد بیشتر از چیزی",
+      "target_definition": "eine größere Menge oder Anzahl von etwas",
+      "source_examples": [
+        "من به زمان بیشتری نیاز دارم.",
+        "او آب بیشتری می‌خواهد."
+      ],
+      "target_examples": [
+        "Ich brauche mehr Zeit.",
+        "Sie will mehr Wasser."
+      ],
+      "synonyms": {
+        "source": [
+          "اضافی",
+          "بیشتر",
+          "افزایش"
+        ],
+        "target": [
+          "zusätzlich",
+          "extra",
+          "größer"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "کمتر"
+        ],
+        "target": [
+          "weniger"
+        ]
+      },
+      "related_words": [
+        "most",
+        "moreover",
+        "additional",
+        "extra"
+      ],
+      "frequency": 780363,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "more_0105_02__fa_de",
+      "word_id": "more_0105",
+      "sense_id": "more_0105_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "تر",
+      "target_word": "mehr",
+      "phonetic": "/tær/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "برای ساختن صفت و قید تفضیلی استفاده می‌شود",
+      "target_definition": "wird verwendet, um den Komparativ von Adjektiven und Adverbien zu bilden",
+      "source_examples": [
+        "او از خواهرش زیباتر است.",
+        "او الان سریع‌تر می‌دود."
+      ],
+      "target_examples": [
+        "Sie ist schöner als ihre Schwester.",
+        "Er läuft jetzt schneller."
+      ],
+      "synonyms": {
+        "source": [
+          "به طور مقایسه‌ای",
+          "به درجه بیشتر"
+        ],
+        "target": [
+          "vergleichend",
+          "in höherem Maße"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "کمتر",
+          "کمترین"
+        ],
+        "target": [
+          "weniger",
+          "am wenigsten"
+        ]
+      },
+      "related_words": [
+        "most",
+        "moreover",
+        "additional",
+        "extra"
+      ],
+      "frequency": 780363,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "little_0115_01__fa_de",
+      "word_id": "little_0115",
+      "sense_id": "little_0115_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "کوچک",
+      "target_word": "klein",
+      "phonetic": "/kuʧæk/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "کوچک در اندازه یا مقدار؛ جوان",
+      "target_definition": "klein in Größe oder Menge; jung",
+      "source_examples": [
+        "من یک سگ کوچک دارم.",
+        "آب کمی باقی مانده است."
+      ],
+      "target_examples": [
+        "Ich habe einen kleinen Hund.",
+        "Es ist wenig Wasser übrig."
+      ],
+      "synonyms": {
+        "source": [
+          "کوچک",
+          "ریز",
+          "جوان"
+        ],
+        "target": [
+          "klein",
+          "winzig",
+          "jung"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بزرگ",
+          "بسیار"
+        ],
+        "target": [
+          "groß",
+          "viel"
+        ]
+      },
+      "related_words": [
+        "small",
+        "tiny",
+        "slight",
+        "bit"
+      ],
+      "frequency": 665616,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "little_0115_02__fa_de",
+      "word_id": "little_0115",
+      "sense_id": "little_0115_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "کمی",
+      "target_word": "wenig",
+      "phonetic": "/kæmi/",
+      "part_of_speech": "determiner",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "مقدار کمی از چیزی (با اسم‌های ناشمردنی)",
+      "target_definition": "eine kleine Menge von etwas (mit unzählbaren Nomen)",
+      "source_examples": [
+        "من پول کمی دارم.",
+        "او غذای کمی می‌خورد."
+      ],
+      "target_examples": [
+        "Ich habe wenig Geld.",
+        "Sie isst wenig Essen."
+      ],
+      "synonyms": {
+        "source": [
+          "چند",
+          "کمی"
+        ],
+        "target": [
+          "etwas",
+          "ein bisschen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بسیار",
+          "مقدار زیادی"
+        ],
+        "target": [
+          "viel",
+          "eine Menge"
+        ]
+      },
+      "related_words": [
+        "small",
+        "tiny",
+        "slight",
+        "bit"
+      ],
+      "frequency": 665616,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "two_0126_01__fa_de",
+      "word_id": "two_0126",
+      "sense_id": "two_0126_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "دو",
+      "target_word": "zwei",
+      "phonetic": "/do/",
+      "part_of_speech": "number",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "عدد ۲؛ یک بیشتر از یک",
+      "target_definition": "die Zahl 2; eins mehr als eins",
+      "source_examples": [
+        "من دو برادر دارم.",
+        "دو سیب کافی است."
+      ],
+      "target_examples": [
+        "Ich habe zwei Brüder.",
+        "Zwei Äpfel reichen."
+      ],
+      "synonyms": {
+        "source": [
+          "جفت",
+          "دو تا"
+        ],
+        "target": [
+          "Paar",
+          "zwei"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "هیچ",
+          "یک"
+        ],
+        "target": [
+          "keins",
+          "eins"
+        ]
+      },
+      "related_words": [
+        "twice",
+        "second",
+        "twofold",
+        "pair"
+      ],
+      "frequency": 594409,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "much_0129_01__fa_de",
+      "word_id": "much_0129",
+      "sense_id": "much_0129_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "بسیار",
+      "target_word": "viel",
+      "phonetic": "/besjɑr/",
+      "part_of_speech": "determiner",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "مقدار زیادی از چیزی (با اسم‌های ناشمردنی)",
+      "target_definition": "eine große Menge von etwas (mit unzählbaren Nomen)",
+      "source_examples": [
+        "من وقت زیادی ندارم.",
+        "چقدر هزینه دارد؟"
+      ],
+      "target_examples": [
+        "Ich habe nicht viel Zeit.",
+        "Wie viel kostet es?"
+      ],
+      "synonyms": {
+        "source": [
+          "بسیار",
+          "مقدار زیاد"
+        ],
+        "target": [
+          "viel",
+          "eine Menge"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "کم",
+          "چند"
+        ],
+        "target": [
+          "wenig",
+          "wenige"
+        ]
+      },
+      "related_words": [
+        "much better",
+        "so much",
+        "too much",
+        "a lot"
+      ],
+      "frequency": 569337,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "much_0129_02__fa_de",
+      "word_id": "much_0129",
+      "sense_id": "much_0129_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "خیلی",
+      "target_word": "sehr",
+      "phonetic": "/xeyli/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "به درجه یا میزان زیاد",
+      "target_definition": "in hohem Maße oder Umfang",
+      "source_examples": [
+        "خیلی ممنون.",
+        "من آن را خیلی دوست ندارم."
+      ],
+      "target_examples": [
+        "Vielen Dank.",
+        "Ich mag es nicht sehr."
+      ],
+      "synonyms": {
+        "source": [
+          "بسیار"
+        ],
+        "target": [
+          "sehr",
+          "äußerst"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "کم",
+          "اندکی"
+        ],
+        "target": [
+          "wenig",
+          "leicht"
+        ]
+      },
+      "related_words": [
+        "much better",
+        "so much",
+        "too much",
+        "a lot"
+      ],
+      "frequency": 569337,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "first_0135_01__fa_de",
+      "word_id": "first_0135",
+      "sense_id": "first_0135_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "اول",
+      "target_word": "erste",
+      "phonetic": "/ævæl/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "قبل از همه‌ی دیگران؛ ابتدایی",
+      "target_definition": "vor allen anderen kommend; anfänglich",
+      "source_examples": [
+        "ژانویه اولین ماه است.",
+        "او را برای اولین بار دیدم."
+      ],
+      "target_examples": [
+        "Der Januar ist der erste Monat.",
+        "Ich traf sie zum ersten Mal."
+      ],
+      "synonyms": {
+        "source": [
+          "ابتدا",
+          "اصلی",
+          "نخستین"
+        ],
+        "target": [
+          "anfänglich",
+          "primär",
+          "vorderste"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "آخرین",
+          "پایانی"
+        ],
+        "target": [
+          "letzte",
+          "endgültig"
+        ]
+      },
+      "related_words": [
+        "firstly",
+        "firstborn",
+        "first class",
+        "initial"
+      ],
+      "frequency": 506597,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "first_0135_02__fa_de",
+      "word_id": "first_0135",
+      "sense_id": "first_0135_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "اول",
+      "target_word": "zuerst",
+      "phonetic": "/ævæl/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "قبل از هر چیز دیگر؛ برای اولین بار",
+      "target_definition": "vor allem anderen; zum ersten Mal",
+      "source_examples": [
+        "اول، به چپ بپیچ.",
+        "اولین بار او را در پاریس دیدم."
+      ],
+      "target_examples": [
+        "Zuerst links abbiegen.",
+        "Ich traf ihn erstmals in Paris."
+      ],
+      "synonyms": {
+        "source": [
+          "ابتدا",
+          "در ابتدا"
+        ],
+        "target": [
+          "zuerst",
+          "anfangs"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "در پایان",
+          "نهایتاً"
+        ],
+        "target": [
+          "zuletzt",
+          "schließlich"
+        ]
+      },
+      "related_words": [
+        "firstly",
+        "firstborn",
+        "first class",
+        "initial"
+      ],
+      "frequency": 506597,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "long_0174_01__fa_de",
+      "word_id": "long_0174",
+      "sense_id": "long_0174_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "بلند",
+      "target_word": "lang",
+      "phonetic": "/bolænd/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "مسافت زیادی را شامل می‌شود؛ مدت زمان طولانی",
+      "target_definition": "sich über eine große Entfernung erstreckend; von großer Dauer",
+      "source_examples": [
+        "رودخانه بسیار بلند است.",
+        "فیلم دو ساعت طولانی است."
+      ],
+      "target_examples": [
+        "Der Fluss ist sehr lang.",
+        "Der Film dauert zwei Stunden."
+      ],
+      "synonyms": {
+        "source": [
+          "طولانی",
+          "دراز",
+          "وسیع"
+        ],
+        "target": [
+          "lang",
+          "ausgedehnt",
+          "weit"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "کوتاه",
+          "خلاصه"
+        ],
+        "target": [
+          "kurz",
+          "knapp"
+        ]
+      },
+      "related_words": [
+        "length",
+        "prolong",
+        "longitude"
+      ],
+      "frequency": 386512,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "lot_0200_01__fa_de",
+      "word_id": "lot_0200",
+      "sense_id": "lot_0200_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "مقدار زیاد",
+      "target_word": "viel (eine Menge)",
+      "phonetic": "/meqdɑre zijɑd/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "مقدار یا تعداد زیاد؛ اغلب با 'a' استفاده می‌شود",
+      "target_definition": "eine große Menge oder Anzahl; oft mit 'a' verwendet",
+      "source_examples": [
+        "من کار زیادی دارم.",
+        "او دوستان زیادی دارد."
+      ],
+      "target_examples": [
+        "Ich habe viel Arbeit.",
+        "Sie hat viele Freunde."
+      ],
+      "synonyms": {
+        "source": [
+          "بسیار",
+          "خیلی"
+        ],
+        "target": [
+          "viel",
+          "viele",
+          "eine Menge"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "کم",
+          "چند"
+        ],
+        "target": [
+          "wenig",
+          "wenige"
+        ]
+      },
+      "related_words": [
+        "lots",
+        "a lot",
+        "lots of"
+      ],
+      "frequency": 312006,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "enough_0214_01__fa_de",
+      "word_id": "enough_0214",
+      "sense_id": "enough_0214_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "کافی",
+      "target_word": "genug",
+      "phonetic": "/kɑfi/",
+      "part_of_speech": "determiner",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "به اندازه مورد نیاز؛ کافی",
+      "target_definition": "so viel oder so viele wie benötigt; ausreichend",
+      "source_examples": [
+        "پول کافی دارم.",
+        "آیا وقت کافی داریم؟"
+      ],
+      "target_examples": [
+        "Ich habe genug Geld.",
+        "Haben wir genug Zeit?"
+      ],
+      "synonyms": {
+        "source": [
+          "کافی",
+          "مقدار کافی"
+        ],
+        "target": [
+          "ausreichend",
+          "genügend"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ناقص",
+          "کم"
+        ],
+        "target": [
+          "ungenügend",
+          "nicht genug"
+        ]
+      },
+      "related_words": [
+        "sufficient",
+        "sufficiently",
+        "ample"
+      ],
+      "frequency": 292765,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "three_0224_01__fa_de",
+      "word_id": "three_0224",
+      "sense_id": "three_0224_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "سه",
+      "target_word": "drei",
+      "phonetic": "/se/",
+      "part_of_speech": "number",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "عدد ۳؛ یک بیشتر از دو",
+      "target_definition": "die Zahl 3; eins mehr als zwei",
+      "source_examples": [
+        "من سه گربه دارم.",
+        "سه به علاوه دو برابر پنج است."
+      ],
+      "target_examples": [
+        "Ich habe drei Katzen.",
+        "Drei plus zwei ist fünf."
+      ],
+      "synonyms": {
+        "source": [
+          "سه",
+          "سه‌تا"
+        ],
+        "target": [
+          "drei",
+          "dreimal"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "صفر",
+          "یک"
+        ],
+        "target": [
+          "null",
+          "eins"
+        ]
+      },
+      "related_words": [
+        "third",
+        "threefold",
+        "thrice"
+      ],
+      "frequency": 285772,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "many_0250_01__fa_de",
+      "word_id": "many_0250",
+      "sense_id": "many_0250_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "بسیاری",
+      "target_word": "viele",
+      "phonetic": "/besjɑri/",
+      "part_of_speech": "determiner",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "تعداد زیاد (با اسم‌های شمارشی)",
+      "target_definition": "eine große Anzahl von (mit zählbaren Nomen)",
+      "source_examples": [
+        "بسیاری از مردم به مهمانی آمدند.",
+        "چند سیب داری؟"
+      ],
+      "target_examples": [
+        "Viele Leute kamen zur Party.",
+        "Wie viele Äpfel hast du?"
+      ],
+      "synonyms": {
+        "source": [
+          "زیاد",
+          "متعدد"
+        ],
+        "target": [
+          "viele",
+          "zahlreich"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "کم"
+        ],
+        "target": [
+          "wenige"
+        ]
+      },
+      "related_words": [
+        "many of",
+        "how many",
+        "numerous"
+      ],
+      "frequency": 244689,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "most_0275_01__fa_de",
+      "word_id": "most_0275",
+      "sense_id": "most_0275_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "بیشترین",
+      "target_word": "meiste",
+      "phonetic": "/biʃtærin/",
+      "part_of_speech": "determiner",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "بیشترین در مقدار یا درجه",
+      "target_definition": "am größten in Menge oder Grad",
+      "source_examples": [
+        "بیشتر مردم شکلات دوست دارند.",
+        "من بیشترین پول را دارم."
+      ],
+      "target_examples": [
+        "Die meisten Menschen mögen Schokolade.",
+        "Ich habe das meiste Geld."
+      ],
+      "synonyms": {
+        "source": [
+          "اکثر",
+          "بسیاری"
+        ],
+        "target": [
+          "meiste",
+          "fast alle"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "کمترین",
+          "حداقل"
+        ],
+        "target": [
+          "wenigste",
+          "mindeste"
+        ]
+      },
+      "related_words": [
+        "mostly",
+        "almost",
+        "majority"
+      ],
+      "frequency": 215572,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "whole_0303_01__fa_de",
+      "word_id": "whole_0303",
+      "sense_id": "whole_0303_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "کل",
+      "target_word": "ganz",
+      "phonetic": "/kol/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "تمام؛ کل",
+      "target_definition": "gesamt; ganz",
+      "source_examples": [
+        "من کل کیک را خوردم.",
+        "او تمام روز را در خانه گذراند."
+      ],
+      "target_examples": [
+        "Ich aß den ganzen Kuchen.",
+        "Sie verbrachte den ganzen Tag zu Hause."
+      ],
+      "synonyms": {
+        "source": [
+          "کامل",
+          "تمام"
+        ],
+        "target": [
+          "ganz",
+          "vollständig"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ناقص",
+          "بخشی"
+        ],
+        "target": [
+          "teilweise",
+          "unvollständig"
+        ]
+      },
+      "related_words": [
+        "wholly",
+        "wholehearted"
+      ],
+      "frequency": 197015,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "bit_0308_01__fa_de",
+      "word_id": "bit_0308",
+      "sense_id": "bit_0308_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "تکه",
+      "target_word": "Stück",
+      "phonetic": "/tekke/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "یک تکه یا مقدار کوچک از چیزی",
+      "target_definition": "ein kleines Stück oder eine kleine Menge von etwas",
+      "source_examples": [
+        "کمی کمک نیاز دارم.",
+        "او یک تکه شکلات خورد."
+      ],
+      "target_examples": [
+        "Ich brauche ein bisschen Hilfe.",
+        "Sie aß ein Stück Schokolade."
+      ],
+      "synonyms": {
+        "source": [
+          "تکه",
+          "قسمت"
+        ],
+        "target": [
+          "Stück",
+          "Teil"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "مقدار زیاد",
+          "توده"
+        ],
+        "target": [
+          "Menge",
+          "Masse"
+        ]
+      },
+      "related_words": [
+        "bit by bit",
+        "a bit",
+        "slightly"
+      ],
+      "frequency": 195828,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "few_0333_01__fa_de",
+      "word_id": "few_0333",
+      "sense_id": "few_0333_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "چند",
+      "target_word": "wenige",
+      "phonetic": "/tʃænd/",
+      "part_of_speech": "determiner",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "تعداد کمی از؛ نه زیاد",
+      "target_definition": "eine kleine Anzahl von; nicht viele",
+      "source_examples": [
+        "دوستان کمی دارم.",
+        "چند نفر آمدند."
+      ],
+      "target_examples": [
+        "Ich habe wenige Freunde.",
+        "Ein paar Leute kamen."
+      ],
+      "synonyms": {
+        "source": [
+          "چند",
+          "تعدادی"
+        ],
+        "target": [
+          "einige",
+          "paar"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بسیاری",
+          "چندین"
+        ],
+        "target": [
+          "viele",
+          "mehrere"
+        ]
+      },
+      "related_words": [
+        "fewer",
+        "fewest",
+        "several"
+      ],
+      "frequency": 178499,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "five_0391_01__fa_de",
+      "word_id": "five_0391",
+      "sense_id": "five_0391_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "پنج",
+      "target_word": "fünf",
+      "phonetic": "/pændʒ/",
+      "part_of_speech": "number",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "عدد ۵",
+      "target_definition": "die Zahl 5",
+      "source_examples": [
+        "من پنج انگشت دارم.",
+        "او پنج سیب خرید."
+      ],
+      "target_examples": [
+        "Ich habe fünf Finger.",
+        "Sie kaufte fünf Äpfel."
+      ],
+      "synonyms": {
+        "source": [
+          "پنج",
+          "۵"
+        ],
+        "target": [
+          "fünf",
+          "5"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "صفر"
+        ],
+        "target": [
+          "null"
+        ]
+      },
+      "related_words": [
+        "fifth",
+        "fivefold",
+        "quintuple"
+      ],
+      "frequency": 142320,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "times_0402_01__fa_de",
+      "word_id": "times_0402",
+      "sense_id": "times_0402_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "بارها",
+      "target_word": "Male",
+      "phonetic": "/bɑrhɑ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "جمع 'زمان' – مواقع یا دفعات",
+      "target_definition": "Plural von 'Zeit' – Gelegenheiten oder Vorkommnisse",
+      "source_examples": [
+        "سه بار آنجا بوده‌ام.",
+        "زمان‌ها تغییر کرده‌اند."
+      ],
+      "target_examples": [
+        "Ich war dreimal dort.",
+        "Die Zeiten haben sich geändert."
+      ],
+      "synonyms": {
+        "source": [
+          "دفعات",
+          "موارد"
+        ],
+        "target": [
+          "Gelegenheiten",
+          "Vorkommnisse"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ابدیت"
+        ],
+        "target": [
+          "Ewigkeit"
+        ]
+      },
+      "related_words": [
+        "time",
+        "occasion",
+        "multiply"
+      ],
+      "frequency": 137085,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "times_0402_02__fa_de",
+      "word_id": "times_0402",
+      "sense_id": "times_0402_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "ضرب‌در",
+      "target_word": "mal",
+      "phonetic": "/zærb dær/",
+      "part_of_speech": "preposition",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "ضرب در",
+      "target_definition": "multipliziert mit",
+      "source_examples": [
+        "دو ضرب‌در سه مساوی شش است."
+      ],
+      "target_examples": [
+        "Zwei mal drei ist sechs."
+      ],
+      "synonyms": {
+        "source": [
+          "ضرب‌در"
+        ],
+        "target": [
+          "multipliziert mit"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "تقسیم بر"
+        ],
+        "target": [
+          "geteilt durch"
+        ]
+      },
+      "related_words": [
+        "time",
+        "occasion",
+        "multiply"
+      ],
+      "frequency": 137085,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "four_0420_01__fa_de",
+      "word_id": "four_0420",
+      "sense_id": "four_0420_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "چهار",
+      "target_word": "vier",
+      "phonetic": "/tʃæhɑr/",
+      "part_of_speech": "number",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "عدد ۴",
+      "target_definition": "die Zahl 4",
+      "source_examples": [
+        "من چهار سیب دارم.",
+        "چهار به علاوه چهار مساوی هشت است."
+      ],
+      "target_examples": [
+        "Ich habe vier Äpfel.",
+        "Vier plus vier ist acht."
+      ],
+      "synonyms": {
+        "source": [
+          "چهار",
+          "۴"
+        ],
+        "target": [
+          "vier",
+          "4"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "صفر"
+        ],
+        "target": [
+          "null"
+        ]
+      },
+      "related_words": [
+        "fourth",
+        "fourfold",
+        "quarter"
+      ],
+      "frequency": 129720,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "number_0433_01__fa_de",
+      "word_id": "number_0433",
+      "sense_id": "number_0433_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "شماره",
+      "target_word": "Nummer",
+      "phonetic": "/ʃomɑre/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "یک مقدار ریاضی؛ شماره تلفن",
+      "target_definition": "ein mathematischer Wert; eine Telefonnummer",
+      "source_examples": [
+        "شماره تلفن شما چیست؟",
+        "عدد هفت خوش‌شانس است."
+      ],
+      "target_examples": [
+        "Wie ist deine Telefonnummer?",
+        "Die Zahl sieben ist glücklich."
+      ],
+      "synonyms": {
+        "source": [
+          "رقم",
+          "عدد"
+        ],
+        "target": [
+          "Ziffer",
+          "Zahl"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "حرف",
+          "کلمه"
+        ],
+        "target": [
+          "Buchstabe",
+          "Wort"
+        ]
+      },
+      "related_words": [
+        "numeral",
+        "numerous",
+        "count"
+      ],
+      "frequency": 126759,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "number_0433_02__fa_de",
+      "word_id": "number_0433",
+      "sense_id": "number_0433_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "شماره‌گذاری کردن",
+      "target_word": "nummerieren",
+      "phonetic": "/ʃomɑreɡozɑri kærdæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "شماره دادن؛ شمارش کردن",
+      "target_definition": "eine Nummer geben; zählen",
+      "source_examples": [
+        "لطفاً صفحات را شماره‌گذاری کن."
+      ],
+      "target_examples": [
+        "Bitte nummeriere die Seiten."
+      ],
+      "synonyms": {
+        "source": [
+          "شمارش کردن",
+          "برشمردن"
+        ],
+        "target": [
+          "zählen",
+          "aufzählen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "نادیده گرفتن",
+          "رد کردن"
+        ],
+        "target": [
+          "ignorieren",
+          "überspringen"
+        ]
+      },
+      "related_words": [
+        "numeral",
+        "numerous",
+        "count"
+      ],
+      "frequency": 126759,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "half_0491_01__fa_de",
+      "word_id": "half_0491",
+      "sense_id": "half_0491_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "نصف",
+      "target_word": "Hälfte",
+      "phonetic": "/nesf/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "یکی از دو بخش مساوی چیزی",
+      "target_definition": "einer von zwei gleichen Teilen von etwas",
+      "source_examples": [
+        "نصف سیب‌ها قرمز هستند.",
+        "نیم ساعت دیگر می‌بینمت."
+      ],
+      "target_examples": [
+        "Die Hälfte der Äpfel ist rot.",
+        "Ich treffe dich in einer halben Stunde."
+      ],
+      "synonyms": {
+        "source": [
+          "پنجاه درصد",
+          "نیم‌راه"
+        ],
+        "target": [
+          "fünfzig Prozent",
+          "mittig"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "کل",
+          "همه"
+        ],
+        "target": [
+          "ganz",
+          "alle"
+        ]
+      },
+      "related_words": [
+        "halve",
+        "halfway",
+        "half-time"
+      ],
+      "frequency": 107665,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "half_0491_02__fa_de",
+      "word_id": "half_0491",
+      "sense_id": "half_0491_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "نصف",
+      "target_word": "halb",
+      "phonetic": "/nesf/",
+      "part_of_speech": "determiner",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "معادل ۵۰٪ از چیزی",
+      "target_definition": "gleich 50% von etwas",
+      "source_examples": [
+        "نصف کیلو شکر، لطفاً."
+      ],
+      "target_examples": [
+        "Ein halbes Kilo Zucker, bitte."
+      ],
+      "synonyms": {
+        "source": [
+          "۵۰٪",
+          "نیمی از"
+        ],
+        "target": [
+          "50%",
+          "die Hälfte"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "تمام",
+          "کامل"
+        ],
+        "target": [
+          "ganz",
+          "voll"
+        ]
+      },
+      "related_words": [
+        "halve",
+        "halfway",
+        "half-time"
+      ],
+      "frequency": 107665,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "six_0537_01__fa_de",
+      "word_id": "six_0537",
+      "sense_id": "six_0537_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "شش",
+      "target_word": "sechs",
+      "phonetic": "/ʃeʃ/",
+      "part_of_speech": "number",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "عدد ۶",
+      "target_definition": "die Zahl 6",
+      "source_examples": [
+        "من شش سیب دارم.",
+        "شش به علاوه دو مساوی هشت است."
+      ],
+      "target_examples": [
+        "Ich habe sechs Äpfel.",
+        "Sechs plus zwei ist acht."
+      ],
+      "synonyms": {
+        "source": [
+          "۶"
+        ],
+        "target": [
+          "6"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "صفر"
+        ],
+        "target": [
+          "null"
+        ]
+      },
+      "related_words": [
+        "sixth",
+        "sixteen",
+        "sixty"
+      ],
+      "frequency": 96585,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "ten_0606_01__fa_de",
+      "word_id": "ten_0606",
+      "sense_id": "ten_0606_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "ده",
+      "target_word": "zehn",
+      "phonetic": "/dæh/",
+      "part_of_speech": "number",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "عدد ۱۰",
+      "target_definition": "die Zahl 10",
+      "source_examples": [
+        "من ده انگشت دارم.",
+        "او ده سال دارد."
+      ],
+      "target_examples": [
+        "Ich habe zehn Finger.",
+        "Sie ist zehn Jahre alt."
+      ],
+      "synonyms": {
+        "source": [
+          "۱۰"
+        ],
+        "target": [
+          "10"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "صفر"
+        ],
+        "target": [
+          "null"
+        ]
+      },
+      "related_words": [
+        "tenth",
+        "teen",
+        "decade"
+      ],
+      "frequency": 78192,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "million_0640_01__fa_de",
+      "word_id": "million_0640",
+      "sense_id": "million_0640_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "میلیون",
+      "target_word": "Million",
+      "phonetic": "/milijon/",
+      "part_of_speech": "number",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "عدد ۱٬۰۰۰٬۰۰۰",
+      "target_definition": "die Zahl 1.000.000",
+      "source_examples": [
+        "شرکت یک میلیون دلار درآمد داشت.",
+        "یک میلیون بار بهت گفتم!"
+      ],
+      "target_examples": [
+        "Das Unternehmen verdiente eine Million Dollar.",
+        "Ich habe dir eine Million Mal gesagt!"
+      ],
+      "synonyms": {
+        "source": [
+          "۱٬۰۰۰٬۰۰۰"
+        ],
+        "target": [
+          "1.000.000"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "صفر"
+        ],
+        "target": [
+          "null"
+        ]
+      },
+      "related_words": [
+        "millionaire",
+        "millionth",
+        "billion"
+      ],
+      "frequency": 72111,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "seven_0769_01__fa_de",
+      "word_id": "seven_0769",
+      "sense_id": "seven_0769_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "هفت",
+      "target_word": "sieben",
+      "phonetic": "/hæft/",
+      "part_of_speech": "number",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "عدد ۷",
+      "target_definition": "die Zahl 7",
+      "source_examples": [
+        "هفت روز در هفته وجود دارد.",
+        "هفت به علاوه سه مساوی ده است."
+      ],
+      "target_examples": [
+        "Es gibt sieben Tage in einer Woche.",
+        "Sieben plus drei ist zehn."
+      ],
+      "synonyms": {
+        "source": [
+          "۷",
+          "هفت"
+        ],
+        "target": [
+          "7",
+          "sieben"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "صفر"
+        ],
+        "target": [
+          "null"
+        ]
+      },
+      "related_words": [
+        "seventh",
+        "seventy",
+        "sevenfold"
+      ],
+      "frequency": 55373,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "single_0851_01__fa_de",
+      "word_id": "single_0851",
+      "sense_id": "single_0851_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "تک",
+      "target_word": "einzeln",
+      "phonetic": "/tæk/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "فقط یک؛ مجرد",
+      "target_definition": "nur einer; nicht verheiratet",
+      "source_examples": [
+        "من یک بلیت تکی دارم.",
+        "او مجرد است."
+      ],
+      "target_examples": [
+        "Ich habe eine einfache Fahrkarte.",
+        "Sie ist ledig."
+      ],
+      "synonyms": {
+        "source": [
+          "یک",
+          "ازدواج‌نکرده"
+        ],
+        "target": [
+          "eins",
+          "unverheiratet"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "چندین",
+          "متأهل"
+        ],
+        "target": [
+          "mehrere",
+          "verheiratet"
+        ]
+      },
+      "related_words": [
+        "singly",
+        "single-minded",
+        "alone"
+      ],
+      "frequency": 49425,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "single_0851_02__fa_de",
+      "word_id": "single_0851",
+      "sense_id": "single_0851_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "تک آهنگ",
+      "target_word": "Einzelkarte",
+      "phonetic": "/tæk ɑhæng/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "بلیت یک نفر؛ آهنگ تکی",
+      "target_definition": "eine Eintrittskarte für eine Person; eine Schallplatte mit einem Lied",
+      "source_examples": [
+        "یک بلیت تکی به لندن خریدم.",
+        "تک آهنگ جدیدشان محبوب است."
+      ],
+      "target_examples": [
+        "Ich kaufte eine Einzelfahrkarte nach London.",
+        "Ihre neue Single ist beliebt."
+      ],
+      "synonyms": {
+        "source": [
+          "بلیت یک‌طرفه",
+          "آهنگ"
+        ],
+        "target": [
+          "Einfachfahrkarte",
+          "Titel"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بلیت رفت و برگشت",
+          "آلبوم"
+        ],
+        "target": [
+          "Rückfahrkarte",
+          "Album"
+        ]
+      },
+      "related_words": [
+        "singly",
+        "single-minded",
+        "alone"
+      ],
+      "frequency": 49425,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "count_0857_01__fa_de",
+      "word_id": "count_0857",
+      "sense_id": "count_0857_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "شمردن",
+      "target_word": "zählen",
+      "phonetic": "/ʃemordæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "اعداد را به ترتیب گفتن؛ تعداد کل را یافتن",
+      "target_definition": "Zahlen der Reihe nach aufsagen; die Gesamtzahl ermitteln",
+      "source_examples": [
+        "آیا می‌توانی تا ده بشمری؟",
+        "من پول را شمردم."
+      ],
+      "target_examples": [
+        "Kannst du bis zehn zählen?",
+        "Ich zählte das Geld."
+      ],
+      "synonyms": {
+        "source": [
+          "محاسبه کردن",
+          "برشمردن"
+        ],
+        "target": [
+          "berechnen",
+          "aufzählen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "تخمین زدن",
+          "حدس زدن"
+        ],
+        "target": [
+          "schätzen",
+          "raten"
+        ]
+      },
+      "related_words": [
+        "counter",
+        "countless",
+        "number"
+      ],
+      "frequency": 49193,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "count_0857_02__fa_de",
+      "word_id": "count_0857",
+      "sense_id": "count_0857_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "شمارش",
+      "target_word": "Zählung",
+      "phonetic": "/ʃomɑreʃ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "تعداد کل؛ نتیجه شمارش",
+      "target_definition": "die Gesamtzahl; das Ergebnis des Zählens",
+      "source_examples": [
+        "تعداد پنجاه است.",
+        "شمارش را گم کردم."
+      ],
+      "target_examples": [
+        "Die Anzahl ist fünfzig.",
+        "Ich habe die Zählung verloren."
+      ],
+      "synonyms": {
+        "source": [
+          "مجموع",
+          "عدد"
+        ],
+        "target": [
+          "Summe",
+          "Zahl"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "صفر",
+          "هیچ"
+        ],
+        "target": [
+          "null",
+          "keine"
+        ]
+      },
+      "related_words": [
+        "counter",
+        "countless",
+        "number"
+      ],
+      "frequency": 49193,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "eight_0873_01__fa_de",
+      "word_id": "eight_0873",
+      "sense_id": "eight_0873_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "هشت",
+      "target_word": "acht",
+      "phonetic": "/hæʃt/",
+      "part_of_speech": "number",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "عدد ۸",
+      "target_definition": "die Zahl 8",
+      "source_examples": [
+        "من هشت سیب دارم.",
+        "او هشت سال دارد."
+      ],
+      "target_examples": [
+        "Ich habe acht Äpfel.",
+        "Sie ist acht Jahre alt."
+      ],
+      "synonyms": {
+        "source": [
+          "۸",
+          "هشت"
+        ],
+        "target": [
+          "8",
+          "Acht"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "صفر"
+        ],
+        "target": [
+          "null"
+        ]
+      },
+      "related_words": [
+        "eighth",
+        "eighteen",
+        "eighty"
+      ],
+      "frequency": 47968,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "miles_0881_01__fa_de",
+      "word_id": "miles_0881",
+      "sense_id": "miles_0881_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "مایل‌ها",
+      "target_word": "Meilen",
+      "phonetic": "/mɑjlhɑ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "جمع 'مایل' – واحدهای فاصله معادل ۱٬۷۶۰ یارد یا حدود ۱٫۶ کیلومتر",
+      "target_definition": "Plural von 'Meile' – Entfernungseinheiten von 1,760 Yards oder etwa 1,6 Kilometern",
+      "source_examples": [
+        "فروشگاه دو مایل دورتر است.",
+        "او سه مایل دوید."
+      ],
+      "target_examples": [
+        "Das Geschäft ist zwei Meilen entfernt.",
+        "Sie lief drei Meilen."
+      ],
+      "synonyms": {
+        "source": [
+          "کیلومتر"
+        ],
+        "target": [
+          "Kilometer"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "فوت",
+          "اینچ"
+        ],
+        "target": [
+          "Fuß",
+          "Zoll"
+        ]
+      },
+      "related_words": [
+        "mile",
+        "mileage",
+        "distance"
+      ],
+      "frequency": 47350,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "third_0956_01__fa_de",
+      "word_id": "third_0956",
+      "sense_id": "third_0956_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "سوم",
+      "target_word": "dritt",
+      "phonetic": "/sevom/",
+      "part_of_speech": "number",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "تشکیل‌دهنده عدد سه در یک دنباله؛ سوم",
+      "target_definition": "die Zahl drei in einer Sequenz; 3.",
+      "source_examples": [
+        "این سومین بازدید من است.",
+        "او مقام سوم را کسب کرد."
+      ],
+      "target_examples": [
+        "Das ist mein dritter Besuch.",
+        "Er wurde Dritter."
+      ],
+      "synonyms": {
+        "source": [
+          "سوم",
+          "۳ام"
+        ],
+        "target": [
+          "dritter",
+          "3."
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "اول",
+          "دوم"
+        ],
+        "target": [
+          "erster",
+          "zweiter"
+        ]
+      },
+      "related_words": [
+        "thirdly",
+        "third-party"
+      ],
+      "frequency": 43449,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "hundred_1030_01__fa_de",
+      "word_id": "hundred_1030",
+      "sense_id": "hundred_1030_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "صد",
+      "target_word": "hundert",
+      "phonetic": "/sæd/",
+      "part_of_speech": "number",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "عدد ۱۰۰",
+      "target_definition": "die Zahl 100",
+      "source_examples": [
+        "صد نفر در اتاق هستند.",
+        "صد دلار نیاز دارم."
+      ],
+      "target_examples": [
+        "Es sind hundert Leute im Raum.",
+        "Ich brauche hundert Dollar."
+      ],
+      "synonyms": {
+        "source": [
+          "صد",
+          "۱۰۰"
+        ],
+        "target": [
+          "einhundert",
+          "100"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "صفر",
+          "یک"
+        ],
+        "target": [
+          "null",
+          "eins"
+        ]
+      },
+      "related_words": [
+        "hundreds",
+        "hundredth",
+        "century"
+      ],
+      "frequency": 39568,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "thousand_1048_01__fa_de",
+      "word_id": "thousand_1048",
+      "sense_id": "thousand_1048_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "هزار",
+      "target_word": "tausend",
+      "phonetic": "/hezɑr/",
+      "part_of_speech": "number",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "عدد ۱۰۰۰",
+      "target_definition": "die Zahl 1000",
+      "source_examples": [
+        "من هزار کتاب دارم.",
+        "قیمت دو هزار دلار است."
+      ],
+      "target_examples": [
+        "Ich habe tausend Bücher.",
+        "Der Preis ist zweitausend Dollar."
+      ],
+      "synonyms": {
+        "source": [
+          "۱۰۰۰"
+        ],
+        "target": [
+          "1000"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "صفر",
+          "یک"
+        ],
+        "target": [
+          "null",
+          "eins"
+        ]
+      },
+      "related_words": [
+        "thousands",
+        "thousandth",
+        "millennium"
+      ],
+      "frequency": 38518,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "max_1145_01__fa_de",
+      "word_id": "max_1145",
+      "sense_id": "max_1145_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "حداکثر",
+      "target_word": "Max",
+      "phonetic": "/hædɑksær/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "مخفف 'حداکثر'؛ بالاترین مقدار یا سطح",
+      "target_definition": "Kurzform von Maximum; die höchste Menge oder Stufe",
+      "source_examples": [
+        "دما حداکثر به ۳۰ درجه سانتی‌گراد خواهد رسید.",
+        "او با حداکثر ظرفیت کار می‌کند."
+      ],
+      "target_examples": [
+        "Die Temperatur wird maximal 30°C erreichen.",
+        "Er arbeitet mit voller Kapazität."
+      ],
+      "synonyms": {
+        "source": [
+          "حداکثر",
+          "بیشترین"
+        ],
+        "target": [
+          "Maximum",
+          "Spitze"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "حداقل"
+        ],
+        "target": [
+          "Minimum"
+        ]
+      },
+      "related_words": [
+        "maximum",
+        "min",
+        "full"
+      ],
+      "frequency": 34245,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "max_1145_02__fa_de",
+      "word_id": "max_1145",
+      "sense_id": "max_1145_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "حداکثری",
+      "target_word": "maximal",
+      "phonetic": "/hædɑksæri/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "حداکثر؛ بیشترین",
+      "target_definition": "maximal; größte",
+      "source_examples": [
+        "حداکثر سرعت ۱۰۰ کیلومتر بر ساعت است."
+      ],
+      "target_examples": [
+        "Die Höchstgeschwindigkeit beträgt 100 km/h."
+      ],
+      "synonyms": {
+        "source": [
+          "حداکثر",
+          "بالاترین"
+        ],
+        "target": [
+          "maximal",
+          "höchst"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "حداقل",
+          "پایین"
+        ],
+        "target": [
+          "minimal",
+          "niedrig"
+        ]
+      },
+      "related_words": [
+        "maximum",
+        "min",
+        "full"
+      ],
+      "frequency": 34245,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "nine_1185_01__fa_de",
+      "word_id": "nine_1185",
+      "sense_id": "nine_1185_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "نه",
+      "target_word": "neun",
+      "phonetic": "/noh/",
+      "part_of_speech": "number",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "عدد ۹",
+      "target_definition": "die Zahl 9",
+      "source_examples": [
+        "من نه سیب دارم.",
+        "نه به علاوه یک مساوی ده است."
+      ],
+      "target_examples": [
+        "Ich habe neun Äpfel.",
+        "Neun plus eins ist zehn."
+      ],
+      "synonyms": {
+        "source": [
+          "۹",
+          "نه"
+        ],
+        "target": [
+          "9",
+          "neun"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "صفر"
+        ],
+        "target": [
+          "null"
+        ]
+      },
+      "related_words": [
+        "ninth",
+        "ninefold",
+        "ninety"
+      ],
+      "frequency": 32989,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "twice_1202_01__fa_de",
+      "word_id": "twice_1202",
+      "sense_id": "twice_1202_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "دو بار",
+      "target_word": "zweimal",
+      "phonetic": "/do bɑr/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "دو بار؛ در دو نوبت",
+      "target_definition": "zweimal; bei zwei Gelegenheiten",
+      "source_examples": [
+        "من دو بار آنجا بوده‌ام.",
+        "او کتاب را دو بار خواند."
+      ],
+      "target_examples": [
+        "Ich war zweimal dort.",
+        "Sie las das Buch zweimal."
+      ],
+      "synonyms": {
+        "source": [
+          "دو برابر",
+          "دو مرتبه"
+        ],
+        "target": [
+          "zweimal",
+          "doppelt"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "یک بار",
+          "هرگز"
+        ],
+        "target": [
+          "einmal",
+          "nie"
+        ]
+      },
+      "related_words": [
+        "double",
+        "second",
+        "twofold"
+      ],
+      "frequency": 32560,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "bigger_1228_01__fa_de",
+      "word_id": "bigger_1228",
+      "sense_id": "bigger_1228_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "بزرگ‌تر",
+      "target_word": "größer",
+      "phonetic": "/bozorg tær/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "صفت تفضیلی 'بزرگ' – بزرگتر در اندازه، مقدار یا اهمیت",
+      "target_definition": "Komparativ von 'groß' – größer in Größe, Menge oder Bedeutung",
+      "source_examples": [
+        "خانه من از تو بزرگ‌تر است.",
+        "او به ماشین بزرگ‌تری نیاز دارد."
+      ],
+      "target_examples": [
+        "Mein Haus ist größer als deines.",
+        "Sie braucht ein größeres Auto."
+      ],
+      "synonyms": {
+        "source": [
+          "بزرگ‌تر",
+          "بیشتر"
+        ],
+        "target": [
+          "größer",
+          "weiter"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "کوچک‌تر",
+          "کمتر"
+        ],
+        "target": [
+          "kleiner",
+          "geringer"
+        ]
+      },
+      "related_words": [
+        "big",
+        "larger",
+        "great"
+      ],
+      "frequency": 31774,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "double_1275_01__fa_de",
+      "word_id": "double_1275",
+      "sense_id": "double_1275_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "دو برابر",
+      "target_word": "doppelt",
+      "phonetic": "/do bærɑbær/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "دو برابر؛ متشکل از دو بخش",
+      "target_definition": "zweimal so viel oder so viele; aus zwei Teilen bestehend",
+      "source_examples": [
+        "من به یک اتاق دو نفره نیاز دارم.",
+        "او دو برابر من درآمد دارد."
+      ],
+      "target_examples": [
+        "Ich brauche ein Doppelzimmer.",
+        "Er verdient doppelt so viel wie ich."
+      ],
+      "synonyms": {
+        "source": [
+          "دوچندان",
+          "دو برابر"
+        ],
+        "target": [
+          "doppelt",
+          "zweifach"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "تک",
+          "نصف"
+        ],
+        "target": [
+          "einfach",
+          "halb"
+        ]
+      },
+      "related_words": [
+        "doubly",
+        "double-check",
+        "double-decker"
+      ],
+      "frequency": 30512,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "double_1275_02__fa_de",
+      "word_id": "double_1275",
+      "sense_id": "double_1275_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "دو برابر شدن",
+      "target_word": "verdoppeln",
+      "phonetic": "/do bærɑbær ʃodæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "دو برابر شدن",
+      "target_definition": "doppelt so viel oder so viele werden",
+      "source_examples": [
+        "قیمت‌ها در ده سال دو برابر شده است.",
+        "ما باید تلاش‌های خود را دو برابر کنیم."
+      ],
+      "target_examples": [
+        "Die Preise haben sich in zehn Jahren verdoppelt.",
+        "Wir müssen unsere Anstrengungen verdoppeln."
+      ],
+      "synonyms": {
+        "source": [
+          "دو برابر کردن"
+        ],
+        "target": [
+          "verdoppeln"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "نصف کردن",
+          "تقسیم"
+        ],
+        "target": [
+          "halbieren",
+          "teilen"
+        ]
+      },
+      "related_words": [
+        "doubly",
+        "double-check",
+        "double-decker"
+      ],
+      "frequency": 30512,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "plenty_1346_01__fa_de",
+      "word_id": "plenty_1346",
+      "sense_id": "plenty_1346_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "فراوان",
+      "target_word": "genug",
+      "phonetic": "/ferɑvɑn/",
+      "part_of_speech": "pronoun",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "مقدار کافی؛ بیش از حد کافی",
+      "target_definition": "eine ausreichend große Menge; mehr als genug",
+      "source_examples": [
+        "غذای فراوانی وجود دارد.",
+        "من زمان کافی دارم."
+      ],
+      "target_examples": [
+        "Es gibt reichlich Essen.",
+        "Ich habe genug Zeit."
+      ],
+      "synonyms": {
+        "source": [
+          "وفور",
+          "کافی"
+        ],
+        "target": [
+          "Überfluss",
+          "genug"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "کمبود",
+          "نداری"
+        ],
+        "target": [
+          "Mangel",
+          "Knappheit"
+        ]
+      },
+      "related_words": [
+        "plentiful",
+        "ample",
+        "enough"
+      ],
+      "frequency": 28787,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

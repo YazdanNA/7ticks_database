@@ -1,0 +1,172 @@
+{
+  "box_id": "box_002510",
+  "title": "Shopping & Money B1",
+  "language_pair": "fr_en",
+  "category": "by_topic_level",
+  "level": "B1",
+  "topic": "Shopping & Money",
+  "part_number": 1,
+  "card_count": 3,
+  "created_at": "2026-06-21T10:40:00.536791+00:00",
+  "cards": [
+    {
+      "card_id": "buy_0489_02__fr_en",
+      "word_id": "buy_0489",
+      "sense_id": "buy_0489_02",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "achat",
+      "target_word": "buy",
+      "phonetic": "/a.ʃa/, /a.fɛʁ/",
+      "part_of_speech": "noun (informal)",
+      "level": "B1",
+      "topic": "Shopping & Money",
+      "source_definition": "un achat ou une bonne affaire",
+      "target_definition": "a purchase or a bargain",
+      "source_examples": [
+        "C'était une bonne affaire."
+      ],
+      "target_examples": [
+        "That was a good buy."
+      ],
+      "synonyms": {
+        "source": [
+          "achat",
+          "bonne affaire"
+        ],
+        "target": [
+          "purchase",
+          "bargain"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "vente",
+          "arnaque"
+        ],
+        "target": [
+          "sell",
+          "rip-off"
+        ]
+      },
+      "related_words": [
+        "buyer",
+        "buying",
+        "purchase"
+      ],
+      "frequency": 108052,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "cash_1040_02__fr_en",
+      "word_id": "cash_1040",
+      "sense_id": "cash_1040_02",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "encaisser",
+      "target_word": "cash",
+      "phonetic": "/ɑ̃.kɛ.se/",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Shopping & Money",
+      "source_definition": "échanger un chèque contre de l'argent",
+      "target_definition": "to exchange a check for money",
+      "source_examples": [
+        "Je dois encaisser ce chèque."
+      ],
+      "target_examples": [
+        "I need to cash this check."
+      ],
+      "synonyms": {
+        "source": [
+          "convertir",
+          "toucher"
+        ],
+        "target": [
+          "exchange",
+          "convert"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "faire un chèque",
+          "créditer"
+        ],
+        "target": [
+          "write check",
+          "credit"
+        ]
+      },
+      "related_words": [
+        "cashier",
+        "cashless",
+        "payment"
+      ],
+      "frequency": 38862,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "owe_1094_02__fr_en",
+      "word_id": "owe_1094",
+      "sense_id": "owe_1094_02",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "devoir",
+      "target_word": "owe",
+      "phonetic": "/də.vwaʁ/",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Shopping & Money",
+      "source_definition": "avoir quelque chose à cause de quelque chose d'autre",
+      "target_definition": "to have something because of something else",
+      "source_examples": [
+        "Je dois mon succès à ma famille."
+      ],
+      "target_examples": [
+        "I owe my success to my family."
+      ],
+      "synonyms": {
+        "source": [
+          "devoir",
+          "être redevable"
+        ],
+        "target": [
+          "be indebted",
+          "be grateful"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "blâmer",
+          "renier"
+        ],
+        "target": [
+          "blame",
+          "disown"
+        ]
+      },
+      "related_words": [
+        "owing",
+        "debt",
+        "obligation"
+      ],
+      "frequency": 36280,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

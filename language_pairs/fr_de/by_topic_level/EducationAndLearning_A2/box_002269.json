@@ -1,0 +1,117 @@
+{
+  "box_id": "box_002269",
+  "title": "Education & Learning A2",
+  "language_pair": "fr_de",
+  "category": "by_topic_level",
+  "level": "A2",
+  "topic": "Education & Learning",
+  "part_number": 1,
+  "card_count": 2,
+  "created_at": "2026-06-21T10:40:00.315791+00:00",
+  "cards": [
+    {
+      "card_id": "read_0451_02__fr_de",
+      "word_id": "read_0451",
+      "sense_id": "read_0451_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "lecture",
+      "target_word": "Lektüre",
+      "phonetic": "/lɛk.tyʁ/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Education & Learning",
+      "source_definition": "un bon livre ou un bon texte",
+      "target_definition": "ein gutes Buch oder ein guter Text",
+      "source_examples": [
+        "Ce livre est une excellente lecture."
+      ],
+      "target_examples": [
+        "Dieses Buch ist eine großartige Lektüre."
+      ],
+      "synonyms": {
+        "source": [
+          "livre",
+          "écrit"
+        ],
+        "target": [
+          "Buch",
+          "Schrift"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "page blanche"
+        ],
+        "target": [
+          "leere Seite"
+        ]
+      },
+      "related_words": [
+        "reading",
+        "reader",
+        "readable"
+      ],
+      "frequency": 122095,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "class_0729_02__fr_de",
+      "word_id": "class_0729",
+      "sense_id": "class_0729_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "classe",
+      "target_word": "Klasse",
+      "phonetic": "/klas/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Education & Learning",
+      "source_definition": "un rang social ou une division dans la société",
+      "target_definition": "eine gesellschaftliche Rangstufe oder Einteilung",
+      "source_examples": [
+        "Il vient d'une famille de classe ouvrière."
+      ],
+      "target_examples": [
+        "Er stammt aus einer Arbeiterfamilie."
+      ],
+      "synonyms": {
+        "source": [
+          "rang",
+          "strate"
+        ],
+        "target": [
+          "Stand",
+          "Schicht"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "égalité",
+          "égalitarisme"
+        ],
+        "target": [
+          "Gleichheit",
+          "Egalitarismus"
+        ]
+      },
+      "related_words": [
+        "classic",
+        "classify",
+        "classroom"
+      ],
+      "frequency": 59200,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

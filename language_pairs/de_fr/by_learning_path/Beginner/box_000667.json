@@ -1,0 +1,2845 @@
+{
+  "box_id": "box_000667",
+  "title": "Beginner Part 3",
+  "language_pair": "de_fr",
+  "category": "by_learning_path",
+  "level": null,
+  "topic": null,
+  "part_number": 3,
+  "card_count": 50,
+  "created_at": "2026-06-21T10:39:58.719860+00:00",
+  "cards": [
+    {
+      "card_id": "has_0101_01__de_fr",
+      "word_id": "has_0101",
+      "sense_id": "has_0101_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "hat",
+      "target_word": "a",
+      "phonetic": "/hat/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "dritte Person Singular von 'haben' – besitzen oder gehören",
+      "target_definition": "troisième personne du singulier de 'avoir' – posséder ou détenir",
+      "source_examples": [
+        "Sie hat eine Katze.",
+        "Er hat ein Auto."
+      ],
+      "target_examples": [
+        "Elle a un chat.",
+        "Il a une voiture."
+      ],
+      "synonyms": {
+        "source": [
+          "besitzt",
+          "hält"
+        ],
+        "target": [
+          "possède",
+          "détient"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "fehlt",
+          "braucht"
+        ],
+        "target": [
+          "manque de",
+          "a besoin de"
+        ]
+      },
+      "related_words": [
+        "have",
+        "had",
+        "having",
+        "possession",
+        "possess"
+      ],
+      "frequency": 803111,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "has_0101_02__de_fr",
+      "word_id": "has_0101",
+      "sense_id": "has_0101_02",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "hat",
+      "target_word": "a",
+      "phonetic": "/hat/",
+      "part_of_speech": "verb (auxiliary)",
+      "level": "A1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "dritte Person Singular von 'haben' – verwendet zur Bildung der Perfekt-Zeiten",
+      "target_definition": "troisième personne du singulier de 'avoir' – utilisé pour former les temps parfaits",
+      "source_examples": [
+        "Sie hat ihre Hausaufgaben beendet.",
+        "Er ist zur Schule gegangen."
+      ],
+      "target_examples": [
+        "Elle a fini ses devoirs.",
+        "Il est allé à l'école."
+      ],
+      "synonyms": {
+        "source": [
+          "hat"
+        ],
+        "target": [
+          "a"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "hat nicht"
+        ],
+        "target": [
+          "n'a pas"
+        ]
+      },
+      "related_words": [
+        "have",
+        "had",
+        "having",
+        "possession",
+        "possess"
+      ],
+      "frequency": 803111,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "something_0102_01__de_fr",
+      "word_id": "something_0102",
+      "sense_id": "something_0102_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "etwas",
+      "target_word": "quelque chose",
+      "phonetic": "/ˈɛtvɑs/",
+      "part_of_speech": "pronoun",
+      "level": "A1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "eine unbestimmte oder unbekannte Sache",
+      "target_definition": "une chose non spécifiée ou inconnue",
+      "source_examples": [
+        "Ich möchte etwas essen.",
+        "Da ist etwas in der Box."
+      ],
+      "target_examples": [
+        "Je veux manger quelque chose.",
+        "Il y a quelque chose dans la boîte."
+      ],
+      "synonyms": {
+        "source": [
+          "irgendetwas",
+          "ein Ding"
+        ],
+        "target": [
+          "quelque chose",
+          "un truc"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "nichts"
+        ],
+        "target": [
+          "rien"
+        ]
+      },
+      "related_words": [
+        "anything",
+        "nothing",
+        "somebody"
+      ],
+      "frequency": 802331,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "too_0103_01__de_fr",
+      "word_id": "too_0103",
+      "sense_id": "too_0103_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "zu",
+      "target_word": "trop",
+      "phonetic": "/tsuː/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "in einem höheren Maße als erwünscht; übermäßig",
+      "target_definition": "à un degré plus élevé que souhaité; excessivement",
+      "source_examples": [
+        "Es ist zu heiß heute.",
+        "Der Kaffee ist zu stark."
+      ],
+      "target_examples": [
+        "Il fait trop chaud aujourd'hui.",
+        "Le café est trop fort."
+      ],
+      "synonyms": {
+        "source": [
+          "übermäßig",
+          "allzu"
+        ],
+        "target": [
+          "trop",
+          "excessivement"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "kaum",
+          "nicht genug"
+        ],
+        "target": [
+          "à peine",
+          "pas assez"
+        ]
+      },
+      "related_words": [
+        "also",
+        "as well",
+        "excessively",
+        "overly"
+      ],
+      "frequency": 800203,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "too_0103_02__de_fr",
+      "word_id": "too_0103",
+      "sense_id": "too_0103_02",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "auch",
+      "target_word": "aussi",
+      "phonetic": "/aʊx/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "auch; zusätzlich",
+      "target_definition": "aussi; en plus",
+      "source_examples": [
+        "Ich möchte auch gehen.",
+        "Kann ich auch kommen?"
+      ],
+      "target_examples": [
+        "Je veux y aller aussi.",
+        "Je peux venir aussi ?"
+      ],
+      "synonyms": {
+        "source": [
+          "auch",
+          "ebenfalls",
+          "desgleichen"
+        ],
+        "target": [
+          "aussi",
+          "également",
+          "de même"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "auch nicht",
+          "nicht"
+        ],
+        "target": [
+          "non plus"
+        ]
+      },
+      "related_words": [
+        "also",
+        "as well",
+        "excessively",
+        "overly"
+      ],
+      "frequency": 800203,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "need_0104_01__de_fr",
+      "word_id": "need_0104",
+      "sense_id": "need_0104_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "brauchen",
+      "target_word": "avoir besoin de",
+      "phonetic": "/ˈbʁaʊxən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "etwas benötigen, weil es wesentlich oder wichtig ist",
+      "target_definition": "exiger quelque chose parce que c'est essentiel ou important",
+      "source_examples": [
+        "Ich brauche Wasser.",
+        "Sie braucht Hilfe."
+      ],
+      "target_examples": [
+        "J'ai besoin d'eau.",
+        "Elle a besoin d'aide."
+      ],
+      "synonyms": {
+        "source": [
+          "benötigen",
+          "wünschen",
+          "entbehren"
+        ],
+        "target": [
+          "avoir besoin de",
+          "exiger"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "haben",
+          "besitzen"
+        ],
+        "target": [
+          "avoir",
+          "posséder"
+        ]
+      },
+      "related_words": [
+        "needed",
+        "needful",
+        "requirement",
+        "necessity"
+      ],
+      "frequency": 796316,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "more_0105_01__de_fr",
+      "word_id": "more_0105",
+      "sense_id": "more_0105_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "mehr",
+      "target_word": "plus",
+      "phonetic": "/meːɐ̯/",
+      "part_of_speech": "determiner",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "eine größere Menge oder Anzahl von etwas",
+      "target_definition": "une plus grande quantité ou un plus grand nombre de quelque chose",
+      "source_examples": [
+        "Ich brauche mehr Zeit.",
+        "Sie will mehr Wasser."
+      ],
+      "target_examples": [
+        "J'ai besoin de plus de temps.",
+        "Elle veut plus d'eau."
+      ],
+      "synonyms": {
+        "source": [
+          "zusätzlich",
+          "extra",
+          "größer"
+        ],
+        "target": [
+          "supplémentaire",
+          "plus grand"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "weniger"
+        ],
+        "target": [
+          "moins"
+        ]
+      },
+      "related_words": [
+        "most",
+        "moreover",
+        "additional",
+        "extra"
+      ],
+      "frequency": 780363,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "more_0105_02__de_fr",
+      "word_id": "more_0105",
+      "sense_id": "more_0105_02",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "mehr",
+      "target_word": "plus",
+      "phonetic": "/meːɐ̯/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "wird verwendet, um den Komparativ von Adjektiven und Adverbien zu bilden",
+      "target_definition": "utilisé pour former le degré comparatif des adjectifs et adverbes",
+      "source_examples": [
+        "Sie ist schöner als ihre Schwester.",
+        "Er läuft jetzt schneller."
+      ],
+      "target_examples": [
+        "Elle est plus belle que sa sœur.",
+        "Il court plus vite maintenant."
+      ],
+      "synonyms": {
+        "source": [
+          "vergleichend",
+          "in höherem Maße"
+        ],
+        "target": [
+          "comparativement",
+          "dans une plus grande mesure"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "weniger",
+          "am wenigsten"
+        ],
+        "target": [
+          "moins",
+          "le moins"
+        ]
+      },
+      "related_words": [
+        "most",
+        "moreover",
+        "additional",
+        "extra"
+      ],
+      "frequency": 780363,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "way_0106_01__de_fr",
+      "word_id": "way_0106",
+      "sense_id": "way_0106_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Weg",
+      "target_word": "chemin",
+      "phonetic": "/veːk/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "eine Route oder Richtung, um einen Ort zu erreichen",
+      "target_definition": "une route ou direction pour atteindre un lieu",
+      "source_examples": [
+        "Welchen Weg geht es zum Bahnhof?",
+        "Sie verirrte sich."
+      ],
+      "target_examples": [
+        "Par quel chemin va-t-on à la gare ?",
+        "Elle a perdu son chemin."
+      ],
+      "synonyms": {
+        "source": [
+          "Route",
+          "Pfad",
+          "Richtung"
+        ],
+        "target": [
+          "route",
+          "voie",
+          "direction"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Falschweg",
+          "falsche Richtung"
+        ],
+        "target": [
+          "mauvaise direction"
+        ]
+      },
+      "related_words": [
+        "pathway",
+        "method",
+        "direction",
+        "manner"
+      ],
+      "frequency": 768867,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "way_0106_02__de_fr",
+      "word_id": "way_0106",
+      "sense_id": "way_0106_02",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Art",
+      "target_word": "manière",
+      "phonetic": "/aːɐ̯t/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Abstract Concepts",
+      "source_definition": "eine Methode oder Art, etwas zu tun",
+      "target_definition": "une méthode ou manière de faire quelque chose",
+      "source_examples": [
+        "Mach es auf diese Weise.",
+        "Es gibt viele Wege, dieses Problem zu lösen."
+      ],
+      "target_examples": [
+        "Fais-le de cette façon.",
+        "Il y a plusieurs façons de résoudre ce problème."
+      ],
+      "synonyms": {
+        "source": [
+          "Methode",
+          "Verfahren",
+          "Mittel"
+        ],
+        "target": [
+          "méthode",
+          "moyen",
+          "procédé"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Unsinn",
+          "Unzulänglichkeit"
+        ],
+        "target": [
+          "inefficacité"
+        ]
+      },
+      "related_words": [
+        "pathway",
+        "method",
+        "direction",
+        "manner"
+      ],
+      "frequency": 768867,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "down_0107_01__de_fr",
+      "word_id": "down_0107",
+      "sense_id": "down_0107_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "hinunter",
+      "target_word": "en bas",
+      "phonetic": "/hɪˈnʊntɐ/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Prepositions & Directions",
+      "source_definition": "in eine niedrigere Position; in eine Abwärtsrichtung",
+      "target_definition": "vers une position inférieure; en direction du bas",
+      "source_examples": [
+        "Setzen Sie sich bitte.",
+        "Die Katze sprang hinunter."
+      ],
+      "target_examples": [
+        "Asseyez-vous, s'il vous plaît.",
+        "Le chat a sauté en bas."
+      ],
+      "synonyms": {
+        "source": [
+          "abwärts",
+          "unten"
+        ],
+        "target": [
+          "vers le bas",
+          "en bas"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "auf",
+          "aufwärts"
+        ],
+        "target": [
+          "en haut",
+          "vers le haut"
+        ]
+      },
+      "related_words": [
+        "downward",
+        "downstairs",
+        "below",
+        "downhill"
+      ],
+      "frequency": 761224,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "down_0107_02__de_fr",
+      "word_id": "down_0107",
+      "sense_id": "down_0107_02",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "hinunter",
+      "target_word": "vers le bas",
+      "phonetic": "/hɪˈnʊntɐ/",
+      "part_of_speech": "preposition",
+      "level": "A1",
+      "topic": "Prepositions & Directions",
+      "source_definition": "sich von einer höheren zu einer niedrigeren Position entlang oder durch",
+      "target_definition": "se déplaçant d'une position plus haute à une position plus basse le long ou à travers",
+      "source_examples": [
+        "Sie ging die Straße hinunter.",
+        "Er fiel die Treppe hinunter."
+      ],
+      "target_examples": [
+        "Elle a marché dans la rue.",
+        "Il est tombé dans les escaliers."
+      ],
+      "synonyms": {
+        "source": [
+          "entlang",
+          "durch"
+        ],
+        "target": [
+          "le long de",
+          "à travers"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "aufwärts"
+        ],
+        "target": [
+          "vers le haut"
+        ]
+      },
+      "related_words": [
+        "downward",
+        "downstairs",
+        "below",
+        "downhill"
+      ],
+      "frequency": 761224,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "make_0108_01__de_fr",
+      "word_id": "make_0108",
+      "sense_id": "make_0108_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "machen",
+      "target_word": "faire",
+      "phonetic": "/ˈmaxən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Actions & Processes",
+      "source_definition": "etwas erschaffen, konstruieren oder herstellen",
+      "target_definition": "créer, construire ou produire quelque chose",
+      "source_examples": [
+        "Ich mache jeden Tag Frühstück.",
+        "Sie macht schöne Gemälde."
+      ],
+      "target_examples": [
+        "Je prépare le petit-déjeuner tous les jours.",
+        "Elle fait de belles peintures."
+      ],
+      "synonyms": {
+        "source": [
+          "erschaffen",
+          "bauen",
+          "herstellen"
+        ],
+        "target": [
+          "créer",
+          "construire",
+          "produire"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "zerbrechen",
+          "zerstören"
+        ],
+        "target": [
+          "casser",
+          "détruire"
+        ]
+      },
+      "related_words": [
+        "maker",
+        "making",
+        "creation",
+        "producer"
+      ],
+      "frequency": 745120,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "make_0108_02__de_fr",
+      "word_id": "make_0108",
+      "sense_id": "make_0108_02",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "machen",
+      "target_word": "faire",
+      "phonetic": "/ˈmaxən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Actions & Processes",
+      "source_definition": "etwas veranlassen oder jemanden zwingen, etwas zu tun",
+      "target_definition": "provoquer quelque chose ou forcer quelqu'un à faire quelque chose",
+      "source_examples": [
+        "Diese Nachricht macht mich glücklich.",
+        "Sie zwang ihn, das Zimmer zu putzen."
+      ],
+      "target_examples": [
+        "Cette nouvelle me rend heureux.",
+        "Elle l'a obligé à nettoyer la pièce."
+      ],
+      "synonyms": {
+        "source": [
+          "veranlassen",
+          "zwingen",
+          "nötigen"
+        ],
+        "target": [
+          "causer",
+          "forcer",
+          "contraindre"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "verhindern",
+          "aufhalten"
+        ],
+        "target": [
+          "empêcher",
+          "stopper"
+        ]
+      },
+      "related_words": [
+        "maker",
+        "making",
+        "creation",
+        "producer"
+      ],
+      "frequency": 745120,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "never_0109_01__de_fr",
+      "word_id": "never_0109",
+      "sense_id": "never_0109_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "nie",
+      "target_word": "jamais",
+      "phonetic": "/niː/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "zu keiner Zeit; niemals",
+      "target_definition": "à aucun moment; jamais",
+      "source_examples": [
+        "Ich war nie in Frankreich.",
+        "Gib niemals auf."
+      ],
+      "target_examples": [
+        "Je ne suis jamais allé en France.",
+        "N'abandonne jamais."
+      ],
+      "synonyms": {
+        "source": [
+          "nie",
+          "niemals"
+        ],
+        "target": [
+          "jamais",
+          "aucunement"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "immer",
+          "ewig"
+        ],
+        "target": [
+          "toujours",
+          "pour toujours"
+        ]
+      },
+      "related_words": [
+        "nevermore",
+        "nevertheless",
+        "ever",
+        "not ever"
+      ],
+      "frequency": 728075,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "very_0110_01__de_fr",
+      "word_id": "very_0110",
+      "sense_id": "very_0110_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "sehr",
+      "target_word": "très",
+      "phonetic": "/zeːɐ̯/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "in hohem Maße; zur Betonung verwendet",
+      "target_definition": "à un degré élevé; utilisé pour souligner",
+      "source_examples": [
+        "Es ist sehr kalt heute.",
+        "Sie ist sehr freundlich."
+      ],
+      "target_examples": [
+        "Il fait très froid aujourd'hui.",
+        "Elle est très sympathique."
+      ],
+      "synonyms": {
+        "source": [
+          "äußerst",
+          "hoch",
+          "ziemlich"
+        ],
+        "target": [
+          "extrêmement",
+          "très",
+          "vraiment"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "kaum",
+          "leicht"
+        ],
+        "target": [
+          "à peine",
+          "légèrement"
+        ]
+      },
+      "related_words": [
+        "very much",
+        "extremely",
+        "exact",
+        "precise"
+      ],
+      "frequency": 726857,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "only_0111_01__de_fr",
+      "word_id": "only_0111",
+      "sense_id": "only_0111_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "nur",
+      "target_word": "seulement",
+      "phonetic": "/nuːɐ̯/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "nicht mehr als; nur; ausschließlich",
+      "target_definition": "pas plus de; juste; exclusivement",
+      "source_examples": [
+        "Ich habe nur einen Bruder.",
+        "Sie isst nur Gemüse."
+      ],
+      "target_examples": [
+        "J'ai seulement un frère.",
+        "Elle ne mange que des légumes."
+      ],
+      "synonyms": {
+        "source": [
+          "nur",
+          "bloß",
+          "ausschließlich"
+        ],
+        "target": [
+          "juste",
+          "seulement",
+          "uniquement"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "viele",
+          "mehrere"
+        ],
+        "target": [
+          "plusieurs",
+          "beaucoup"
+        ]
+      },
+      "related_words": [
+        "only just",
+        "solely",
+        "exclusively",
+        "unique"
+      ],
+      "frequency": 691912,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "over_0112_01__de_fr",
+      "word_id": "over_0112",
+      "sense_id": "over_0112_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "über",
+      "target_word": "sur",
+      "phonetic": "/ˈyːbɐ/",
+      "part_of_speech": "preposition",
+      "level": "A1",
+      "topic": "Prepositions & Directions",
+      "source_definition": "über; quer; mehr als",
+      "target_definition": "au-dessus de; à travers; plus de",
+      "source_examples": [
+        "Die Uhr hängt über der Tür.",
+        "Sie ist über 20 Jahre alt.",
+        "Spring über den Zaun."
+      ],
+      "target_examples": [
+        "L'horloge est au-dessus de la porte.",
+        "Elle a plus de 20 ans.",
+        "Saute par-dessus la clôture."
+      ],
+      "synonyms": {
+        "source": [
+          "über",
+          "hinüber",
+          "jenseits"
+        ],
+        "target": [
+          "au-dessus",
+          "par-dessus",
+          "plus de"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "unter",
+          "unterhalb"
+        ],
+        "target": [
+          "sous",
+          "en dessous"
+        ]
+      },
+      "related_words": [
+        "overall",
+        "overcome",
+        "over here",
+        "across",
+        "above"
+      ],
+      "frequency": 681599,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "over_0112_02__de_fr",
+      "word_id": "over_0112",
+      "sense_id": "over_0112_02",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "herüber",
+      "target_word": "par ici",
+      "phonetic": "/hɛˈʁyːbɐ/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Prepositions & Directions",
+      "source_definition": "zu jemandem nach Hause oder an seinen Ort; beendet",
+      "target_definition": "chez quelqu'un; terminé",
+      "source_examples": [
+        "Komm zu mir nach Hause.",
+        "Der Film ist vorbei."
+      ],
+      "target_examples": [
+        "Viens chez moi.",
+        "Le film est fini."
+      ],
+      "synonyms": {
+        "source": [
+          "herüber",
+          "vorbei",
+          "beendet"
+        ],
+        "target": [
+          "fini",
+          "terminé"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "unter",
+          "Anfang"
+        ],
+        "target": [
+          "sous",
+          "début"
+        ]
+      },
+      "related_words": [
+        "overall",
+        "overcome",
+        "over here",
+        "across",
+        "above"
+      ],
+      "frequency": 681599,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "people_0113_01__de_fr",
+      "word_id": "people_0113",
+      "sense_id": "people_0113_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Leute",
+      "target_word": "gens",
+      "phonetic": "/ˈlɔʏtə/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "Menschen im Allgemeinen; Personen",
+      "target_definition": "êtres humains en général; personnes",
+      "source_examples": [
+        "Menschen brauchen Nahrung und Wasser.",
+        "Viele Menschen leben in dieser Stadt."
+      ],
+      "target_examples": [
+        "Les gens ont besoin de nourriture et d'eau.",
+        "Beaucoup de gens vivent dans cette ville."
+      ],
+      "synonyms": {
+        "source": [
+          "Menschen",
+          "Bevölkerung"
+        ],
+        "target": [
+          "humains",
+          "population"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Tiere",
+          "Objekte"
+        ],
+        "target": [
+          "animaux",
+          "objets"
+        ]
+      },
+      "related_words": [
+        "person",
+        "population",
+        "community",
+        "nation"
+      ],
+      "frequency": 679620,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "because_0114_01__de_fr",
+      "word_id": "because_0114",
+      "sense_id": "because_0114_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "weil",
+      "target_word": "parce que",
+      "phonetic": "/vaɪl/",
+      "part_of_speech": "conjunction",
+      "level": "A1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "wird verwendet, um einen Grund oder eine Ursache zu erklären",
+      "target_definition": "utilisé pour expliquer une raison ou une cause",
+      "source_examples": [
+        "Ich bin glücklich, weil es sonnig ist.",
+        "Sie weinte, weil sie traurig war."
+      ],
+      "target_examples": [
+        "Je suis heureux parce qu'il fait soleil.",
+        "Elle a pleuré parce qu'elle était triste."
+      ],
+      "synonyms": {
+        "source": [
+          "da",
+          "weil"
+        ],
+        "target": [
+          "car",
+          "puisque"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "obwohl",
+          "trotz"
+        ],
+        "target": [
+          "bien que",
+          "malgré"
+        ]
+      },
+      "related_words": [
+        "since",
+        "therefore",
+        "reason",
+        "because of"
+      ],
+      "frequency": 674954,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "little_0115_01__de_fr",
+      "word_id": "little_0115",
+      "sense_id": "little_0115_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "klein",
+      "target_word": "petit",
+      "phonetic": "/klaɪn/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "klein in Größe oder Menge; jung",
+      "target_definition": "petit en taille ou en quantité; jeune",
+      "source_examples": [
+        "Ich habe einen kleinen Hund.",
+        "Es ist wenig Wasser übrig."
+      ],
+      "target_examples": [
+        "J'ai un petit chien.",
+        "Il reste peu d'eau."
+      ],
+      "synonyms": {
+        "source": [
+          "klein",
+          "winzig",
+          "jung"
+        ],
+        "target": [
+          "petit",
+          "minuscule",
+          "jeune"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "groß",
+          "viel"
+        ],
+        "target": [
+          "grand",
+          "beaucoup"
+        ]
+      },
+      "related_words": [
+        "small",
+        "tiny",
+        "slight",
+        "bit"
+      ],
+      "frequency": 665616,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "little_0115_02__de_fr",
+      "word_id": "little_0115",
+      "sense_id": "little_0115_02",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "wenig",
+      "target_word": "peu de",
+      "phonetic": "/ˈveːnɪç/",
+      "part_of_speech": "determiner",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "eine kleine Menge von etwas (mit unzählbaren Nomen)",
+      "target_definition": "une petite quantité de quelque chose (avec noms indénombrables)",
+      "source_examples": [
+        "Ich habe wenig Geld.",
+        "Sie isst wenig Essen."
+      ],
+      "target_examples": [
+        "J'ai peu d'argent.",
+        "Elle mange peu de nourriture."
+      ],
+      "synonyms": {
+        "source": [
+          "etwas",
+          "ein bisschen"
+        ],
+        "target": [
+          "un peu de",
+          "quelque"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "viel",
+          "eine Menge"
+        ],
+        "target": [
+          "beaucoup de",
+          "plein de"
+        ]
+      },
+      "related_words": [
+        "small",
+        "tiny",
+        "slight",
+        "bit"
+      ],
+      "frequency": 665616,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "please_0116_01__de_fr",
+      "word_id": "please_0116",
+      "sense_id": "please_0116_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "bitte",
+      "target_word": "s'il vous plaît",
+      "phonetic": "/ˈbɪtə/",
+      "part_of_speech": "interjection",
+      "level": "A1",
+      "topic": "Communication",
+      "source_definition": "wird verwendet, um eine höfliche Bitte zu stellen oder um etwas zu fragen",
+      "target_definition": "utilisé pour faire une demande polie ou demander quelque chose",
+      "source_examples": [
+        "Bitte hilf mir.",
+        "Setzen Sie sich bitte."
+      ],
+      "target_examples": [
+        "Aidez-moi, s'il vous plaît.",
+        "Asseyez-vous, s'il vous plaît."
+      ],
+      "synonyms": {
+        "source": [
+          "bitte",
+          "freundlicherweise"
+        ],
+        "target": [
+          "s'il te plaît",
+          "avec plaisir"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "fordern",
+          "befehlen"
+        ],
+        "target": [
+          "exiger",
+          "ordonner"
+        ]
+      },
+      "related_words": [
+        "pleasure",
+        "pleasant",
+        "kindly",
+        "satisfy"
+      ],
+      "frequency": 657147,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "love_0117_01__de_fr",
+      "word_id": "love_0117",
+      "sense_id": "love_0117_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "lieben",
+      "target_word": "aimer",
+      "phonetic": "/ˈliːbən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "eine tiefe Zuneigung oder Vorliebe für jemanden oder etwas empfinden",
+      "target_definition": "éprouver une profonde affection ou attachement pour quelqu'un ou quelque chose",
+      "source_examples": [
+        "Ich liebe meine Familie.",
+        "Sie liebt Schokolade."
+      ],
+      "target_examples": [
+        "J'aime ma famille.",
+        "Elle adore le chocolat."
+      ],
+      "synonyms": {
+        "source": [
+          "lieben",
+          "vergöttern",
+          "mögen"
+        ],
+        "target": [
+          "adorer",
+          "chérir",
+          "apprécier"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "hassen",
+          "verabscheuen"
+        ],
+        "target": [
+          "détester",
+          "mépriser"
+        ]
+      },
+      "related_words": [
+        "lover",
+        "lovely",
+        "beloved",
+        "affection"
+      ],
+      "frequency": 654135,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "love_0117_02__de_fr",
+      "word_id": "love_0117",
+      "sense_id": "love_0117_02",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Liebe",
+      "target_word": "amour",
+      "phonetic": "/ˈliːbə/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "ein starkes Gefühl der Zuneigung; großes Interesse oder Vergnügen",
+      "target_definition": "un fort sentiment d'affection; grand intérêt ou plaisir",
+      "source_examples": [
+        "Liebe ist wichtig im Leben.",
+        "Sie hat eine große Liebe zur Musik."
+      ],
+      "target_examples": [
+        "L'amour est important dans la vie.",
+        "Elle a un grand amour pour la musique."
+      ],
+      "synonyms": {
+        "source": [
+          "Zuneigung",
+          "Hingabe",
+          "Leidenschaft"
+        ],
+        "target": [
+          "affection",
+          "dévotion",
+          "passion"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Hass"
+        ],
+        "target": [
+          "haine"
+        ]
+      },
+      "related_words": [
+        "lover",
+        "lovely",
+        "beloved",
+        "affection"
+      ],
+      "frequency": 654135,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "give_0118_01__de_fr",
+      "word_id": "give_0118",
+      "sense_id": "give_0118_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "geben",
+      "target_word": "donner",
+      "phonetic": "/ˈɡeːbən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Actions & Processes",
+      "source_definition": "den Besitz von etwas an jemanden übertragen",
+      "target_definition": "transférer la possession de quelque chose à quelqu'un",
+      "source_examples": [
+        "Gib mir bitte das Buch.",
+        "Sie gab ihm ein Geschenk."
+      ],
+      "target_examples": [
+        "Donne-moi le livre, s'il te plaît.",
+        "Elle lui a donné un cadeau."
+      ],
+      "synonyms": {
+        "source": [
+          "schenken",
+          "anbieten",
+          "überreichen"
+        ],
+        "target": [
+          "donner",
+          "offrir",
+          "remettre"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "nehmen",
+          "erhalten",
+          "behalten"
+        ],
+        "target": [
+          "prendre",
+          "recevoir",
+          "garder"
+        ]
+      },
+      "related_words": [
+        "given",
+        "giver",
+        "donation",
+        "provide"
+      ],
+      "frequency": 642152,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "should_0119_01__de_fr",
+      "word_id": "should_0119",
+      "sense_id": "should_0119_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "sollte",
+      "target_word": "devrait",
+      "phonetic": "/ˈzɔltə/",
+      "part_of_speech": "modal verb",
+      "level": "A1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "wird verwendet, um Ratschläge zu geben oder eine Verpflichtung auszudrücken",
+      "target_definition": "utilisé pour donner des conseils ou exprimer une obligation",
+      "source_examples": [
+        "Du solltest mehr Gemüse essen.",
+        "Ich sollte jetzt gehen."
+      ],
+      "target_examples": [
+        "Tu devrais manger plus de légumes.",
+        "Je devrais y aller maintenant."
+      ],
+      "synonyms": {
+        "source": [
+          "sollte",
+          "muss"
+        ],
+        "target": [
+          "devrait",
+          "doit"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "sollte nicht"
+        ],
+        "target": [
+          "ne devrait pas"
+        ]
+      },
+      "related_words": [
+        "shouldn't",
+        "ought",
+        "must",
+        "advice"
+      ],
+      "frequency": 639866,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "sorry_0120_01__de_fr",
+      "word_id": "sorry_0120",
+      "sense_id": "sorry_0120_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "leid",
+      "target_word": "désolé",
+      "phonetic": "/laɪt/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "Bedauern oder Mitgefühl empfinden; als Entschuldigung verwendet",
+      "target_definition": "éprouver des regrets ou de la sympathie; utilisé comme une excuse",
+      "source_examples": [
+        "Es tut mir leid, dass ich zu spät komme.",
+        "Er tut mir leid."
+      ],
+      "target_examples": [
+        "Je suis désolé d'être en retard.",
+        "Je suis désolé pour lui."
+      ],
+      "synonyms": {
+        "source": [
+          "entschuldigend",
+          "reumütig"
+        ],
+        "target": [
+          "désolé",
+          "regrettable"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "unentschuldigend",
+          "stolz"
+        ],
+        "target": [
+          "impénitent",
+          "fier"
+        ]
+      },
+      "related_words": [
+        "sorry to",
+        "apology",
+        "regret",
+        "sympathy"
+      ],
+      "frequency": 634261,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "said_0121_01__de_fr",
+      "word_id": "said_0121",
+      "sense_id": "said_0121_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "sagte",
+      "target_word": "dit",
+      "phonetic": "/ˈzaːktə/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Communication",
+      "source_definition": "Vergangenheit von 'sagen' – in Worten ausgedrückt",
+      "target_definition": "passé de 'dire' – exprimé par des mots",
+      "source_examples": [
+        "Er sagte hallo.",
+        "Sie sagte, sie sei müde."
+      ],
+      "target_examples": [
+        "Il a dit bonjour.",
+        "Elle a dit qu'elle était fatiguée."
+      ],
+      "synonyms": {
+        "source": [
+          "sagte",
+          "äußerte",
+          "erklärte"
+        ],
+        "target": [
+          "déclara",
+          "énonça"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "verschwieg",
+          "unterdrückte"
+        ],
+        "target": [
+          "cacha",
+          "réprima"
+        ]
+      },
+      "related_words": [
+        "say",
+        "saying",
+        "speech",
+        "utter"
+      ],
+      "frequency": 632949,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "mean_0122_01__de_fr",
+      "word_id": "mean_0122",
+      "sense_id": "mean_0122_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "bedeuten",
+      "target_word": "signifier",
+      "phonetic": "/bəˈdɔʏtən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Communication",
+      "source_definition": "bedeuten oder beabsichtigen; eine Bedeutung vermitteln",
+      "target_definition": "signifier ou avoir l'intention de; transmettre un sens",
+      "source_examples": [
+        "Was bedeutet dieses Wort?",
+        "Ich wollte dich nicht verletzen."
+      ],
+      "target_examples": [
+        "Que signifie ce mot ?",
+        "Je ne voulais pas te blesser."
+      ],
+      "synonyms": {
+        "source": [
+          "bedeuten",
+          "beabsichtigen",
+          "meinen"
+        ],
+        "target": [
+          "signifier",
+          "entendre",
+          "vouloir dire"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "missverstehen",
+          "verwechseln"
+        ],
+        "target": [
+          "mécomprendre",
+          "confondre"
+        ]
+      },
+      "related_words": [
+        "meaning",
+        "means",
+        "meant",
+        "signify",
+        "intend"
+      ],
+      "frequency": 626131,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "off_0123_01__de_fr",
+      "word_id": "off_0123",
+      "sense_id": "off_0123_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "von",
+      "target_word": "de",
+      "phonetic": "/fɔn/",
+      "part_of_speech": "preposition",
+      "level": "A1",
+      "topic": "Prepositions & Directions",
+      "source_definition": "weg von einem Ort; von einer Oberfläche entfernt; nicht in Betrieb",
+      "target_definition": "éloigné d'un lieu; retiré d'une surface; pas en fonctionnement",
+      "source_examples": [
+        "Nimm deine Füße vom Tisch.",
+        "Mach das Licht aus.",
+        "Wir haben Dienstschluss."
+      ],
+      "target_examples": [
+        "Enlève tes pieds de la table.",
+        "Éteins la lumière.",
+        "Nous sommes en congé."
+      ],
+      "synonyms": {
+        "source": [
+          "weg",
+          "aus",
+          "außer Betrieb"
+        ],
+        "target": [
+          "éloigné",
+          "éteint",
+          "hors service"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "auf",
+          "an",
+          "in Betrieb"
+        ],
+        "target": [
+          "sur",
+          "allumé",
+          "en marche"
+        ]
+      },
+      "related_words": [
+        "offside",
+        "offline",
+        "turn off",
+        "away"
+      ],
+      "frequency": 623312,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "am_0124_01__de_fr",
+      "word_id": "am_0124",
+      "sense_id": "am_0124_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "bin",
+      "target_word": "suis",
+      "phonetic": "/bɪn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "erste Person Singular Präsens von 'sein' – existieren oder eine Eigenschaft haben",
+      "target_definition": "première personne du singulier du présent de 'être' – exister ou avoir une qualité",
+      "source_examples": [
+        "Ich bin ein Student.",
+        "Ich bin glücklich."
+      ],
+      "target_examples": [
+        "Je suis étudiant.",
+        "Je suis heureux."
+      ],
+      "synonyms": {
+        "source": [
+          "existieren",
+          "leben"
+        ],
+        "target": [
+          "existe",
+          "vis"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "bin nicht",
+          "sind nicht"
+        ],
+        "target": [
+          "ne suis pas"
+        ]
+      },
+      "related_words": [
+        "be",
+        "is",
+        "are",
+        "was",
+        "were"
+      ],
+      "frequency": 619201,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "any_0125_01__de_fr",
+      "word_id": "any_0125",
+      "sense_id": "any_0125_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "irgendein",
+      "target_word": "quelque",
+      "phonetic": "/ˈɪʁɡn̩tʔaɪn/",
+      "part_of_speech": "determiner",
+      "level": "A1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "eins, einige oder jede Menge; in Fragen und Verneinungen verwendet",
+      "target_definition": "un, quelques ou n'importe quelle quantité; utilisé dans les questions et les négations",
+      "source_examples": [
+        "Hast du irgendwelches Geld?",
+        "Ich habe keine Freunde."
+      ],
+      "target_examples": [
+        "As-tu de l'argent ?",
+        "Je n'ai pas d'amis."
+      ],
+      "synonyms": {
+        "source": [
+          "einige",
+          "irgendein"
+        ],
+        "target": [
+          "quelconque",
+          "n'importe quel"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "keine",
+          "kein"
+        ],
+        "target": [
+          "aucun",
+          "pas de"
+        ]
+      },
+      "related_words": [
+        "anything",
+        "anyone",
+        "anywhere",
+        "some"
+      ],
+      "frequency": 594507,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "two_0126_01__de_fr",
+      "word_id": "two_0126",
+      "sense_id": "two_0126_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "zwei",
+      "target_word": "deux",
+      "phonetic": "/tsvaɪ/",
+      "part_of_speech": "number",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "die Zahl 2; eins mehr als eins",
+      "target_definition": "le nombre 2; un de plus que un",
+      "source_examples": [
+        "Ich habe zwei Brüder.",
+        "Zwei Äpfel reichen."
+      ],
+      "target_examples": [
+        "J'ai deux frères.",
+        "Deux pommes suffisent."
+      ],
+      "synonyms": {
+        "source": [
+          "Paar",
+          "zwei"
+        ],
+        "target": [
+          "couple",
+          "paire"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "keins",
+          "eins"
+        ],
+        "target": [
+          "zéro",
+          "un"
+        ]
+      },
+      "related_words": [
+        "twice",
+        "second",
+        "twofold",
+        "pair"
+      ],
+      "frequency": 594409,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "thank_0127_01__de_fr",
+      "word_id": "thank_0127",
+      "sense_id": "thank_0127_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "danken",
+      "target_word": "remercier",
+      "phonetic": "/ˈdaŋkən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Communication",
+      "source_definition": "jemandem Dank ausdrücken",
+      "target_definition": "exprimer sa gratitude à quelqu'un",
+      "source_examples": [
+        "Danke für deine Hilfe.",
+        "Sie dankte ihm."
+      ],
+      "target_examples": [
+        "Merci pour votre aide.",
+        "Elle l'a remercié."
+      ],
+      "synonyms": {
+        "source": [
+          "danken",
+          "anerkennen"
+        ],
+        "target": [
+          "remercier",
+          "apprécier"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ignorieren",
+          "missachten"
+        ],
+        "target": [
+          "ignorer",
+          "mépriser"
+        ]
+      },
+      "related_words": [
+        "thanks",
+        "thankful",
+        "appreciation",
+        "gratitude"
+      ],
+      "frequency": 590296,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "even_0128_01__de_fr",
+      "word_id": "even_0128",
+      "sense_id": "even_0128_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "sogar",
+      "target_word": "même",
+      "phonetic": "/zoˈɡaːɐ̯/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "wird verwendet, um etwas Überraschendes oder Extremes zu betonen",
+      "target_definition": "utilisé pour souligner quelque chose de surprenant ou d'extrême",
+      "source_examples": [
+        "Sie kann sogar fünf Sprachen sprechen.",
+        "Sogar die Kinder halfen."
+      ],
+      "target_examples": [
+        "Elle peut même parler cinq langues.",
+        "Même les enfants ont aidé."
+      ],
+      "synonyms": {
+        "source": [
+          "auch",
+          "inklusive",
+          "selbst"
+        ],
+        "target": [
+          "aussi",
+          "incluant",
+          "jusqu'à"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "obwohl",
+          "trotz"
+        ],
+        "target": [
+          "bien que",
+          "malgré"
+        ]
+      },
+      "related_words": [
+        "even if",
+        "even though",
+        "evenly",
+        "level",
+        "equal"
+      ],
+      "frequency": 576222,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "much_0129_01__de_fr",
+      "word_id": "much_0129",
+      "sense_id": "much_0129_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "viel",
+      "target_word": "beaucoup de",
+      "phonetic": "/fiːl/",
+      "part_of_speech": "determiner",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "eine große Menge von etwas (mit unzählbaren Nomen)",
+      "target_definition": "une grande quantité de quelque chose (avec noms indénombrables)",
+      "source_examples": [
+        "Ich habe nicht viel Zeit.",
+        "Wie viel kostet es?"
+      ],
+      "target_examples": [
+        "Je n'ai pas beaucoup de temps.",
+        "Combien ça coûte ?"
+      ],
+      "synonyms": {
+        "source": [
+          "viel",
+          "eine Menge"
+        ],
+        "target": [
+          "beaucoup de",
+          "plein de"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "wenig",
+          "wenige"
+        ],
+        "target": [
+          "peu de"
+        ]
+      },
+      "related_words": [
+        "much better",
+        "so much",
+        "too much",
+        "a lot"
+      ],
+      "frequency": 569337,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "much_0129_02__de_fr",
+      "word_id": "much_0129",
+      "sense_id": "much_0129_02",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "sehr",
+      "target_word": "très",
+      "phonetic": "/zeːɐ̯/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "in hohem Maße oder Umfang",
+      "target_definition": "à un degré ou une mesure élevée",
+      "source_examples": [
+        "Vielen Dank.",
+        "Ich mag es nicht sehr."
+      ],
+      "target_examples": [
+        "Merci beaucoup.",
+        "Je ne l'aime pas beaucoup."
+      ],
+      "synonyms": {
+        "source": [
+          "sehr",
+          "äußerst"
+        ],
+        "target": [
+          "très",
+          "grandement"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "wenig",
+          "leicht"
+        ],
+        "target": [
+          "peu",
+          "légèrement"
+        ]
+      },
+      "related_words": [
+        "much better",
+        "so much",
+        "too much",
+        "a lot"
+      ],
+      "frequency": 569337,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "doing_0130_01__de_fr",
+      "word_id": "doing_0130",
+      "sense_id": "doing_0130_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "machend",
+      "target_word": "faisant",
+      "phonetic": "/ˈmaχənt/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Actions & Processes",
+      "source_definition": "Partizip Präsens von 'tun/machen' – eine Handlung ausführen",
+      "target_definition": "participe présent de 'faire' – effectuant une action",
+      "source_examples": [
+        "Was machst du?",
+        "Sie macht ihre Hausaufgaben."
+      ],
+      "target_examples": [
+        "Que fais-tu ?",
+        "Elle fait ses devoirs."
+      ],
+      "synonyms": {
+        "source": [
+          "ausführend",
+          "erledigend"
+        ],
+        "target": [
+          "effectuant",
+          "exécutant"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "untätig",
+          "gestoppt"
+        ],
+        "target": [
+          "inactif",
+          "arrêté"
+        ]
+      },
+      "related_words": [
+        "do",
+        "does",
+        "did",
+        "done",
+        "perform"
+      ],
+      "frequency": 568193,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "sure_0131_01__de_fr",
+      "word_id": "sure_0131",
+      "sense_id": "sure_0131_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "sicher",
+      "target_word": "sûr",
+      "phonetic": "/ˈzɪçɐ/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Feelings & Opinions",
+      "source_definition": "zuversichtlich und sicher in Bezug auf etwas",
+      "target_definition": "confiant et certain de quelque chose",
+      "source_examples": [
+        "Ich bin sicher, dass er recht hat.",
+        "Bist du sicher?"
+      ],
+      "target_examples": [
+        "Je suis sûr qu'il a raison.",
+        "Es-tu sûr ?"
+      ],
+      "synonyms": {
+        "source": [
+          "gewiss",
+          "zuversichtlich",
+          "sicher"
+        ],
+        "target": [
+          "certain",
+          "confiant",
+          "positif"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "unsicher",
+          "zweifelhaft"
+        ],
+        "target": [
+          "incertain",
+          "douteux"
+        ]
+      },
+      "related_words": [
+        "surely",
+        "sure thing",
+        "assurance",
+        "certain"
+      ],
+      "frequency": 546535,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "thing_0132_01__de_fr",
+      "word_id": "thing_0132",
+      "sense_id": "thing_0132_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Ding",
+      "target_word": "chose",
+      "phonetic": "/dɪŋ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Materials & Objects",
+      "source_definition": "ein Gegenstand, ein Objekt oder ein Konzept; eine Angelegenheit",
+      "target_definition": "un objet, un article ou un concept; une affaire",
+      "source_examples": [
+        "Was ist das für ein Ding?",
+        "Ich habe viele Dinge zu tun."
+      ],
+      "target_examples": [
+        "Qu'est-ce que cette chose ?",
+        "J'ai beaucoup de choses à faire."
+      ],
+      "synonyms": {
+        "source": [
+          "Objekt",
+          "Gegenstand",
+          "Angelegenheit"
+        ],
+        "target": [
+          "objet",
+          "article",
+          "affaire"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "nichts",
+          "Abwesenheit"
+        ],
+        "target": [
+          "rien",
+          "absence"
+        ]
+      },
+      "related_words": [
+        "anything",
+        "something",
+        "nothing",
+        "object"
+      ],
+      "frequency": 535354,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "these_0133_01__de_fr",
+      "word_id": "these_0133",
+      "sense_id": "these_0133_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "diese",
+      "target_word": "ces",
+      "phonetic": "/ˈdiːzə/",
+      "part_of_speech": "determiner",
+      "level": "A1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "Plural von 'dieser' – bezieht sich auf bestimmte Dinge in der Nähe des Sprechers",
+      "target_definition": "pluriel de 'ce' – se référant à des choses spécifiques près du locuteur",
+      "source_examples": [
+        "Diese Bücher gehören mir.",
+        "Ich mag diese Blumen."
+      ],
+      "target_examples": [
+        "Ces livres sont à moi.",
+        "J'aime ces fleurs."
+      ],
+      "synonyms": {
+        "source": [
+          "die hier"
+        ],
+        "target": [
+          "ceux-ci"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "jene"
+        ],
+        "target": [
+          "ceux-là"
+        ]
+      },
+      "related_words": [
+        "this",
+        "these",
+        "those",
+        "here"
+      ],
+      "frequency": 524478,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "help_0134_01__de_fr",
+      "word_id": "help_0134",
+      "sense_id": "help_0134_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "helfen",
+      "target_word": "aider",
+      "phonetic": "/ˈhɛlfən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Actions & Processes",
+      "source_definition": "jemandem Hilfe oder Unterstützung geben",
+      "target_definition": "donner de l'aide ou du soutien à quelqu'un",
+      "source_examples": [
+        "Kannst du mir helfen?",
+        "Wir helfen einander."
+      ],
+      "target_examples": [
+        "Peux-tu m'aider ?",
+        "Nous nous entraidons."
+      ],
+      "synonyms": {
+        "source": [
+          "unterstützen",
+          "behilflich sein"
+        ],
+        "target": [
+          "assister",
+          "soutenir"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "behindern",
+          "verhindern"
+        ],
+        "target": [
+          "entraver",
+          "obstruer"
+        ]
+      },
+      "related_words": [
+        "helpful",
+        "helpless",
+        "assistance",
+        "support"
+      ],
+      "frequency": 518511,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "help_0134_02__de_fr",
+      "word_id": "help_0134",
+      "sense_id": "help_0134_02",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Hilfe",
+      "target_word": "aide",
+      "phonetic": "/ˈhɪlfə/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Actions & Processes",
+      "source_definition": "die Handlung des Helfens oder Unterstützung",
+      "target_definition": "l'acte d'aider ou l'assistance",
+      "source_examples": [
+        "Ich brauche Hilfe.",
+        "Danke für deine Hilfe."
+      ],
+      "target_examples": [
+        "J'ai besoin d'aide.",
+        "Merci pour votre aide."
+      ],
+      "synonyms": {
+        "source": [
+          "Hilfe",
+          "Unterstützung"
+        ],
+        "target": [
+          "assistance",
+          "soutien"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Hindernis",
+          "Behinderung"
+        ],
+        "target": [
+          "obstacle",
+          "entrave"
+        ]
+      },
+      "related_words": [
+        "helpful",
+        "helpless",
+        "assistance",
+        "support"
+      ],
+      "frequency": 518511,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "first_0135_01__de_fr",
+      "word_id": "first_0135",
+      "sense_id": "first_0135_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "erste",
+      "target_word": "premier",
+      "phonetic": "/ˈeːɐ̯stə/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "vor allen anderen kommend; anfänglich",
+      "target_definition": "venant avant tous les autres; initial",
+      "source_examples": [
+        "Der Januar ist der erste Monat.",
+        "Ich traf sie zum ersten Mal."
+      ],
+      "target_examples": [
+        "Janvier est le premier mois.",
+        "Je l'ai rencontrée pour la première fois."
+      ],
+      "synonyms": {
+        "source": [
+          "anfänglich",
+          "primär",
+          "vorderste"
+        ],
+        "target": [
+          "initial",
+          "primaire",
+          "principal"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "letzte",
+          "endgültig"
+        ],
+        "target": [
+          "dernier",
+          "final"
+        ]
+      },
+      "related_words": [
+        "firstly",
+        "firstborn",
+        "first class",
+        "initial"
+      ],
+      "frequency": 506597,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "first_0135_02__de_fr",
+      "word_id": "first_0135",
+      "sense_id": "first_0135_02",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "zuerst",
+      "target_word": "d'abord",
+      "phonetic": "/tsuˈeːɐ̯st/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Numbers & Measurement",
+      "source_definition": "vor allem anderen; zum ersten Mal",
+      "target_definition": "avant toute autre chose; pour la première fois",
+      "source_examples": [
+        "Zuerst links abbiegen.",
+        "Ich traf ihn erstmals in Paris."
+      ],
+      "target_examples": [
+        "D'abord, tournez à gauche.",
+        "Je l'ai rencontré pour la première fois à Paris."
+      ],
+      "synonyms": {
+        "source": [
+          "zuerst",
+          "anfangs"
+        ],
+        "target": [
+          "initialement",
+          "d'abord"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "zuletzt",
+          "schließlich"
+        ],
+        "target": [
+          "dernièrement",
+          "finalement"
+        ]
+      },
+      "related_words": [
+        "firstly",
+        "firstborn",
+        "first class",
+        "initial"
+      ],
+      "frequency": 506597,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "into_0136_01__de_fr",
+      "word_id": "into_0136",
+      "sense_id": "into_0136_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "in (hinein)",
+      "target_word": "dans",
+      "phonetic": "/ɪn (hɪˈnaɪn)/",
+      "part_of_speech": "preposition",
+      "level": "A1",
+      "topic": "Prepositions & Directions",
+      "source_definition": "zeigt Bewegung ins Innere von etwas an",
+      "target_definition": "exprimant le mouvement vers l'intérieur de quelque chose",
+      "source_examples": [
+        "Sie ging in den Raum hinein.",
+        "Er steckte das Geld in die Tasche."
+      ],
+      "target_examples": [
+        "Elle est entrée dans la pièce.",
+        "Il a mis l'argent dans sa poche."
+      ],
+      "synonyms": {
+        "source": [
+          "in",
+          "innerhalb"
+        ],
+        "target": [
+          "dans",
+          "à l'intérieur de"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "aus",
+          "außerhalb"
+        ],
+        "target": [
+          "hors de",
+          "à l'extérieur de"
+        ]
+      },
+      "related_words": [
+        "inside",
+        "within",
+        "into place",
+        "toward"
+      ],
+      "frequency": 499706,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "anything_0137_01__de_fr",
+      "word_id": "anything_0137",
+      "sense_id": "anything_0137_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "irgendetwas",
+      "target_word": "n'importe quoi",
+      "phonetic": "/ˈɪʁɡn̩tʔɛtvɑs/",
+      "part_of_speech": "pronoun",
+      "level": "A1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "irgendeine Sache; in Fragen und Verneinungen verwendet",
+      "target_definition": "n'importe quelle chose; utilisé dans les questions et les négations",
+      "source_examples": [
+        "Hast du etwas gekauft?",
+        "Ich weiß nichts."
+      ],
+      "target_examples": [
+        "As-tu acheté quelque chose ?",
+        "Je ne sais rien."
+      ],
+      "synonyms": {
+        "source": [
+          "irgendetwas",
+          "was auch immer"
+        ],
+        "target": [
+          "quoi que ce soit",
+          "n'importe quoi"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "nichts"
+        ],
+        "target": [
+          "rien"
+        ]
+      },
+      "related_words": [
+        "anything else",
+        "everything",
+        "nothing",
+        "whatever"
+      ],
+      "frequency": 497858,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "still_0138_01__de_fr",
+      "word_id": "still_0138",
+      "sense_id": "still_0138_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "noch",
+      "target_word": "encore",
+      "phonetic": "/nɔx/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Time & Calendar",
+      "source_definition": "bis einschließlich der gegenwärtigen Zeit; dennoch",
+      "target_definition": "jusqu'à maintenant; néanmoins",
+      "source_examples": [
+        "Ich warte immer noch.",
+        "Es regnet immer noch."
+      ],
+      "target_examples": [
+        "J'attends encore.",
+        "Il pleut encore."
+      ],
+      "synonyms": {
+        "source": [
+          "noch",
+          "dennoch",
+          "allerdings"
+        ],
+        "target": [
+          "encore",
+          "cependant",
+          "toujours"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "bereits",
+          "nicht mehr"
+        ],
+        "target": [
+          "déjà",
+          "ne ... plus"
+        ]
+      },
+      "related_words": [
+        "still yet",
+        "nevertheless",
+        "yet",
+        "motionless"
+      ],
+      "frequency": 495161,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

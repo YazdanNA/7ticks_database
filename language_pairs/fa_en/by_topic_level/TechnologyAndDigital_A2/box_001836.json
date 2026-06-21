@@ -1,0 +1,66 @@
+{
+  "box_id": "box_001836",
+  "title": "Technology & Digital A2",
+  "language_pair": "fa_en",
+  "category": "by_topic_level",
+  "level": "A2",
+  "topic": "Technology & Digital",
+  "part_number": 1,
+  "card_count": 1,
+  "created_at": "2026-06-21T10:39:59.902183+00:00",
+  "cards": [
+    {
+      "card_id": "code_1385_02__fa_en",
+      "word_id": "code_1385",
+      "sense_id": "code_1385_02",
+      "source_language": "fa",
+      "target_language": "en",
+      "source_word": "کد نویسی کردن",
+      "target_word": "code",
+      "phonetic": "/kod nevisi kærdæn/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Technology & Digital",
+      "source_definition": "نوشتن کد کامپیوتری؛ رمزگذاری کردن",
+      "target_definition": "to write computer code; to encode",
+      "source_examples": [
+        "او وب‌سایت‌ها را کد نویسی می‌کند."
+      ],
+      "target_examples": [
+        "She codes websites."
+      ],
+      "synonyms": {
+        "source": [
+          "برنامه‌نویسی کردن",
+          "رمزگذاری"
+        ],
+        "target": [
+          "program",
+          "encode"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "رمزگشایی",
+          "کدگشایی"
+        ],
+        "target": [
+          "decode",
+          "decrypt"
+        ]
+      },
+      "related_words": [
+        "coder",
+        "programming",
+        "encryption"
+      ],
+      "frequency": 27938,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

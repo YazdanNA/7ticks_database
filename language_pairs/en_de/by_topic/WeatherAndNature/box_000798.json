@@ -1,0 +1,123 @@
+{
+  "box_id": "box_000798",
+  "title": "Weather & Nature Part 2",
+  "language_pair": "en_de",
+  "category": "by_topic",
+  "level": null,
+  "topic": "Weather & Nature",
+  "part_number": 2,
+  "card_count": 2,
+  "created_at": "2026-06-21T10:39:58.852558+00:00",
+  "cards": [
+    {
+      "card_id": "leaves_1403_01__en_de",
+      "word_id": "leaves_1403",
+      "sense_id": "leaves_1403_01",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "leaves",
+      "target_word": "Blätter",
+      "phonetic": "/liːvz/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Weather & Nature",
+      "source_definition": "plural of 'leaf' – the flat, green parts of a plant growing from a stem",
+      "target_definition": "Plural von 'Blatt' – die flachen, grünen Teile einer Pflanze, die aus einem Stamm wachsen",
+      "source_examples": [
+        "The leaves are falling in autumn.",
+        "The tree has green leaves."
+      ],
+      "target_examples": [
+        "Im Herbst fallen die Blätter.",
+        "Der Baum hat grüne Blätter."
+      ],
+      "synonyms": {
+        "source": [
+          "foliage",
+          "greenery"
+        ],
+        "target": [
+          "Laub",
+          "Grün"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "branches",
+          "roots"
+        ],
+        "target": [
+          "Äste",
+          "Wurzeln"
+        ]
+      },
+      "related_words": [
+        "leaf",
+        "leafy",
+        "leave"
+      ],
+      "frequency": 27406,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "leaves_1403_02__en_de",
+      "word_id": "leaves_1403",
+      "sense_id": "leaves_1403_02",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "leaves",
+      "target_word": "verlässt",
+      "phonetic": "/liːvz/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Weather & Nature",
+      "source_definition": "third person singular of 'leave' – goes away from",
+      "target_definition": "dritte Person Singular von 'verlassen' – geht weg von",
+      "source_examples": [
+        "She leaves for work at 8 am.",
+        "The train leaves at noon."
+      ],
+      "target_examples": [
+        "Sie verlässt das Haus um 8 Uhr zur Arbeit.",
+        "Der Zug fährt um 12 Uhr ab."
+      ],
+      "synonyms": {
+        "source": [
+          "departs",
+          "goes"
+        ],
+        "target": [
+          "verlässt",
+          "geht"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "arrives",
+          "stays"
+        ],
+        "target": [
+          "kommt an",
+          "bleibt"
+        ]
+      },
+      "related_words": [
+        "leaf",
+        "leafy",
+        "leave"
+      ],
+      "frequency": 27406,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

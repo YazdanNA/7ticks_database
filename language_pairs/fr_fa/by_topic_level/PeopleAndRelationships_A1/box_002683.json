@@ -1,0 +1,2737 @@
+{
+  "box_id": "box_002683",
+  "title": "People & Relationships A1 Part 1",
+  "language_pair": "fr_fa",
+  "category": "by_topic_level",
+  "level": "A1",
+  "topic": "People & Relationships",
+  "part_number": 1,
+  "card_count": 50,
+  "created_at": "2026-06-21T10:40:00.706247+00:00",
+  "cards": [
+    {
+      "card_id": "you_0001_01__fr_fa",
+      "word_id": "you_0001",
+      "sense_id": "you_0001_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "tu (singulier informel)",
+      "target_word": "تو (غیررسمی)",
+      "phonetic": "/ty/",
+      "part_of_speech": "pronoun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "utilisé pour désigner la personne ou les personnes à qui l'on parle",
+      "target_definition": "برای اشاره به شخص یا افرادی که با آنها صحبت می‌شود استفاده می‌شود",
+      "source_examples": [
+        "Tu es mon meilleur ami.",
+        "Peux-tu m'aider ?"
+      ],
+      "target_examples": [
+        "تو بهترین دوست من هستی.",
+        "می‌توانی به من کمک کنی؟"
+      ],
+      "synonyms": {
+        "source": [
+          "toi (familier)",
+          "vous autres (familier)"
+        ],
+        "target": [
+          "شما (رسمی)",
+          "حضرتعالی (بسیار رسمی)"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "je",
+          "moi"
+        ],
+        "target": [
+          "من"
+        ]
+      },
+      "related_words": [
+        "your",
+        "yours",
+        "yourself"
+      ],
+      "frequency": 22484400,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "i_0002_01__fr_fa",
+      "word_id": "i_0002",
+      "sense_id": "i_0002_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "je",
+      "target_word": "من",
+      "phonetic": "/ʒə/",
+      "part_of_speech": "pronoun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "utilisé par le locuteur pour se désigner lui-même",
+      "target_definition": "گوینده برای اشاره به خودش استفاده می‌کند",
+      "source_examples": [
+        "Je suis étudiant.",
+        "J'aime le café."
+      ],
+      "target_examples": [
+        "من یک دانشجو هستم.",
+        "من قهوه دوست دارم."
+      ],
+      "synonyms": {
+        "source": [
+          "moi",
+          "moi-même"
+        ],
+        "target": [
+          "خودم"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "tu",
+          "ils"
+        ],
+        "target": [
+          "تو",
+          "آنها"
+        ]
+      },
+      "related_words": [
+        "my",
+        "mine",
+        "me",
+        "myself"
+      ],
+      "frequency": 19975318,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "we_0013_01__fr_fa",
+      "word_id": "we_0013",
+      "sense_id": "we_0013_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "nous",
+      "target_word": "ما",
+      "phonetic": "/nu/",
+      "part_of_speech": "pronoun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "utilisé par le locuteur pour se désigner lui-même et une ou plusieurs autres personnes",
+      "target_definition": "گوینده برای اشاره به خودش و یک یا چند نفر دیگر استفاده می‌کند",
+      "source_examples": [
+        "Nous allons au cinéma.",
+        "Nous aimons la musique."
+      ],
+      "target_examples": [
+        "ما به سینما می‌رویم.",
+        "ما موسیقی را دوست داریم."
+      ],
+      "synonyms": {
+        "source": [
+          "nous",
+          "nous-mêmes"
+        ],
+        "target": [
+          "خودمان"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ils",
+          "vous"
+        ],
+        "target": [
+          "آنها",
+          "شما"
+        ]
+      },
+      "related_words": [
+        "our",
+        "ours",
+        "us",
+        "ourselves"
+      ],
+      "frequency": 5206831,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "me_0014_01__fr_fa",
+      "word_id": "me_0014",
+      "sense_id": "me_0014_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "me",
+      "target_word": "من (مفعولی)",
+      "phonetic": "/mə/",
+      "part_of_speech": "pronoun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "utilisé comme objet d'un verbe ou d'une préposition pour désigner le locuteur",
+      "target_definition": "به عنوان مفعول فعل یا حرف اضافه برای اشاره به گوینده استفاده می‌شود",
+      "source_examples": [
+        "Elle m'a donné un cadeau.",
+        "Viens avec moi."
+      ],
+      "target_examples": [
+        "او به من هدیه داد.",
+        "با من بیا."
+      ],
+      "synonyms": {
+        "source": [
+          "moi-même"
+        ],
+        "target": [
+          "خودم"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "toi",
+          "lui",
+          "elle"
+        ],
+        "target": [
+          "تو",
+          "او"
+        ]
+      },
+      "related_words": [
+        "I",
+        "my",
+        "mine",
+        "myself"
+      ],
+      "frequency": 5075554,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "he_0016_01__fr_fa",
+      "word_id": "he_0016",
+      "sense_id": "he_0016_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "il",
+      "target_word": "او (مذکر)",
+      "phonetic": "/il/",
+      "part_of_speech": "pronoun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "utilisé pour désigner une personne ou un animal mâle déjà mentionné",
+      "target_definition": "برای اشاره به شخص یا حیوان مذکری که قبلاً ذکر شده استفاده می‌شود",
+      "source_examples": [
+        "Il est mon frère.",
+        "Je l'ai vu hier."
+      ],
+      "target_examples": [
+        "او برادر من است.",
+        "دیروز او را دیدم."
+      ],
+      "synonyms": {
+        "source": [
+          "lui",
+          "son"
+        ],
+        "target": [
+          "او",
+          "خودش"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "elle"
+        ],
+        "target": [
+          "او (مونث)"
+        ]
+      },
+      "related_words": [
+        "him",
+        "his",
+        "himself"
+      ],
+      "frequency": 4295049,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "my_0018_01__fr_fa",
+      "word_id": "my_0018",
+      "sense_id": "my_0018_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "mon",
+      "target_word": "مال من",
+      "phonetic": "/mɔ̃/",
+      "part_of_speech": "determiner",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "appartenant ou associé au locuteur",
+      "target_definition": "متعلق به یا مرتبط با گوینده",
+      "source_examples": [
+        "C'est ma voiture.",
+        "Ma mère est infirmière."
+      ],
+      "target_examples": [
+        "این ماشین من است.",
+        "مادر من پرستار است."
+      ],
+      "synonyms": {
+        "source": [
+          "à moi",
+          "le mien"
+        ],
+        "target": [
+          "از آن من"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ton",
+          "son",
+          "leur"
+        ],
+        "target": [
+          "مال تو",
+          "مال او"
+        ]
+      },
+      "related_words": [
+        "I",
+        "me",
+        "mine",
+        "myself"
+      ],
+      "frequency": 3855861,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "your_0021_01__fr_fa",
+      "word_id": "your_0021",
+      "sense_id": "your_0021_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "ton (singulier informel)",
+      "target_word": "مال تو",
+      "phonetic": "/tɔ̃/",
+      "part_of_speech": "determiner",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "appartenant ou associé à la personne ou aux personnes à qui l'on parle",
+      "target_definition": "متعلق به یا مرتبط با شخص یا افرادی که با آنها صحبت می‌شود",
+      "source_examples": [
+        "Est-ce ton stylo ?",
+        "Ta maison est belle."
+      ],
+      "target_examples": [
+        "آیا این خودکار تو است؟",
+        "خانه شما زیبا است."
+      ],
+      "synonyms": {
+        "source": [
+          "à toi",
+          "à vous"
+        ],
+        "target": [
+          "از آن شما"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "mon",
+          "son",
+          "leur"
+        ],
+        "target": [
+          "مال من",
+          "مال او"
+        ]
+      },
+      "related_words": [
+        "you",
+        "yours",
+        "yourself"
+      ],
+      "frequency": 3611383,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "they_0038_01__fr_fa",
+      "word_id": "they_0038",
+      "sense_id": "they_0038_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "ils",
+      "target_word": "آنها",
+      "phonetic": "/il/",
+      "part_of_speech": "pronoun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "utilisé pour désigner deux ou plusieurs personnes ou choses déjà mentionnées",
+      "target_definition": "برای اشاره به دو یا چند نفر یا چیز که قبلاً ذکر شده استفاده می‌شود",
+      "source_examples": [
+        "Ce sont mes amis.",
+        "J'aime les biscuits. Ils sont délicieux."
+      ],
+      "target_examples": [
+        "آنها دوستان من هستند.",
+        "من کلوچه‌ها را دوست دارم. آنها خوشمزه هستند."
+      ],
+      "synonyms": {
+        "source": [
+          "ceux-ci",
+          "celles-là"
+        ],
+        "target": [
+          "اینها",
+          "آنها"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "nous",
+          "vous"
+        ],
+        "target": [
+          "ما",
+          "شما"
+        ]
+      },
+      "related_words": [
+        "them",
+        "their",
+        "theirs",
+        "themselves"
+      ],
+      "frequency": 2366899,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "she_0041_01__fr_fa",
+      "word_id": "she_0041",
+      "sense_id": "she_0041_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "elle",
+      "target_word": "او (مونث)",
+      "phonetic": "/ɛl/",
+      "part_of_speech": "pronoun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "utilisé pour désigner une personne ou un animal féminin déjà mentionné",
+      "target_definition": "برای اشاره به شخص یا حیوان مؤنثی که قبلاً ذکر شده استفاده می‌شود",
+      "source_examples": [
+        "Elle est ma sœur.",
+        "Elle chante magnifiquement."
+      ],
+      "target_examples": [
+        "او خواهر من است.",
+        "او زیبا آواز می‌خواند."
+      ],
+      "synonyms": {
+        "source": [
+          "elle",
+          "sienne"
+        ],
+        "target": [
+          "او",
+          "خودش"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "il"
+        ],
+        "target": [
+          "او (مذکر)"
+        ]
+      },
+      "related_words": [
+        "her",
+        "hers",
+        "herself"
+      ],
+      "frequency": 2158362,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "him_0048_01__fr_fa",
+      "word_id": "him_0048",
+      "sense_id": "him_0048_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "le",
+      "target_word": "او (مفعولی مذکر)",
+      "phonetic": "/lə/",
+      "part_of_speech": "pronoun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "utilisé comme objet d'un verbe ou d'une préposition pour désigner un homme",
+      "target_definition": "به عنوان مفعول فعل یا حرف اضافه برای اشاره به مذکر استفاده می‌شود",
+      "source_examples": [
+        "Je l'ai vu hier.",
+        "Donne-le-lui."
+      ],
+      "target_examples": [
+        "دیروز او را دیدم.",
+        "آن را به او بده."
+      ],
+      "synonyms": {
+        "source": [
+          "lui-même"
+        ],
+        "target": [
+          "خودش"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "elle",
+          "moi",
+          "nous"
+        ],
+        "target": [
+          "او (مونث)",
+          "من",
+          "ما"
+        ]
+      },
+      "related_words": [
+        "he",
+        "his",
+        "himself"
+      ],
+      "frequency": 1904981,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "her_0054_01__fr_fa",
+      "word_id": "her_0054",
+      "sense_id": "her_0054_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "son",
+      "target_word": "او (مونث، مفعولی)",
+      "phonetic": "/sɔ̃/",
+      "part_of_speech": "pronoun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "utilisé comme objet ou possessif pour désigner une femme",
+      "target_definition": "به عنوان مفعول یا مالکیت برای اشاره به مؤنث استفاده می‌شود",
+      "source_examples": [
+        "Je l'ai vue hier.",
+        "C'est son livre."
+      ],
+      "target_examples": [
+        "دیروز او را دیدم.",
+        "این کتاب او است."
+      ],
+      "synonyms": {
+        "source": [
+          "elle",
+          "sienne"
+        ],
+        "target": [
+          "او",
+          "مال او"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "son",
+          "lui"
+        ],
+        "target": [
+          "او (مذکر)"
+        ]
+      },
+      "related_words": [
+        "she",
+        "hers",
+        "herself"
+      ],
+      "frequency": 1681932,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "his_0070_01__fr_fa",
+      "word_id": "his_0070",
+      "sense_id": "his_0070_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "son",
+      "target_word": "مال او (مذکر)",
+      "phonetic": "/sɔ̃/",
+      "part_of_speech": "pronoun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "appartenant ou associé à un homme",
+      "target_definition": "متعلق به یا مرتبط با شخص مذکر",
+      "source_examples": [
+        "C'est son livre.",
+        "J'aime sa voiture."
+      ],
+      "target_examples": [
+        "این کتاب او است.",
+        "من ماشین او را دوست دارم."
+      ],
+      "synonyms": {
+        "source": [
+          "à lui"
+        ],
+        "target": [
+          "مال خودش"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "son (femme)",
+          "à elle"
+        ],
+        "target": [
+          "مال او (مونث)"
+        ]
+      },
+      "related_words": [
+        "he",
+        "him",
+        "himself"
+      ],
+      "frequency": 1292908,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "us_0080_01__fr_fa",
+      "word_id": "us_0080",
+      "sense_id": "us_0080_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "nous",
+      "target_word": "ما (مفعولی)",
+      "phonetic": "/nu/",
+      "part_of_speech": "pronoun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "la forme objet de 'nous' – utilisée pour désigner le locuteur et d'autres",
+      "target_definition": "شکل مفعولی 'ما' – برای اشاره به گوینده و دیگران استفاده می‌شود",
+      "source_examples": [
+        "Elle nous a donné un cadeau.",
+        "Viens avec nous."
+      ],
+      "target_examples": [
+        "او به ما هدیه داد.",
+        "با ما بیا."
+      ],
+      "synonyms": {
+        "source": [
+          "nous-mêmes"
+        ],
+        "target": [
+          "خودمان"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "eux",
+          "vous"
+        ],
+        "target": [
+          "آنها",
+          "شما"
+        ]
+      },
+      "related_words": [
+        "we",
+        "our",
+        "ours",
+        "ourselves"
+      ],
+      "frequency": 1046373,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "them_0082_01__fr_fa",
+      "word_id": "them_0082",
+      "sense_id": "them_0082_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "les",
+      "target_word": "آنها (مفعولی)",
+      "phonetic": "/le/",
+      "part_of_speech": "pronoun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "la forme objet de 'ils/elles' – utilisée pour désigner plusieurs personnes ou choses",
+      "target_definition": "شکل مفعولی 'آنها' – برای اشاره به چند نفر یا چیز استفاده می‌شود",
+      "source_examples": [
+        "Je les ai vus hier.",
+        "Donne-leur les livres."
+      ],
+      "target_examples": [
+        "دیروز آنها را دیدم.",
+        "کتاب‌ها را به آنها بده."
+      ],
+      "synonyms": {
+        "source": [
+          "ceux",
+          "celles"
+        ],
+        "target": [
+          "این‌ها",
+          "آن‌ها"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "nous",
+          "vous"
+        ],
+        "target": [
+          "ما",
+          "شما"
+        ]
+      },
+      "related_words": [
+        "they",
+        "their",
+        "theirs",
+        "themselves"
+      ],
+      "frequency": 1034857,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "our_0091_01__fr_fa",
+      "word_id": "our_0091",
+      "sense_id": "our_0091_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "notre",
+      "target_word": "مال ما",
+      "phonetic": "/nɔtʁ/",
+      "part_of_speech": "determiner",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "appartenant ou associé au locuteur et à un ou plusieurs autres",
+      "target_definition": "متعلق به یا مرتبط با گوینده و یک یا چند نفر دیگر",
+      "source_examples": [
+        "C'est notre maison.",
+        "Nos enfants sont heureux."
+      ],
+      "target_examples": [
+        "این خانه ما است.",
+        "بچه‌های ما خوشحال هستند."
+      ],
+      "synonyms": {
+        "source": [
+          "à nous"
+        ],
+        "target": [
+          "از آن ما"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "votre",
+          "leur"
+        ],
+        "target": [
+          "مال شما",
+          "مال آنها"
+        ]
+      },
+      "related_words": [
+        "we",
+        "us",
+        "ours",
+        "ourselves"
+      ],
+      "frequency": 921974,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "man_0092_01__fr_fa",
+      "word_id": "man_0092",
+      "sense_id": "man_0092_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "homme",
+      "target_word": "مرد",
+      "phonetic": "/ɔm/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "une personne adulte de sexe masculin",
+      "target_definition": "یک شخص مذکر بالغ",
+      "source_examples": [
+        "Cet homme est mon père.",
+        "Il y a un homme à la porte."
+      ],
+      "target_examples": [
+        "آن مرد پدر من است.",
+        "یک مرد پشت در است."
+      ],
+      "synonyms": {
+        "source": [
+          "monsieur",
+          "masculin"
+        ],
+        "target": [
+          "آقا",
+          "نر"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "femme",
+          "féminin"
+        ],
+        "target": [
+          "زن",
+          "مونث"
+        ]
+      },
+      "related_words": [
+        "men",
+        "male",
+        "human"
+      ],
+      "frequency": 910369,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "people_0113_01__fr_fa",
+      "word_id": "people_0113",
+      "sense_id": "people_0113_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "gens",
+      "target_word": "مردم",
+      "phonetic": "/ʒɑ̃/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "êtres humains en général; personnes",
+      "target_definition": "انسان‌ها به طور کلی؛ افراد",
+      "source_examples": [
+        "Les gens ont besoin de nourriture et d'eau.",
+        "Beaucoup de gens vivent dans cette ville."
+      ],
+      "target_examples": [
+        "مردم به غذا و آب نیاز دارند.",
+        "بسیاری از مردم در این شهر زندگی می‌کنند."
+      ],
+      "synonyms": {
+        "source": [
+          "humains",
+          "population"
+        ],
+        "target": [
+          "انسان‌ها",
+          "جمعیت"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "animaux",
+          "objets"
+        ],
+        "target": [
+          "حیوانات",
+          "اشیاء"
+        ]
+      },
+      "related_words": [
+        "person",
+        "population",
+        "community",
+        "nation"
+      ],
+      "frequency": 679620,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "their_0148_01__fr_fa",
+      "word_id": "their_0148",
+      "sense_id": "their_0148_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "leur",
+      "target_word": "مال آنها",
+      "phonetic": "/lœʁ/",
+      "part_of_speech": "determiner",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "appartenant ou associé à eux",
+      "target_definition": "متعلق به یا مرتبط با آنها",
+      "source_examples": [
+        "C'est leur maison.",
+        "Leurs enfants sont heureux."
+      ],
+      "target_examples": [
+        "این خانه آنها است.",
+        "بچه‌های آنها خوشحال هستند."
+      ],
+      "synonyms": {
+        "source": [
+          "à eux"
+        ],
+        "target": [
+          "از آن آنها"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "notre",
+          "votre"
+        ],
+        "target": [
+          "مال ما",
+          "مال شما"
+        ]
+      },
+      "related_words": [
+        "they",
+        "them",
+        "theirs",
+        "themselves"
+      ],
+      "frequency": 460207,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "name_0182_01__fr_fa",
+      "word_id": "name_0182",
+      "sense_id": "name_0182_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "nom",
+      "target_word": "نام",
+      "phonetic": "/nɔ̃/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "le mot ou l'ensemble de mots par lequel une personne ou une chose est connue",
+      "target_definition": "کلمه یا مجموعه کلماتی که یک شخص یا چیز با آن شناخته می‌شود",
+      "source_examples": [
+        "Quel est ton nom ?",
+        "Mon nom est John."
+      ],
+      "target_examples": [
+        "اسم شما چیست؟",
+        "اسم من جان است."
+      ],
+      "synonyms": {
+        "source": [
+          "titre",
+          "désignation"
+        ],
+        "target": [
+          "عنوان",
+          "لقب"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "anonyme"
+        ],
+        "target": [
+          "ناشناس"
+        ]
+      },
+      "related_words": [
+        "surname",
+        "first name",
+        "nickname"
+      ],
+      "frequency": 357006,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "father_0183_01__fr_fa",
+      "word_id": "father_0183",
+      "sense_id": "father_0183_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "père",
+      "target_word": "پدر",
+      "phonetic": "/pɛʁ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "un parent mâle",
+      "target_definition": "یک والد مذکر",
+      "source_examples": [
+        "Mon père est médecin.",
+        "C'est un bon père."
+      ],
+      "target_examples": [
+        "پدر من دکتر است.",
+        "او پدر خوبی است."
+      ],
+      "synonyms": {
+        "source": [
+          "papa",
+          "père"
+        ],
+        "target": [
+          "بابا",
+          "پدر"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "mère"
+        ],
+        "target": [
+          "مادر"
+        ]
+      },
+      "related_words": [
+        "fatherly",
+        "fatherhood",
+        "grandfather"
+      ],
+      "frequency": 349150,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "guy_0184_01__fr_fa",
+      "word_id": "guy_0184",
+      "sense_id": "guy_0184_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "gars",
+      "target_word": "پسر (عامیانه)",
+      "phonetic": "/ɡaʁ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "terme informel pour un homme ou une personne",
+      "target_definition": "اصطلاح غیررسمی برای یک مرد یا شخص",
+      "source_examples": [
+        "C'est un mec sympa.",
+        "J'ai rencontré un gars aujourd'hui."
+      ],
+      "target_examples": [
+        "او پسر خوبی است.",
+        "امروز یک پسر دیدم."
+      ],
+      "synonyms": {
+        "source": [
+          "mec",
+          "type",
+          "gars"
+        ],
+        "target": [
+          "مرد",
+          "رفیق"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "fille",
+          "femme"
+        ],
+        "target": [
+          "دختر",
+          "زن"
+        ]
+      },
+      "related_words": [
+        "guys",
+        "guy thing"
+      ],
+      "frequency": 344197,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "guys_0188_01__fr_fa",
+      "word_id": "guys_0188",
+      "sense_id": "guys_0188_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "les gars",
+      "target_word": "بچه‌ها (عامیانه)",
+      "phonetic": "/le ɡaʁ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "pluriel de gars; informel pour un groupe de personnes (souvent mixte)",
+      "target_definition": "جمع 'پسر'؛ اصطلاح غیررسمی برای گروهی از مردم (اغلب مختلط)",
+      "source_examples": [
+        "Salut les gars, comment ça va ?",
+        "Je sors avec les gars ce soir."
+      ],
+      "target_examples": [
+        "سلام بچه‌ها، حال شما چطور است؟",
+        "امشب با بچه‌ها می‌روم بیرون."
+      ],
+      "synonyms": {
+        "source": [
+          "les mecs",
+          "les potes"
+        ],
+        "target": [
+          "دوست‌ها",
+          "رفیق‌ها"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "individus",
+          "étrangers"
+        ],
+        "target": [
+          "افراد",
+          "غریبه‌ها"
+        ]
+      },
+      "related_words": [
+        "guy",
+        "guys night"
+      ],
+      "frequency": 337711,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "old_0189_01__fr_fa",
+      "word_id": "old_0189",
+      "sense_id": "old_0189_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "vieux",
+      "target_word": "پیر",
+      "phonetic": "/vjø/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "ayant vécu ou existé depuis longtemps; pas neuf",
+      "target_definition": "که مدت طولانی زندگی کرده یا وجود داشته؛ نه جدید",
+      "source_examples": [
+        "Quel âge as-tu ?",
+        "C'est un vieux livre."
+      ],
+      "target_examples": [
+        "چند سال داری؟",
+        "این یک کتاب قدیمی است."
+      ],
+      "synonyms": {
+        "source": [
+          "ancien",
+          "âgé",
+          "vieux"
+        ],
+        "target": [
+          "کهنه",
+          "عتیقه"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "nouveau",
+          "jeune",
+          "moderne"
+        ],
+        "target": [
+          "جدید",
+          "جوان"
+        ]
+      },
+      "related_words": [
+        "old age",
+        "elderly",
+        "ancient"
+      ],
+      "frequency": 337441,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "girl_0195_01__fr_fa",
+      "word_id": "girl_0195",
+      "sense_id": "girl_0195_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "fille",
+      "target_word": "دختر",
+      "phonetic": "/fij/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "une enfant de sexe féminin ou une jeune femme",
+      "target_definition": "یک کودک مؤنث یا زن جوان",
+      "source_examples": [
+        "La fille joue dans le parc.",
+        "C'est une fille intelligente."
+      ],
+      "target_examples": [
+        "دختر در پارک بازی می‌کند.",
+        "او یک دختر باهوش است."
+      ],
+      "synonyms": {
+        "source": [
+          "fille",
+          "jeune femme"
+        ],
+        "target": [
+          "دختر",
+          "دخترک"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "garçon",
+          "femme"
+        ],
+        "target": [
+          "پسر",
+          "زن"
+        ]
+      },
+      "related_words": [
+        "girlfriend",
+        "girlhood",
+        "schoolgirl"
+      ],
+      "frequency": 318851,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "kind_0207_01__fr_fa",
+      "word_id": "kind_0207",
+      "sense_id": "kind_0207_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "genre",
+      "target_word": "نوع",
+      "phonetic": "/ʒɑ̃ʁ/, /sɔʁt/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "un type ou une catégorie de quelque chose",
+      "target_definition": "یک نوع یا دسته از چیزی",
+      "source_examples": [
+        "Quel genre de musique aimes-tu ?",
+        "Il existe de nombreuses sortes de fleurs."
+      ],
+      "target_examples": [
+        "چه نوع موسیقی را دوست داری؟",
+        "انواع مختلفی از گل‌ها وجود دارد."
+      ],
+      "synonyms": {
+        "source": [
+          "type",
+          "sorte",
+          "variété"
+        ],
+        "target": [
+          "نوع",
+          "گونه"
+        ]
+      },
+      "antonyms": {
+        "source": [],
+        "target": []
+      },
+      "related_words": [
+        "kindness",
+        "kindly",
+        "type"
+      ],
+      "frequency": 300566,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "kind_0207_02__fr_fa",
+      "word_id": "kind_0207",
+      "sense_id": "kind_0207_02",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "gentil",
+      "target_word": "مهربان",
+      "phonetic": "/ʒɑ̃.ti/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "aimable, généreux et attentionné",
+      "target_definition": "دوستانه، بخشنده و دلسوز",
+      "source_examples": [
+        "C'est une personne très gentille.",
+        "Merci d'être gentil."
+      ],
+      "target_examples": [
+        "او آدم بسیار مهربانی است.",
+        "ممنون که مهربانی."
+      ],
+      "synonyms": {
+        "source": [
+          "gentil",
+          "chaleureux"
+        ],
+        "target": [
+          "مهربان",
+          "دلسوز"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "méchant",
+          "cruel"
+        ],
+        "target": [
+          "بی‌رحم",
+          "ظالم"
+        ]
+      },
+      "related_words": [
+        "kindness",
+        "kindly",
+        "type"
+      ],
+      "frequency": 300566,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "mother_0211_01__fr_fa",
+      "word_id": "mother_0211",
+      "sense_id": "mother_0211_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "mère",
+      "target_word": "مادر",
+      "phonetic": "/mɛʁ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "un parent de sexe féminin",
+      "target_definition": "یک والد مؤنث",
+      "source_examples": [
+        "Ma mère est enseignante.",
+        "C'est une bonne mère."
+      ],
+      "target_examples": [
+        "مادر من معلم است.",
+        "او مادر خوبی است."
+      ],
+      "synonyms": {
+        "source": [
+          "maman",
+          "mère"
+        ],
+        "target": [
+          "مامان",
+          "مادر"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "père"
+        ],
+        "target": [
+          "پدر"
+        ]
+      },
+      "related_words": [
+        "motherly",
+        "motherhood",
+        "grandmother"
+      ],
+      "frequency": 296509,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "dad_0217_01__fr_fa",
+      "word_id": "dad_0217",
+      "sense_id": "dad_0217_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "papa",
+      "target_word": "بابا",
+      "phonetic": "/pa.pa/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "terme informel pour père",
+      "target_definition": "اصطلاح غیررسمی برای پدر",
+      "source_examples": [
+        "Mon papa est médecin.",
+        "Salut, Papa !"
+      ],
+      "target_examples": [
+        "بابای من دکتر است.",
+        "سلام بابا!"
+      ],
+      "synonyms": {
+        "source": [
+          "père",
+          "papa"
+        ],
+        "target": [
+          "پدر",
+          "بابا"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "maman",
+          "mère"
+        ],
+        "target": [
+          "مادر",
+          "مامان"
+        ]
+      },
+      "related_words": [
+        "daddy",
+        "father",
+        "pop"
+      ],
+      "frequency": 292023,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "son_0240_01__fr_fa",
+      "word_id": "son_0240",
+      "sense_id": "son_0240_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "fils",
+      "target_word": "پسر",
+      "phonetic": "/fis/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "un enfant mâle par rapport à ses parents",
+      "target_definition": "یک فرزند مذکر در رابطه با والدینش",
+      "source_examples": [
+        "C'est leur seul fils.",
+        "Mon fils a cinq ans."
+      ],
+      "target_examples": [
+        "او تنها پسر آنها است.",
+        "پسر من پنج سال دارد."
+      ],
+      "synonyms": {
+        "source": [
+          "fils",
+          "garçon"
+        ],
+        "target": [
+          "پسر",
+          "فرزند پسر"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "fille"
+        ],
+        "target": [
+          "دختر"
+        ]
+      },
+      "related_words": [
+        "grandson",
+        "son-in-law",
+        "child"
+      ],
+      "frequency": 258744,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "woman_0246_01__fr_fa",
+      "word_id": "woman_0246",
+      "sense_id": "woman_0246_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "femme",
+      "target_word": "زن",
+      "phonetic": "/fam/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "une personne de sexe féminin adulte",
+      "target_definition": "یک شخص مؤنث بالغ",
+      "source_examples": [
+        "La femme est ma mère.",
+        "C'est une femme forte."
+      ],
+      "target_examples": [
+        "آن زن مادر من است.",
+        "او یک زن قوی است."
+      ],
+      "synonyms": {
+        "source": [
+          "femme",
+          "dame"
+        ],
+        "target": [
+          "بانو",
+          "خانم"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "homme",
+          "garçon"
+        ],
+        "target": [
+          "مرد",
+          "پسر"
+        ]
+      },
+      "related_words": [
+        "women",
+        "female",
+        "lady"
+      ],
+      "frequency": 252064,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "friend_0251_01__fr_fa",
+      "word_id": "friend_0251",
+      "sense_id": "friend_0251_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "ami",
+      "target_word": "دوست",
+      "phonetic": "/a.mi/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "une personne que l'on connaît et que l'on aime",
+      "target_definition": "شخصی که می‌شناسد و دوست دارد",
+      "source_examples": [
+        "Elle est ma meilleure amie.",
+        "J'ai beaucoup d'amis à l'école."
+      ],
+      "target_examples": [
+        "او بهترین دوست من است.",
+        "من دوستان زیادی در مدرسه دارم."
+      ],
+      "synonyms": {
+        "source": [
+          "copain",
+          "compagnon"
+        ],
+        "target": [
+          "همراه",
+          "رفیق"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ennemi",
+          "étranger"
+        ],
+        "target": [
+          "دشمن",
+          "غریبه"
+        ]
+      },
+      "related_words": [
+        "friendly",
+        "friendship",
+        "buddy"
+      ],
+      "frequency": 243502,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "mom_0255_01__fr_fa",
+      "word_id": "mom_0255",
+      "sense_id": "mom_0255_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "maman",
+      "target_word": "مامان",
+      "phonetic": "/ma.mɑ̃/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "terme informel pour mère",
+      "target_definition": "اصطلاح غیررسمی برای مادر",
+      "source_examples": [
+        "J'aime ma maman.",
+        "Ma maman est enseignante."
+      ],
+      "target_examples": [
+        "من مادرم را دوست دارم.",
+        "مامان من معلم است."
+      ],
+      "synonyms": {
+        "source": [
+          "mère",
+          "maman"
+        ],
+        "target": [
+          "مادر",
+          "مادر"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "père",
+          "papa"
+        ],
+        "target": [
+          "پدر",
+          "بابا"
+        ]
+      },
+      "related_words": [
+        "mother",
+        "mummy",
+        "mommy"
+      ],
+      "frequency": 237398,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "boy_0256_01__fr_fa",
+      "word_id": "boy_0256",
+      "sense_id": "boy_0256_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "garçon",
+      "target_word": "پسر",
+      "phonetic": "/ɡaʁ.sɔ̃/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "un enfant ou un jeune homme de sexe masculin",
+      "target_definition": "یک کودک یا جوان مذکر",
+      "source_examples": [
+        "Le garçon joue dans le jardin.",
+        "C'est un garçon intelligent."
+      ],
+      "target_examples": [
+        "پسر در باغ بازی می‌کند.",
+        "او پسر باهوشی است."
+      ],
+      "synonyms": {
+        "source": [
+          "jeune homme",
+          "gosse"
+        ],
+        "target": [
+          "پسرک",
+          "جوان"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "fille",
+          "femme"
+        ],
+        "target": [
+          "دختر",
+          "زن"
+        ]
+      },
+      "related_words": [
+        "boyfriend",
+        "boyhood",
+        "teenager"
+      ],
+      "frequency": 237032,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "yourself_0258_01__fr_fa",
+      "word_id": "yourself_0258",
+      "sense_id": "yourself_0258_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "toi-même",
+      "target_word": "خودت",
+      "phonetic": "/twa.mɛm/",
+      "part_of_speech": "pronoun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "utilisé pour désigner la personne à qui l'on parle comme objet d'un verbe",
+      "target_definition": "برای اشاره به شخص مورد خطاب به عنوان مفعول فعل استفاده می‌شود",
+      "source_examples": [
+        "Prends soin de toi.",
+        "Tu t'es blessé ?"
+      ],
+      "target_examples": [
+        "مراقب خودت باش.",
+        "آیا به خودت آسیب زدی؟"
+      ],
+      "synonyms": {
+        "source": [
+          "toi-même",
+          "soi-même"
+        ],
+        "target": [
+          "خودت",
+          "خود"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "autre",
+          "quelqu'un d'autre"
+        ],
+        "target": [
+          "دیگری",
+          "کس دیگر"
+        ]
+      },
+      "related_words": [
+        "your",
+        "yours",
+        "yourselves"
+      ],
+      "frequency": 235719,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "baby_0266_01__fr_fa",
+      "word_id": "baby_0266",
+      "sense_id": "baby_0266_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "bébé",
+      "target_word": "بچه",
+      "phonetic": "/be.be/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "un très jeune enfant",
+      "target_definition": "یک کودک بسیار کوچک",
+      "source_examples": [
+        "Le bébé dort.",
+        "Elle est enceinte d'un bébé."
+      ],
+      "target_examples": [
+        "بچه خوابیده است.",
+        "او باردار است."
+      ],
+      "synonyms": {
+        "source": [
+          "nourrisson",
+          "nouveau-né"
+        ],
+        "target": [
+          "نوزاد",
+          "شیرخوار"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "adulte",
+          "enfant"
+        ],
+        "target": [
+          "بزرگسال",
+          "کودک"
+        ]
+      },
+      "related_words": [
+        "babyhood",
+        "baby care",
+        "infant"
+      ],
+      "frequency": 225931,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "family_0267_01__fr_fa",
+      "word_id": "family_0267",
+      "sense_id": "family_0267_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "famille",
+      "target_word": "خانواده",
+      "phonetic": "/fa.mij/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "un groupe de personnes liées par le sang ou le mariage",
+      "target_definition": "گروهی از افراد که از طریق خون یا ازدواج مرتبط هستند",
+      "source_examples": [
+        "J'aime ma famille.",
+        "Nous sommes une grande famille."
+      ],
+      "target_examples": [
+        "من خانواده‌ام را دوست دارم.",
+        "ما یک خانواده بزرگ هستیم."
+      ],
+      "synonyms": {
+        "source": [
+          "parents",
+          "proches"
+        ],
+        "target": [
+          "خویشاوندان",
+          "بستگان"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "étranger",
+          "inconnu"
+        ],
+        "target": [
+          "غریبه",
+          "بیگانه"
+        ]
+      },
+      "related_words": [
+        "familiar",
+        "family man",
+        "household"
+      ],
+      "frequency": 225126,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "brother_0280_01__fr_fa",
+      "word_id": "brother_0280",
+      "sense_id": "brother_0280_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "frère",
+      "target_word": "برادر",
+      "phonetic": "/fʁɛʁ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "un frère",
+      "target_definition": "یک خواهر یا برادر مذکر",
+      "source_examples": [
+        "Mon frère est plus âgé que moi.",
+        "J'ai deux frères."
+      ],
+      "target_examples": [
+        "برادرم از من بزرگتر است.",
+        "من دو برادر دارم."
+      ],
+      "synonyms": {
+        "source": [
+          "frère",
+          "frangin"
+        ],
+        "target": [
+          "برادر",
+          "رفیق"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "sœur",
+          "parent"
+        ],
+        "target": [
+          "خواهر",
+          "خویشاوند"
+        ]
+      },
+      "related_words": [
+        "brotherly",
+        "brotherhood",
+        "sibling"
+      ],
+      "frequency": 207590,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "men_0291_01__fr_fa",
+      "word_id": "men_0291",
+      "sense_id": "men_0291_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "hommes",
+      "target_word": "مردان",
+      "phonetic": "/ɔm/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "pluriel de 'homme' – personnes de sexe masculin adulte",
+      "target_definition": "جمع 'مرد' – افراد مذکر بالغ",
+      "source_examples": [
+        "Les hommes et les femmes travaillent ensemble.",
+        "Il y a beaucoup d'hommes dans la pièce."
+      ],
+      "target_examples": [
+        "مردان و زنان با هم کار می‌کنند.",
+        "مردان زیادی در اتاق هستند."
+      ],
+      "synonyms": {
+        "source": [
+          "messieurs",
+          "masculins"
+        ],
+        "target": [
+          "آقایان",
+          "مردان"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "femmes",
+          "féminins"
+        ],
+        "target": [
+          "زنان",
+          "مونث‌ها"
+        ]
+      },
+      "related_words": [
+        "man",
+        "male",
+        "humanity"
+      ],
+      "frequency": 202903,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "wife_0294_01__fr_fa",
+      "word_id": "wife_0294",
+      "sense_id": "wife_0294_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "femme",
+      "target_word": "همسر",
+      "phonetic": "/fam/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "une femme mariée par rapport à son époux",
+      "target_definition": "یک زن متأهل در رابطه با همسرش",
+      "source_examples": [
+        "Ma femme est médecin.",
+        "J'aime ma femme."
+      ],
+      "target_examples": [
+        "همسرم دکتر است.",
+        "همسرم را دوست دارم."
+      ],
+      "synonyms": {
+        "source": [
+          "épouse",
+          "conjointe"
+        ],
+        "target": [
+          "همسر",
+          "زن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "mari",
+          "homme"
+        ],
+        "target": [
+          "شوهر",
+          "مرد"
+        ]
+      },
+      "related_words": [
+        "husband",
+        "couple",
+        "marriage"
+      ],
+      "frequency": 201046,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "meet_0311_01__fr_fa",
+      "word_id": "meet_0311",
+      "sense_id": "meet_0311_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "rencontrer",
+      "target_word": "ملاقات کردن",
+      "phonetic": "/ʁɑ̃.kɔ̃.tʁe/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "rencontrer quelqu'un; se trouver en présence de",
+      "target_definition": "با کسی ملاقات کردن؛ برخورد کردن",
+      "source_examples": [
+        "J'ai rencontré mon ami au café.",
+        "Retrouvons-nous à 17h."
+      ],
+      "target_examples": [
+        "دوست‌ام را در کافه ملاقات کردم.",
+        "ساعت ۵ ملاقات کنیم."
+      ],
+      "synonyms": {
+        "source": [
+          "rencontrer",
+          "voir"
+        ],
+        "target": [
+          "برخورد کردن",
+          "دیدار کردن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "éviter",
+          "rater"
+        ],
+        "target": [
+          "اجتناب کردن",
+          "از دست دادن"
+        ]
+      },
+      "related_words": [
+        "meeting",
+        "met",
+        "see"
+      ],
+      "frequency": 192793,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "friends_0328_01__fr_fa",
+      "word_id": "friends_0328",
+      "sense_id": "friends_0328_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "amis",
+      "target_word": "دوستان",
+      "phonetic": "/a.mi/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "pluriel de ami – personnes que l'on connaît et que l'on aime",
+      "target_definition": "جمع دوست – افرادی که می‌شناسد و دوست دارد",
+      "source_examples": [
+        "Je sors avec des amis.",
+        "Elle a beaucoup d'amis."
+      ],
+      "target_examples": [
+        "با دوستانم می‌روم بیرون.",
+        "او دوستان زیادی دارد."
+      ],
+      "synonyms": {
+        "source": [
+          "copains",
+          "camarades"
+        ],
+        "target": [
+          "رفیق‌ها",
+          "همراهان"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ennemis",
+          "étrangers"
+        ],
+        "target": [
+          "دشمنان",
+          "غریبه‌ها"
+        ]
+      },
+      "related_words": [
+        "friend",
+        "friendship",
+        "buddy"
+      ],
+      "frequency": 179615,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "young_0369_01__fr_fa",
+      "word_id": "young_0369",
+      "sense_id": "young_0369_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "jeune",
+      "target_word": "جوان",
+      "phonetic": "/ʒœn/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "ayant vécu ou existé pendant une courte période; pas vieux",
+      "target_definition": "مدت کوتاهی زندگی کرده یا وجود داشته؛ پیر نیست",
+      "source_examples": [
+        "C'est une jeune femme.",
+        "Il est trop jeune pour conduire."
+      ],
+      "target_examples": [
+        "او یک زن جوان است.",
+        "او برای رانندگی خیلی جوان است."
+      ],
+      "synonyms": {
+        "source": [
+          "jeune",
+          "jeune"
+        ],
+        "target": [
+          "جوان",
+          "نوجوان"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "vieux",
+          "âgé"
+        ],
+        "target": [
+          "پیر",
+          "مسن"
+        ]
+      },
+      "related_words": [
+        "youth",
+        "youngster",
+        "child"
+      ],
+      "frequency": 150389,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "kids_0371_01__fr_fa",
+      "word_id": "kids_0371",
+      "sense_id": "kids_0371_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "enfants",
+      "target_word": "بچه‌ها",
+      "phonetic": "/ɑ̃.fɑ̃/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "pluriel de enfant – enfants ou jeunes (informel)",
+      "target_definition": "جمع 'بچه' – کودکان یا جوانان (عامیانه)",
+      "source_examples": [
+        "Les enfants jouent dans la cour.",
+        "J'ai trois enfants."
+      ],
+      "target_examples": [
+        "بچه‌ها در حیاط بازی می‌کنند.",
+        "من سه تا بچه دارم."
+      ],
+      "synonyms": {
+        "source": [
+          "enfants",
+          "jeunes"
+        ],
+        "target": [
+          "کودکان",
+          "نوجوانان"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "adultes",
+          "parents"
+        ],
+        "target": [
+          "بزرگسالان",
+          "والدین"
+        ]
+      },
+      "related_words": [
+        "kid",
+        "child",
+        "youngsters"
+      ],
+      "frequency": 149402,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "kid_0372_01__fr_fa",
+      "word_id": "kid_0372",
+      "sense_id": "kid_0372_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "enfant",
+      "target_word": "بچه",
+      "phonetic": "/ɑ̃.fɑ̃/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "un enfant ou une jeune personne (informel)",
+      "target_definition": "یک کودک یا فرد جوان (عامیانه)",
+      "source_examples": [
+        "C'est un enfant intelligent.",
+        "C'est juste un enfant."
+      ],
+      "target_examples": [
+        "او یک بچه باهوش است.",
+        "او فقط یک بچه است."
+      ],
+      "synonyms": {
+        "source": [
+          "enfant",
+          "jeune"
+        ],
+        "target": [
+          "کودک",
+          "نوجوان"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "adulte",
+          "grand"
+        ],
+        "target": [
+          "بزرگسال",
+          "بالغ"
+        ]
+      },
+      "related_words": [
+        "kids",
+        "child",
+        "joke"
+      ],
+      "frequency": 149070,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "kid_0372_02__fr_fa",
+      "word_id": "kid_0372",
+      "sense_id": "kid_0372_02",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "blaguer",
+      "target_word": "شوخی کردن",
+      "phonetic": "/bla.ɡe/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "plaisanter ou taquiner",
+      "target_definition": "شوخی کردن یا دست انداختن",
+      "source_examples": [
+        "Je plaisantais."
+      ],
+      "target_examples": [
+        "فقط شوخی کردم."
+      ],
+      "synonyms": {
+        "source": [
+          "taquiner",
+          "plaisanter"
+        ],
+        "target": [
+          "دست انداختن",
+          "شوخی کردن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "être sérieux"
+        ],
+        "target": [
+          "جدی بودن"
+        ]
+      },
+      "related_words": [
+        "kids",
+        "child",
+        "joke"
+      ],
+      "frequency": 149070,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "person_0382_01__fr_fa",
+      "word_id": "person_0382",
+      "sense_id": "person_0382_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "personne",
+      "target_word": "فرد",
+      "phonetic": "/pɛʁ.sɔn/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "un être humain",
+      "target_definition": "یک انسان",
+      "source_examples": [
+        "C'est une personne très gentille.",
+        "J'ai vu une personne à la porte."
+      ],
+      "target_examples": [
+        "او فرد بسیار خوبی است.",
+        "یک فرد پشت در دیدم."
+      ],
+      "synonyms": {
+        "source": [
+          "personne",
+          "individu"
+        ],
+        "target": [
+          "فرد",
+          "انسان"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "animal",
+          "chose"
+        ],
+        "target": [
+          "حیوان",
+          "چیز"
+        ]
+      },
+      "related_words": [
+        "personal",
+        "people",
+        "human"
+      ],
+      "frequency": 146077,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "daughter_0428_01__fr_fa",
+      "word_id": "daughter_0428",
+      "sense_id": "daughter_0428_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "fille",
+      "target_word": "دختر",
+      "phonetic": "/fij/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "un enfant de sexe féminin par rapport à ses parents",
+      "target_definition": "یک فرزند مونث در رابطه با والدینش",
+      "source_examples": [
+        "Ma fille a cinq ans.",
+        "Ils ont une fille."
+      ],
+      "target_examples": [
+        "دختر من پنج سال دارد.",
+        "آنها یک دختر دارند."
+      ],
+      "synonyms": {
+        "source": [
+          "fille",
+          "enfant"
+        ],
+        "target": [
+          "دختر",
+          "فرزند دختر"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "fils"
+        ],
+        "target": [
+          "پسر"
+        ]
+      },
+      "related_words": [
+        "granddaughter",
+        "daughter-in-law",
+        "child"
+      ],
+      "frequency": 127888,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "married_0434_01__fr_fa",
+      "word_id": "married_0434",
+      "sense_id": "married_0434_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "marié",
+      "target_word": "متأهل",
+      "phonetic": "/ma.ʁje/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "ayant un mari ou une femme; marié",
+      "target_definition": "دارای شوهر یا زن؛ ازدواج کرده",
+      "source_examples": [
+        "Elle est mariée à un médecin.",
+        "Ils se sont mariés l'année dernière."
+      ],
+      "target_examples": [
+        "او با یک دکتر ازدواج کرده است.",
+        "آنها سال گذشته ازدواج کردند."
+      ],
+      "synonyms": {
+        "source": [
+          "marié",
+          "conjoint"
+        ],
+        "target": [
+          "متأهل",
+          "ازدواج‌کرده"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "célibataire",
+          "non marié"
+        ],
+        "target": [
+          "مجرد",
+          "ازدواج‌نکرده"
+        ]
+      },
+      "related_words": [
+        "marry",
+        "marriage",
+        "wedding"
+      ],
+      "frequency": 126555,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "girls_0442_01__fr_fa",
+      "word_id": "girls_0442",
+      "sense_id": "girls_0442_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "filles",
+      "target_word": "دختران",
+      "phonetic": "/fij/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "pluriel de fille – enfants de sexe féminin ou jeunes femmes",
+      "target_definition": "جمع دختر – کودکان مؤنث یا زنان جوان",
+      "source_examples": [
+        "Les filles jouent dehors.",
+        "Elle a deux filles."
+      ],
+      "target_examples": [
+        "دختران بیرون بازی می‌کنند.",
+        "او دو دختر دارد."
+      ],
+      "synonyms": {
+        "source": [
+          "filles",
+          "jeunes femmes"
+        ],
+        "target": [
+          "دختران",
+          "دوشیزگان"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "garçons",
+          "hommes"
+        ],
+        "target": [
+          "پسران",
+          "مردان"
+        ]
+      },
+      "related_words": [
+        "girl",
+        "youngsters",
+        "female"
+      ],
+      "frequency": 125375,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "husband_0443_01__fr_fa",
+      "word_id": "husband_0443",
+      "sense_id": "husband_0443_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "mari",
+      "target_word": "شوهر",
+      "phonetic": "/ma.ʁi/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "People & Relationships",
+      "source_definition": "un homme marié par rapport à sa femme",
+      "target_definition": "یک مرد متأهل در رابطه با همسرش",
+      "source_examples": [
+        "Mon mari est avocat.",
+        "Elle aime son mari."
+      ],
+      "target_examples": [
+        "شوهر من وکیل است.",
+        "او همسرش را دوست دارد."
+      ],
+      "synonyms": {
+        "source": [
+          "époux",
+          "conjoint"
+        ],
+        "target": [
+          "همسر",
+          "شوهر"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "femme",
+          "épouse"
+        ],
+        "target": [
+          "همسر",
+          "زن"
+        ]
+      },
+      "related_words": [
+        "husbandry",
+        "spouse",
+        "partner"
+      ],
+      "frequency": 124638,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

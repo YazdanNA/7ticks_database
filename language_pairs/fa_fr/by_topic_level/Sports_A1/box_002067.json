@@ -1,0 +1,172 @@
+{
+  "box_id": "box_002067",
+  "title": "Sports A1",
+  "language_pair": "fa_fr",
+  "category": "by_topic_level",
+  "level": "A1",
+  "topic": "Sports",
+  "part_number": 1,
+  "card_count": 3,
+  "created_at": "2026-06-21T10:40:00.122143+00:00",
+  "cards": [
+    {
+      "card_id": "race_1174_01__fa_fr",
+      "word_id": "race_1174",
+      "sense_id": "race_1174_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "مسابقه",
+      "target_word": "course",
+      "phonetic": "/mosɒbeɣe/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Sports",
+      "source_definition": "یک مسابقه سرعت",
+      "target_definition": "une compétition de vitesse",
+      "source_examples": [
+        "او مسابقه را برد."
+      ],
+      "target_examples": [
+        "Il a gagné la course."
+      ],
+      "synonyms": {
+        "source": [
+          "رقابت",
+          "مسابقه"
+        ],
+        "target": [
+          "compétition",
+          "course"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "قدم زدن",
+          "پیاده‌روی"
+        ],
+        "target": [
+          "promenade",
+          "marche"
+        ]
+      },
+      "related_words": [
+        "racer",
+        "racing",
+        "competition"
+      ],
+      "frequency": 33324,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "race_1174_02__fa_fr",
+      "word_id": "race_1174",
+      "sense_id": "race_1174_02",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "نژاد",
+      "target_word": "race",
+      "phonetic": "/neʒɒd/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Sports",
+      "source_definition": "گروهی از مردم با ویژگی‌های فیزیکی مشترک (نژاد)",
+      "target_definition": "un groupe de personnes partageant des caractéristiques physiques communes (ethnie)",
+      "source_examples": [
+        "مردم از همه نژادها خوش‌آمد هستند."
+      ],
+      "target_examples": [
+        "Les personnes de toutes races sont les bienvenues."
+      ],
+      "synonyms": {
+        "source": [
+          "قومیت",
+          "تبار"
+        ],
+        "target": [
+          "ethnie",
+          "origine"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "فرد",
+          "شخص"
+        ],
+        "target": [
+          "individu",
+          "personne"
+        ]
+      },
+      "related_words": [
+        "racer",
+        "racing",
+        "competition"
+      ],
+      "frequency": 33324,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "race_1174_03__fa_fr",
+      "word_id": "race_1174",
+      "sense_id": "race_1174_03",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "مسابقه دادن",
+      "target_word": "courir",
+      "phonetic": "/mosɒbeɣe dɒdæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Sports",
+      "source_definition": "در مسابقه شرکت کردن؛ با سرعت حرکت کردن",
+      "target_definition": "participer à une course; se déplacer rapidement",
+      "source_examples": [
+        "آن‌ها به سمت خط پایان دویدند."
+      ],
+      "target_examples": [
+        "Ils ont couru vers la ligne d'arrivée."
+      ],
+      "synonyms": {
+        "source": [
+          "رقابت کردن",
+          "عجله کردن"
+        ],
+        "target": [
+          "concourir",
+          "se précipiter"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "قدم زدن",
+          "آهسته رفتن"
+        ],
+        "target": [
+          "marcher",
+          "ambler"
+        ]
+      },
+      "related_words": [
+        "racer",
+        "racing",
+        "competition"
+      ],
+      "frequency": 33324,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

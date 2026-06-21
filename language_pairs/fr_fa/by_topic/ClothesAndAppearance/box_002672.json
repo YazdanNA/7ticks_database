@@ -1,0 +1,668 @@
+{
+  "box_id": "box_002672",
+  "title": "Clothes & Appearance",
+  "language_pair": "fr_fa",
+  "category": "by_topic",
+  "level": null,
+  "topic": "Clothes & Appearance",
+  "part_number": 1,
+  "card_count": 12,
+  "created_at": "2026-06-21T10:40:00.695954+00:00",
+  "cards": [
+    {
+      "card_id": "pretty_0299_01__fr_fa",
+      "word_id": "pretty_0299",
+      "sense_id": "pretty_0299_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "joli",
+      "target_word": "زیبا",
+      "phonetic": "/ʒɔ.li/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Clothes & Appearance",
+      "source_definition": "attrayant; agréable à regarder",
+      "target_definition": "جذاب؛ خوشایند برای چشم",
+      "source_examples": [
+        "Elle a un joli visage.",
+        "C'est une jolie robe."
+      ],
+      "target_examples": [
+        "او صورت زیبایی دارد.",
+        "این لباس زیبایی است."
+      ],
+      "synonyms": {
+        "source": [
+          "beau",
+          "charmant"
+        ],
+        "target": [
+          "زیبا",
+          "دلپذیر"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "laid",
+          "simple"
+        ],
+        "target": [
+          "زشت",
+          "ساده"
+        ]
+      },
+      "related_words": [
+        "pretty well",
+        "attractive",
+        "nice"
+      ],
+      "frequency": 198155,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "beautiful_0361_01__fr_fa",
+      "word_id": "beautiful_0361",
+      "sense_id": "beautiful_0361_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "beau",
+      "target_word": "زیبا",
+      "phonetic": "/bo/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Clothes & Appearance",
+      "source_definition": "agréable à l'œil, à l'oreille ou à l'esprit; très attrayant",
+      "target_definition": "خوشایند برای چشم، گوش یا ذهن؛ بسیار جذاب",
+      "source_examples": [
+        "C'est une belle femme.",
+        "Nous avons vu un beau coucher de soleil."
+      ],
+      "target_examples": [
+        "او یک زن زیبا است.",
+        "غروب زیبایی دیدیم."
+      ],
+      "synonyms": {
+        "source": [
+          "magnifique",
+          "superbe"
+        ],
+        "target": [
+          "زیبا",
+          "خوش‌منظر"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "laid",
+          "hideux"
+        ],
+        "target": [
+          "زشت",
+          "زشت"
+        ]
+      },
+      "related_words": [
+        "beauty",
+        "beautifully",
+        "pretty"
+      ],
+      "frequency": 158066,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "clothes_0750_01__fr_fa",
+      "word_id": "clothes_0750",
+      "sense_id": "clothes_0750_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "vêtements",
+      "target_word": "لباس",
+      "phonetic": "/vɛ.tə.mɑ̃/",
+      "part_of_speech": "noun (plural)",
+      "level": "A1",
+      "topic": "Clothes & Appearance",
+      "source_definition": "articles portés pour couvrir le corps",
+      "target_definition": "وسایلی که برای پوشاندن بدن پوشیده می‌شوند",
+      "source_examples": [
+        "Je dois acheter des vêtements neufs.",
+        "Elle a mis ses vêtements d'hiver."
+      ],
+      "target_examples": [
+        "باید لباس نو بخرم.",
+        "او لباس زمستانی خود را پوشید."
+      ],
+      "synonyms": {
+        "source": [
+          "vêtements",
+          "habits"
+        ],
+        "target": [
+          "پوشاک",
+          "البسه"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "nudité",
+          "peau nue"
+        ],
+        "target": [
+          "برهنگی",
+          "بدن عریان"
+        ]
+      },
+      "related_words": [
+        "clothe",
+        "clothing",
+        "garment"
+      ],
+      "frequency": 56880,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "wear_0766_01__fr_fa",
+      "word_id": "wear_0766",
+      "sense_id": "wear_0766_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "porter",
+      "target_word": "پوشیدن",
+      "phonetic": "/pɔʁ.te/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Clothes & Appearance",
+      "source_definition": "porter des vêtements ou des accessoires sur soi",
+      "target_definition": "لباس یا لوازم جانبی بر تن داشتن",
+      "source_examples": [
+        "Je porte des lunettes.",
+        "Elle porte une robe rouge."
+      ],
+      "target_examples": [
+        "من عینک می‌زنم.",
+        "او لباس قرمز پوشیده است."
+      ],
+      "synonyms": {
+        "source": [
+          "porter",
+          "revêtir"
+        ],
+        "target": [
+          "پوشیدن",
+          "تن کردن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "enlever",
+          "ôter"
+        ],
+        "target": [
+          "درآوردن",
+          "برداشتن"
+        ]
+      },
+      "related_words": [
+        "wearing",
+        "wore",
+        "worn"
+      ],
+      "frequency": 55899,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "wearing_0875_01__fr_fa",
+      "word_id": "wearing_0875",
+      "sense_id": "wearing_0875_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "portant",
+      "target_word": "پوشیده",
+      "phonetic": "/pɔʁ.tɑ̃/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Clothes & Appearance",
+      "source_definition": "participe présent de 'porter' – ayant des vêtements ou accessoires sur le corps",
+      "target_definition": "حال استمراری 'پوشیدن' – لباس یا زیورآلات روی بدن داشتن",
+      "source_examples": [
+        "Elle porte une robe rouge.",
+        "Il porte un costume."
+      ],
+      "target_examples": [
+        "او یک لباس قرمز پوشیده است.",
+        "او کت و شلوار پوشیده است."
+      ],
+      "synonyms": {
+        "source": [
+          "portant",
+          "vêtu de"
+        ],
+        "target": [
+          "پوشنده",
+          "بر تن داشتن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "enlevant",
+          "ôtant"
+        ],
+        "target": [
+          "درآوردن",
+          "کندن"
+        ]
+      },
+      "related_words": [
+        "wear",
+        "wore",
+        "dressed"
+      ],
+      "frequency": 47785,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "dress_0898_01__fr_fa",
+      "word_id": "dress_0898",
+      "sense_id": "dress_0898_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "robe",
+      "target_word": "لباس",
+      "phonetic": "/ʁɔb/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Clothes & Appearance",
+      "source_definition": "un vêtement porté par les femmes; couverture pour le corps",
+      "target_definition": "لباسی که توسط زنان پوشیده می‌شود؛ پوشش بدن",
+      "source_examples": [
+        "Elle portait une belle robe.",
+        "Je dois acheter une nouvelle robe."
+      ],
+      "target_examples": [
+        "او یک لباس زیبا پوشیده بود.",
+        "باید یک لباس جدید بخرم."
+      ],
+      "synonyms": {
+        "source": [
+          "robe",
+          "vêtement"
+        ],
+        "target": [
+          "جامه",
+          "پوشاک"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "pantalon",
+          "chemise"
+        ],
+        "target": [
+          "شلوار",
+          "پیراهن"
+        ]
+      },
+      "related_words": [
+        "dressing",
+        "dresser",
+        "clothing"
+      ],
+      "frequency": 46552,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "dress_0898_02__fr_fa",
+      "word_id": "dress_0898",
+      "sense_id": "dress_0898_02",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "habiller",
+      "target_word": "لباس پوشیدن",
+      "phonetic": "/a.bi.je/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Clothes & Appearance",
+      "source_definition": "mettre des vêtements à soi-même ou à quelqu'un d'autre",
+      "target_definition": "به خود یا دیگری لباس پوشیدن",
+      "source_examples": [
+        "Elle s'habille rapidement.",
+        "Je dois habiller le bébé."
+      ],
+      "target_examples": [
+        "او سریع لباس می‌پوشد.",
+        "باید به بچه لباس بپوشم."
+      ],
+      "synonyms": {
+        "source": [
+          "vêtir",
+          "habiller"
+        ],
+        "target": [
+          "پوشیدن",
+          "پوشاندن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "déshabiller",
+          "dénuder"
+        ],
+        "target": [
+          "لباس درآوردن",
+          "برهنه کردن"
+        ]
+      },
+      "related_words": [
+        "dressing",
+        "dresser",
+        "clothing"
+      ],
+      "frequency": 46552,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "shoes_1077_01__fr_fa",
+      "word_id": "shoes_1077",
+      "sense_id": "shoes_1077_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "chaussures",
+      "target_word": "کفش‌ها",
+      "phonetic": "/ʃo.syʁ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Clothes & Appearance",
+      "source_definition": "pluriel de 'chaussure' – couverture extérieure pour le pied, généralement en cuir ou en tissu",
+      "target_definition": "جمع 'کفش' – پوشش بیرونی برای پا، معمولاً از چرم یا پارچه",
+      "source_examples": [
+        "J'ai besoin de nouvelles chaussures.",
+        "Elle portait des chaussures noires."
+      ],
+      "target_examples": [
+        "به کفش جدید نیاز دارم.",
+        "او کفش‌های مشکی پوشید."
+      ],
+      "synonyms": {
+        "source": [
+          "chaussures",
+          "bottes",
+          "baskets"
+        ],
+        "target": [
+          "کفش",
+          "پاپوش"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "pieds nus",
+          "chaussettes"
+        ],
+        "target": [
+          "پابرهنه",
+          "جوراب"
+        ]
+      },
+      "related_words": [
+        "shoe",
+        "footwear",
+        "boot"
+      ],
+      "frequency": 37061,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "suit_1175_01__fr_fa",
+      "word_id": "suit_1175",
+      "sense_id": "suit_1175_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "costume",
+      "target_word": "کت و شلوار",
+      "phonetic": "/kɔs.tym/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Clothes & Appearance",
+      "source_definition": "un ensemble de vêtements composé d'une veste et d'un pantalon ou d'une jupe",
+      "target_definition": "یک مجموعه لباس شامل کت و شلوار یا دامن",
+      "source_examples": [
+        "Il porte un costume pour aller au travail."
+      ],
+      "target_examples": [
+        "او برای کار کت و شلوار می‌پوشد."
+      ],
+      "synonyms": {
+        "source": [
+          "costume",
+          "ensemble"
+        ],
+        "target": [
+          "لباس رسمی",
+          "ست"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "tenue décontractée",
+          "jean"
+        ],
+        "target": [
+          "لباس غیررسمی",
+          "شلوار جین"
+        ]
+      },
+      "related_words": [
+        "suitable",
+        "costume",
+        "fit"
+      ],
+      "frequency": 33272,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "suit_1175_02__fr_fa",
+      "word_id": "suit_1175",
+      "sense_id": "suit_1175_02",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "convenir",
+      "target_word": "مناسب بودن",
+      "phonetic": "/kɔ̃.və.niʁ/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Clothes & Appearance",
+      "source_definition": "convenir ou être adapté à quelqu'un",
+      "target_definition": "مناسب یا راحت بودن برای کسی",
+      "source_examples": [
+        "Cette couleur te va bien."
+      ],
+      "target_examples": [
+        "این رنگ به تو می‌آید."
+      ],
+      "synonyms": {
+        "source": [
+          "aller",
+          "correspondre"
+        ],
+        "target": [
+          "به خور",
+          "مناسب بودن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "déplaire",
+          "ne pas convenir"
+        ],
+        "target": [
+          "ناهماهنگ",
+          "ناخوشایند"
+        ]
+      },
+      "related_words": [
+        "suitable",
+        "costume",
+        "fit"
+      ],
+      "frequency": 33272,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "pants_1330_01__fr_fa",
+      "word_id": "pants_1330",
+      "sense_id": "pants_1330_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "pantalon",
+      "target_word": "شلوار",
+      "phonetic": "/pɑ̃.ta.lɔ̃/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Clothes & Appearance",
+      "source_definition": "un vêtement porté sur la partie inférieure du corps, couvrant chaque jambe séparément",
+      "target_definition": "لباسی که در قسمت پایین بدن پوشیده می‌شود و هر پا را جداگانه می‌پوشاند",
+      "source_examples": [
+        "J'ai acheté un nouveau pantalon.",
+        "Il porte un pantalon noir pour aller au travail."
+      ],
+      "target_examples": [
+        "یک شلوار جدید خریدم.",
+        "او برای کار شلوار مشکی می‌پوشد."
+      ],
+      "synonyms": {
+        "source": [
+          "pantalon",
+          "jean"
+        ],
+        "target": [
+          "شلوار",
+          "جین"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "jupe",
+          "robe"
+        ],
+        "target": [
+          "دامن",
+          "لباس"
+        ]
+      },
+      "related_words": [
+        "trousers",
+        "jeans",
+        "legwear"
+      ],
+      "frequency": 29201,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "hat_1378_01__fr_fa",
+      "word_id": "hat_1378",
+      "sense_id": "hat_1378_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "chapeau",
+      "target_word": "کلاه",
+      "phonetic": "/ʃa.po/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Clothes & Appearance",
+      "source_definition": "une coiffure, souvent avec un bord",
+      "target_definition": "پوششی برای سر، اغلب با لبه",
+      "source_examples": [
+        "Elle a mis son chapeau."
+      ],
+      "target_examples": [
+        "او کلاهش را گذاشت."
+      ],
+      "synonyms": {
+        "source": [
+          "casquette",
+          "couvre-chef"
+        ],
+        "target": [
+          "کلاه",
+          "سرپوش"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "tête nue",
+          "perruque"
+        ],
+        "target": [
+          "سر برهنه",
+          "کلاه گیس"
+        ]
+      },
+      "related_words": [
+        "hatter",
+        "headwear",
+        "cap"
+      ],
+      "frequency": 28126,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

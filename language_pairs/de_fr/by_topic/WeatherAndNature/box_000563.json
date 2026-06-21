@@ -1,0 +1,123 @@
+{
+  "box_id": "box_000563",
+  "title": "Weather & Nature Part 2",
+  "language_pair": "de_fr",
+  "category": "by_topic",
+  "level": null,
+  "topic": "Weather & Nature",
+  "part_number": 2,
+  "card_count": 2,
+  "created_at": "2026-06-21T10:39:58.622103+00:00",
+  "cards": [
+    {
+      "card_id": "leaves_1403_01__de_fr",
+      "word_id": "leaves_1403",
+      "sense_id": "leaves_1403_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Blätter",
+      "target_word": "feuilles",
+      "phonetic": "/ˈblɛtɐ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Weather & Nature",
+      "source_definition": "Plural von 'Blatt' – die flachen, grünen Teile einer Pflanze, die aus einem Stamm wachsen",
+      "target_definition": "pluriel de 'feuille' – les parties plates et vertes d'une plante poussant sur une tige",
+      "source_examples": [
+        "Im Herbst fallen die Blätter.",
+        "Der Baum hat grüne Blätter."
+      ],
+      "target_examples": [
+        "Les feuilles tombent en automne.",
+        "L'arbre a des feuilles vertes."
+      ],
+      "synonyms": {
+        "source": [
+          "Laub",
+          "Grün"
+        ],
+        "target": [
+          "feuillage",
+          "verdures"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Äste",
+          "Wurzeln"
+        ],
+        "target": [
+          "branches",
+          "racines"
+        ]
+      },
+      "related_words": [
+        "leaf",
+        "leafy",
+        "leave"
+      ],
+      "frequency": 27406,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "leaves_1403_02__de_fr",
+      "word_id": "leaves_1403",
+      "sense_id": "leaves_1403_02",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "verlässt",
+      "target_word": "quitte",
+      "phonetic": "/fɛɐ̯ˈlɛst/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Weather & Nature",
+      "source_definition": "dritte Person Singular von 'verlassen' – geht weg von",
+      "target_definition": "troisième personne du singulier de 'partir' – s'éloigne de",
+      "source_examples": [
+        "Sie verlässt das Haus um 8 Uhr zur Arbeit.",
+        "Der Zug fährt um 12 Uhr ab."
+      ],
+      "target_examples": [
+        "Elle quitte la maison à 8 heures pour aller travailler.",
+        "Le train part à midi."
+      ],
+      "synonyms": {
+        "source": [
+          "verlässt",
+          "geht"
+        ],
+        "target": [
+          "part",
+          "quitte"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "kommt an",
+          "bleibt"
+        ],
+        "target": [
+          "arrive",
+          "reste"
+        ]
+      },
+      "related_words": [
+        "leaf",
+        "leafy",
+        "leave"
+      ],
+      "frequency": 27406,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

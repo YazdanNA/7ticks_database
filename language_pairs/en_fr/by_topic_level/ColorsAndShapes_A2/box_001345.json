@@ -1,0 +1,168 @@
+{
+  "box_id": "box_001345",
+  "title": "Colors & Shapes A2",
+  "language_pair": "en_fr",
+  "category": "by_topic_level",
+  "level": "A2",
+  "topic": "Colors & Shapes",
+  "part_number": 1,
+  "card_count": 3,
+  "created_at": "2026-06-21T10:39:59.394263+00:00",
+  "cards": [
+    {
+      "card_id": "white_0564_02__en_fr",
+      "word_id": "white_0564",
+      "sense_id": "white_0564_02",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "white",
+      "target_word": "blanc",
+      "phonetic": "/waɪt/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Colors & Shapes",
+      "source_definition": "the color white",
+      "target_definition": "la couleur blanche",
+      "source_examples": [
+        "I prefer white to black."
+      ],
+      "target_examples": [
+        "Je préfère le blanc au noir."
+      ],
+      "synonyms": {
+        "source": [
+          "whiteness"
+        ],
+        "target": [
+          "blancheur"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "black"
+        ],
+        "target": [
+          "noir"
+        ]
+      },
+      "related_words": [
+        "whiteness",
+        "whiten",
+        "whitewash"
+      ],
+      "frequency": 87357,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "red_0580_02__en_fr",
+      "word_id": "red_0580",
+      "sense_id": "red_0580_02",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "red",
+      "target_word": "rouge",
+      "phonetic": "/rɛd/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Colors & Shapes",
+      "source_definition": "the color red",
+      "target_definition": "la couleur rouge",
+      "source_examples": [
+        "Red is my favorite color."
+      ],
+      "target_examples": [
+        "Le rouge est ma couleur préférée."
+      ],
+      "synonyms": {
+        "source": [
+          "crimson"
+        ],
+        "target": [
+          "écarlate"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "green",
+          "blue"
+        ],
+        "target": [
+          "vert",
+          "bleu"
+        ]
+      },
+      "related_words": [
+        "reddish",
+        "redness",
+        "blood-red"
+      ],
+      "frequency": 84035,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "green_1003_02__en_fr",
+      "word_id": "green_1003",
+      "sense_id": "green_1003_02",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "green",
+      "target_word": "vert",
+      "phonetic": "/ɡriːn/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Colors & Shapes",
+      "source_definition": "the color green; also an area of grass",
+      "target_definition": "la couleur verte; aussi une zone d'herbe",
+      "source_examples": [
+        "Green is my favorite color.",
+        "They sat on the village green."
+      ],
+      "target_examples": [
+        "Le vert est ma couleur préférée.",
+        "Ils se sont assis sur le vert du village."
+      ],
+      "synonyms": {
+        "source": [
+          "greenery",
+          "lawn"
+        ],
+        "target": [
+          "pelouse",
+          "espace vert"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "brown",
+          "gray"
+        ],
+        "target": [
+          "marron",
+          "gris"
+        ]
+      },
+      "related_words": [
+        "greenery",
+        "greenish",
+        "greenhouse"
+      ],
+      "frequency": 40940,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

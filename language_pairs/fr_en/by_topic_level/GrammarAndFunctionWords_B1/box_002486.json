@@ -1,0 +1,179 @@
+{
+  "box_id": "box_002486",
+  "title": "Grammar & Function Words B1",
+  "language_pair": "fr_en",
+  "category": "by_topic_level",
+  "level": "B1",
+  "topic": "Grammar & Function Words",
+  "part_number": 1,
+  "card_count": 3,
+  "created_at": "2026-06-21T10:40:00.516248+00:00",
+  "cards": [
+    {
+      "card_id": "very_0110_02__fr_en",
+      "word_id": "very_0110",
+      "sense_id": "very_0110_02",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "même",
+      "target_word": "very",
+      "phonetic": "/mɛm/",
+      "part_of_speech": "adjective",
+      "level": "B1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "utilisé pour souligner que la chose exacte est désignée",
+      "target_definition": "used to emphasize that the exact thing is being referred to",
+      "source_examples": [
+        "C'est le livre même que je voulais.",
+        "Il a dit cette chose même."
+      ],
+      "target_examples": [
+        "This is the very book I wanted.",
+        "He said that very thing."
+      ],
+      "synonyms": {
+        "source": [
+          "exact",
+          "précis",
+          "même"
+        ],
+        "target": [
+          "exact",
+          "precise",
+          "same"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "différent",
+          "autre"
+        ],
+        "target": [
+          "different",
+          "other"
+        ]
+      },
+      "related_words": [
+        "very much",
+        "extremely",
+        "exact",
+        "precise"
+      ],
+      "frequency": 726857,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "though_0466_02__fr_en",
+      "word_id": "though_0466",
+      "sense_id": "though_0466_02",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "cependant",
+      "target_word": "though",
+      "phonetic": "/sə.pɑ̃.dɑ̃/, /kɑ̃ mɛm/",
+      "part_of_speech": "adverb",
+      "level": "B1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "néanmoins; cependant (utilisé en fin de proposition)",
+      "target_definition": "nevertheless; however (used at the end of a clause)",
+      "source_examples": [
+        "C'est cher ; je l'achète quand même."
+      ],
+      "target_examples": [
+        "It's expensive; I'll buy it though."
+      ],
+      "synonyms": {
+        "source": [
+          "cependant",
+          "néanmoins"
+        ],
+        "target": [
+          "however",
+          "nevertheless"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "donc",
+          "par conséquent"
+        ],
+        "target": [
+          "therefore",
+          "consequently"
+        ]
+      },
+      "related_words": [
+        "although",
+        "through",
+        "thought"
+      ],
+      "frequency": 116101,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "indeed_1246_01__fr_en",
+      "word_id": "indeed_1246",
+      "sense_id": "indeed_1246_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "en effet",
+      "target_word": "indeed",
+      "phonetic": "/ɑ̃.n‿e.fɛ/",
+      "part_of_speech": "adverb",
+      "level": "B1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "utilisé pour souligner une affirmation ou exprimer un accord",
+      "target_definition": "used to emphasize a statement or to express agreement",
+      "source_examples": [
+        "C'était effectivement une tâche difficile.",
+        "En effet, je suis d'accord avec vous."
+      ],
+      "target_examples": [
+        "It was a difficult task indeed.",
+        "Indeed, I agree with you."
+      ],
+      "synonyms": {
+        "source": [
+          "vraiment",
+          "sans doute"
+        ],
+        "target": [
+          "truly",
+          "undoubtedly"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "à peine",
+          "guère"
+        ],
+        "target": [
+          "barely",
+          "scarcely"
+        ]
+      },
+      "related_words": [
+        "true",
+        "certainly",
+        "really"
+      ],
+      "frequency": 31423,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

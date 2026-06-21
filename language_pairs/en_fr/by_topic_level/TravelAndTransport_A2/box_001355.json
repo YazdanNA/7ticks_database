@@ -1,0 +1,175 @@
+{
+  "box_id": "box_001355",
+  "title": "Travel & Transport A2",
+  "language_pair": "en_fr",
+  "category": "by_topic_level",
+  "level": "A2",
+  "topic": "Travel & Transport",
+  "part_number": 1,
+  "card_count": 3,
+  "created_at": "2026-06-21T10:39:59.400974+00:00",
+  "cards": [
+    {
+      "card_id": "ship_0726_02__en_fr",
+      "word_id": "ship_0726",
+      "sense_id": "ship_0726_02",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "ship",
+      "target_word": "expédier",
+      "phonetic": "/ʃɪp/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Travel & Transport",
+      "source_definition": "to send or transport goods by ship or other means",
+      "target_definition": "expédier ou transporter des marchandises par bateau ou autre moyen",
+      "source_examples": [
+        "We ship our products worldwide."
+      ],
+      "target_examples": [
+        "Nous expédions nos produits dans le monde entier."
+      ],
+      "synonyms": {
+        "source": [
+          "send",
+          "transport"
+        ],
+        "target": [
+          "expédier",
+          "transporter"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "receive",
+          "hold"
+        ],
+        "target": [
+          "recevoir",
+          "retenir"
+        ]
+      },
+      "related_words": [
+        "shipment",
+        "shipping",
+        "shipwreck"
+      ],
+      "frequency": 59648,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "trip_0901_02__en_fr",
+      "word_id": "trip_0901",
+      "sense_id": "trip_0901_02",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "trip",
+      "target_word": "trébucher",
+      "phonetic": "/trɪp/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Travel & Transport",
+      "source_definition": "to catch your foot on something and lose balance",
+      "target_definition": "accrocher son pied à quelque chose et perdre l'équilibre",
+      "source_examples": [
+        "I tripped over a stone."
+      ],
+      "target_examples": [
+        "J'ai trébuché sur une pierre."
+      ],
+      "synonyms": {
+        "source": [
+          "stumble",
+          "fall"
+        ],
+        "target": [
+          "trébucher",
+          "tomber"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "stand",
+          "steady"
+        ],
+        "target": [
+          "se tenir",
+          "stable"
+        ]
+      },
+      "related_words": [
+        "travel",
+        "journey",
+        "tour",
+        "trip up"
+      ],
+      "frequency": 46466,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "track_1263_02__en_fr",
+      "word_id": "track_1263",
+      "sense_id": "track_1263_02",
+      "source_language": "en",
+      "target_language": "fr",
+      "source_word": "track",
+      "target_word": "suivre",
+      "phonetic": "/træk/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Travel & Transport",
+      "source_definition": "to follow the movement or course of something",
+      "target_definition": "suivre le mouvement ou le parcours de quelque chose",
+      "source_examples": [
+        "The police tracked the criminal.",
+        "We track our expenses every month."
+      ],
+      "target_examples": [
+        "La police a pisté le criminel.",
+        "Nous suivons nos dépenses chaque mois."
+      ],
+      "synonyms": {
+        "source": [
+          "follow",
+          "trace"
+        ],
+        "target": [
+          "suivre",
+          "tracer"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ignore",
+          "lose"
+        ],
+        "target": [
+          "ignorer",
+          "perdre"
+        ]
+      },
+      "related_words": [
+        "tracker",
+        "tracking",
+        "trace"
+      ],
+      "frequency": 30900,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

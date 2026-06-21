@@ -1,0 +1,174 @@
+{
+  "box_id": "box_001593",
+  "title": "Materials & Objects B1",
+  "language_pair": "fa_de",
+  "category": "by_topic_level",
+  "level": "B1",
+  "topic": "Materials & Objects",
+  "part_number": 1,
+  "card_count": 3,
+  "created_at": "2026-06-21T10:39:59.661570+00:00",
+  "cards": [
+    {
+      "card_id": "key_0860_02__fa_de",
+      "word_id": "key_0860",
+      "sense_id": "key_0860_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "کلیدی",
+      "target_word": "Schlüssel-",
+      "phonetic": "/kelidi/",
+      "part_of_speech": "adjective",
+      "level": "B1",
+      "topic": "Materials & Objects",
+      "source_definition": "بسیار مهم یا ضروری",
+      "target_definition": "sehr wichtig oder notwendig",
+      "source_examples": [
+        "او یک بازیکن کلیدی است.",
+        "این یک مسئله کلیدی است."
+      ],
+      "target_examples": [
+        "Er ist ein Schlüsselspieler.",
+        "Das ist ein wichtiges Thema."
+      ],
+      "synonyms": {
+        "source": [
+          "حیاتی",
+          "ضروری"
+        ],
+        "target": [
+          "entscheidend",
+          "wesentlich"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "جزئی",
+          "بی‌اهمیت"
+        ],
+        "target": [
+          "unbedeutend",
+          "nebensächlich"
+        ]
+      },
+      "related_words": [
+        "keyboard",
+        "keychain",
+        "essential"
+      ],
+      "frequency": 48732,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "stone_1360_02__fa_de",
+      "word_id": "stone_1360",
+      "sense_id": "stone_1360_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "سنگ زدن",
+      "target_word": "steinigen",
+      "phonetic": "/sæng zædæn/",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Materials & Objects",
+      "source_definition": "به سوی کسی یا چیزی سنگ پرتاب کردن",
+      "target_definition": "Steine nach jemandem oder etwas werfen",
+      "source_examples": [
+        "آنها به مجسمه سنگ زدند."
+      ],
+      "target_examples": [
+        "Sie steinigten die Statue."
+      ],
+      "synonyms": {
+        "source": [
+          "پرتاب سنگ",
+          "انداختن"
+        ],
+        "target": [
+          "bewerfen",
+          "schleudern"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "محافظت کردن",
+          "پناه دادن"
+        ],
+        "target": [
+          "schützen",
+          "beschützen"
+        ]
+      },
+      "related_words": [
+        "stone wall",
+        "gemstone",
+        "rock"
+      ],
+      "frequency": 28548,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "knife_1366_02__fa_de",
+      "word_id": "knife_1366",
+      "sense_id": "knife_1366_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "چاقو زدن",
+      "target_word": "erstechen",
+      "phonetic": "/tʃɒɣu zædæn/",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Materials & Objects",
+      "source_definition": "با چاقو زدن یا بریدن کسی",
+      "target_definition": "jemanden mit einem Messer stechen oder schneiden",
+      "source_examples": [
+        "او در خیابان با چاقو زده شد."
+      ],
+      "target_examples": [
+        "Er wurde auf der Straße erstochen."
+      ],
+      "synonyms": {
+        "source": [
+          "زدن با چاقو",
+          "بریدن"
+        ],
+        "target": [
+          "stechen",
+          "schneiden"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بستن زخم",
+          "درمان کردن"
+        ],
+        "target": [
+          "verbinden",
+          "heilen"
+        ]
+      },
+      "related_words": [
+        "knives",
+        "cut",
+        "blade"
+      ],
+      "frequency": 28455,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

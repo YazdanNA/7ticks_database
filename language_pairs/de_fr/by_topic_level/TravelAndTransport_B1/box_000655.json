@@ -1,0 +1,66 @@
+{
+  "box_id": "box_000655",
+  "title": "Travel & Transport B1",
+  "language_pair": "de_fr",
+  "category": "by_topic_level",
+  "level": "B1",
+  "topic": "Travel & Transport",
+  "part_number": 1,
+  "card_count": 1,
+  "created_at": "2026-06-21T10:39:58.709254+00:00",
+  "cards": [
+    {
+      "card_id": "plane_1039_02__de_fr",
+      "word_id": "plane_1039",
+      "sense_id": "plane_1039_02",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Ebene",
+      "target_word": "plan",
+      "phonetic": "/ˈeːbənə/",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Travel & Transport",
+      "source_definition": "eine flache Oberfläche, besonders in der Mathematik",
+      "target_definition": "une surface plane, surtout en mathématiques",
+      "source_examples": [
+        "Eine Linie liegt in einer Ebene."
+      ],
+      "target_examples": [
+        "Une ligne se trouve sur un plan."
+      ],
+      "synonyms": {
+        "source": [
+          "Fläche",
+          "Niveau"
+        ],
+        "target": [
+          "surface",
+          "niveau"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Kurve",
+          "gebogen"
+        ],
+        "target": [
+          "courbe",
+          "tordu"
+        ]
+      },
+      "related_words": [
+        "airplane",
+        "planar",
+        "aeroplane"
+      ],
+      "frequency": 38874,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

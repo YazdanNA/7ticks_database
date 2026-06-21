@@ -1,0 +1,1561 @@
+{
+  "box_id": "box_002002",
+  "title": "Places & Buildings A1",
+  "language_pair": "fa_fr",
+  "category": "by_topic_level",
+  "level": "A1",
+  "topic": "Places & Buildings",
+  "part_number": 1,
+  "card_count": 29,
+  "created_at": "2026-06-21T10:40:00.071342+00:00",
+  "cards": [
+    {
+      "card_id": "here_0036_01__fa_fr",
+      "word_id": "here_0036",
+      "sense_id": "here_0036_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "اینجا",
+      "target_word": "ici",
+      "phonetic": "/inʤɑ/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "در این مکان",
+      "target_definition": "dans ou à cet endroit",
+      "source_examples": [
+        "اینجا زندگی می‌کنم.",
+        "لطفاً بیا اینجا."
+      ],
+      "target_examples": [
+        "J'habite ici.",
+        "Viens ici, s'il te plaît."
+      ],
+      "synonyms": {
+        "source": [
+          "در این مکان",
+          "به اینجا"
+        ],
+        "target": [
+          "dans ce lieu",
+          "à cet endroit"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "آنجا"
+        ],
+        "target": [
+          "là"
+        ]
+      },
+      "related_words": [
+        "hereby",
+        "herein",
+        "herewith"
+      ],
+      "frequency": 2448203,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "there_0037_01__fa_fr",
+      "word_id": "there_0037",
+      "sense_id": "there_0037_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "آنجا",
+      "target_word": "là",
+      "phonetic": "/ɑnʤɑ/",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "در آن مکان",
+      "target_definition": "dans ou à cet endroit-là",
+      "source_examples": [
+        "کتاب را آنجا بگذار.",
+        "یک گربه روی پشت بام است."
+      ],
+      "target_examples": [
+        "Mets le livre là.",
+        "Il y a un chat sur le toit."
+      ],
+      "synonyms": {
+        "source": [
+          "در آن مکان",
+          "به آنجا"
+        ],
+        "target": [
+          "à cet endroit",
+          "là-bas"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "اینجا"
+        ],
+        "target": [
+          "ici"
+        ]
+      },
+      "related_words": [
+        "thereby",
+        "therefore",
+        "therein"
+      ],
+      "frequency": 2435611,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "place_0185_01__fa_fr",
+      "word_id": "place_0185",
+      "sense_id": "place_0185_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "مکان",
+      "target_word": "lieu",
+      "phonetic": "/mækɑn/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "یک موقعیت یا منطقه خاص؛ یک مکان",
+      "target_definition": "une position ou zone particulière; un emplacement",
+      "source_examples": [
+        "اینجا مکان خوبی است.",
+        "در جای همیشگی نشستیم."
+      ],
+      "target_examples": [
+        "C'est un bel endroit.",
+        "Nous nous sommes assis à notre place habituelle."
+      ],
+      "synonyms": {
+        "source": [
+          "مکان",
+          "نقطه",
+          "منطقه"
+        ],
+        "target": [
+          "lieu",
+          "endroit",
+          "zone"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "هیچ‌جا"
+        ],
+        "target": [
+          "nulle part"
+        ]
+      },
+      "related_words": [
+        "placement",
+        "replace",
+        "workplace"
+      ],
+      "frequency": 343632,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "world_0226_01__fa_fr",
+      "word_id": "world_0226",
+      "sense_id": "world_0226_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "جهان",
+      "target_word": "monde",
+      "phonetic": "/dʒæhɑn/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "زمین و همه مردم آن؛ جهان",
+      "target_definition": "la Terre et tous ses peuples; l'univers",
+      "source_examples": [
+        "او می‌خواهد جهان را بگردد.",
+        "جهان در حال تغییر است."
+      ],
+      "target_examples": [
+        "Elle veut voyager dans le monde.",
+        "Le monde change."
+      ],
+      "synonyms": {
+        "source": [
+          "زمین",
+          "کره",
+          "گیتی"
+        ],
+        "target": [
+          "terre",
+          "globe",
+          "univers"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "آسمان",
+          "آخرت"
+        ],
+        "target": [
+          "ciel",
+          "au-delà"
+        ]
+      },
+      "related_words": [
+        "worldly",
+        "worldwide",
+        "global"
+      ],
+      "frequency": 284978,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "city_0482_01__fa_fr",
+      "word_id": "city_0482",
+      "sense_id": "city_0482_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "شهر",
+      "target_word": "ville",
+      "phonetic": "/ʃæhr/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "یک شهر بزرگ و مهم",
+      "target_definition": "une grande ville importante",
+      "source_examples": [
+        "نیویورک یک شهر بزرگ است.",
+        "من در مرکز شهر زندگی می‌کنم."
+      ],
+      "target_examples": [
+        "New York est une grande ville.",
+        "J'habite en centre-ville."
+      ],
+      "synonyms": {
+        "source": [
+          "کلان‌شهر",
+          "شهر بزرگ"
+        ],
+        "target": [
+          "métropole",
+          "ville"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "روستا",
+          "دهکده"
+        ],
+        "target": [
+          "village",
+          "hameau"
+        ]
+      },
+      "related_words": [
+        "cityscape",
+        "citizen",
+        "metropolis"
+      ],
+      "frequency": 109884,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "town_0483_01__fa_fr",
+      "word_id": "town_0483",
+      "sense_id": "town_0483_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "شهر",
+      "target_word": "ville",
+      "phonetic": "/ʃæhr/, /ʃæhræk/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "جایی که مردم زندگی و کار می‌کنند، کوچکتر از شهر ولی بزرگتر از روستا",
+      "target_definition": "un lieu où les gens vivent et travaillent, plus petit qu'une ville mais plus grand qu'un village",
+      "source_examples": [
+        "من در یک شهر کوچک به دنیا آمدم.",
+        "برای خرید به شهر رفتیم."
+      ],
+      "target_examples": [
+        "Je suis né dans une petite ville.",
+        "Nous sommes allés faire du shopping en ville."
+      ],
+      "synonyms": {
+        "source": [
+          "روستا",
+          "آبادی"
+        ],
+        "target": [
+          "village",
+          "localité"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "شهر بزرگ",
+          "روستا"
+        ],
+        "target": [
+          "ville",
+          "campagne"
+        ]
+      },
+      "related_words": [
+        "township",
+        "downtown",
+        "townsfolk"
+      ],
+      "frequency": 109619,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "country_0538_01__fa_fr",
+      "word_id": "country_0538",
+      "sense_id": "country_0538_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "کشور",
+      "target_word": "pays",
+      "phonetic": "/keʃvær/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "یک ملت با دولت و قلمرو خود",
+      "target_definition": "une nation avec son propre gouvernement et son propre territoire",
+      "source_examples": [
+        "فرانسه یک کشور زیبا است.",
+        "من در این کشور زندگی می‌کنم."
+      ],
+      "target_examples": [
+        "La France est un beau pays.",
+        "Je vis dans ce pays."
+      ],
+      "synonyms": {
+        "source": [
+          "ملت",
+          "دولت"
+        ],
+        "target": [
+          "nation",
+          "État"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "شهر",
+          "منطقه"
+        ],
+        "target": [
+          "ville",
+          "région"
+        ]
+      },
+      "related_words": [
+        "countryside",
+        "countryman",
+        "nation"
+      ],
+      "frequency": 96402,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "hospital_0615_01__fa_fr",
+      "word_id": "hospital_0615",
+      "sense_id": "hospital_0615_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "بیمارستان",
+      "target_word": "hôpital",
+      "phonetic": "/bimɑrestɑn/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "ساختمانی که در آن افراد بیمار یا مجروح مراقبت پزشکی دریافت می‌کنند",
+      "target_definition": "un bâtiment où les personnes malades ou blessées reçoivent des soins médicaux",
+      "source_examples": [
+        "او به بیمارستان منتقل شد.",
+        "او در بیمارستان کار می‌کند."
+      ],
+      "target_examples": [
+        "Elle a été emmenée à l'hôpital.",
+        "Il travaille dans un hôpital."
+      ],
+      "synonyms": {
+        "source": [
+          "بیمارستان",
+          "درمانگاه"
+        ],
+        "target": [
+          "hôpital",
+          "clinique"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "خانه",
+          "سرپایی"
+        ],
+        "target": [
+          "domicile",
+          "ambulatoire"
+        ]
+      },
+      "related_words": [
+        "hospitalize",
+        "patient",
+        "doctor"
+      ],
+      "frequency": 76485,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "street_0616_01__fa_fr",
+      "word_id": "street_0616",
+      "sense_id": "street_0616_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "خیابان",
+      "target_word": "rue",
+      "phonetic": "/xiɑbɑn/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "یک جاده عمومی در شهر با ساختمان‌هایی در یک یا هر دو طرف",
+      "target_definition": "une voie publique dans une ville avec des immeubles d'un côté ou des deux côtés",
+      "source_examples": [
+        "او در این خیابان زندگی می‌کند.",
+        "یک کافه آن طرف خیابان است."
+      ],
+      "target_examples": [
+        "Elle habite dans cette rue.",
+        "Il y a un café en face de la rue."
+      ],
+      "synonyms": {
+        "source": [
+          "خیابان",
+          "راه"
+        ],
+        "target": [
+          "rue",
+          "avenue",
+          "chemin"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "کوچه",
+          "مسیر"
+        ],
+        "target": [
+          "allée",
+          "sentier"
+        ]
+      },
+      "related_words": [
+        "streetlight",
+        "streetcar",
+        "road"
+      ],
+      "frequency": 76444,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "building_0756_01__fa_fr",
+      "word_id": "building_0756",
+      "sense_id": "building_0756_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "ساختمان",
+      "target_word": "bâtiment",
+      "phonetic": "/sɑxtemɑn/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "یک سازه با دیوارها و سقف، مانند خانه یا کارخانه",
+      "target_definition": "une structure avec des murs et un toit, comme une maison ou une usine",
+      "source_examples": [
+        "این یک ساختمان بلند است.",
+        "دفتر ما در آن ساختمان است."
+      ],
+      "target_examples": [
+        "C'est un grand bâtiment.",
+        "Notre bureau est dans ce bâtiment."
+      ],
+      "synonyms": {
+        "source": [
+          "سازه",
+          "بنا"
+        ],
+        "target": [
+          "structure",
+          "édifice"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ویرانه",
+          "آوار"
+        ],
+        "target": [
+          "ruine",
+          "décombres"
+        ]
+      },
+      "related_words": [
+        "build",
+        "built",
+        "construction"
+      ],
+      "frequency": 56630,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "building_0756_02__fa_fr",
+      "word_id": "building_0756",
+      "sense_id": "building_0756_02",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "در حال ساختن",
+      "target_word": "construisant",
+      "phonetic": "/dær hɑl-e sɑxtæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "حال استمراری 'ساختن' – در حال ساخت یا ایجاد",
+      "target_definition": "participe présent de 'construire' – construisant ou créant",
+      "source_examples": [
+        "آنها در حال ساختن یک بیمارستان جدید هستند."
+      ],
+      "target_examples": [
+        "Ils construisent un nouvel hôpital."
+      ],
+      "synonyms": {
+        "source": [
+          "سازنده",
+          "برپاکننده"
+        ],
+        "target": [
+          "construisant",
+          "érigeant"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "تخریب‌کننده",
+          "ویران‌کننده"
+        ],
+        "target": [
+          "détruisant",
+          "démolissant"
+        ]
+      },
+      "related_words": [
+        "build",
+        "built",
+        "construction"
+      ],
+      "frequency": 56630,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "court_0762_01__fa_fr",
+      "word_id": "court_0762",
+      "sense_id": "court_0762_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "زمین بازی",
+      "target_word": "terrain",
+      "phonetic": "/zæmin-e bɑzi/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "محلی که یک بازی در آن انجام می‌شود (تنیس، بسکتبال و غیره)",
+      "target_definition": "un endroit où l'on joue à un jeu (tennis, basket-ball, etc.)",
+      "source_examples": [
+        "ما در زمین تنیس بازی می‌کنیم.",
+        "زمین بسکتبال بیرون است."
+      ],
+      "target_examples": [
+        "Nous jouons au tennis sur le court.",
+        "Le terrain de basket est dehors."
+      ],
+      "synonyms": {
+        "source": [
+          "زمین",
+          "محوطه"
+        ],
+        "target": [
+          "terrain",
+          "aire"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "سکو",
+          "جایگاه"
+        ],
+        "target": [
+          "tribune",
+          "gradin"
+        ]
+      },
+      "related_words": [
+        "courtside",
+        "courthouse",
+        "lawsuit"
+      ],
+      "frequency": 56202,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "court_0762_02__fa_fr",
+      "word_id": "court_0762",
+      "sense_id": "court_0762_02",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "دادگاه",
+      "target_word": "tribunal",
+      "phonetic": "/dɑdɡɑh/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "دادگاه یا افرادی که آنجا کار می‌کنند",
+      "target_definition": "un tribunal ou les personnes qui y travaillent",
+      "source_examples": [
+        "پرونده در دادگاه است.",
+        "او در دادگاه کار می‌کند."
+      ],
+      "target_examples": [
+        "L'affaire est au tribunal.",
+        "Elle travaille au tribunal."
+      ],
+      "synonyms": {
+        "source": [
+          "محکمه",
+          "قوه قضائیه"
+        ],
+        "target": [
+          "justice",
+          "palais de justice"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "خیابان",
+          "غیررسمی"
+        ],
+        "target": [
+          "rue",
+          "informel"
+        ]
+      },
+      "related_words": [
+        "courtside",
+        "courthouse",
+        "lawsuit"
+      ],
+      "frequency": 56202,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "york_0825_01__fa_fr",
+      "word_id": "york_0825",
+      "sense_id": "york_0825_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "یورک",
+      "target_word": "York",
+      "phonetic": "/jorɡ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "شهری در شمال انگلستان یا یک نام مکان رایج",
+      "target_definition": "une ville du nord de l'Angleterre ou un nom de lieu courant",
+      "source_examples": [
+        "نیویورک یک شهر بزرگ است."
+      ],
+      "target_examples": [
+        "New York est une grande ville."
+      ],
+      "synonyms": {
+        "source": [],
+        "target": []
+      },
+      "antonyms": {
+        "source": [],
+        "target": []
+      },
+      "related_words": [
+        "New York",
+        "Yorkshire"
+      ],
+      "frequency": 51181,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "bar_0877_01__fa_fr",
+      "word_id": "bar_0877",
+      "sense_id": "bar_0877_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "بار",
+      "target_word": "bar",
+      "phonetic": "/bɑr/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "محلی برای خرید و نوشیدن نوشیدنی‌های الکلی؛ یک تکه بلند و جامد از چیزی",
+      "target_definition": "un endroit où l'on peut acheter et boire des boissons alcoolisées; un long morceau solide de quelque chose",
+      "source_examples": [
+        "برای نوشیدن به یک بار رفتیم.",
+        "او یک شکلات تخته‌ای خورد."
+      ],
+      "target_examples": [
+        "Nous sommes allés dans un bar pour boire.",
+        "Il a mangé une barre de chocolat."
+      ],
+      "synonyms": {
+        "source": [
+          "میخانه",
+          "تخته"
+        ],
+        "target": [
+          "pub",
+          "barre"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "رستوران",
+          "مایع"
+        ],
+        "target": [
+          "restaurant",
+          "liquide"
+        ]
+      },
+      "related_words": [
+        "barrier",
+        "barroom",
+        "pub"
+      ],
+      "frequency": 47752,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "bar_0877_02__fa_fr",
+      "word_id": "bar_0877",
+      "sense_id": "bar_0877_02",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "ممنوع کردن",
+      "target_word": "barrer",
+      "phonetic": "/mæmnu kærdæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "مسدود کردن یا منع کردن",
+      "target_definition": "bloquer ou interdire quelque chose",
+      "source_examples": [
+        "آنها در را قفل کردند.",
+        "او از ورود منع شد."
+      ],
+      "target_examples": [
+        "Ils ont barré la porte.",
+        "Il a été interdit d'entrée."
+      ],
+      "synonyms": {
+        "source": [
+          "مسدود کردن",
+          "قدغن کردن"
+        ],
+        "target": [
+          "bloquer",
+          "interdire"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "باز کردن",
+          "اجازه دادن"
+        ],
+        "target": [
+          "ouvrir",
+          "autoriser"
+        ]
+      },
+      "related_words": [
+        "barrier",
+        "barroom",
+        "pub"
+      ],
+      "frequency": 47752,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "america_0909_01__fa_fr",
+      "word_id": "america_0909",
+      "sense_id": "america_0909_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "آمریکا",
+      "target_word": "Amérique",
+      "phonetic": "/ɒmrikɒ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "ایالات متحده آمریکا؛ همچنین قاره آمریکا",
+      "target_definition": "les États-Unis d'Amérique; aussi le continent américain",
+      "source_examples": [
+        "او از آمریکا می‌آید.",
+        "آن‌ها سال آینده به آمریکا سفر می‌کنند."
+      ],
+      "target_examples": [
+        "Elle vient d'Amérique.",
+        "Ils voyagent en Amérique l'année prochaine."
+      ],
+      "synonyms": {
+        "source": [
+          "ایالات متحده",
+          "آمریکا"
+        ],
+        "target": [
+          "États-Unis",
+          "USA"
+        ]
+      },
+      "antonyms": {
+        "source": [],
+        "target": []
+      },
+      "related_words": [
+        "American",
+        "US",
+        "United States"
+      ],
+      "frequency": 46178,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "park_0930_01__fa_fr",
+      "word_id": "park_0930",
+      "sense_id": "park_0930_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "پارک",
+      "target_word": "parc",
+      "phonetic": "/pɒrk/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "یک منطقه عمومی با چمن و درختان برای تفریح",
+      "target_definition": "une zone publique avec herbe et arbres pour les loisirs",
+      "source_examples": [
+        "ما هر آخر هفته به پارک می‌رویم.",
+        "بچه‌ها در پارک بازی کردند."
+      ],
+      "target_examples": [
+        "Nous allons au parc tous les week-ends.",
+        "Les enfants ont joué dans le parc."
+      ],
+      "synonyms": {
+        "source": [
+          "بوستان",
+          "فضای سبز"
+        ],
+        "target": [
+          "jardin",
+          "espace vert"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "شهر",
+          "ساختمان"
+        ],
+        "target": [
+          "ville",
+          "bâtiment"
+        ]
+      },
+      "related_words": [
+        "parking",
+        "parkway",
+        "playground",
+        "garage"
+      ],
+      "frequency": 45085,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "park_0930_02__fa_fr",
+      "word_id": "park_0930",
+      "sense_id": "park_0930_02",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "پارک کردن",
+      "target_word": "garer",
+      "phonetic": "/pɒrk kærdæn/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "وسیله نقلیه را برای مدتی در جایی گذاشتن",
+      "target_definition": "laisser un véhicule à un endroit pour un moment",
+      "source_examples": [
+        "آیا می‌توانی ماشین را اینجا پارک کنی؟",
+        "او جلوی ساختمان پارک کرد."
+      ],
+      "target_examples": [
+        "Peux-tu garer la voiture ici ?",
+        "Il s'est garé devant le bâtiment."
+      ],
+      "synonyms": {
+        "source": [
+          "نگه داشتن",
+          "ایستادن"
+        ],
+        "target": [
+          "garer",
+          "stationner"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "راندن",
+          "حرکت کردن"
+        ],
+        "target": [
+          "conduire",
+          "bouger"
+        ]
+      },
+      "related_words": [
+        "parking",
+        "parkway",
+        "playground",
+        "garage"
+      ],
+      "frequency": 45085,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "church_0951_01__fa_fr",
+      "word_id": "church_0951",
+      "sense_id": "church_0951_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "کلیسا",
+      "target_word": "église",
+      "phonetic": "/kelisɑ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "ساختمانی که برای عبادت عمومی مسیحیان استفاده می‌شود",
+      "target_definition": "un bâtiment utilisé pour le culte chrétien public",
+      "source_examples": [
+        "ما هر یکشنبه به کلیسا می‌رویم.",
+        "کلیسا خیلی قدیمی است."
+      ],
+      "target_examples": [
+        "Nous allons à l'église tous les dimanches.",
+        "L'église est très ancienne."
+      ],
+      "synonyms": {
+        "source": [
+          "کلیسا",
+          "معبد"
+        ],
+        "target": [
+          "église",
+          "cathédrale"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "مسجد",
+          "معبد"
+        ],
+        "target": [
+          "mosquée",
+          "temple"
+        ]
+      },
+      "related_words": [
+        "churchgoer",
+        "churchyard"
+      ],
+      "frequency": 43866,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "village_1013_01__fa_fr",
+      "word_id": "village_1013",
+      "sense_id": "village_1013_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "روستا",
+      "target_word": "village",
+      "phonetic": "/rustɑ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "یک جامعه کوچک یا گروهی از خانه‌ها در یک منطقه روستایی",
+      "target_definition": "une petite communauté ou un groupe de maisons dans une zone rurale",
+      "source_examples": [
+        "آن‌ها در یک روستای کوچک زندگی می‌کنند.",
+        "روستا یک کلیسا دارد."
+      ],
+      "target_examples": [
+        "Ils vivent dans un petit village.",
+        "Le village a une église."
+      ],
+      "synonyms": {
+        "source": [
+          "دهکده",
+          "آبادی"
+        ],
+        "target": [
+          "hameau",
+          "bourg"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "شهر",
+          "کلان‌شهر"
+        ],
+        "target": [
+          "ville",
+          "métropole"
+        ]
+      },
+      "related_words": [
+        "villager",
+        "village green",
+        "rural"
+      ],
+      "frequency": 40287,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "paris_1108_01__fa_fr",
+      "word_id": "paris_1108",
+      "sense_id": "paris_1108_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "پاریس",
+      "target_word": "Paris",
+      "phonetic": "/pɑris/",
+      "part_of_speech": "proper noun",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "پایتخت فرانسه",
+      "target_definition": "la capitale de la France",
+      "source_examples": [
+        "می‌خواهم از پاریس دیدن کنم.",
+        "پاریس به برج ایفل معروف است."
+      ],
+      "target_examples": [
+        "Je veux visiter Paris.",
+        "Paris est célèbre pour la tour Eiffel."
+      ],
+      "synonyms": {
+        "source": [
+          "شهر نور"
+        ],
+        "target": [
+          "Ville Lumière"
+        ]
+      },
+      "antonyms": {
+        "source": [],
+        "target": []
+      },
+      "related_words": [
+        "Parisian",
+        "France",
+        "Eiffel"
+      ],
+      "frequency": 35617,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "london_1223_01__fa_fr",
+      "word_id": "london_1223",
+      "sense_id": "london_1223_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "لندن",
+      "target_word": "Londres",
+      "phonetic": "/lændæn/",
+      "part_of_speech": "proper noun",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "پایتخت بریتانیا",
+      "target_definition": "la capitale du Royaume-Uni",
+      "source_examples": [
+        "من در لندن زندگی می‌کنم.",
+        "لندن به موزه‌هایش معروف است."
+      ],
+      "target_examples": [
+        "Je vis à Londres.",
+        "Londres est célèbre pour ses musées."
+      ],
+      "synonyms": {
+        "source": [
+          "لندن"
+        ],
+        "target": [
+          "Londres"
+        ]
+      },
+      "antonyms": {
+        "source": [],
+        "target": []
+      },
+      "related_words": [
+        "Londoner",
+        "UK",
+        "capital"
+      ],
+      "frequency": 31978,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "places_1244_01__fa_fr",
+      "word_id": "places_1244",
+      "sense_id": "places_1244_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "مکان‌ها",
+      "target_word": "lieux",
+      "phonetic": "/mækɑn hɑ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "جمع 'مکان' – موقعیت‌ها، نقاط یا مناطق",
+      "target_definition": "pluriel de 'lieu' – emplacements, positions ou zones",
+      "source_examples": [
+        "مکان‌های جالب زیادی برای بازدید وجود دارد.",
+        "ما برای همه جا رزرو کردیم."
+      ],
+      "target_examples": [
+        "Il y a beaucoup d'endroits intéressants à visiter.",
+        "Nous avons réservé des places pour tout le monde."
+      ],
+      "synonyms": {
+        "source": [
+          "مکان‌ها",
+          "نقاط"
+        ],
+        "target": [
+          "lieux",
+          "emplacements"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "هیچ‌جا",
+          "همه‌جا"
+        ],
+        "target": [
+          "nulle part",
+          "partout"
+        ]
+      },
+      "related_words": [
+        "place",
+        "location",
+        "position"
+      ],
+      "frequency": 31472,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "beach_1377_01__fa_fr",
+      "word_id": "beach_1377",
+      "sense_id": "beach_1377_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "ساحل",
+      "target_word": "plage",
+      "phonetic": "/sɒhel/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "ساحلی شنی یا سنگی در کنار دریا یا دریاچه",
+      "target_definition": "une rive sablonneuse ou caillouteuse au bord de la mer ou d'un lac",
+      "source_examples": [
+        "ما در ساحل شنا کردیم."
+      ],
+      "target_examples": [
+        "Nous avons nagé à la plage."
+      ],
+      "synonyms": {
+        "source": [
+          "کرانه",
+          "ساحل"
+        ],
+        "target": [
+          "rivage",
+          "côte"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بیابان",
+          "کوه"
+        ],
+        "target": [
+          "désert",
+          "montagne"
+        ]
+      },
+      "related_words": [
+        "beachfront",
+        "beachball",
+        "shore"
+      ],
+      "frequency": 28127,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "local_1382_01__fa_fr",
+      "word_id": "local_1382",
+      "sense_id": "local_1382_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "محلی",
+      "target_word": "local",
+      "phonetic": "/mæhælli/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "مربوط به یک منطقه یا محله خاص",
+      "target_definition": "relatif à une zone ou un quartier particulier",
+      "source_examples": [
+        "من از بازار محلی خرید می‌کنم."
+      ],
+      "target_examples": [
+        "Je fais mes courses au marché local."
+      ],
+      "synonyms": {
+        "source": [
+          "منطقه‌ای",
+          "همسایگی"
+        ],
+        "target": [
+          "régional",
+          "de quartier"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ملی",
+          "جهانی"
+        ],
+        "target": [
+          "national",
+          "mondial"
+        ]
+      },
+      "related_words": [
+        "locality",
+        "location",
+        "native"
+      ],
+      "frequency": 28001,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "local_1382_02__fa_fr",
+      "word_id": "local_1382",
+      "sense_id": "local_1382_02",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "محلی",
+      "target_word": "habitant",
+      "phonetic": "/mæhælli/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "فردی که در یک منطقه خاص زندگی می‌کند",
+      "target_definition": "une personne qui vit dans une zone particulière",
+      "source_examples": [
+        "مردم محلی بسیار دوستانه هستند."
+      ],
+      "target_examples": [
+        "Les habitants sont très sympathiques."
+      ],
+      "synonyms": {
+        "source": [
+          "ساکن",
+          "بومی"
+        ],
+        "target": [
+          "résident",
+          "indigène"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "گردشگر",
+          "غریبه"
+        ],
+        "target": [
+          "touriste",
+          "étranger"
+        ]
+      },
+      "related_words": [
+        "locality",
+        "location",
+        "native"
+      ],
+      "frequency": 28001,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "hall_1389_01__fa_fr",
+      "word_id": "hall_1389",
+      "sense_id": "hall_1389_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "سالن",
+      "target_word": "salle",
+      "phonetic": "/sɒlon/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "یک اتاق یا ساختمان بزرگ برای رویدادهای عمومی؛ یک منطقه ورودی",
+      "target_definition": "une grande salle ou bâtiment pour des événements publics; un espace d'entrée",
+      "source_examples": [
+        "کنسرت در یک سالن بزرگ برگزار شد."
+      ],
+      "target_examples": [
+        "Le concert a eu lieu dans une grande salle."
+      ],
+      "synonyms": {
+        "source": [
+          "تالار",
+          "راهرو"
+        ],
+        "target": [
+          "auditorium",
+          "couloir"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "اتاق",
+          "غرفه"
+        ],
+        "target": [
+          "chambre",
+          "cabine"
+        ]
+      },
+      "related_words": [
+        "hallway",
+        "auditorium",
+        "entrance"
+      ],
+      "frequency": 27695,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "center_1518_01__fa_fr",
+      "word_id": "center_1518",
+      "sense_id": "center_1518_01",
+      "source_language": "fa",
+      "target_language": "fr",
+      "source_word": "مرکز",
+      "target_word": "centre",
+      "phonetic": "/mærkæz/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Places & Buildings",
+      "source_definition": "نقطه یا بخش میانی چیزی؛ محلی که فعالیت‌ها در آن اتفاق می‌افتند",
+      "target_definition": "le point central ou la partie centrale de quelque chose ; un lieu d'activités",
+      "source_examples": [
+        "هتل در مرکز شهر است.",
+        "یک دایره با یک نقطه مرکزی بکش."
+      ],
+      "target_examples": [
+        "L'hôtel est au centre de la ville.",
+        "Dessine un cercle avec un point central."
+      ],
+      "synonyms": {
+        "source": [
+          "وسط",
+          "هسته"
+        ],
+        "target": [
+          "milieu",
+          "cœur"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "لبه",
+          "حاشیه"
+        ],
+        "target": [
+          "bord",
+          "périphérie"
+        ]
+      },
+      "related_words": [
+        "central",
+        "middle",
+        "core"
+      ],
+      "frequency": 24706,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

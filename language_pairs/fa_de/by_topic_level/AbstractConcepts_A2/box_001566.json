@@ -1,0 +1,2029 @@
+{
+  "box_id": "box_001566",
+  "title": "Abstract Concepts A2",
+  "language_pair": "fa_de",
+  "category": "by_topic_level",
+  "level": "A2",
+  "topic": "Abstract Concepts",
+  "part_number": 1,
+  "card_count": 37,
+  "created_at": "2026-06-21T10:39:59.635394+00:00",
+  "cards": [
+    {
+      "card_id": "supposed_0460_01__fa_de",
+      "word_id": "supposed_0460",
+      "sense_id": "supposed_0460_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "فرضی",
+      "target_word": "vermeintlich",
+      "phonetic": "/fæɾzi/, /be zɑher/",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Abstract Concepts",
+      "source_definition": "به طور کلی فرض یا باور شده، اغلب به اشتباه",
+      "target_definition": "allgemein angenommen oder geglaubt, oft zu Unrecht",
+      "source_examples": [
+        "دلیل فرضی درست نبود.",
+        "او رهبر به‌ظاهر است."
+      ],
+      "target_examples": [
+        "Der vermeintliche Grund war nicht wahr.",
+        "Er ist der angebliche Anführer."
+      ],
+      "synonyms": {
+        "source": [
+          "ادعایی",
+          "مفروض"
+        ],
+        "target": [
+          "angeblich",
+          "vermutlich"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "واقعی",
+          "تأییدشده"
+        ],
+        "target": [
+          "tatsächlich",
+          "bestätigt"
+        ]
+      },
+      "related_words": [
+        "suppose",
+        "supposedly",
+        "supposition"
+      ],
+      "frequency": 117762,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "trouble_0480_02__fa_de",
+      "word_id": "trouble_0480",
+      "sense_id": "trouble_0480_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "آزار دادن",
+      "target_word": "beunruhigen",
+      "phonetic": "/ɑzɑr dɑdæn/, /nɑrɑhæt kærdæn/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Abstract Concepts",
+      "source_definition": "برای کسی مشکل یا نگرانی ایجاد کردن",
+      "target_definition": "jemandem Schwierigkeiten oder Sorgen bereiten",
+      "source_examples": [
+        "خودت را ناراحت نکن.",
+        "ممکن است زحمت یک لیوان آب را برایم بکشی؟"
+      ],
+      "target_examples": [
+        "Mach dir keine Mühe.",
+        "Darf ich Sie um ein Glas Wasser bitten?"
+      ],
+      "synonyms": {
+        "source": [
+          "نگران کردن",
+          "اذیت کردن"
+        ],
+        "target": [
+          "beunruhigen",
+          "belästigen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "آرام کردن",
+          "تسلی دادن"
+        ],
+        "target": [
+          "beruhigen",
+          "trösten"
+        ]
+      },
+      "related_words": [
+        "troublesome",
+        "troubled",
+        "troublemaker"
+      ],
+      "frequency": 110339,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "high_0493_02__fa_de",
+      "word_id": "high_0493",
+      "sense_id": "high_0493_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "زیاد",
+      "target_word": "hoch",
+      "phonetic": "/zijɑd/, /bɑlɑ/",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Abstract Concepts",
+      "source_definition": "بیشتر از حد معمول در مقدار یا شدت",
+      "target_definition": "größer als normal in Menge oder Intensität",
+      "source_examples": [
+        "قیمت خیلی بالاست.",
+        "دمای بالا پیش‌بینی می‌شود."
+      ],
+      "target_examples": [
+        "Der Preis ist zu hoch.",
+        "Es werden hohe Temperaturen erwartet."
+      ],
+      "synonyms": {
+        "source": [
+          "بسیار",
+          "شدید"
+        ],
+        "target": [
+          "hoch",
+          "extrem"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "کم",
+          "معتدل"
+        ],
+        "target": [
+          "niedrig",
+          "mäßig"
+        ]
+      },
+      "related_words": [
+        "height",
+        "highly",
+        "highlight"
+      ],
+      "frequency": 107472,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "high_0493_03__fa_de",
+      "word_id": "high_0493",
+      "sense_id": "high_0493_03",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "بالا",
+      "target_word": "hoch",
+      "phonetic": "/bɑlɑ/",
+      "part_of_speech": "adverb",
+      "level": "A2",
+      "topic": "Abstract Concepts",
+      "source_definition": "در یا به سطح یا موقعیت بالا",
+      "target_definition": "auf oder auf eine hohe Ebene oder Position",
+      "source_examples": [
+        "او توپ را بالا در هوا پرتاب کرد."
+      ],
+      "target_examples": [
+        "Er warf den Ball hoch in die Luft."
+      ],
+      "synonyms": {
+        "source": [
+          "بلند",
+          "به بالا"
+        ],
+        "target": [
+          "hoch",
+          "aufwärts"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "پایین",
+          "زیر"
+        ],
+        "target": [
+          "niedrig",
+          "unten"
+        ]
+      },
+      "related_words": [
+        "height",
+        "highly",
+        "highlight"
+      ],
+      "frequency": 107472,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "free_0494_03__fa_de",
+      "word_id": "free_0494",
+      "sense_id": "free_0494_03",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "آزاد",
+      "target_word": "frei",
+      "phonetic": "/ɑzɑd/, /dær dæstres/",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Abstract Concepts",
+      "source_definition": "اشغال نبودن یا در دسترس",
+      "target_definition": "nicht belegt oder in Gebrauch; verfügbar",
+      "source_examples": [
+        "این صندلی آزاد است؟",
+        "جمعه آزادم."
+      ],
+      "target_examples": [
+        "Ist dieser Platz frei?",
+        "Ich habe am Freitag frei."
+      ],
+      "synonyms": {
+        "source": [
+          "خالی",
+          "آزاد"
+        ],
+        "target": [
+          "frei",
+          "leer"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "اشغال",
+          "مشغول"
+        ],
+        "target": [
+          "belegt",
+          "beschäftigt"
+        ]
+      },
+      "related_words": [
+        "freedom",
+        "freely",
+        "freebie"
+      ],
+      "frequency": 107167,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "power_0503_01__fa_de",
+      "word_id": "power_0503",
+      "sense_id": "power_0503_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "قدرت",
+      "target_word": "Kraft",
+      "phonetic": "/ɣodræt/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Abstract Concepts",
+      "source_definition": "توانایی یا ظرفیت انجام کاری؛ قدرت",
+      "target_definition": "die Fähigkeit oder Kapazität, etwas zu tun; Stärke",
+      "source_examples": [
+        "او قدرت تغییر دادن چیزها را دارد.",
+        "قدرت پاهایم را از دست دادم."
+      ],
+      "target_examples": [
+        "Sie hat die Kraft, Dinge zu verändern.",
+        "Ich verlor die Kraft in meinen Beinen."
+      ],
+      "synonyms": {
+        "source": [
+          "نیرو",
+          "توان",
+          "زور"
+        ],
+        "target": [
+          "Stärke",
+          "Kraft",
+          "Macht"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ضعف",
+          "ناتوانی"
+        ],
+        "target": [
+          "Schwäche",
+          "Machtlosigkeit"
+        ]
+      },
+      "related_words": [
+        "powerful",
+        "powerless",
+        "powerhouse"
+      ],
+      "frequency": 104938,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "power_0503_02__fa_de",
+      "word_id": "power_0503",
+      "sense_id": "power_0503_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "برق",
+      "target_word": "Strom",
+      "phonetic": "/bærɣ/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Abstract Concepts",
+      "source_definition": "انرژی، به ویژه انرژی الکتریکی، برای کار انداختن ماشین‌آلات",
+      "target_definition": "Energie, insbesondere elektrische Energie, zum Betreiben von Maschinen",
+      "source_examples": [
+        "برق در طوفان قطع شد.",
+        "این ماشین قدرت زیادی دارد."
+      ],
+      "target_examples": [
+        "Der Strom fiel während des Sturms aus.",
+        "Dieses Auto hat viel Leistung."
+      ],
+      "synonyms": {
+        "source": [
+          "برق",
+          "انرژی"
+        ],
+        "target": [
+          "Strom",
+          "Energie"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "قطع برق"
+        ],
+        "target": [
+          "Stromausfall"
+        ]
+      },
+      "related_words": [
+        "powerful",
+        "powerless",
+        "powerhouse"
+      ],
+      "frequency": 104938,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "clear_0535_02__fa_de",
+      "word_id": "clear_0535",
+      "sense_id": "clear_0535_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "پاک کردن",
+      "target_word": "räumen",
+      "phonetic": "/pɑk kærdæn/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Abstract Concepts",
+      "source_definition": "چیزی را برداشتن یا فضایی را خالی کردن",
+      "target_definition": "etwas entfernen oder einen Raum leer machen",
+      "source_examples": [
+        "لطفاً میز را پاک کن.",
+        "باید جاده را پاک کنیم."
+      ],
+      "target_examples": [
+        "Räume bitte den Tisch ab.",
+        "Wir müssen die Straße räumen."
+      ],
+      "synonyms": {
+        "source": [
+          "خالی کردن",
+          "برداشتن"
+        ],
+        "target": [
+          "leeren",
+          "entfernen",
+          "freimachen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "مسدود کردن",
+          "انباشتن"
+        ],
+        "target": [
+          "blockieren",
+          "verstopfen"
+        ]
+      },
+      "related_words": [
+        "clearly",
+        "clearance",
+        "clarity"
+      ],
+      "frequency": 96753,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "needs_0536_02__fa_de",
+      "word_id": "needs_0536",
+      "sense_id": "needs_0536_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "نیازها",
+      "target_word": "Bedürfnisse",
+      "phonetic": "/niɑzhɑ/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Abstract Concepts",
+      "source_definition": "جمع 'نیاز' – ضروریات یا الزامات اولیه",
+      "target_definition": "Plural von 'Bedürfnis' – grundlegende Notwendigkeiten oder Anforderungen",
+      "source_examples": [
+        "ما باید نیازهای اساسی خود را برآورده کنیم.",
+        "نیازهای بسیاری بیش از نیازهای اندکی است."
+      ],
+      "target_examples": [
+        "Wir müssen unsere Grundbedürfnisse befriedigen.",
+        "Die Bedürfnisse der Vielen überwiegen die Bedürfnisse der Wenigen."
+      ],
+      "synonyms": {
+        "source": [
+          "الزامات",
+          "ضروریات"
+        ],
+        "target": [
+          "Anforderungen",
+          "Notwendigkeiten"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "خواسته‌ها",
+          "تمایلات"
+        ],
+        "target": [
+          "Wünsche",
+          "Begierden"
+        ]
+      },
+      "related_words": [
+        "need",
+        "needful",
+        "necessary"
+      ],
+      "frequency": 96695,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "cause_0550_02__fa_de",
+      "word_id": "cause_0550",
+      "sense_id": "cause_0550_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "علت",
+      "target_word": "Ursache",
+      "phonetic": "/ellæt/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Abstract Concepts",
+      "source_definition": "دلیل اینکه چیزی اتفاق می‌افتد؛ یک انگیزه یا اصل",
+      "target_definition": "der Grund, warum etwas geschieht; ein Motiv oder ein Prinzip",
+      "source_examples": [
+        "ما علت آتش‌سوزی را نمی‌دانیم.",
+        "او برای یک هدف خوب جنگید."
+      ],
+      "target_examples": [
+        "Wir kennen die Ursache des Feuers nicht.",
+        "Er kämpfte für eine gute Sache."
+      ],
+      "synonyms": {
+        "source": [
+          "دلیل",
+          "ریشه"
+        ],
+        "target": [
+          "Grund",
+          "Ursache",
+          "Quelle"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "نتیجه",
+          "اثر"
+        ],
+        "target": [
+          "Ergebnis",
+          "Wirkung"
+        ]
+      },
+      "related_words": [
+        "causal",
+        "causation",
+        "because"
+      ],
+      "frequency": 91820,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "sort_0558_02__fa_de",
+      "word_id": "sort_0558",
+      "sense_id": "sort_0558_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "مرتب کردن",
+      "target_word": "sortieren",
+      "phonetic": "/mærætæb kærdæn/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Abstract Concepts",
+      "source_definition": "چیدن یا طبقه‌بندی اشیاء در دسته‌ها",
+      "target_definition": "Gegenstände in Kategorien ordnen oder einteilen",
+      "source_examples": [
+        "لطفاً لباس‌ها را بر اساس رنگ مرتب کن."
+      ],
+      "target_examples": [
+        "Bitte sortiere die Kleidung nach Farben."
+      ],
+      "synonyms": {
+        "source": [
+          "طبقه‌بندی کردن",
+          "چیدن"
+        ],
+        "target": [
+          "kategorisieren",
+          "ordnen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "مخلوط کردن",
+          "به هم ریختن"
+        ],
+        "target": [
+          "mischen",
+          "durcheinander bringen"
+        ]
+      },
+      "related_words": [
+        "sorter",
+        "sorting",
+        "assort"
+      ],
+      "frequency": 88633,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "safe_0571_02__fa_de",
+      "word_id": "safe_0571",
+      "sense_id": "safe_0571_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "گاوصندوق",
+      "target_word": "Safe",
+      "phonetic": "/ɡɑv sænduɣ/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Abstract Concepts",
+      "source_definition": "یک جعبه فلزی محکم برای نگهداری اشیاء با ارزش",
+      "target_definition": "ein starker Metallkasten zur Aufbewahrung von Wertgegenständen",
+      "source_examples": [
+        "او جواهرات را در گاوصندوق گذاشت."
+      ],
+      "target_examples": [
+        "Er legte den Schmuck in den Safe."
+      ],
+      "synonyms": {
+        "source": [
+          "گاوصندوق",
+          "خزانه"
+        ],
+        "target": [
+          "Tresor",
+          "Geldschrank"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "جعبه باز",
+          "ظرف"
+        ],
+        "target": [
+          "offene Box",
+          "Behälter"
+        ]
+      },
+      "related_words": [
+        "safely",
+        "safety",
+        "safeguard"
+      ],
+      "frequency": 85940,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "poor_0573_02__fa_de",
+      "word_id": "poor_0573",
+      "sense_id": "poor_0573_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "ضعیف",
+      "target_word": "schlecht",
+      "phonetic": "/zæ'if/, /nɑmærɣub/",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Abstract Concepts",
+      "source_definition": "در کیفیت خوب نیست؛ پایین‌تر از استاندارد",
+      "target_definition": "nicht gut in der Qualität; unter dem Standard",
+      "source_examples": [
+        "غذا ضعیف بود.",
+        "او ضعف بینایی دارد."
+      ],
+      "target_examples": [
+        "Das Essen war schlecht.",
+        "Er hat eine schlechte Sehkraft."
+      ],
+      "synonyms": {
+        "source": [
+          "نامرغوب",
+          "ناقص"
+        ],
+        "target": [
+          "minderwertig",
+          "unzureichend"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "خوب",
+          "عالی"
+        ],
+        "target": [
+          "gut",
+          "ausgezeichnet"
+        ]
+      },
+      "related_words": [
+        "poverty",
+        "poorly",
+        "poorness"
+      ],
+      "frequency": 85630,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "serious_0578_02__fa_de",
+      "word_id": "serious_0578",
+      "sense_id": "serious_0578_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "جدی",
+      "target_word": "schwerwiegend",
+      "phonetic": "/jeddi/, /ʃædid/",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Abstract Concepts",
+      "source_definition": "مهم، با اهمیت یا شدید",
+      "target_definition": "bedeutsam, wichtig oder schwerwiegend",
+      "source_examples": [
+        "او یک بیماری جدی دارد.",
+        "باید یک گفتگوی جدی داشته باشیم."
+      ],
+      "target_examples": [
+        "Er hat eine ernsthafte Krankheit.",
+        "Wir müssen ein ernstes Gespräch führen."
+      ],
+      "synonyms": {
+        "source": [
+          "شدید",
+          "بحرانی"
+        ],
+        "target": [
+          "schwer",
+          "kritisch"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "کوچک",
+          "بی‌اهمیت"
+        ],
+        "target": [
+          "geringfügig",
+          "unbedeutend"
+        ]
+      },
+      "related_words": [
+        "seriously",
+        "seriousness",
+        "earnest"
+      ],
+      "frequency": 84813,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "figure_0707_02__fa_de",
+      "word_id": "figure_0707",
+      "sense_id": "figure_0707_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "اندام",
+      "target_word": "Figur",
+      "phonetic": "/ændɑm/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Abstract Concepts",
+      "source_definition": "شکل بدن انسان، به ویژه بدن زن",
+      "target_definition": "die Form des menschlichen Körpers, besonders der einer Frau",
+      "source_examples": [
+        "او اندام زیبایی دارد."
+      ],
+      "target_examples": [
+        "Sie hat eine schöne Figur."
+      ],
+      "synonyms": {
+        "source": [
+          "قد و قواره",
+          "شکل"
+        ],
+        "target": [
+          "Körperbau",
+          "Gestalt"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "اسکلت",
+          "استخوانی"
+        ],
+        "target": [
+          "Skelett",
+          "Strichfigur"
+        ]
+      },
+      "related_words": [
+        "figures",
+        "figurative",
+        "configurate"
+      ],
+      "frequency": 61495,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "strong_0711_02__fa_de",
+      "word_id": "strong_0711",
+      "sense_id": "strong_0711_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "شدید",
+      "target_word": "stark",
+      "phonetic": "/ʃædid/, /ɣævi/",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Abstract Concepts",
+      "source_definition": "داشتن تأثیر قوی یا طعم شدید",
+      "target_definition": "eine starke Wirkung oder einen intensiven Geschmack habend",
+      "source_examples": [
+        "این قهوه خیلی قوی است.",
+        "بوی شدید دود می‌آید."
+      ],
+      "target_examples": [
+        "Dieser Kaffee ist sehr stark.",
+        "Es gibt einen starken Rauchgeruch."
+      ],
+      "synonyms": {
+        "source": [
+          "شدید",
+          "پررنگ"
+        ],
+        "target": [
+          "intensiv",
+          "kräftig"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ضعیف",
+          "ملایم"
+        ],
+        "target": [
+          "schwach",
+          "mild"
+        ]
+      },
+      "related_words": [
+        "strength",
+        "strongly",
+        "stronghold"
+      ],
+      "frequency": 61216,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "mistake_0739_02__fa_de",
+      "word_id": "mistake_0739",
+      "sense_id": "mistake_0739_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "اشتباه گرفتن",
+      "target_word": "verwechseln",
+      "phonetic": "/eʃtebɑh ɡereftæn/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Abstract Concepts",
+      "source_definition": "اشتباه فهمیدن یا اشتباه گرفتن کسی یا چیزی با دیگری",
+      "target_definition": "jemanden oder etwas mit jemandem oder etwas anderem verwechseln oder missverstehen",
+      "source_examples": [
+        "من او را با برادرش اشتباه گرفتم."
+      ],
+      "target_examples": [
+        "Ich verwechselte ihn mit seinem Bruder."
+      ],
+      "synonyms": {
+        "source": [
+          "اشتباه گرفتن",
+          "مشتبه شدن"
+        ],
+        "target": [
+          "verwechseln",
+          "irren"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "تشخیص دادن",
+          "تمیز دادن"
+        ],
+        "target": [
+          "erkennen",
+          "unterscheiden"
+        ]
+      },
+      "related_words": [
+        "mistaken",
+        "mistakenly",
+        "error"
+      ],
+      "frequency": 58278,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "major_0886_02__fa_de",
+      "word_id": "major_0886",
+      "sense_id": "major_0886_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "رشته تحصیلی",
+      "target_word": "Hauptfach",
+      "phonetic": "/reʃte tahsili/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Abstract Concepts",
+      "source_definition": "رشته اصلی که یک دانشجوی دانشگاه مطالعه می‌کند",
+      "target_definition": "das Hauptfach, das ein Universitätsstudent studiert",
+      "source_examples": [
+        "رشته تحصیلی او زیست‌شناسی است.",
+        "او رشته تاریخ دارد."
+      ],
+      "target_examples": [
+        "Ihr Hauptfach ist Biologie.",
+        "Er hat Geschichte als Hauptfach."
+      ],
+      "synonyms": {
+        "source": [
+          "تخصص",
+          "زمینه"
+        ],
+        "target": [
+          "Spezialisierung",
+          "Fach"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "فرعی",
+          "اختیاری"
+        ],
+        "target": [
+          "Nebenfach",
+          "Wahlfach"
+        ]
+      },
+      "related_words": [
+        "majority",
+        "majored",
+        "main"
+      ],
+      "frequency": 47156,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "involved_1004_01__fa_de",
+      "word_id": "involved_1004",
+      "sense_id": "involved_1004_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "درگیر",
+      "target_word": "beteiligt",
+      "phonetic": "/dærɡir/",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Abstract Concepts",
+      "source_definition": "شرکت کردن در چیزی؛ بخشی از یک موقعیت بودن",
+      "target_definition": "an etwas teilnehmend; Teil einer Situation sein",
+      "source_examples": [
+        "او در پروژه درگیر است.",
+        "او در یک دعوا درگیر شد."
+      ],
+      "target_examples": [
+        "Sie ist in das Projekt eingebunden.",
+        "Er wurde in einen Kampf verwickelt."
+      ],
+      "synonyms": {
+        "source": [
+          "مشارکت‌کننده",
+          "فعال"
+        ],
+        "target": [
+          "beteiligt",
+          "engagiert"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "غیردرگیر",
+          "جدا"
+        ],
+        "target": [
+          "unbeteiligt",
+          "losgelöst"
+        ]
+      },
+      "related_words": [
+        "involve",
+        "involvement",
+        "involving"
+      ],
+      "frequency": 40812,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "holy_1014_01__fa_de",
+      "word_id": "holy_1014",
+      "sense_id": "holy_1014_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "مقدس",
+      "target_word": "heilig",
+      "phonetic": "/moɣædæs/",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Abstract Concepts",
+      "source_definition": "تقدیس شده برای یک هدف مذهبی؛ مقدس",
+      "target_definition": "für einen religiösen Zweck geweiht; heilig",
+      "source_examples": [
+        "کتاب مقدس اسلام قرآن است.",
+        "آن‌ها از یک مکان مقدس بازدید کردند."
+      ],
+      "target_examples": [
+        "Das heilige Buch des Islam ist der Koran.",
+        "Sie besuchten eine heilige Stätte."
+      ],
+      "synonyms": {
+        "source": [
+          "مقدس",
+          "الهی"
+        ],
+        "target": [
+          "heilig",
+          "göttlich"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "مبتذل",
+          "نامقدس"
+        ],
+        "target": [
+          "profan",
+          "unheilig"
+        ]
+      },
+      "related_words": [
+        "holiness",
+        "holy day",
+        "sacred"
+      ],
+      "frequency": 40242,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "evil_1020_01__fa_de",
+      "word_id": "evil_1020",
+      "sense_id": "evil_1020_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "شر",
+      "target_word": "böse",
+      "phonetic": "/ʃær/",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Abstract Concepts",
+      "source_definition": "از نظر اخلاقی بد؛ ایجاد آسیب یا رنج",
+      "target_definition": "moralisch schlecht; Schaden oder Leid verursachend",
+      "source_examples": [
+        "او یک مرد شرور است.",
+        "نیروهای شر در کار هستند."
+      ],
+      "target_examples": [
+        "Er ist ein böser Mann.",
+        "Es gibt böse Mächte am Werk."
+      ],
+      "synonyms": {
+        "source": [
+          "شرور",
+          "بدخواه"
+        ],
+        "target": [
+          "böse",
+          "boshaft"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "خوب",
+          "با فضیلت"
+        ],
+        "target": [
+          "gut",
+          "tugendhaft"
+        ]
+      },
+      "related_words": [
+        "evilly",
+        "evilness",
+        "devil"
+      ],
+      "frequency": 39915,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "doubt_1037_01__fa_de",
+      "word_id": "doubt_1037",
+      "sense_id": "doubt_1037_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "شک",
+      "target_word": "Zweifel",
+      "phonetic": "/ʃæk/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Abstract Concepts",
+      "source_definition": "احساس عدم اطمینان یا کمبود باور",
+      "target_definition": "ein Gefühl der Unsicherheit oder mangelndem Vertrauen",
+      "source_examples": [
+        "من در مورد صداقت او شک دارم.",
+        "شکی نیست که او درست می‌گوید."
+      ],
+      "target_examples": [
+        "Ich habe Zweifel an seiner Ehrlichkeit.",
+        "Es besteht kein Zweifel, dass sie recht hat."
+      ],
+      "synonyms": {
+        "source": [
+          "عدم اطمینان",
+          "تردید"
+        ],
+        "target": [
+          "Unsicherheit",
+          "Skepsis"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "اطمینان",
+          "باور"
+        ],
+        "target": [
+          "Gewissheit",
+          "Glaube"
+        ]
+      },
+      "related_words": [
+        "doubtful",
+        "undoubtedly",
+        "skepticism"
+      ],
+      "frequency": 39108,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "slow_1043_02__fa_de",
+      "word_id": "slow_1043",
+      "sense_id": "slow_1043_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "کند کردن",
+      "target_word": "verlangsamen",
+      "phonetic": "/kond kærdæn/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Abstract Concepts",
+      "source_definition": "کاهش سرعت",
+      "target_definition": "die Geschwindigkeit verringern",
+      "source_examples": [
+        "لطفاً آهسته‌تر برو."
+      ],
+      "target_examples": [
+        "Bitte langsamer."
+      ],
+      "synonyms": {
+        "source": [
+          "کند کردن",
+          "ترمز کردن"
+        ],
+        "target": [
+          "verlangsamen",
+          "bremsen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "سرعت دادن",
+          "شتاب کردن"
+        ],
+        "target": [
+          "beschleunigen",
+          "Tempo aufnehmen"
+        ]
+      },
+      "related_words": [
+        "slowly",
+        "slowness",
+        "slowdown"
+      ],
+      "frequency": 38673,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "christ_1050_01__fa_de",
+      "word_id": "christ_1050",
+      "sense_id": "christ_1050_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "مسیح",
+      "target_word": "Christus",
+      "phonetic": "/mæsih/",
+      "part_of_speech": "noun (proper name)",
+      "level": "A2",
+      "topic": "Abstract Concepts",
+      "source_definition": "عنوانی که به عیسی ناصری داده شده است، که مسیحیان او را مسیح می‌دانند",
+      "target_definition": "der Titel, der Jesus von Nazareth gegeben wurde, den Christen als den Messias betrachten",
+      "source_examples": [
+        "مسیح یک شخصیت اصلی در مسیحیت است.",
+        "بسیاری از مردم به مسیح دعا می‌کنند."
+      ],
+      "target_examples": [
+        "Christus ist eine zentrale Figur im Christentum.",
+        "Viele Menschen beten zu Christus."
+      ],
+      "synonyms": {
+        "source": [
+          "عیسی",
+          "مسیح"
+        ],
+        "target": [
+          "Jesus",
+          "Messias"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "دجال",
+          "کافر"
+        ],
+        "target": [
+          "Antichrist",
+          "Ungläubiger"
+        ]
+      },
+      "related_words": [
+        "Christian",
+        "Christmas",
+        "Messiah"
+      ],
+      "frequency": 38447,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "risk_1164_02__fa_de",
+      "word_id": "risk_1164",
+      "sense_id": "risk_1164_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "خطر کردن",
+      "target_word": "riskieren",
+      "phonetic": "/xætær kærdæn/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Abstract Concepts",
+      "source_definition": "کسی یا چیزی را در معرض خطر یا ضرر قرار دادن",
+      "target_definition": "jemanden oder etwas Gefahr oder Verlust aussetzen",
+      "source_examples": [
+        "او جان خود را برای نجات او به خطر انداخت."
+      ],
+      "target_examples": [
+        "Er riskierte sein Leben, um sie zu retten."
+      ],
+      "synonyms": {
+        "source": [
+          "به خطر انداختن",
+          "خطر کردن"
+        ],
+        "target": [
+          "gefährden",
+          "aufs Spiel setzen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "محافظت کردن",
+          "ایمن کردن"
+        ],
+        "target": [
+          "schützen",
+          "bewahren"
+        ]
+      },
+      "related_words": [
+        "risky",
+        "danger",
+        "hazard"
+      ],
+      "frequency": 33564,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "bunch_1225_01__fa_de",
+      "word_id": "bunch_1225",
+      "sense_id": "bunch_1225_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "دسته",
+      "target_word": "Bündel",
+      "phonetic": "/dæste/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Abstract Concepts",
+      "source_definition": "گروهی از چیزها یا افراد؛ تعدادی از موارد که به هم بسته یا جمع شده‌اند",
+      "target_definition": "eine Gruppe von Dingen oder Personen; eine Anzahl von zusammengebundenen oder gesammelten Gegenständen",
+      "source_examples": [
+        "یک دسته موز خریدم.",
+        "یک گروه از مردم بیرون منتظر بودند."
+      ],
+      "target_examples": [
+        "Ich kaufte ein Bündel Bananen.",
+        "Eine Gruppe von Leuten wartete draußen."
+      ],
+      "synonyms": {
+        "source": [
+          "گروه",
+          "دسته"
+        ],
+        "target": [
+          "Gruppe",
+          "Schar"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "تک",
+          "فردی"
+        ],
+        "target": [
+          "einzeln",
+          "Einzelstück"
+        ]
+      },
+      "related_words": [
+        "bunch up",
+        "cluster",
+        "group"
+      ],
+      "frequency": 31826,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "energy_1247_01__fa_de",
+      "word_id": "energy_1247",
+      "sense_id": "energy_1247_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "انرژی",
+      "target_word": "Energie",
+      "phonetic": "/enærʒi/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Abstract Concepts",
+      "source_definition": "نیرو یا توانایی فعال بودن؛ ظرفیت انجام کار",
+      "target_definition": "die Kraft oder Fähigkeit, aktiv zu sein; die Fähigkeit, Arbeit zu verrichten",
+      "source_examples": [
+        "بچه‌ها انرژی زیادی دارند.",
+        "ما باید از انرژی تجدیدپذیر استفاده کنیم."
+      ],
+      "target_examples": [
+        "Kinder haben viel Energie.",
+        "Wir sollten erneuerbare Energie nutzen."
+      ],
+      "synonyms": {
+        "source": [
+          "نیرو",
+          "توان"
+        ],
+        "target": [
+          "Vitalität",
+          "Kraft"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "سستی",
+          "ضعف"
+        ],
+        "target": [
+          "Trägheit",
+          "Schwäche"
+        ]
+      },
+      "related_words": [
+        "energetic",
+        "power",
+        "fuel"
+      ],
+      "frequency": 31417,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "empty_1260_02__fa_de",
+      "word_id": "empty_1260",
+      "sense_id": "empty_1260_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "خالی کردن",
+      "target_word": "leeren",
+      "phonetic": "/xɑli kærdæn/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Abstract Concepts",
+      "source_definition": "همه چیز را از یک ظرف یا مکان خارج کردن",
+      "target_definition": "alles aus einem Behälter oder Ort entfernen",
+      "source_examples": [
+        "لطفاً زباله را خالی کن.",
+        "او محتویات را روی میز خالی کرد."
+      ],
+      "target_examples": [
+        "Bitte leere den Müll.",
+        "Sie leerte den Inhalt auf den Tisch."
+      ],
+      "synonyms": {
+        "source": [
+          "تهی کردن",
+          "تخلیه کردن"
+        ],
+        "target": [
+          "leeren",
+          "entleeren"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "پر کردن",
+          "بار کردن"
+        ],
+        "target": [
+          "füllen",
+          "beladen"
+        ]
+      },
+      "related_words": [
+        "emptiness",
+        "empty-handed"
+      ],
+      "frequency": 30993,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "spirit_1264_02__fa_de",
+      "word_id": "spirit_1264",
+      "sense_id": "spirit_1264_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "مشروبات الکلی",
+      "target_word": "Spirituose",
+      "phonetic": "/mæʃru bɑt e ælkoli/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Abstract Concepts",
+      "source_definition": "یک نوشیدنی الکلی قوی",
+      "target_definition": "ein starkes alkoholisches Getränk",
+      "source_examples": [
+        "او مشروبات الکلی نمی‌نوشد."
+      ],
+      "target_examples": [
+        "Er trinkt keine Spirituosen."
+      ],
+      "synonyms": {
+        "source": [
+          "الکل",
+          "عرق"
+        ],
+        "target": [
+          "Schnaps",
+          "Alkohol"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "نوشیدنی غیرالکلی",
+          "آبمیوه"
+        ],
+        "target": [
+          "alkoholfreies Getränk",
+          "Saft"
+        ]
+      },
+      "related_words": [
+        "spiritual",
+        "spirited",
+        "spiritless"
+      ],
+      "frequency": 30884,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "suspect_1308_01__fa_de",
+      "word_id": "suspect_1308",
+      "sense_id": "suspect_1308_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "مظنون بودن",
+      "target_word": "verdächtigen",
+      "phonetic": "/mæznun budæn/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Abstract Concepts",
+      "source_definition": "باور کردن که چیزی درست است، به ویژه چیز بد، بدون مدرک",
+      "target_definition": "glauben, dass etwas wahr ist, besonders etwas Schlechtes, ohne Beweise",
+      "source_examples": [
+        "من مظنون هستم که او دروغ می‌گوید.",
+        "او مشکوک است که چیزی اشتباه است."
+      ],
+      "target_examples": [
+        "Ich vermute, dass er lügt.",
+        "Sie vermutet, dass etwas nicht stimmt."
+      ],
+      "synonyms": {
+        "source": [
+          "شک داشتن",
+          "بدگمانی"
+        ],
+        "target": [
+          "bezweifeln",
+          "misstrauen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "اعتماد",
+          "باور"
+        ],
+        "target": [
+          "vertrauen",
+          "glauben"
+        ]
+      },
+      "related_words": [
+        "suspicion",
+        "suspicious",
+        "doubt"
+      ],
+      "frequency": 29619,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "suspect_1308_02__fa_de",
+      "word_id": "suspect_1308",
+      "sense_id": "suspect_1308_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "مظنون",
+      "target_word": "Verdächtige",
+      "phonetic": "/mæznun/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Abstract Concepts",
+      "source_definition": "شخصی که مظنون به ارتکاب جرم است",
+      "target_definition": "eine Person, die verdächtigt wird, eine Straftat begangen zu haben",
+      "source_examples": [
+        "پلیس مظنون را دستگیر کرد."
+      ],
+      "target_examples": [
+        "Die Polizei verhaftete den Verdächtigen."
+      ],
+      "synonyms": {
+        "source": [
+          "متهم",
+          "مدعی"
+        ],
+        "target": [
+          "Angeklagter",
+          "Beschuldigter"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "شاهد",
+          "قربانی"
+        ],
+        "target": [
+          "Zeuge",
+          "Opfer"
+        ]
+      },
+      "related_words": [
+        "suspicion",
+        "suspicious",
+        "doubt"
+      ],
+      "frequency": 29619,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "faith_1335_01__fa_de",
+      "word_id": "faith_1335",
+      "sense_id": "faith_1335_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "ایمان",
+      "target_word": "Glaube",
+      "phonetic": "/imɑn/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Abstract Concepts",
+      "source_definition": "باور یا اعتماد قوی به کسی یا چیزی؛ یک دین",
+      "target_definition": "starker Glaube oder Vertrauen in jemanden oder etwas; eine Religion",
+      "source_examples": [
+        "من به تو ایمان دارم.",
+        "افراد با ادیان مختلف اینجا زندگی می‌کنند."
+      ],
+      "target_examples": [
+        "Ich habe Vertrauen in dich.",
+        "Menschen unterschiedlichen Glaubens leben hier."
+      ],
+      "synonyms": {
+        "source": [
+          "اعتماد",
+          "باور"
+        ],
+        "target": [
+          "Vertrauen",
+          "Glaube"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "شک",
+          "بی‌اعتقادی"
+        ],
+        "target": [
+          "Zweifel",
+          "Unglaube"
+        ]
+      },
+      "related_words": [
+        "faithful",
+        "faithfully",
+        "belief"
+      ],
+      "frequency": 29072,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "main_1386_02__fa_de",
+      "word_id": "main_1386",
+      "sense_id": "main_1386_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "لوله اصلی",
+      "target_word": "Hauptleitung",
+      "phonetic": "/lule æsli/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Abstract Concepts",
+      "source_definition": "لوله یا کابل اصلی حمل آب، برق و غیره",
+      "target_definition": "eine große Leitung oder Kabel, das Wasser, Strom usw. transportiert",
+      "source_examples": [
+        "لوله اصلی آب ترکید."
+      ],
+      "target_examples": [
+        "Die Wasserhauptleitung brach."
+      ],
+      "synonyms": {
+        "source": [
+          "لوله",
+          "کابل"
+        ],
+        "target": [
+          "Leitung",
+          "Kabel"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "شاخه",
+          "فرعی"
+        ],
+        "target": [
+          "Zweig",
+          "Nebenleitung"
+        ]
+      },
+      "related_words": [
+        "mainly",
+        "primary",
+        "principal"
+      ],
+      "frequency": 27891,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "due_1401_01__fa_de",
+      "word_id": "due_1401",
+      "sense_id": "due_1401_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "موعد",
+      "target_word": "fällig",
+      "phonetic": "/mo'ed/",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Abstract Concepts",
+      "source_definition": "انتظار می‌رود که در زمان خاصی اتفاق بیفتد یا برسد",
+      "target_definition": "erwartet, zu einer bestimmten Zeit zu geschehen oder anzukommen",
+      "source_examples": [
+        "قطار موعد ساعت ۱۰ است.",
+        "نوزاد موعدش در ماه مارس است."
+      ],
+      "target_examples": [
+        "Der Zug soll um 10 Uhr ankommen.",
+        "Das Baby soll im März kommen."
+      ],
+      "synonyms": {
+        "source": [
+          "مورد انتظار",
+          "برنامه‌ریزی شده"
+        ],
+        "target": [
+          "erwartet",
+          "geplant"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "غیرمنتظره",
+          "برنامه‌ریزی نشده"
+        ],
+        "target": [
+          "unerwartet",
+          "ungeplant"
+        ]
+      },
+      "related_words": [
+        "dues",
+        "undue",
+        "overdue"
+      ],
+      "frequency": 27441,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "target_1524_01__fa_de",
+      "word_id": "target_1524",
+      "sense_id": "target_1524_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "هدف",
+      "target_word": "Ziel",
+      "phonetic": "/hædæf/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Abstract Concepts",
+      "source_definition": "یک هدف یا مقصود؛ شخص یا چیزی که هدف قرار می‌گیرد",
+      "target_definition": "ein Ziel oder Vorsatz; eine Person oder Sache, die angepeilt wird",
+      "source_examples": [
+        "هدف من این است که تا جمعه تمام کنم.",
+        "او با تیرش به هدف زد."
+      ],
+      "target_examples": [
+        "Mein Ziel ist es, bis Freitag fertig zu werden.",
+        "Er traf das Ziel mit seinem Pfeil."
+      ],
+      "synonyms": {
+        "source": [
+          "هدف",
+          "مقصود"
+        ],
+        "target": [
+          "Ziel",
+          "Vorsatz"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "خطا",
+          "شکست"
+        ],
+        "target": [
+          "Fehlschuss",
+          "Misserfolg"
+        ]
+      },
+      "related_words": [
+        "targeted",
+        "goal",
+        "aim"
+      ],
+      "frequency": 24566,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "fake_1534_01__fa_de",
+      "word_id": "fake_1534",
+      "sense_id": "fake_1534_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "جعلی",
+      "target_word": "gefälscht",
+      "phonetic": "/dʒæli/",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Abstract Concepts",
+      "source_definition": "واقعی نیست؛ تظاهر به چیزی که نیست می‌کند",
+      "target_definition": "nicht echt; vortäuschend, etwas zu sein, was es nicht ist",
+      "source_examples": [
+        "او یک ساعت جعلی پوشیده است.",
+        "خبر جعلی بود."
+      ],
+      "target_examples": [
+        "Sie trägt eine gefälschte Uhr.",
+        "Die Nachricht war unecht."
+      ],
+      "synonyms": {
+        "source": [
+          "تقلبی",
+          "غیرواقعی"
+        ],
+        "target": [
+          "gefälscht",
+          "unwahr"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "واقعی",
+          "اصیل"
+        ],
+        "target": [
+          "echt",
+          "original"
+        ]
+      },
+      "related_words": [
+        "fakery",
+        "counterfeit",
+        "false"
+      ],
+      "frequency": 24304,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "original_1549_01__fa_de",
+      "word_id": "original_1549",
+      "sense_id": "original_1549_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "اصلی",
+      "target_word": "original",
+      "phonetic": "/æsli/",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Abstract Concepts",
+      "source_definition": "اولین یا قدیمی‌ترین؛ کپی از چیز دیگری نیست",
+      "target_definition": "erste oder früheste; nicht von etwas anderem kopiert",
+      "source_examples": [
+        "این نقاشی اصلی است.",
+        "او ایده‌های بسیار اصلی دارد."
+      ],
+      "target_examples": [
+        "Das ist das Originalgemälde.",
+        "Sie hat sehr originelle Ideen."
+      ],
+      "synonyms": {
+        "source": [
+          "اولیه",
+          "بی‌نظیر"
+        ],
+        "target": [
+          "ursprünglich",
+          "einzigartig"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "کپی شده",
+          "جعلی"
+        ],
+        "target": [
+          "kopiert",
+          "gefälscht"
+        ]
+      },
+      "related_words": [
+        "origin",
+        "originally",
+        "unique"
+      ],
+      "frequency": 23996,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

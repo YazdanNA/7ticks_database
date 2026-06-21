@@ -1,0 +1,172 @@
+{
+  "box_id": "box_002537",
+  "title": "Sports A1",
+  "language_pair": "fr_en",
+  "category": "by_topic_level",
+  "level": "A1",
+  "topic": "Sports",
+  "part_number": 1,
+  "card_count": 3,
+  "created_at": "2026-06-21T10:40:00.554454+00:00",
+  "cards": [
+    {
+      "card_id": "race_1174_01__fr_en",
+      "word_id": "race_1174",
+      "sense_id": "race_1174_01",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "course",
+      "target_word": "race",
+      "phonetic": "/kuʁs/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Sports",
+      "source_definition": "une compétition de vitesse",
+      "target_definition": "a competition of speed",
+      "source_examples": [
+        "Il a gagné la course."
+      ],
+      "target_examples": [
+        "He won the race."
+      ],
+      "synonyms": {
+        "source": [
+          "compétition",
+          "course"
+        ],
+        "target": [
+          "contest",
+          "competition"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "promenade",
+          "marche"
+        ],
+        "target": [
+          "walk",
+          "stroll"
+        ]
+      },
+      "related_words": [
+        "racer",
+        "racing",
+        "competition"
+      ],
+      "frequency": 33324,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "race_1174_02__fr_en",
+      "word_id": "race_1174",
+      "sense_id": "race_1174_02",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "race",
+      "target_word": "race",
+      "phonetic": "/ʁas/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Sports",
+      "source_definition": "un groupe de personnes partageant des caractéristiques physiques communes (ethnie)",
+      "target_definition": "a group of people sharing common physical characteristics (ethnicity)",
+      "source_examples": [
+        "Les personnes de toutes races sont les bienvenues."
+      ],
+      "target_examples": [
+        "People of all races are welcome."
+      ],
+      "synonyms": {
+        "source": [
+          "ethnie",
+          "origine"
+        ],
+        "target": [
+          "ethnicity",
+          "origin"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "individu",
+          "personne"
+        ],
+        "target": [
+          "individual",
+          "person"
+        ]
+      },
+      "related_words": [
+        "racer",
+        "racing",
+        "competition"
+      ],
+      "frequency": 33324,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "race_1174_03__fr_en",
+      "word_id": "race_1174",
+      "sense_id": "race_1174_03",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "courir",
+      "target_word": "race",
+      "phonetic": "/ku.ʁiʁ/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Sports",
+      "source_definition": "participer à une course; se déplacer rapidement",
+      "target_definition": "to compete in a race; to move swiftly",
+      "source_examples": [
+        "Ils ont couru vers la ligne d'arrivée."
+      ],
+      "target_examples": [
+        "They raced to the finish line."
+      ],
+      "synonyms": {
+        "source": [
+          "concourir",
+          "se précipiter"
+        ],
+        "target": [
+          "compete",
+          "hurry"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "marcher",
+          "ambler"
+        ],
+        "target": [
+          "walk",
+          "amble"
+        ]
+      },
+      "related_words": [
+        "racer",
+        "racing",
+        "competition"
+      ],
+      "frequency": 33324,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "box_id": "box_002251",
+  "title": "Grammar & Function Words B1",
+  "language_pair": "fr_de",
+  "category": "by_topic_level",
+  "level": "B1",
+  "topic": "Grammar & Function Words",
+  "part_number": 1,
+  "card_count": 3,
+  "created_at": "2026-06-21T10:40:00.298864+00:00",
+  "cards": [
+    {
+      "card_id": "very_0110_02__fr_de",
+      "word_id": "very_0110",
+      "sense_id": "very_0110_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "même",
+      "target_word": "genau",
+      "phonetic": "/mɛm/",
+      "part_of_speech": "adjective",
+      "level": "B1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "utilisé pour souligner que la chose exacte est désignée",
+      "target_definition": "wird verwendet, um zu betonen, dass genau das gemeinte Ding bezeichnet wird",
+      "source_examples": [
+        "C'est le livre même que je voulais.",
+        "Il a dit cette chose même."
+      ],
+      "target_examples": [
+        "Das ist genau das Buch, das ich wollte.",
+        "Er sagte genau das."
+      ],
+      "synonyms": {
+        "source": [
+          "exact",
+          "précis",
+          "même"
+        ],
+        "target": [
+          "genau",
+          "exakt",
+          "derselbe"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "différent",
+          "autre"
+        ],
+        "target": [
+          "anders",
+          "anderer"
+        ]
+      },
+      "related_words": [
+        "very much",
+        "extremely",
+        "exact",
+        "precise"
+      ],
+      "frequency": 726857,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "though_0466_02__fr_de",
+      "word_id": "though_0466",
+      "sense_id": "though_0466_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "cependant",
+      "target_word": "trotzdem",
+      "phonetic": "/sə.pɑ̃.dɑ̃/, /kɑ̃ mɛm/",
+      "part_of_speech": "adverb",
+      "level": "B1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "néanmoins; cependant (utilisé en fin de proposition)",
+      "target_definition": "trotzdem; jedoch (am Ende eines Satzteils verwendet)",
+      "source_examples": [
+        "C'est cher ; je l'achète quand même."
+      ],
+      "target_examples": [
+        "Es ist teuer; ich werde es trotzdem kaufen."
+      ],
+      "synonyms": {
+        "source": [
+          "cependant",
+          "néanmoins"
+        ],
+        "target": [
+          "trotzdem",
+          "jedoch"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "donc",
+          "par conséquent"
+        ],
+        "target": [
+          "deshalb",
+          "folglich"
+        ]
+      },
+      "related_words": [
+        "although",
+        "through",
+        "thought"
+      ],
+      "frequency": 116101,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "indeed_1246_01__fr_de",
+      "word_id": "indeed_1246",
+      "sense_id": "indeed_1246_01",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "en effet",
+      "target_word": "in der Tat",
+      "phonetic": "/ɑ̃.n‿e.fɛ/",
+      "part_of_speech": "adverb",
+      "level": "B1",
+      "topic": "Grammar & Function Words",
+      "source_definition": "utilisé pour souligner une affirmation ou exprimer un accord",
+      "target_definition": "wird verwendet, um eine Aussage zu betonen oder Zustimmung auszudrücken",
+      "source_examples": [
+        "C'était effectivement une tâche difficile.",
+        "En effet, je suis d'accord avec vous."
+      ],
+      "target_examples": [
+        "Es war in der Tat eine schwierige Aufgabe.",
+        "Tatsächlich stimme ich Ihnen zu."
+      ],
+      "synonyms": {
+        "source": [
+          "vraiment",
+          "sans doute"
+        ],
+        "target": [
+          "tatsächlich",
+          "zweifellos"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "à peine",
+          "guère"
+        ],
+        "target": [
+          "kaum",
+          "knapp"
+        ]
+      },
+      "related_words": [
+        "true",
+        "certainly",
+        "really"
+      ],
+      "frequency": 31423,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

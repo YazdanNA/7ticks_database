@@ -1,0 +1,172 @@
+{
+  "box_id": "box_002275",
+  "title": "Shopping & Money B1",
+  "language_pair": "fr_de",
+  "category": "by_topic_level",
+  "level": "B1",
+  "topic": "Shopping & Money",
+  "part_number": 1,
+  "card_count": 3,
+  "created_at": "2026-06-21T10:40:00.320885+00:00",
+  "cards": [
+    {
+      "card_id": "buy_0489_02__fr_de",
+      "word_id": "buy_0489",
+      "sense_id": "buy_0489_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "achat",
+      "target_word": "Kauf",
+      "phonetic": "/a.ʃa/, /a.fɛʁ/",
+      "part_of_speech": "noun (informal)",
+      "level": "B1",
+      "topic": "Shopping & Money",
+      "source_definition": "un achat ou une bonne affaire",
+      "target_definition": "ein Kauf oder ein Schnäppchen",
+      "source_examples": [
+        "C'était une bonne affaire."
+      ],
+      "target_examples": [
+        "Das war ein guter Kauf."
+      ],
+      "synonyms": {
+        "source": [
+          "achat",
+          "bonne affaire"
+        ],
+        "target": [
+          "Kauf",
+          "Schnäppchen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "vente",
+          "arnaque"
+        ],
+        "target": [
+          "Verkauf",
+          "Abzocke"
+        ]
+      },
+      "related_words": [
+        "buyer",
+        "buying",
+        "purchase"
+      ],
+      "frequency": 108052,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "cash_1040_02__fr_de",
+      "word_id": "cash_1040",
+      "sense_id": "cash_1040_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "encaisser",
+      "target_word": "einlösen",
+      "phonetic": "/ɑ̃.kɛ.se/",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Shopping & Money",
+      "source_definition": "échanger un chèque contre de l'argent",
+      "target_definition": "einen Scheck in Geld umwandeln",
+      "source_examples": [
+        "Je dois encaisser ce chèque."
+      ],
+      "target_examples": [
+        "Ich muss diesen Scheck einlösen."
+      ],
+      "synonyms": {
+        "source": [
+          "convertir",
+          "toucher"
+        ],
+        "target": [
+          "einlösen",
+          "wechseln"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "faire un chèque",
+          "créditer"
+        ],
+        "target": [
+          "Scheck ausstellen",
+          "auf Kredit"
+        ]
+      },
+      "related_words": [
+        "cashier",
+        "cashless",
+        "payment"
+      ],
+      "frequency": 38862,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "owe_1094_02__fr_de",
+      "word_id": "owe_1094",
+      "sense_id": "owe_1094_02",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "devoir",
+      "target_word": "verdanken",
+      "phonetic": "/də.vwaʁ/",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Shopping & Money",
+      "source_definition": "avoir quelque chose à cause de quelque chose d'autre",
+      "target_definition": "etwas aufgrund von etwas anderem haben",
+      "source_examples": [
+        "Je dois mon succès à ma famille."
+      ],
+      "target_examples": [
+        "Ich verdanke meinen Erfolg meiner Familie."
+      ],
+      "synonyms": {
+        "source": [
+          "devoir",
+          "être redevable"
+        ],
+        "target": [
+          "verdanken",
+          "dankbar sein"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "blâmer",
+          "renier"
+        ],
+        "target": [
+          "beschuldigen",
+          "verleugnen"
+        ]
+      },
+      "related_words": [
+        "owing",
+        "debt",
+        "obligation"
+      ],
+      "frequency": 36280,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

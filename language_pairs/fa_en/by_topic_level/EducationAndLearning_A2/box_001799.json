@@ -1,0 +1,117 @@
+{
+  "box_id": "box_001799",
+  "title": "Education & Learning A2",
+  "language_pair": "fa_en",
+  "category": "by_topic_level",
+  "level": "A2",
+  "topic": "Education & Learning",
+  "part_number": 1,
+  "card_count": 2,
+  "created_at": "2026-06-21T10:39:59.876257+00:00",
+  "cards": [
+    {
+      "card_id": "read_0451_02__fa_en",
+      "word_id": "read_0451",
+      "sense_id": "read_0451_02",
+      "source_language": "fa",
+      "target_language": "en",
+      "source_word": "مطالعه",
+      "target_word": "read",
+      "phonetic": "/motɑle'e/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Education & Learning",
+      "source_definition": "یک کتاب یا نوشته‌ی خوب",
+      "target_definition": "a good book or piece of writing",
+      "source_examples": [
+        "این کتاب مطالعه‌ای عالی است."
+      ],
+      "target_examples": [
+        "This book is a great read."
+      ],
+      "synonyms": {
+        "source": [
+          "کتاب",
+          "نوشته"
+        ],
+        "target": [
+          "book",
+          "publication"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "صفحه خالی"
+        ],
+        "target": [
+          "blank page"
+        ]
+      },
+      "related_words": [
+        "reading",
+        "reader",
+        "readable"
+      ],
+      "frequency": 122095,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "class_0729_02__fa_en",
+      "word_id": "class_0729",
+      "sense_id": "class_0729_02",
+      "source_language": "fa",
+      "target_language": "en",
+      "source_word": "طبقه",
+      "target_word": "class",
+      "phonetic": "/tæbaqe/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Education & Learning",
+      "source_definition": "یک رتبه یا تقسیم اجتماعی در جامعه",
+      "target_definition": "a social rank or division in society",
+      "source_examples": [
+        "او از خانواده طبقه کارگر است."
+      ],
+      "target_examples": [
+        "He comes from a working-class family."
+      ],
+      "synonyms": {
+        "source": [
+          "پایگاه اجتماعی",
+          "طبقه"
+        ],
+        "target": [
+          "rank",
+          "stratum"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "برابری",
+          "مساوات"
+        ],
+        "target": [
+          "equality",
+          "egalitarianism"
+        ]
+      },
+      "related_words": [
+        "classic",
+        "classify",
+        "classroom"
+      ],
+      "frequency": 59200,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

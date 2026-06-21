@@ -1,0 +1,555 @@
+{
+  "box_id": "box_001579",
+  "title": "Body & Health A2",
+  "language_pair": "fa_de",
+  "category": "by_topic_level",
+  "level": "A2",
+  "topic": "Body & Health",
+  "part_number": 1,
+  "card_count": 10,
+  "created_at": "2026-06-21T10:39:59.648548+00:00",
+  "cards": [
+    {
+      "card_id": "living_0546_02__fa_de",
+      "word_id": "living_0546",
+      "sense_id": "living_0546_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "معیشت",
+      "target_word": "Lebensunterhalt",
+      "phonetic": "/mæiʃæt/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Body & Health",
+      "source_definition": "یک راه برای کسب درآمد؛ معیشت",
+      "target_definition": "eine Art, Geld zu verdienen; der Lebensunterhalt",
+      "source_examples": [
+        "او به عنوان معلم امرار معاش می‌کند.",
+        "شغل شما چیست؟"
+      ],
+      "target_examples": [
+        "Er verdient seinen Lebensunterhalt als Lehrer.",
+        "Was machst du beruflich?"
+      ],
+      "synonyms": {
+        "source": [
+          "درآمد",
+          "کار"
+        ],
+        "target": [
+          "Lebensunterhalt",
+          "Einkommen",
+          "Arbeit"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بیکاری",
+          "مرگ"
+        ],
+        "target": [
+          "Arbeitslosigkeit",
+          "Tod"
+        ]
+      },
+      "related_words": [
+        "live",
+        "life",
+        "survive"
+      ],
+      "frequency": 93864,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "sick_0567_02__fa_de",
+      "word_id": "sick_0567",
+      "sense_id": "sick_0567_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "خسته",
+      "target_word": "leid",
+      "phonetic": "/xæste/, /dælzæde/",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Body & Health",
+      "source_definition": "خسته از چیزی؛ احساس بیزاری شدید",
+      "target_definition": "etwas leid sein; starke Abneigung empfinden",
+      "source_examples": [
+        "از این هوا خسته شده‌ام.",
+        "از خوردن همان غذا خسته شده است."
+      ],
+      "target_examples": [
+        "Ich habe dieses Wetter satt.",
+        "Er hat es satt, dasselbe Essen zu essen."
+      ],
+      "synonyms": {
+        "source": [
+          "خسته",
+          "بیزار"
+        ],
+        "target": [
+          "leid",
+          "überdrüssig"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "مشتاق",
+          "دوست‌دار"
+        ],
+        "target": [
+          "begeistert",
+          "liebend"
+        ]
+      },
+      "related_words": [
+        "sickness",
+        "sickly",
+        "sickening"
+      ],
+      "frequency": 86304,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "sense_0632_02__fa_de",
+      "word_id": "sense_0632",
+      "sense_id": "sense_0632_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "احساس",
+      "target_word": "Gefühl",
+      "phonetic": "/ehsɑs/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Body & Health",
+      "source_definition": "احساس یا درک چیزی",
+      "target_definition": "ein Gefühl oder Verständnis für etwas",
+      "source_examples": [
+        "احساس از دست دادن دارم.",
+        "او حس جهت‌یابی ندارد."
+      ],
+      "target_examples": [
+        "Ich habe ein Gefühl des Verlustes.",
+        "Er hat keinen Orientierungssinn."
+      ],
+      "synonyms": {
+        "source": [
+          "احساس",
+          "تصور"
+        ],
+        "target": [
+          "Gefühl",
+          "Eindruck",
+          "Ahnung"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بی‌معنی",
+          "سردرگمی"
+        ],
+        "target": [
+          "Unsinn",
+          "Verwirrung"
+        ]
+      },
+      "related_words": [
+        "sensible",
+        "sensitive",
+        "sensory"
+      ],
+      "frequency": 73637,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "tired_0718_02__fa_de",
+      "word_id": "tired_0718",
+      "sense_id": "tired_0718_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "خسته",
+      "target_word": "überdrüssig",
+      "phonetic": "/xæste/, /bizar/",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Body & Health",
+      "source_definition": "از چیزی خسته شدن؛ از دست دادن علاقه",
+      "target_definition": "etwas leid sein; das Interesse verloren haben",
+      "source_examples": [
+        "از خوردن همان غذا خسته شدم."
+      ],
+      "target_examples": [
+        "Ich habe es satt, das gleiche Essen zu essen."
+      ],
+      "synonyms": {
+        "source": [
+          "خسته",
+          "دل‌زده"
+        ],
+        "target": [
+          "gelangweilt",
+          "satt"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "مشتاق",
+          "علاقه‌مند"
+        ],
+        "target": [
+          "interessiert",
+          "begeistert"
+        ]
+      },
+      "related_words": [
+        "tire",
+        "tiresome",
+        "tiring"
+      ],
+      "frequency": 60654,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "pain_0719_02__fa_de",
+      "word_id": "pain_0719",
+      "sense_id": "pain_0719_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "درد روحی",
+      "target_word": "Kummer",
+      "phonetic": "/dærd e ruhi/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Body & Health",
+      "source_definition": "رنج روحی یا عاطفی",
+      "target_definition": "seelisches oder emotionales Leiden",
+      "source_examples": [
+        "درد از دست دادن یک عزیز سخت است."
+      ],
+      "target_examples": [
+        "Der Schmerz, einen geliebten Menschen zu verlieren, ist hart."
+      ],
+      "synonyms": {
+        "source": [
+          "اندوه",
+          "غم"
+        ],
+        "target": [
+          "Trauer",
+          "Leid"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "شادی",
+          "خوشحالی"
+        ],
+        "target": [
+          "Freude",
+          "Glück"
+        ]
+      },
+      "related_words": [
+        "painful",
+        "painless",
+        "pained"
+      ],
+      "frequency": 60448,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "sleeping_1018_02__fa_de",
+      "word_id": "sleeping_1018",
+      "sense_id": "sleeping_1018_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "خواب",
+      "target_word": "Schlaf-",
+      "phonetic": "/xɑb/",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Body & Health",
+      "source_definition": "مخصوص یا مورد استفاده برای خواب",
+      "target_definition": "zum Schlafen bestimmt oder verwendet",
+      "source_examples": [
+        "او یک کیسه خواب خرید."
+      ],
+      "target_examples": [
+        "Sie kaufte einen Schlafsack."
+      ],
+      "synonyms": {
+        "source": [
+          "خوابگاهی",
+          "شب"
+        ],
+        "target": [
+          "Ruhe-",
+          "Nacht-"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "بیدار",
+          "فعال"
+        ],
+        "target": [
+          "wach",
+          "aktiv"
+        ]
+      },
+      "related_words": [
+        "sleep",
+        "sleeper",
+        "sleepy"
+      ],
+      "frequency": 40063,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "arms_1101_02__fa_de",
+      "word_id": "arms_1101",
+      "sense_id": "arms_1101_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "سلاح‌ها",
+      "target_word": "Waffen",
+      "phonetic": "/selɑh hɑ/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Body & Health",
+      "source_definition": "سلاح‌ها، به ویژه سلاح گرم",
+      "target_definition": "Waffen, besonders Schusswaffen",
+      "source_examples": [
+        "سربازان سلاح حمل می‌کردند.",
+        "آنها با سلاح‌های غیرقانونی پیدا شدند."
+      ],
+      "target_examples": [
+        "Die Soldaten trugen Waffen.",
+        "Sie wurden mit illegalen Waffen gefunden."
+      ],
+      "synonyms": {
+        "source": [
+          "سلاح‌ها",
+          "تسلیحات"
+        ],
+        "target": [
+          "Waffen",
+          "Schusswaffen"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "صلح",
+          "خلع سلاح"
+        ],
+        "target": [
+          "Frieden",
+          "Abrüstung"
+        ]
+      },
+      "related_words": [
+        "arm",
+        "armpit",
+        "weapon"
+      ],
+      "frequency": 35862,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "skin_1365_02__fa_de",
+      "word_id": "skin_1365",
+      "sense_id": "skin_1365_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "پوست کندن",
+      "target_word": "häuten",
+      "phonetic": "/pust kændæn/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Body & Health",
+      "source_definition": "پوست چیزی را کندن",
+      "target_definition": "die Haut von etwas entfernen",
+      "source_examples": [
+        "او خرگوش را قبل از پختن پوست کند."
+      ],
+      "target_examples": [
+        "Sie häutete das Kaninchen vor dem Kochen."
+      ],
+      "synonyms": {
+        "source": [
+          "پوست کندن",
+          "لخت کردن"
+        ],
+        "target": [
+          "schälen",
+          "häuten"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "پوشاندن",
+          "پیچیدن"
+        ],
+        "target": [
+          "bedecken",
+          "einwickeln"
+        ]
+      },
+      "related_words": [
+        "skinny",
+        "epidermis",
+        "leather"
+      ],
+      "frequency": 28459,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "blind_1374_02__fa_de",
+      "word_id": "blind_1374",
+      "sense_id": "blind_1374_02",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "کرکره",
+      "target_word": "Rollo",
+      "phonetic": "/kærkære/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Body & Health",
+      "source_definition": "پوشش پنجره، به ویژه یک کرکره",
+      "target_definition": "eine Fensterabdeckung, insbesondere ein Rollo",
+      "source_examples": [
+        "او کرکره را پایین کشید."
+      ],
+      "target_examples": [
+        "Sie zog das Rollo herunter."
+      ],
+      "synonyms": {
+        "source": [
+          "پرده",
+          "سایه‌بان"
+        ],
+        "target": [
+          "Vorhang",
+          "Jalousie"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "پنجره",
+          "دهانه"
+        ],
+        "target": [
+          "Fenster",
+          "Öffnung"
+        ]
+      },
+      "related_words": [
+        "blindfold",
+        "blinding",
+        "sight"
+      ],
+      "frequency": 28208,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "operation_1504_01__fa_de",
+      "word_id": "operation_1504",
+      "sense_id": "operation_1504_01",
+      "source_language": "fa",
+      "target_language": "de",
+      "source_word": "عمل",
+      "target_word": "Operation",
+      "phonetic": "/æmel/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Body & Health",
+      "source_definition": "یک عمل پزشکی بر روی بیمار؛ نحوه کار چیزی",
+      "target_definition": "ein medizinischer Eingriff bei einem Patienten; die Art und Weise, wie etwas funktioniert",
+      "source_examples": [
+        "او روی زانویش عمل کرد.",
+        "کار با این ماشین ساده است."
+      ],
+      "target_examples": [
+        "Sie hatte eine Operation am Knie.",
+        "Die Bedienung der Maschine ist einfach."
+      ],
+      "synonyms": {
+        "source": [
+          "جراحی",
+          "رویه"
+        ],
+        "target": [
+          "Eingriff",
+          "Verfahren"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "عدم فعالیت",
+          "بیکاری"
+        ],
+        "target": [
+          "Untätigkeit",
+          "Ruhe"
+        ]
+      },
+      "related_words": [
+        "operate",
+        "operational",
+        "surgery"
+      ],
+      "frequency": 24967,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

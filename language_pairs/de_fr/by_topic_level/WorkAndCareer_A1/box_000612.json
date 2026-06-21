@@ -1,0 +1,1344 @@
+{
+  "box_id": "box_000612",
+  "title": "Work & Career A1",
+  "language_pair": "de_fr",
+  "category": "by_topic_level",
+  "level": "A1",
+  "topic": "Work & Career",
+  "part_number": 1,
+  "card_count": 24,
+  "created_at": "2026-06-21T10:39:58.671562+00:00",
+  "cards": [
+    {
+      "card_id": "work_0145_01__de_fr",
+      "word_id": "work_0145",
+      "sense_id": "work_0145_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "arbeiten",
+      "target_word": "travailler",
+      "phonetic": "/ˈaʁbaɪtən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Work & Career",
+      "source_definition": "eine Arbeit oder Tätigkeit ausüben; funktionieren",
+      "target_definition": "exercer un emploi ou une activité; fonctionner",
+      "source_examples": [
+        "Ich arbeite in einem Krankenhaus.",
+        "Mein Telefon funktioniert nicht."
+      ],
+      "target_examples": [
+        "Je travaille dans un hôpital.",
+        "Mon téléphone ne fonctionne pas."
+      ],
+      "synonyms": {
+        "source": [
+          "arbeiten",
+          "funktionieren",
+          "tätig sein"
+        ],
+        "target": [
+          "travailler",
+          "fonctionner",
+          "opérer"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ruhen",
+          "untätig sein"
+        ],
+        "target": [
+          "reposer",
+          "chômer"
+        ]
+      },
+      "related_words": [
+        "worker",
+        "working",
+        "job",
+        "labor",
+        "function"
+      ],
+      "frequency": 470130,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "work_0145_02__de_fr",
+      "word_id": "work_0145",
+      "sense_id": "work_0145_02",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Arbeit",
+      "target_word": "travail",
+      "phonetic": "/ˈaʁbaɪt/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Work & Career",
+      "source_definition": "Tätigkeit, die geistige oder körperliche Anstrengung erfordert, um ein Ergebnis zu erzielen",
+      "target_definition": "activité impliquant un effort mental ou physique pour obtenir un résultat",
+      "source_examples": [
+        "Ich habe viel Arbeit.",
+        "Das ist harte Arbeit."
+      ],
+      "target_examples": [
+        "J'ai beaucoup de travail.",
+        "C'est un travail difficile."
+      ],
+      "synonyms": {
+        "source": [
+          "Arbeit",
+          "Beruf",
+          "Aufgabe"
+        ],
+        "target": [
+          "travail",
+          "emploi",
+          "tâche"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Ruhe",
+          "Freizeit",
+          "Spiel"
+        ],
+        "target": [
+          "repos",
+          "loisir",
+          "jeu"
+        ]
+      },
+      "related_words": [
+        "worker",
+        "working",
+        "job",
+        "labor",
+        "function"
+      ],
+      "frequency": 470130,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "job_0263_01__de_fr",
+      "word_id": "job_0263",
+      "sense_id": "job_0263_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Job",
+      "target_word": "emploi",
+      "phonetic": "/dʒɔp/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Work & Career",
+      "source_definition": "eine bezahlte Beschäftigung",
+      "target_definition": "un poste rémunéré",
+      "source_examples": [
+        "Ich habe einen Teilzeitjob.",
+        "Er sucht einen neuen Job."
+      ],
+      "target_examples": [
+        "J'ai un emploi à temps partiel.",
+        "Il cherche un nouvel emploi."
+      ],
+      "synonyms": {
+        "source": [
+          "Arbeit",
+          "Beruf",
+          "Stelle"
+        ],
+        "target": [
+          "travail",
+          "profession"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Arbeitslosigkeit",
+          "Untätigkeit"
+        ],
+        "target": [
+          "chômage",
+          "oisiveté"
+        ]
+      },
+      "related_words": [
+        "jobless",
+        "career",
+        "employment"
+      ],
+      "frequency": 230173,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "business_0353_01__de_fr",
+      "word_id": "business_0353",
+      "sense_id": "business_0353_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Geschäft",
+      "target_word": "affaire",
+      "phonetic": "/ɡəˈʃɛft/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Work & Career",
+      "source_definition": "die Tätigkeit des Kaufens und Verkaufens von Waren oder Dienstleistungen",
+      "target_definition": "l'activité d'achat et de vente de biens ou de services",
+      "source_examples": [
+        "Sie führt ein kleines Geschäft.",
+        "Das Geschäft läuft gut dieses Jahr."
+      ],
+      "target_examples": [
+        "Elle dirige une petite entreprise.",
+        "Les affaires sont bonnes cette année."
+      ],
+      "synonyms": {
+        "source": [
+          "Handel",
+          "Gewerbe"
+        ],
+        "target": [
+          "commerce",
+          "entreprise"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Vergnügen",
+          "Hobby"
+        ],
+        "target": [
+          "plaisir",
+          "loisir"
+        ]
+      },
+      "related_words": [
+        "businessman",
+        "businesswoman",
+        "company"
+      ],
+      "frequency": 165777,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "business_0353_02__de_fr",
+      "word_id": "business_0353",
+      "sense_id": "business_0353_02",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Angelegenheit",
+      "target_word": "affaire",
+      "phonetic": "/ˈanɡəleːɡənhaɪt/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Work & Career",
+      "source_definition": "eine Angelegenheit oder Angelegenheit",
+      "target_definition": "une affaire ou une préoccupation",
+      "source_examples": [
+        "Das geht dich nichts an."
+      ],
+      "target_examples": [
+        "Ça ne te regarde pas."
+      ],
+      "synonyms": {
+        "source": [
+          "Angelegenheit",
+          "Sache"
+        ],
+        "target": [
+          "affaire",
+          "sujet"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Freizeit",
+          "Spiel"
+        ],
+        "target": [
+          "loisir",
+          "jeu"
+        ]
+      },
+      "related_words": [
+        "businessman",
+        "businesswoman",
+        "company"
+      ],
+      "frequency": 165777,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "working_0377_01__de_fr",
+      "word_id": "working_0377",
+      "sense_id": "working_0377_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "arbeitend",
+      "target_word": "travailleur",
+      "phonetic": "/ˈaʁbaɪtənt/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Work & Career",
+      "source_definition": "in Arbeit; funktionierend",
+      "target_definition": "engagé dans le travail; en fonctionnement",
+      "source_examples": [
+        "Sie ist eine berufstätige Mutter.",
+        "Funktioniert der Computer?"
+      ],
+      "target_examples": [
+        "Elle est une mère qui travaille.",
+        "Est-ce que l'ordinateur fonctionne ?"
+      ],
+      "synonyms": {
+        "source": [
+          "funktionsfähig",
+          "aktiv"
+        ],
+        "target": [
+          "opérationnel",
+          "actif"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "kaputt",
+          "untätig"
+        ],
+        "target": [
+          "en panne",
+          "inactif"
+        ]
+      },
+      "related_words": [
+        "work",
+        "worker",
+        "job"
+      ],
+      "frequency": 147548,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "working_0377_02__de_fr",
+      "word_id": "working_0377",
+      "sense_id": "working_0377_02",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "arbeitend",
+      "target_word": "travaillant",
+      "phonetic": "/ˈaʁbaɪtənt/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Work & Career",
+      "source_definition": "Partizip Präsens von 'arbeiten' – eine Arbeit oder Tätigkeit ausüben",
+      "target_definition": "participe présent de 'travailler' – faisant un travail ou une activité",
+      "source_examples": [
+        "Ich arbeite an einem Projekt."
+      ],
+      "target_examples": [
+        "Je travaille sur un projet."
+      ],
+      "synonyms": {
+        "source": [
+          "arbeitend",
+          "tätig"
+        ],
+        "target": [
+          "travaillant",
+          "actif"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ruhend",
+          "untätig"
+        ],
+        "target": [
+          "reposant",
+          "inactif"
+        ]
+      },
+      "related_words": [
+        "work",
+        "worker",
+        "job"
+      ],
+      "frequency": 147548,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "office_0490_01__de_fr",
+      "word_id": "office_0490",
+      "sense_id": "office_0490_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Büro",
+      "target_word": "bureau",
+      "phonetic": "/byˈʁoː/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Work & Career",
+      "source_definition": "ein Raum oder Gebäude, in dem Menschen an Schreibtischen arbeiten",
+      "target_definition": "une pièce ou un bâtiment où les gens travaillent à des bureaux",
+      "source_examples": [
+        "Ich arbeite in einem Büro.",
+        "Mein Büro ist im zweiten Stock."
+      ],
+      "target_examples": [
+        "Je travaille dans un bureau.",
+        "Mon bureau est au deuxième étage."
+      ],
+      "synonyms": {
+        "source": [
+          "Arbeitsplatz",
+          "Studierzimmer"
+        ],
+        "target": [
+          "lieu de travail",
+          "cabinet"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Zuhause",
+          "Feld"
+        ],
+        "target": [
+          "maison",
+          "terrain"
+        ]
+      },
+      "related_words": [
+        "officer",
+        "official",
+        "office worker"
+      ],
+      "frequency": 107711,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "boss_0545_01__de_fr",
+      "word_id": "boss_0545",
+      "sense_id": "boss_0545_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Chef",
+      "target_word": "patron",
+      "phonetic": "/ʃɛf/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Work & Career",
+      "source_definition": "die Person, die für einen Arbeitsplatz oder ein Team verantwortlich ist",
+      "target_definition": "la personne responsable d'un lieu de travail ou d'une équipe",
+      "source_examples": [
+        "Mein Chef ist sehr streng.",
+        "Ich muss mit dem Chef sprechen."
+      ],
+      "target_examples": [
+        "Mon patron est très strict.",
+        "Je dois parler au patron."
+      ],
+      "synonyms": {
+        "source": [
+          "Manager",
+          "Vorgesetzter",
+          "Leiter"
+        ],
+        "target": [
+          "chef",
+          "directeur",
+          "supérieur"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Angestellter",
+          "Arbeiter",
+          "Untergebener"
+        ],
+        "target": [
+          "employé",
+          "subordonné"
+        ]
+      },
+      "related_words": [
+        "bossy",
+        "bossiness",
+        "manager"
+      ],
+      "frequency": 93897,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "company_0586_01__de_fr",
+      "word_id": "company_0586",
+      "sense_id": "company_0586_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Unternehmen",
+      "target_word": "société",
+      "phonetic": "/ʊntɐˈneːmən/, /ˈfɪʁma/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Work & Career",
+      "source_definition": "ein Unternehmen, das Waren oder Dienstleistungen verkauft",
+      "target_definition": "une organisation commerciale qui vend des biens ou des services",
+      "source_examples": [
+        "Sie arbeitet für ein Softwareunternehmen.",
+        "Er gründete sein eigenes Unternehmen."
+      ],
+      "target_examples": [
+        "Elle travaille pour une entreprise de logiciels.",
+        "Il a fondé sa propre entreprise."
+      ],
+      "synonyms": {
+        "source": [
+          "Firma",
+          "Betrieb"
+        ],
+        "target": [
+          "entreprise",
+          "firme"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Einzelunternehmen",
+          "selbstständig"
+        ],
+        "target": [
+          "auto-entreprise",
+          "indépendant"
+        ]
+      },
+      "related_words": [
+        "companion",
+        "accompany",
+        "corporate"
+      ],
+      "frequency": 82284,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "meeting_0629_01__de_fr",
+      "word_id": "meeting_0629",
+      "sense_id": "meeting_0629_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Besprechung",
+      "target_word": "réunion",
+      "phonetic": "/bəˈʃpʁɛçʊŋ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Work & Career",
+      "source_definition": "eine Veranstaltung, bei der Menschen zur Diskussion oder für Geschäfte zusammenkommen",
+      "target_definition": "un événement où les gens se réunissent pour discuter ou pour des affaires",
+      "source_examples": [
+        "Wir haben um 10 Uhr eine Besprechung.",
+        "Die Besprechung dauerte zwei Stunden."
+      ],
+      "target_examples": [
+        "Nous avons une réunion à 10 heures.",
+        "La réunion a duré deux heures."
+      ],
+      "synonyms": {
+        "source": [
+          "Versammlung",
+          "Konferenz",
+          "Treffen"
+        ],
+        "target": [
+          "assemblée",
+          "conférence",
+          "rassemblement"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Einsamkeit",
+          "Einzelarbeit"
+        ],
+        "target": [
+          "solitude",
+          "travail individuel"
+        ]
+      },
+      "related_words": [
+        "meet",
+        "meeting room",
+        "conference"
+      ],
+      "frequency": 74477,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "worked_0658_01__de_fr",
+      "word_id": "worked_0658",
+      "sense_id": "worked_0658_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "arbeitete",
+      "target_word": "travaillé",
+      "phonetic": "/ˈaʁbaɪtətə/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Work & Career",
+      "source_definition": "Vergangenheit von 'arbeiten' – eine Arbeit oder Aufgabe erledigt; einwandfrei funktioniert",
+      "target_definition": "passé de 'travailler' – a effectué un emploi ou une tâche; a bien fonctionné",
+      "source_examples": [
+        "Sie arbeitete die ganze Nacht.",
+        "Der Plan funktionierte."
+      ],
+      "target_examples": [
+        "Elle a travaillé toute la nuit.",
+        "Le plan a fonctionné."
+      ],
+      "synonyms": {
+        "source": [
+          "arbeitete",
+          "funktionierte"
+        ],
+        "target": [
+          "travaillé",
+          "fonctionné"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ruhte",
+          "versagte"
+        ],
+        "target": [
+          "reposé",
+          "échoué"
+        ]
+      },
+      "related_words": [
+        "work",
+        "working",
+        "labor"
+      ],
+      "frequency": 69312,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "works_0716_01__de_fr",
+      "word_id": "works_0716",
+      "sense_id": "works_0716_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "arbeitet",
+      "target_word": "travaille",
+      "phonetic": "/ˈaʁbaɪtət/, /fʊŋktsɪoˈniːʁt/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Work & Career",
+      "source_definition": "dritte Person Singular von 'arbeiten' – einen Job ausüben oder richtig funktionieren",
+      "target_definition": "troisième personne du singulier de 'travailler' – exerce un métier ou fonctionne correctement",
+      "source_examples": [
+        "Sie arbeitet in einem Krankenhaus.",
+        "Das Telefon funktioniert jetzt."
+      ],
+      "target_examples": [
+        "Elle travaille dans un hôpital.",
+        "Le téléphone fonctionne maintenant."
+      ],
+      "synonyms": {
+        "source": [
+          "arbeitet",
+          "läuft"
+        ],
+        "target": [
+          "fonctionne",
+          "marche"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "bricht",
+          "versagt"
+        ],
+        "target": [
+          "cassee",
+          "échoue"
+        ]
+      },
+      "related_words": [
+        "work",
+        "worker",
+        "working"
+      ],
+      "frequency": 60984,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "officer_0732_01__de_fr",
+      "word_id": "officer_0732",
+      "sense_id": "officer_0732_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Offizier",
+      "target_word": "officier",
+      "phonetic": "/ɔfiˈtsiːɐ̯/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Work & Career",
+      "source_definition": "eine Person, die eine Führungsposition bei den Streitkräften, der Polizei oder einer anderen Organisation innehat",
+      "target_definition": "une personne occupant un poste d'autorité dans les forces armées, la police ou une autre organisation",
+      "source_examples": [
+        "Er ist Polizist.",
+        "Der Offizier gab Befehle."
+      ],
+      "target_examples": [
+        "Il est officier de police.",
+        "L'officier a donné des ordres."
+      ],
+      "synonyms": {
+        "source": [
+          "Offizier",
+          "Kommandant"
+        ],
+        "target": [
+          "officier",
+          "commandant"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Mannschaftsdienstgrad",
+          "Soldat"
+        ],
+        "target": [
+          "soldat",
+          "troupier"
+        ]
+      },
+      "related_words": [
+        "official",
+        "office",
+        "officially"
+      ],
+      "frequency": 58999,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "busy_0735_01__de_fr",
+      "word_id": "busy_0735",
+      "sense_id": "busy_0735_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "beschäftigt",
+      "target_word": "occupé",
+      "phonetic": "/bəˈʃɛftɪçt/, /fɔl/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Work & Career",
+      "source_definition": "viel zu tun habend; beschäftigt",
+      "target_definition": "ayant beaucoup à faire ; occupé",
+      "source_examples": [
+        "Ich bin gerade beschäftigt.",
+        "Sie ist mit ihrer Arbeit beschäftigt."
+      ],
+      "target_examples": [
+        "Je suis occupé en ce moment.",
+        "Elle est occupée par son travail."
+      ],
+      "synonyms": {
+        "source": [
+          "beschäftigt",
+          "belegt"
+        ],
+        "target": [
+          "occupé",
+          "pris"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "untätig",
+          "frei"
+        ],
+        "target": [
+          "libre",
+          "oisif"
+        ]
+      },
+      "related_words": [
+        "busily",
+        "business",
+        "busyness"
+      ],
+      "frequency": 58776,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "service_0899_01__de_fr",
+      "word_id": "service_0899",
+      "sense_id": "service_0899_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Dienst",
+      "target_word": "service",
+      "phonetic": "/diːnst/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Work & Career",
+      "source_definition": "Arbeit, die für andere als Beruf oder Pflicht geleistet wird; Hilfe oder Unterstützung",
+      "target_definition": "travail effectué pour d'autres en tant que métier ou devoir; aide ou assistance",
+      "source_examples": [
+        "Der Service in diesem Hotel ist gut.",
+        "Er arbeitet im öffentlichen Dienst."
+      ],
+      "target_examples": [
+        "Le service dans cet hôtel est bon.",
+        "Il travaille dans le service public."
+      ],
+      "synonyms": {
+        "source": [
+          "Unterstützung",
+          "Hilfe"
+        ],
+        "target": [
+          "soutien",
+          "aide"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Böswilligkeit",
+          "Schaden"
+        ],
+        "target": [
+          "mauvais service",
+          "préjudice"
+        ]
+      },
+      "related_words": [
+        "serve",
+        "servant",
+        "server"
+      ],
+      "frequency": 46509,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "lieutenant_0963_01__de_fr",
+      "word_id": "lieutenant_0963",
+      "sense_id": "lieutenant_0963_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Leutnant",
+      "target_word": "lieutenant",
+      "phonetic": "/ˈlɔɪ̯tnant/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Work & Career",
+      "source_definition": "ein Offizier in der Armee oder Marine, unterhalb eines Hauptmanns",
+      "target_definition": "un officier dans l'armée ou la marine, en dessous d'un capitaine",
+      "source_examples": [
+        "Er wurde zum Leutnant befördert.",
+        "Der Leutnant führte die Truppen."
+      ],
+      "target_examples": [
+        "Il a été promu lieutenant.",
+        "Le lieutenant a dirigé les troupes."
+      ],
+      "synonyms": {
+        "source": [
+          "Offizier",
+          "Unteroffizier"
+        ],
+        "target": [
+          "officier",
+          "sous-officier"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Soldat",
+          "Gemeiner"
+        ],
+        "target": [
+          "soldat",
+          "simple"
+        ]
+      },
+      "related_words": [
+        "commission",
+        "officer"
+      ],
+      "frequency": 43153,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "lawyer_1021_01__de_fr",
+      "word_id": "lawyer_1021",
+      "sense_id": "lawyer_1021_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Anwalt",
+      "target_word": "avocat",
+      "phonetic": "/ˈanvalt/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Work & Career",
+      "source_definition": "eine Person, die Rechtswissenschaft praktiziert oder studiert; ein Anwalt",
+      "target_definition": "une personne qui pratique ou étudie le droit ; un avocat",
+      "source_examples": [
+        "Mein Anwalt wird den Fall übernehmen.",
+        "Sie möchte Anwältin werden."
+      ],
+      "target_examples": [
+        "Mon avocat s'occupera de l'affaire.",
+        "Elle veut devenir avocate."
+      ],
+      "synonyms": {
+        "source": [
+          "Anwalt",
+          "Rechtsbeistand"
+        ],
+        "target": [
+          "avocat",
+          "conseil"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Mandant",
+          "Angeklagter"
+        ],
+        "target": [
+          "client",
+          "accusé"
+        ]
+      },
+      "related_words": [
+        "law",
+        "legal",
+        "attorney"
+      ],
+      "frequency": 39889,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "professor_1031_01__de_fr",
+      "word_id": "professor_1031",
+      "sense_id": "professor_1031_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Professor",
+      "target_word": "professeur",
+      "phonetic": "/pʁoˈfɛsoːɐ̯/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Work & Career",
+      "source_definition": "ein Universitätslehrer der höchsten Stufe",
+      "target_definition": "un enseignant universitaire de rang le plus élevé",
+      "source_examples": [
+        "Sie ist Professorin für Geschichte.",
+        "Der Professor hielt eine Vorlesung."
+      ],
+      "target_examples": [
+        "Elle est professeur d'histoire.",
+        "Le professeur a donné un cours."
+      ],
+      "synonyms": {
+        "source": [
+          "Hochschullehrer",
+          "Dozent"
+        ],
+        "target": [
+          "professeur",
+          "enseignant"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Student",
+          "Schüler"
+        ],
+        "target": [
+          "étudiant",
+          "élève"
+        ]
+      },
+      "related_words": [
+        "professorship",
+        "academic",
+        "lecturer"
+      ],
+      "frequency": 39559,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "colonel_1060_01__de_fr",
+      "word_id": "colonel_1060",
+      "sense_id": "colonel_1060_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Oberst",
+      "target_word": "colonel",
+      "phonetic": "/ˈoːbɐst/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Work & Career",
+      "source_definition": "ein hoher Offizier in der Armee, Luftwaffe oder Marine",
+      "target_definition": "un officier supérieur dans l'armée, l'armée de l'air ou les marines",
+      "source_examples": [
+        "Der Oberst gab Befehle.",
+        "Er wurde zum Oberst befördert."
+      ],
+      "target_examples": [
+        "Le colonel a donné des ordres.",
+        "Il a été promu colonel."
+      ],
+      "synonyms": {
+        "source": [
+          "Kommandant",
+          "Hauptmann"
+        ],
+        "target": [
+          "commandant",
+          "capitaine"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Gemeiner",
+          "Soldat"
+        ],
+        "target": [
+          "soldat",
+          "simple"
+        ]
+      },
+      "related_words": [
+        "colonelcy",
+        "lieutenant colonel",
+        "officer"
+      ],
+      "frequency": 37670,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "director_1181_01__de_fr",
+      "word_id": "director_1181",
+      "sense_id": "director_1181_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Direktor",
+      "target_word": "directeur",
+      "phonetic": "/diˈʁɛktoːɐ̯/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Work & Career",
+      "source_definition": "eine Person, die eine Organisation oder einen Film leitet",
+      "target_definition": "une personne qui gère ou dirige une organisation ou un film",
+      "source_examples": [
+        "Sie ist die Direktorin der Firma.",
+        "Der Filmregisseur gewann einen Preis."
+      ],
+      "target_examples": [
+        "Elle est la directrice de l'entreprise.",
+        "Le réalisateur a remporté un prix."
+      ],
+      "synonyms": {
+        "source": [
+          "Leiter",
+          "Chef"
+        ],
+        "target": [
+          "directeur",
+          "chef"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Angestellter",
+          "Untergebener"
+        ],
+        "target": [
+          "employé",
+          "subordonné"
+        ]
+      },
+      "related_words": [
+        "direct",
+        "direction",
+        "management"
+      ],
+      "frequency": 33105,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "department_1203_01__de_fr",
+      "word_id": "department_1203",
+      "sense_id": "department_1203_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Abteilung",
+      "target_word": "département",
+      "phonetic": "/apˈtaɪlʊŋ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Work & Career",
+      "source_definition": "eine Abteilung einer großen Organisation, wie Regierung, Universität oder Unternehmen",
+      "target_definition": "une division d'une grande organisation, comme un gouvernement, une université ou une entreprise",
+      "source_examples": [
+        "Sie arbeitet in der Marketingabteilung.",
+        "Das Bildungsministerium hat neue Richtlinien."
+      ],
+      "target_examples": [
+        "Elle travaille dans le service marketing.",
+        "Le département de l'éducation a de nouvelles politiques."
+      ],
+      "synonyms": {
+        "source": [
+          "Abteilung",
+          "Sektion"
+        ],
+        "target": [
+          "division",
+          "section"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Ganzes",
+          "Organisation"
+        ],
+        "target": [
+          "ensemble",
+          "organisation"
+        ]
+      },
+      "related_words": [
+        "departmental",
+        "depart",
+        "division"
+      ],
+      "frequency": 32555,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "project_1528_01__de_fr",
+      "word_id": "project_1528",
+      "sense_id": "project_1528_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Projekt",
+      "target_word": "projet",
+      "phonetic": "/pʁoˈjɛkt/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Work & Career",
+      "source_definition": "eine geplante Arbeit, oft mit Forschung oder Design",
+      "target_definition": "un travail planifié, impliquant souvent de la recherche ou de la conception",
+      "source_examples": [
+        "Wir haben ein großes Projekt bei der Arbeit.",
+        "Sie arbeitet an einem Wissenschaftsprojekt."
+      ],
+      "target_examples": [
+        "Nous avons un grand projet au travail.",
+        "Elle travaille sur un projet scientifique."
+      ],
+      "synonyms": {
+        "source": [
+          "Plan",
+          "Aufgabe"
+        ],
+        "target": [
+          "plan",
+          "tâche"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Routine",
+          "Freizeit"
+        ],
+        "target": [
+          "routine",
+          "loisir"
+        ]
+      },
+      "related_words": [
+        "projector",
+        "project management",
+        "plan"
+      ],
+      "frequency": 24517,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "nurse_1542_01__de_fr",
+      "word_id": "nurse_1542",
+      "sense_id": "nurse_1542_01",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Krankenschwester",
+      "target_word": "infirmier",
+      "phonetic": "/ˈkʁaŋkn̩ˌʃvɛstɐ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Work & Career",
+      "source_definition": "eine Person, die ausgebildet ist, kranke oder verletzte Menschen zu pflegen",
+      "target_definition": "une personne formée pour soigner les malades ou les blessés",
+      "source_examples": [
+        "Die Krankenschwester hat meine Temperatur gemessen.",
+        "Sie arbeitet als Krankenschwester in einem Krankenhaus."
+      ],
+      "target_examples": [
+        "L'infirmier a pris ma température.",
+        "Elle travaille comme infirmière dans un hôpital."
+      ],
+      "synonyms": {
+        "source": [
+          "Pfleger",
+          "Betreuer"
+        ],
+        "target": [
+          "soignant",
+          "aide-soignant"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Patient",
+          "Arzt"
+        ],
+        "target": [
+          "patient",
+          "médecin"
+        ]
+      },
+      "related_words": [
+        "nursing",
+        "medical",
+        "care"
+      ],
+      "frequency": 24168,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

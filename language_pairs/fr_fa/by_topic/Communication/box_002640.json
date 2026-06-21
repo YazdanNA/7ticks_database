@@ -1,0 +1,2387 @@
+{
+  "box_id": "box_002640",
+  "title": "Communication Part 3",
+  "language_pair": "fr_fa",
+  "category": "by_topic",
+  "level": null,
+  "topic": "Communication",
+  "part_number": 3,
+  "card_count": 44,
+  "created_at": "2026-06-21T10:40:00.663530+00:00",
+  "cards": [
+    {
+      "card_id": "mmm_1084_01__fr_fa",
+      "word_id": "mmm_1084",
+      "sense_id": "mmm_1084_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "mmm",
+      "target_word": "همم",
+      "phonetic": "/m/",
+      "part_of_speech": "interjection",
+      "level": "A1",
+      "topic": "Communication",
+      "source_definition": "utilisé pour exprimer le plaisir, la satisfaction ou la réflexion",
+      "target_definition": "برای ابراز لذت، رضایت یا تفکر استفاده می‌شود",
+      "source_examples": [
+        "Mmm, ce gâteau est délicieux.",
+        "Mmm, laisse-moi réfléchir."
+      ],
+      "target_examples": [
+        "همم، این کیک خوشمزه است.",
+        "همم، بذار بهش فکر کنم."
+      ],
+      "synonyms": {
+        "source": [
+          "hum"
+        ],
+        "target": [
+          "هوم"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "beurk"
+        ],
+        "target": [
+          "اوف",
+          "باه"
+        ]
+      },
+      "related_words": [
+        "hmm",
+        "um",
+        "sound"
+      ],
+      "frequency": 36709,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "crap_1095_01__fr_fa",
+      "word_id": "crap_1095",
+      "sense_id": "crap_1095_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "merde",
+      "target_word": "مزخرف",
+      "phonetic": "/mɛʁd/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Communication",
+      "source_definition": "(familier) quelque chose de sans valeur ou de mauvaise qualité; absurdité",
+      "target_definition": "(عامیانه) چیز بی‌ارزش یا بی‌کیفیت؛ مزخرف",
+      "source_examples": [
+        "Ce film est de la merde.",
+        "Ne dis pas de merde !"
+      ],
+      "target_examples": [
+        "این فیلم مزخرف است.",
+        "مزخرف نگو!"
+      ],
+      "synonyms": {
+        "source": [
+          "n'importe quoi",
+          "connerie",
+          "déchet"
+        ],
+        "target": [
+          "زباله",
+          "چرند"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "qualité",
+          "valeur",
+          "sens"
+        ],
+        "target": [
+          "کیفیت",
+          "ارزش",
+          "معنی"
+        ]
+      },
+      "related_words": [
+        "crappy",
+        "crap talk",
+        "rubbish"
+      ],
+      "frequency": 36270,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "cheers_1118_01__fr_fa",
+      "word_id": "cheers_1118",
+      "sense_id": "cheers_1118_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "santé",
+      "target_word": "سلامتی",
+      "phonetic": "/sɑ̃.te/",
+      "part_of_speech": "interjection",
+      "level": "A1",
+      "topic": "Communication",
+      "source_definition": "utilisé comme toast avant de boire; également utilisé pour dire merci ou au revoir (informel)",
+      "target_definition": "برای نانوشت قبل از نوشیدن استفاده می‌شود؛ همچنین برای گفتن ممنون یا خداحافظ (غیررسمی)",
+      "source_examples": [
+        "Santé ! Buvons à votre santé.",
+        "Merci pour ton aide."
+      ],
+      "target_examples": [
+        "سلامتی! به سلامتی تو می‌نوشیم.",
+        "ممنون از کمکت."
+      ],
+      "synonyms": {
+        "source": [
+          "santé",
+          "merci"
+        ],
+        "target": [
+          "به سلامتی",
+          "متشکرم"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "boo",
+          "désolé"
+        ],
+        "target": [
+          "بوه",
+          "متاسفم"
+        ]
+      },
+      "related_words": [
+        "cheer",
+        "cheerful",
+        "toast"
+      ],
+      "frequency": 35365,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "cheers_1118_02__fr_fa",
+      "word_id": "cheers_1118",
+      "sense_id": "cheers_1118_02",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "acclamations",
+      "target_word": "تشویق‌ها",
+      "phonetic": "/a.kla.ma.sjɔ̃/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Communication",
+      "source_definition": "pluriel de acclamation – cris d'encouragement ou d'approbation",
+      "target_definition": "جمع تشویق – فریادهای تشویق یا تأیید",
+      "source_examples": [
+        "La foule a acclamé l'équipe.",
+        "Des cris de joie ont été entendus."
+      ],
+      "target_examples": [
+        "جمعیت تیم را تشویق کردند.",
+        "فریادهای شادی شنیده شد."
+      ],
+      "synonyms": {
+        "source": [
+          "applaudissements",
+          "acclamations"
+        ],
+        "target": [
+          "تشویق",
+          "تحسین"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "huées",
+          "moqueries"
+        ],
+        "target": [
+          "بوه‌ها",
+          "تمسخر"
+        ]
+      },
+      "related_words": [
+        "cheer",
+        "cheerful",
+        "toast"
+      ],
+      "frequency": 35365,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "aah_1119_01__fr_fa",
+      "word_id": "aah_1119",
+      "sense_id": "aah_1119_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "ah",
+      "target_word": "آه",
+      "phonetic": "/a/",
+      "part_of_speech": "interjection",
+      "level": "A1",
+      "topic": "Communication",
+      "source_definition": "utilisé pour exprimer la surprise, le plaisir ou le soulagement",
+      "target_definition": "برای ابراز تعجب، لذت یا آسودگی استفاده می‌شود",
+      "source_examples": [
+        "Ah, ça fait du bien !",
+        "Ah, je vois ce que tu veux dire."
+      ],
+      "target_examples": [
+        "آه، چه حس خوبی!",
+        "آه، متوجه منظورت شدم."
+      ],
+      "synonyms": {
+        "source": [
+          "ah",
+          "oh"
+        ],
+        "target": [
+          "آه",
+          "اوه"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "boo",
+          "beurk"
+        ],
+        "target": [
+          "بوه",
+          "اوه"
+        ]
+      },
+      "related_words": [
+        "ah",
+        "oh",
+        "alas"
+      ],
+      "frequency": 35355,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "er_1121_01__fr_fa",
+      "word_id": "er_1121",
+      "sense_id": "er_1121_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "euh",
+      "target_word": "اِ",
+      "phonetic": "/ø/",
+      "part_of_speech": "interjection",
+      "level": "A1",
+      "topic": "Communication",
+      "source_definition": "utilisé pour exprimer l'hésitation ou l'incertitude dans le discours",
+      "target_definition": "برای ابراز تردید یا عدم اطمینان در گفتار استفاده می‌شود",
+      "source_examples": [
+        "Euh, je ne suis pas sûr de ça.",
+        "Euh, pourriez-vous répéter ?"
+      ],
+      "target_examples": [
+        "اِ، مطمئن نیستم.",
+        "اِ، می‌تونی دوباره بگی؟"
+      ],
+      "synonyms": {
+        "source": [
+          "hum",
+          "euh"
+        ],
+        "target": [
+          "هوم",
+          "اِ"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "oui",
+          "non"
+        ],
+        "target": [
+          "بله",
+          "نه"
+        ]
+      },
+      "related_words": [
+        "uh",
+        "um",
+        "hesitation"
+      ],
+      "frequency": 35281,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "address_1122_01__fr_fa",
+      "word_id": "address_1122",
+      "sense_id": "address_1122_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "adresse",
+      "target_word": "آدرس",
+      "phonetic": "/a.dʁɛs/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Communication",
+      "source_definition": "les coordonnées du lieu de résidence ou d'une organisation",
+      "target_definition": "جزئیات محل زندگی یا سازمان",
+      "source_examples": [
+        "Quelle est votre adresse ?",
+        "J'ai écrit l'adresse sur l'enveloppe."
+      ],
+      "target_examples": [
+        "آدرس شما چیست؟",
+        "آدرس را روی پاکت نوشتم."
+      ],
+      "synonyms": {
+        "source": [
+          "adresse",
+          "lieu"
+        ],
+        "target": [
+          "مکان",
+          "محل سکونت"
+        ]
+      },
+      "antonyms": {
+        "source": [],
+        "target": []
+      },
+      "related_words": [
+        "addressee",
+        "mail",
+        "location"
+      ],
+      "frequency": 35192,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "address_1122_02__fr_fa",
+      "word_id": "address_1122",
+      "sense_id": "address_1122_02",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "adresser",
+      "target_word": "خطاب کردن",
+      "phonetic": "/a.dʁe.se/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Communication",
+      "source_definition": "parler à quelqu'un; traiter un problème",
+      "target_definition": "با کسی صحبت کردن؛ به یک مشکل رسیدگی کردن",
+      "source_examples": [
+        "Il s'est adressé au public.",
+        "Nous devons aborder ce problème."
+      ],
+      "target_examples": [
+        "او به مخاطبان صحبت کرد.",
+        "باید به این مسئله رسیدگی کنیم."
+      ],
+      "synonyms": {
+        "source": [
+          "s'adresser à",
+          "traiter"
+        ],
+        "target": [
+          "صحبت کردن با",
+          "مدیریت کردن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ignorer",
+          "éviter"
+        ],
+        "target": [
+          "نادیده گرفتن",
+          "اجتناب"
+        ]
+      },
+      "related_words": [
+        "addressee",
+        "mail",
+        "location"
+      ],
+      "frequency": 35192,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "yo_1124_01__fr_fa",
+      "word_id": "yo_1124",
+      "sense_id": "yo_1124_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "yo",
+      "target_word": "یو",
+      "phonetic": "/jo/",
+      "part_of_speech": "interjection",
+      "level": "A1",
+      "topic": "Communication",
+      "source_definition": "utilisé comme salutation ou pour attirer l'attention (informel)",
+      "target_definition": "به عنوان سلام یا جلب توجه استفاده می‌شود (غیررسمی)",
+      "source_examples": [
+        "Yo, quoi de neuf ?",
+        "Yo, par ici !"
+      ],
+      "target_examples": [
+        "یو، چه خبر؟",
+        "یو، اینجا!"
+      ],
+      "synonyms": {
+        "source": [
+          "hé",
+          "salut"
+        ],
+        "target": [
+          "هی",
+          "سلام"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "au revoir"
+        ],
+        "target": [
+          "خداحافظ"
+        ]
+      },
+      "related_words": [
+        "hey",
+        "hi",
+        "hello"
+      ],
+      "frequency": 35020,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "ow_1149_01__fr_fa",
+      "word_id": "ow_1149",
+      "sense_id": "ow_1149_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "aïe",
+      "target_word": "آخ",
+      "phonetic": "/aj/",
+      "part_of_speech": "interjection",
+      "level": "A1",
+      "topic": "Communication",
+      "source_definition": "utilisé pour exprimer une douleur soudaine",
+      "target_definition": "برای ابراز درد ناگهانی استفاده می‌شود",
+      "source_examples": [
+        "Aïe ! Ça fait mal.",
+        "Aïe, je me suis cogné l'orteil !"
+      ],
+      "target_examples": [
+        "آخ! درد گرفت.",
+        "آخ، انگشت پام خورد!"
+      ],
+      "synonyms": {
+        "source": [
+          "aïe",
+          "ouille"
+        ],
+        "target": [
+          "آخ",
+          "اوچ"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ouf",
+          "soulagement"
+        ],
+        "target": [
+          "آه",
+          "آسودگی"
+        ]
+      },
+      "related_words": [
+        "ouch",
+        "pain",
+        "wince"
+      ],
+      "frequency": 34146,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "named_1155_01__fr_fa",
+      "word_id": "named_1155",
+      "sense_id": "named_1155_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "a nommé",
+      "target_word": "نامید",
+      "phonetic": "/a nɔ.me/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Communication",
+      "source_definition": "passé de 'nommer' – a donné un nom; a cité par son nom",
+      "target_definition": "گذشتهٔ 'نامیدن' – نامی گذاشت؛ به نام ذکر کرد",
+      "source_examples": [
+        "Ils ont nommé leur bébé Emma.",
+        "Elle a cité tous les pays."
+      ],
+      "target_examples": [
+        "آنها نوزادشان را اما نامیدند.",
+        "او همه کشورها را نام برد."
+      ],
+      "synonyms": {
+        "source": [
+          "nommé",
+          "appelé"
+        ],
+        "target": [
+          "نام نهاد",
+          "خواند"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "anonyme",
+          "sans nom"
+        ],
+        "target": [
+          "بی‌نام",
+          "ناشناس"
+        ]
+      },
+      "related_words": [
+        "name",
+        "naming",
+        "call"
+      ],
+      "frequency": 33874,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "yep_1180_01__fr_fa",
+      "word_id": "yep_1180",
+      "sense_id": "yep_1180_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "ouais",
+      "target_word": "آره",
+      "phonetic": "/wɛ/",
+      "part_of_speech": "interjection",
+      "level": "A1",
+      "topic": "Communication",
+      "source_definition": "façon informelle de dire 'oui'",
+      "target_definition": "روش غیررسمی برای گفتن 'بله'",
+      "source_examples": [
+        "Ouais, je serai là."
+      ],
+      "target_examples": [
+        "آره، آنجا خواهم بود."
+      ],
+      "synonyms": {
+        "source": [
+          "oui",
+          "ouais"
+        ],
+        "target": [
+          "بله",
+          "آره"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "non",
+          "nan"
+        ],
+        "target": [
+          "نه",
+          "نچ"
+        ]
+      },
+      "related_words": [
+        "yes",
+        "yeah",
+        "okay"
+      ],
+      "frequency": 33108,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "shh_1182_01__fr_fa",
+      "word_id": "shh_1182",
+      "sense_id": "shh_1182_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "chut",
+      "target_word": "سس",
+      "phonetic": "/ʃyt/",
+      "part_of_speech": "interjection",
+      "level": "A1",
+      "topic": "Communication",
+      "source_definition": "utilisé pour demander le silence ou le calme",
+      "target_definition": "برای درخواست سکوت یا آرامش استفاده می‌شود",
+      "source_examples": [
+        "Chut, le bébé dort."
+      ],
+      "target_examples": [
+        "سس، بچه خوابیده."
+      ],
+      "synonyms": {
+        "source": [
+          "silence",
+          "tais-toi"
+        ],
+        "target": [
+          "ساکت",
+          "آرام"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "parler",
+          "crier"
+        ],
+        "target": [
+          "صحبت کردن",
+          "فریاد زدن"
+        ]
+      },
+      "related_words": [
+        "hush",
+        "quiet",
+        "silence"
+      ],
+      "frequency": 33089,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "names_1199_01__fr_fa",
+      "word_id": "names_1199",
+      "sense_id": "names_1199_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "noms",
+      "target_word": "اسامی",
+      "phonetic": "/nɔ̃/",
+      "part_of_speech": "noun (plural)",
+      "level": "A1",
+      "topic": "Communication",
+      "source_definition": "pluriel de nom – mots utilisés pour identifier des personnes ou des choses",
+      "target_definition": "جمع اسم – کلماتی که برای شناسایی افراد یا اشیا استفاده می‌شوند",
+      "source_examples": [
+        "Je me souviens de tous leurs noms.",
+        "Écrivez vos noms sur la feuille."
+      ],
+      "target_examples": [
+        "من همه اسامی آن‌ها را به یاد دارم.",
+        "اسم‌هایتان را روی کاغذ بنویسید."
+      ],
+      "synonyms": {
+        "source": [
+          "titres",
+          "étiquettes"
+        ],
+        "target": [
+          "عنوان‌ها",
+          "برچسب‌ها"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "anonyme",
+          "sans nom"
+        ],
+        "target": [
+          "بی‌نام",
+          "ناشناس"
+        ]
+      },
+      "related_words": [
+        "name",
+        "naming",
+        "title"
+      ],
+      "frequency": 32601,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "grunts_1200_01__fr_fa",
+      "word_id": "grunts_1200",
+      "sense_id": "grunts_1200_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "grognements",
+      "target_word": "غرغر",
+      "phonetic": "/ɡʁɔ.ɲə.mɑ̃/",
+      "part_of_speech": "noun (plural)",
+      "level": "A1",
+      "topic": "Communication",
+      "source_definition": "sons courts et graves émis par des animaux ou des personnes",
+      "target_definition": "صداهای کوتاه و بم که توسط حیوانات یا انسان‌ها تولید می‌شود",
+      "source_examples": [
+        "Nous avons entendu les grognements des cochons."
+      ],
+      "target_examples": [
+        "صدای غرغر خوک‌ها را شنیدیم."
+      ],
+      "synonyms": {
+        "source": [
+          "grognements",
+          "ronflements"
+        ],
+        "target": [
+          "غرغر",
+          "خرخر"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "chuchotements",
+          "silence"
+        ],
+        "target": [
+          "نجوا",
+          "سکوت"
+        ]
+      },
+      "related_words": [
+        "grunt",
+        "growl",
+        "snort"
+      ],
+      "frequency": 32574,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "grunts_1200_02__fr_fa",
+      "word_id": "grunts_1200",
+      "sense_id": "grunts_1200_02",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "grognonne",
+      "target_word": "غرغر می‌کند",
+      "phonetic": "/ɡʁɔ.ɲɔn/",
+      "part_of_speech": "verb (3rd person singular)",
+      "level": "A2",
+      "topic": "Communication",
+      "source_definition": "émet un son court et grave (troisième personne du singulier)",
+      "target_definition": "صدای کوتاه و بم تولید می‌کند (سوم شخص مفرد)",
+      "source_examples": [
+        "Le cochon grogne quand il a faim."
+      ],
+      "target_examples": [
+        "خوک وقتی گرسنه است غرغر می‌کند."
+      ],
+      "synonyms": {
+        "source": [
+          "grognonne",
+          "gronde"
+        ],
+        "target": [
+          "غرغر می‌کند",
+          "خروش می‌کند"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "chuchote",
+          "murmure"
+        ],
+        "target": [
+          "نجوا می‌کند",
+          "زیر لب می‌گوید"
+        ]
+      },
+      "related_words": [
+        "grunt",
+        "growl",
+        "snort"
+      ],
+      "frequency": 32574,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "mention_1229_01__fr_fa",
+      "word_id": "mention_1229",
+      "sense_id": "mention_1229_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "mentionner",
+      "target_word": "اشاره کردن",
+      "phonetic": "/mɑ̃.sjɔ.ne/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Communication",
+      "source_definition": "faire référence à quelqu'un ou quelque chose brièvement, sans donner tous les détails",
+      "target_definition": "به طور خلاصه به کسی یا چیزی اشاره کردن، بدون ذکر جزئیات کامل",
+      "source_examples": [
+        "Il a mentionné ton nom.",
+        "Elle a mentionné qu'elle était fatiguée."
+      ],
+      "target_examples": [
+        "او از نام شما یاد کرد.",
+        "او اشاره کرد که خسته است."
+      ],
+      "synonyms": {
+        "source": [
+          "citer",
+          "évoquer"
+        ],
+        "target": [
+          "یاد کردن",
+          "اشاره کردن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "omettre",
+          "ignorer"
+        ],
+        "target": [
+          "حذف کردن",
+          "نادیده گرفتن"
+        ]
+      },
+      "related_words": [
+        "mentioned",
+        "mentionable",
+        "reference"
+      ],
+      "frequency": 31763,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "mention_1229_02__fr_fa",
+      "word_id": "mention_1229",
+      "sense_id": "mention_1229_02",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "mention",
+      "target_word": "اشاره",
+      "phonetic": "/mɑ̃.sjɔ̃/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Communication",
+      "source_definition": "une référence à quelqu'un ou quelque chose",
+      "target_definition": "اشاره‌ای به کسی یا چیزی",
+      "source_examples": [
+        "Il n'y a pas eu de mention de l'incident."
+      ],
+      "target_examples": [
+        "هیچ اشاره‌ای به این حادثه نشد."
+      ],
+      "synonyms": {
+        "source": [
+          "référence",
+          "citation"
+        ],
+        "target": [
+          "اشاره",
+          "یاد"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "silence",
+          "omission"
+        ],
+        "target": [
+          "سکوت",
+          "حذف"
+        ]
+      },
+      "related_words": [
+        "mentioned",
+        "mentionable",
+        "reference"
+      ],
+      "frequency": 31763,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "writing_1230_01__fr_fa",
+      "word_id": "writing_1230",
+      "sense_id": "writing_1230_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "écriture",
+      "target_word": "نوشتن",
+      "phonetic": "/e.kʁi.tyʁ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Communication",
+      "source_definition": "l'activité ou la compétence d'écrire; les mots écrits",
+      "target_definition": "فعالیت یا مهارت نوشتن؛ کلمات نوشته شده",
+      "source_examples": [
+        "Elle est bonne en écriture.",
+        "Je ne peux pas lire son écriture."
+      ],
+      "target_examples": [
+        "او در نوشتن خوب است.",
+        "نمی‌توانم نوشته‌اش را بخوانم."
+      ],
+      "synonyms": {
+        "source": [
+          "écriture",
+          "manuscrit"
+        ],
+        "target": [
+          "دستخط",
+          "نوشتار"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "parole",
+          "lecture"
+        ],
+        "target": [
+          "گفتار",
+          "خواندن"
+        ]
+      },
+      "related_words": [
+        "write",
+        "writer",
+        "written"
+      ],
+      "frequency": 31761,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "writing_1230_02__fr_fa",
+      "word_id": "writing_1230",
+      "sense_id": "writing_1230_02",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "écrivant",
+      "target_word": "نوشتن (حال)",
+      "phonetic": "/e.kʁi.vɑ̃/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Communication",
+      "source_definition": "participe présent de 'écrire' – former des lettres ou des mots",
+      "target_definition": "حال استمراری 'نوشتن' – تشکیل حروف یا کلمات",
+      "source_examples": [
+        "Elle écrit une lettre."
+      ],
+      "target_examples": [
+        "او در حال نوشتن نامه است."
+      ],
+      "synonyms": {
+        "source": [
+          "composant",
+          "griffonnant"
+        ],
+        "target": [
+          "نویسنده",
+          "خط‌کش"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "lisant",
+          "effaçant"
+        ],
+        "target": [
+          "خواندن",
+          "پاک کردن"
+        ]
+      },
+      "related_words": [
+        "write",
+        "writer",
+        "written"
+      ],
+      "frequency": 31761,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "written_1237_01__fr_fa",
+      "word_id": "written_1237",
+      "sense_id": "written_1237_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "écrit",
+      "target_word": "نوشته شده",
+      "phonetic": "/e.kʁi/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Communication",
+      "source_definition": "exprimé par écrit; non parlé",
+      "target_definition": "به صورت نوشته شده؛ نه گفتاری",
+      "source_examples": [
+        "Veuillez donner une réponse écrite.",
+        "Le test écrit est vendredi."
+      ],
+      "target_examples": [
+        "لطفاً پاسخ کتبی بدهید.",
+        "آزمون کتبی روز جمعه است."
+      ],
+      "synonyms": {
+        "source": [
+          "écrit",
+          "documenté"
+        ],
+        "target": [
+          "ثبت شده",
+          "مستند"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "oral",
+          "parlé"
+        ],
+        "target": [
+          "شفاهی",
+          "گفتاری"
+        ]
+      },
+      "related_words": [
+        "write",
+        "writer",
+        "handwritten"
+      ],
+      "frequency": 31637,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "written_1237_02__fr_fa",
+      "word_id": "written_1237",
+      "sense_id": "written_1237_02",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "écrit",
+      "target_word": "نوشته (شکل سوم)",
+      "phonetic": "/e.kʁi/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Communication",
+      "source_definition": "participe passé de 'écrire' – ayant formé des lettres ou des mots",
+      "target_definition": "اسم مفعول 'نوشتن' – حروف یا کلمات تشکیل داده",
+      "source_examples": [
+        "Elle a écrit un livre."
+      ],
+      "target_examples": [
+        "او یک کتاب نوشته است."
+      ],
+      "synonyms": {
+        "source": [
+          "composé",
+          "rédigé"
+        ],
+        "target": [
+          "نوشته",
+          "تحریر کرده"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "lu",
+          "effacé"
+        ],
+        "target": [
+          "خوانده",
+          "پاک شده"
+        ]
+      },
+      "related_words": [
+        "write",
+        "writer",
+        "handwritten"
+      ],
+      "frequency": 31637,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "narrator_1305_01__fr_fa",
+      "word_id": "narrator_1305",
+      "sense_id": "narrator_1305_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "narrateur",
+      "target_word": "راوی",
+      "phonetic": "/na.ʁa.tœʁ/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Communication",
+      "source_definition": "une personne qui raconte une histoire ou décrit des événements",
+      "target_definition": "شخصی که داستانی را روایت می‌کند یا رویدادها را توصیف می‌کند",
+      "source_examples": [
+        "Le narrateur raconte l'histoire de son point de vue.",
+        "Elle est la narratrice du livre audio."
+      ],
+      "target_examples": [
+        "راوی داستان را از دیدگاه خود تعریف می‌کند.",
+        "او راوی کتاب صوتی است."
+      ],
+      "synonyms": {
+        "source": [
+          "conteur",
+          "commentateur"
+        ],
+        "target": [
+          "گوینده",
+          "راوی"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "auditeur",
+          "public"
+        ],
+        "target": [
+          "شنونده",
+          "تماشاگر"
+        ]
+      },
+      "related_words": [
+        "narrate",
+        "narrative",
+        "story"
+      ],
+      "frequency": 29799,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "grunting_1387_01__fr_fa",
+      "word_id": "grunting_1387",
+      "sense_id": "grunting_1387_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "grognant",
+      "target_word": "غرغر کنان",
+      "phonetic": "/ɡʁɔ.ɲɑ̃/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Communication",
+      "source_definition": "participe présent de 'grognonner' – faisant des sons courts et graves",
+      "target_definition": "حال استمراری 'غرغر کردن' – صداهای کوتاه و بم تولید کردن",
+      "source_examples": [
+        "Les cochons grognent."
+      ],
+      "target_examples": [
+        "خوک‌ها غرغر می‌کنند."
+      ],
+      "synonyms": {
+        "source": [
+          "grognant",
+          "reniflant"
+        ],
+        "target": [
+          "خرناس‌کنان",
+          "خروش‌کنان"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "chuchotant",
+          "silencieux"
+        ],
+        "target": [
+          "نجواکنان",
+          "ساکت"
+        ]
+      },
+      "related_words": [
+        "grunt",
+        "growl",
+        "snort"
+      ],
+      "frequency": 27802,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "bullshit_1391_01__fr_fa",
+      "word_id": "bullshit_1391",
+      "sense_id": "bullshit_1391_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "connerie",
+      "target_word": "چرت",
+      "phonetic": "/kɔn.ʁi/",
+      "part_of_speech": "noun (informal, offensive)",
+      "level": "B1",
+      "topic": "Communication",
+      "source_definition": "non-sens; propos faux ou stupides",
+      "target_definition": "چرند؛ صحبت‌های نادرست یا احمقانه",
+      "source_examples": [
+        "C'est un tas de conneries."
+      ],
+      "target_examples": [
+        "این یک مشت چرت است."
+      ],
+      "synonyms": {
+        "source": [
+          "bêtises",
+          "absurdité"
+        ],
+        "target": [
+          "مزخرف",
+          "یاوه"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "vérité",
+          "fait"
+        ],
+        "target": [
+          "حقیقت",
+          "واقعیت"
+        ]
+      },
+      "related_words": [
+        "bull",
+        "nonsense",
+        "lie"
+      ],
+      "frequency": 27636,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "bullshit_1391_02__fr_fa",
+      "word_id": "bullshit_1391",
+      "sense_id": "bullshit_1391_02",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "dire des conneries",
+      "target_word": "چرت گفتن",
+      "phonetic": "/diʁ de kɔn.ʁi/",
+      "part_of_speech": "verb (informal, offensive)",
+      "level": "B2",
+      "topic": "Communication",
+      "source_definition": "dire des bêtises ou tromper",
+      "target_definition": "چرت گفتن یا فریب دادن",
+      "source_examples": [
+        "Il raconte juste des conneries."
+      ],
+      "target_examples": [
+        "او فقط چرت می‌گوید."
+      ],
+      "synonyms": {
+        "source": [
+          "mentir",
+          "inventer"
+        ],
+        "target": [
+          "دروغ گفتن",
+          "جعلی گفتن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "dire la vérité",
+          "être honnête"
+        ],
+        "target": [
+          "راست گفتن",
+          "صادق بودن"
+        ]
+      },
+      "related_words": [
+        "bull",
+        "nonsense",
+        "lie"
+      ],
+      "frequency": 27636,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "agreed_1396_01__fr_fa",
+      "word_id": "agreed_1396",
+      "sense_id": "agreed_1396_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "a accepté",
+      "target_word": "موافقت کرد",
+      "phonetic": "/a ak.sɛp.te/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Communication",
+      "source_definition": "passé de 'être d'accord' – avoir la même opinion ou donner son consentement",
+      "target_definition": "گذشتهٔ 'موافقت کردن' – نظر مشابه داشتن یا رضایت دادن",
+      "source_examples": [
+        "Nous avons accepté de nous retrouver à 6 heures."
+      ],
+      "target_examples": [
+        "ما موافقت کردیم ساعت ۶ همدیگر را ببینیم."
+      ],
+      "synonyms": {
+        "source": [
+          "accepté",
+          "consenti"
+        ],
+        "target": [
+          "پذیرفت",
+          "رضایت داد"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "refusé",
+          "disputé"
+        ],
+        "target": [
+          "مخالفت کرد",
+          "رد کرد"
+        ]
+      },
+      "related_words": [
+        "agree",
+        "agreement",
+        "consent"
+      ],
+      "frequency": 27548,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "lies_1398_01__fr_fa",
+      "word_id": "lies_1398",
+      "sense_id": "lies_1398_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "ment",
+      "target_word": "دروغ می‌گوید",
+      "phonetic": "/mɑ̃/",
+      "part_of_speech": "verb (3rd person singular)",
+      "level": "A1",
+      "topic": "Communication",
+      "source_definition": "troisième personne du singulier de 'mentir' – fait une déclaration fausse",
+      "target_definition": "سوم شخص مفرد 'دروغ گفتن' – یک جمله نادرست می‌گوید",
+      "source_examples": [
+        "Il ment tout le temps."
+      ],
+      "target_examples": [
+        "او همیشه دروغ می‌گوید."
+      ],
+      "synonyms": {
+        "source": [
+          "trompe",
+          "invente"
+        ],
+        "target": [
+          "فریب می‌دهد",
+          "جعلی می‌گوید"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "dit la vérité",
+          "honnête"
+        ],
+        "target": [
+          "راست می‌گوید",
+          "صادق"
+        ]
+      },
+      "related_words": [
+        "lie",
+        "liar",
+        "truth"
+      ],
+      "frequency": 27520,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "lies_1398_02__fr_fa",
+      "word_id": "lies_1398",
+      "sense_id": "lies_1398_02",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "est allongé",
+      "target_word": "دراز می‌کشد",
+      "phonetic": "/ɛ a.lɔ̃.ʒe/",
+      "part_of_speech": "verb (3rd person singular)",
+      "level": "A1",
+      "topic": "Communication",
+      "source_definition": "troisième personne du singulier de 'être allongé' – être en position horizontale",
+      "target_definition": "سوم شخص مفرد 'دراز کشیدن' – در وضعیت افقی بودن",
+      "source_examples": [
+        "Le chat est allongé sur le canapé."
+      ],
+      "target_examples": [
+        "گربه روی مبل دراز کشیده است."
+      ],
+      "synonyms": {
+        "source": [
+          "repose",
+          "se trouve"
+        ],
+        "target": [
+          "آرمیده",
+          "قرار گرفته"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "debout",
+          "assis"
+        ],
+        "target": [
+          "ایستاده",
+          "نشسته"
+        ]
+      },
+      "related_words": [
+        "lie",
+        "liar",
+        "truth"
+      ],
+      "frequency": 27520,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "apologize_1407_01__fr_fa",
+      "word_id": "apologize_1407",
+      "sense_id": "apologize_1407_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "s'excuser",
+      "target_word": "عذرخواهی کردن",
+      "phonetic": "/sɛk.sky.ze/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Communication",
+      "source_definition": "dire pardon pour quelque chose que vous avez fait de mal",
+      "target_definition": "برای کاری که اشتباه کرده‌اید عذرخواهی کردن",
+      "source_examples": [
+        "Je m'excuse d'être en retard.",
+        "Elle s'est excusée auprès de lui."
+      ],
+      "target_examples": [
+        "برای دیر آمدن عذرخواهی می‌کنم.",
+        "او از او عذرخواهی کرد."
+      ],
+      "synonyms": {
+        "source": [
+          "s'excuser",
+          "regretter"
+        ],
+        "target": [
+          "معذرت خواهی کردن",
+          "پشیمان بودن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "se défendre",
+          "justifier"
+        ],
+        "target": [
+          "دفاع کردن",
+          "توجیه کردن"
+        ]
+      },
+      "related_words": [
+        "apology",
+        "apologetic",
+        "sorry"
+      ],
+      "frequency": 27318,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "language_1414_01__fr_fa",
+      "word_id": "language_1414",
+      "sense_id": "language_1414_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "langue",
+      "target_word": "زبان",
+      "phonetic": "/lɑ̃ɡ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Communication",
+      "source_definition": "un système de communication utilisant des mots, des sons ou des signes",
+      "target_definition": "سیستمی برای ارتباط با استفاده از کلمات، صداها یا علائم",
+      "source_examples": [
+        "L'anglais est une langue largement parlée.",
+        "Elle parle trois langues."
+      ],
+      "target_examples": [
+        "انگلیسی یک زبان رایج است.",
+        "او به سه زبان صحبت می‌کند."
+      ],
+      "synonyms": {
+        "source": [
+          "langue",
+          "idiome"
+        ],
+        "target": [
+          "زبان",
+          "لهجه"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "silence",
+          "non-verbal"
+        ],
+        "target": [
+          "سکوت",
+          "غیرکلامی"
+        ]
+      },
+      "related_words": [
+        "linguistics",
+        "vocabulary",
+        "speech"
+      ],
+      "frequency": 27223,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "note_1418_01__fr_fa",
+      "word_id": "note_1418",
+      "sense_id": "note_1418_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "note",
+      "target_word": "یادداشت",
+      "phonetic": "/nɔt/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Communication",
+      "source_definition": "un court écrit pour vous aider à vous souvenir de quelque chose; un message écrit",
+      "target_definition": "یک یادداشت کوتاه برای کمک به یادآوری چیزی؛ یک پیام نوشته شده",
+      "source_examples": [
+        "J'ai noté son numéro de téléphone.",
+        "Elle a laissé une note sur la table."
+      ],
+      "target_examples": [
+        "شماره تلفنش را یادداشت کردم.",
+        "او یک یادداشت روی میز گذاشت."
+      ],
+      "synonyms": {
+        "source": [
+          "note",
+          "rappel"
+        ],
+        "target": [
+          "یادداشت",
+          "یادآوری"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "oublier",
+          "ignorer"
+        ],
+        "target": [
+          "فراموش کردن",
+          "نادیده گرفتن"
+        ]
+      },
+      "related_words": [
+        "notebook",
+        "notable",
+        "notice"
+      ],
+      "frequency": 27115,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "note_1418_02__fr_fa",
+      "word_id": "note_1418",
+      "sense_id": "note_1418_02",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "noter",
+      "target_word": "یادداشت کردن",
+      "phonetic": "/nɔ.te/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Communication",
+      "source_definition": "écrire ou observer quelque chose",
+      "target_definition": "چیزی را نوشتن یا مشاهده کردن",
+      "source_examples": [
+        "Veuillez noter les changements.",
+        "J'ai remarqué qu'elle était fatiguée."
+      ],
+      "target_examples": [
+        "لطفاً تغییرات را یادداشت کنید.",
+        "متوجه شدم که او خسته است."
+      ],
+      "synonyms": {
+        "source": [
+          "enregistrer",
+          "observer"
+        ],
+        "target": [
+          "ثبت کردن",
+          "مشاهده کردن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "ignorer",
+          "négliger"
+        ],
+        "target": [
+          "نادیده گرفتن",
+          "چشم‌پوشی"
+        ]
+      },
+      "related_words": [
+        "notebook",
+        "notable",
+        "notice"
+      ],
+      "frequency": 27115,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "tells_1421_01__fr_fa",
+      "word_id": "tells_1421",
+      "sense_id": "tells_1421_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "dit",
+      "target_word": "می‌گوید",
+      "phonetic": "/di/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Communication",
+      "source_definition": "troisième personne du singulier de 'dire' – communique ou informe",
+      "target_definition": "سوم شخص مفرد 'گفتن' – ارتباط برقرار می‌کند یا اطلاع می‌دهد",
+      "source_examples": [
+        "Elle raconte des histoires aux enfants.",
+        "Il dit toujours la vérité."
+      ],
+      "target_examples": [
+        "او برای بچه‌ها داستان می‌گوید.",
+        "او همیشه حقیقت را می‌گوید."
+      ],
+      "synonyms": {
+        "source": [
+          "dit",
+          "raconte"
+        ],
+        "target": [
+          "می‌گوید",
+          "روایت می‌کند"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "cache",
+          "retient"
+        ],
+        "target": [
+          "پنهان می‌کند",
+          "مخفی می‌کند"
+        ]
+      },
+      "related_words": [
+        "tell",
+        "told",
+        "story"
+      ],
+      "frequency": 26992,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "stories_1428_01__fr_fa",
+      "word_id": "stories_1428",
+      "sense_id": "stories_1428_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "histoires",
+      "target_word": "داستان‌ها",
+      "phonetic": "/is.twaʁ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Communication",
+      "source_definition": "pluriel de 'histoire' – récits d'événements imaginaires ou réels ; contes",
+      "target_definition": "جمع 'داستان' – روایت‌های رویدادهای تخیلی یا واقعی؛ حکایت‌ها",
+      "source_examples": [
+        "Elle écrit des histoires pour enfants.",
+        "J'adore écouter des histoires."
+      ],
+      "target_examples": [
+        "او داستان‌های کودکان می‌نویسد.",
+        "من عاشق گوش دادن به داستان‌ها هستم."
+      ],
+      "synonyms": {
+        "source": [
+          "histoires",
+          "récits"
+        ],
+        "target": [
+          "داستان‌ها",
+          "روایت‌ها"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "faits",
+          "vérité"
+        ],
+        "target": [
+          "واقعیات",
+          "حقیقت"
+        ]
+      },
+      "related_words": [
+        "story",
+        "tale",
+        "floor"
+      ],
+      "frequency": 26842,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "stories_1428_02__fr_fa",
+      "word_id": "stories_1428",
+      "sense_id": "stories_1428_02",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "étages",
+      "target_word": "طبقات",
+      "phonetic": "/e.taʒ/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Communication",
+      "source_definition": "pluriel de 'étage' – niveaux ou étages d'un bâtiment",
+      "target_definition": "جمع 'طبقه' – طبقات یا سطوح یک ساختمان",
+      "source_examples": [
+        "Le bâtiment a cinq étages."
+      ],
+      "target_examples": [
+        "ساختمان پنج طبقه دارد."
+      ],
+      "synonyms": {
+        "source": [
+          "étages",
+          "niveaux"
+        ],
+        "target": [
+          "طبقات",
+          "سطح"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "rez-de-chaussée",
+          "sous-sol"
+        ],
+        "target": [
+          "زمین",
+          "زیرزمین"
+        ]
+      },
+      "related_words": [
+        "story",
+        "tale",
+        "floor"
+      ],
+      "frequency": 26842,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "advice_1433_01__fr_fa",
+      "word_id": "advice_1433",
+      "sense_id": "advice_1433_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "conseil",
+      "target_word": "توصیه",
+      "phonetic": "/kɔ̃.sɛj/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Communication",
+      "source_definition": "une opinion ou une suggestion donnée pour aider quelqu'un à prendre une décision",
+      "target_definition": "یک نظر یا پیشنهاد که برای کمک به تصمیم‌گیری به کسی داده می‌شود",
+      "source_examples": [
+        "Elle m'a donné un bon conseil.",
+        "J'ai besoin de vos conseils."
+      ],
+      "target_examples": [
+        "او به من توصیه خوبی کرد.",
+        "من به توصیه شما نیاز دارم."
+      ],
+      "synonyms": {
+        "source": [
+          "conseil",
+          "orientation"
+        ],
+        "target": [
+          "راهنمایی",
+          "مشورت"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "désinformation",
+          "mauvais conseil"
+        ],
+        "target": [
+          "اطلاعات غلط",
+          "توصیه بد"
+        ]
+      },
+      "related_words": [
+        "advise",
+        "adviser",
+        "counsel"
+      ],
+      "frequency": 26766,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "pardon_1437_01__fr_fa",
+      "word_id": "pardon_1437",
+      "sense_id": "pardon_1437_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "pardon",
+      "target_word": "ببخشید",
+      "phonetic": "/paʁ.dɔ̃/",
+      "part_of_speech": "interjection",
+      "level": "A1",
+      "topic": "Communication",
+      "source_definition": "utilisé pour demander à quelqu'un de répéter quelque chose; utilisé pour s'excuser pour une petite erreur",
+      "target_definition": "برای درخواست تکرار چیزی از کسی استفاده می‌شود؛ برای عذرخواهی برای یک اشتباه کوچک استفاده می‌شود",
+      "source_examples": [
+        "Pardon ? Je ne vous ai pas entendu.",
+        "Pardonnez-moi de vous avoir marché sur le pied."
+      ],
+      "target_examples": [
+        "ببخشید؟ نشنیدم.",
+        "ببخشید که روی پایتان پا گذاشتم."
+      ],
+      "synonyms": {
+        "source": [
+          "excusez-moi",
+          "désolé"
+        ],
+        "target": [
+          "معذرت",
+          "ببخشید"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "blâme",
+          "accusation"
+        ],
+        "target": [
+          "سرزنش",
+          "اتهام"
+        ]
+      },
+      "related_words": [
+        "pardonable",
+        "forgiveness",
+        "excuse"
+      ],
+      "frequency": 26682,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "pardon_1437_02__fr_fa",
+      "word_id": "pardon_1437",
+      "sense_id": "pardon_1437_02",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "gracier",
+      "target_word": "بخشیدن",
+      "phonetic": "/ɡʁa.sje/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Communication",
+      "source_definition": "pardonner à quelqu'un pour un crime ou une erreur",
+      "target_definition": "کسی را برای یک جرم یا اشتباه بخشیدن",
+      "source_examples": [
+        "Le gouverneur a gracié le prisonnier."
+      ],
+      "target_examples": [
+        "فرماندار زندانی را بخشید."
+      ],
+      "synonyms": {
+        "source": [
+          "pardonner",
+          "excuser"
+        ],
+        "target": [
+          "بخشیدن",
+          "معاف کردن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "blâmer",
+          "punir"
+        ],
+        "target": [
+          "سرزنش",
+          "مجازات"
+        ]
+      },
+      "related_words": [
+        "pardonable",
+        "forgiveness",
+        "excuse"
+      ],
+      "frequency": 26682,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "groans_1440_01__fr_fa",
+      "word_id": "groans_1440",
+      "sense_id": "groans_1440_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "gémit",
+      "target_word": "ناله می‌کند",
+      "phonetic": "/ʒe.mi/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Communication",
+      "source_definition": "troisième personne du singulier de 'gémit' – émet un son profond exprimant la douleur, l'agacement ou la désapprobation",
+      "target_definition": "سوم شخص مفرد 'ناله کردن' – صدای عمیقی که بیانگر درد، ناراحتی یا نارضایتی است تولید می‌کند",
+      "source_examples": [
+        "Il gémit de douleur.",
+        "Elle gémit à la mauvaise nouvelle."
+      ],
+      "target_examples": [
+        "او از درد ناله می‌کند.",
+        "او از خبر بد ناله می‌کند."
+      ],
+      "synonyms": {
+        "source": [
+          "gémit",
+          "soupire"
+        ],
+        "target": [
+          "ناله می‌کند",
+          "آه می‌کشد"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "rit",
+          "acclame"
+        ],
+        "target": [
+          "می‌خندد",
+          "تشویق می‌کند"
+        ]
+      },
+      "related_words": [
+        "groan",
+        "moan",
+        "sigh"
+      ],
+      "frequency": 26632,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "groans_1440_02__fr_fa",
+      "word_id": "groans_1440",
+      "sense_id": "groans_1440_02",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "gémissements",
+      "target_word": "ناله‌ها",
+      "phonetic": "/ʒe.mis.mɑ̃/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Communication",
+      "source_definition": "pluriel de 'gémissement' – sons profonds émis en réponse à la douleur ou à la déception",
+      "target_definition": "جمع 'ناله' – صداهای عمیق در پاسخ به درد یا ناامیدی",
+      "source_examples": [
+        "Les gémissements des blessés ont été entendus."
+      ],
+      "target_examples": [
+        "ناله‌های مجروحان شنیده می‌شد."
+      ],
+      "synonyms": {
+        "source": [
+          "gémissements",
+          "soupirs"
+        ],
+        "target": [
+          "ناله",
+          "آه"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "rires",
+          "acclamations"
+        ],
+        "target": [
+          "خنده",
+          "تشویق"
+        ]
+      },
+      "related_words": [
+        "groan",
+        "moan",
+        "sigh"
+      ],
+      "frequency": 26632,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "spoke_1442_01__fr_fa",
+      "word_id": "spoke_1442",
+      "sense_id": "spoke_1442_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "a parlé",
+      "target_word": "صحبت کرد (گذشته)",
+      "phonetic": "/a paʁ.le/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Communication",
+      "source_definition": "passé de 'parler' – a prononcé des mots ou s'est exprimé",
+      "target_definition": "گذشتهٔ 'صحبت کردن' – کلمات گفت یا خود را بیان کرد",
+      "source_examples": [
+        "Elle lui a parlé hier.",
+        "Il a parlé fort."
+      ],
+      "target_examples": [
+        "او دیروز با او صحبت کرد.",
+        "او بلند صحبت کرد."
+      ],
+      "synonyms": {
+        "source": [
+          "a parlé",
+          "a dit"
+        ],
+        "target": [
+          "صحبت کرد",
+          "گفت"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "a écouté",
+          "est resté silencieux"
+        ],
+        "target": [
+          "گوش داد",
+          "سکوت کرد"
+        ]
+      },
+      "related_words": [
+        "speak",
+        "spoken",
+        "talk"
+      ],
+      "frequency": 26608,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "aw_1537_01__fr_fa",
+      "word_id": "aw_1537",
+      "sense_id": "aw_1537_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "oh",
+      "target_word": "آه",
+      "phonetic": "/o/",
+      "part_of_speech": "interjection",
+      "level": "A1",
+      "topic": "Communication",
+      "source_definition": "utilisé pour exprimer la sympathie, l'admiration ou la déception",
+      "target_definition": "برای ابراز همدردی، تحسین یا ناامیدی استفاده می‌شود",
+      "source_examples": [
+        "Oh, c'est trop mignon !",
+        "Oh, j'ai raté le bus."
+      ],
+      "target_examples": [
+        "آه، این خیلی بامزه است!",
+        "آه، اتوبوس را از دست دادم."
+      ],
+      "synonyms": {
+        "source": [
+          "oh",
+          "ah"
+        ],
+        "target": [
+          "آه",
+          "اوه"
+        ]
+      },
+      "antonyms": {
+        "source": [],
+        "target": []
+      },
+      "related_words": [
+        "oh",
+        "ah",
+        "wow"
+      ],
+      "frequency": 24238,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "records_1540_01__fr_fa",
+      "word_id": "records_1540",
+      "sense_id": "records_1540_01",
+      "source_language": "fr",
+      "target_language": "fa",
+      "source_word": "archives",
+      "target_word": "سوابق",
+      "phonetic": "/aʁ.ʃiv/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Communication",
+      "source_definition": "pluriel de 'record' – documents ou fichiers stockant des informations ; meilleures réalisations",
+      "target_definition": "جمع 'رکورد' – اسناد یا فایل‌های ذخیره‌کننده اطلاعات؛ بهترین دستاوردها",
+      "source_examples": [
+        "L'hôpital conserve les dossiers des patients.",
+        "Elle a établi un nouveau record du monde."
+      ],
+      "target_examples": [
+        "بیمارستان سوابق بیماران را نگهداری می‌کند.",
+        "او یک رکورد جهانی جدید ثبت کرد."
+      ],
+      "synonyms": {
+        "source": [
+          "dossiers",
+          "documents"
+        ],
+        "target": [
+          "پرونده‌ها",
+          "اسناد"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "suppression",
+          "effacement"
+        ],
+        "target": [
+          "حذف",
+          "پاک‌سازی"
+        ]
+      },
+      "related_words": [
+        "record",
+        "recording",
+        "data"
+      ],
+      "frequency": 24205,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

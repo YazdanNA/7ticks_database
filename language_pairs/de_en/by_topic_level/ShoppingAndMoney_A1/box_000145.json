@@ -1,0 +1,1545 @@
+{
+  "box_id": "box_000145",
+  "title": "Shopping & Money A1",
+  "language_pair": "de_en",
+  "category": "by_topic_level",
+  "level": "A1",
+  "topic": "Shopping & Money",
+  "part_number": 1,
+  "card_count": 28,
+  "created_at": "2026-06-21T10:39:58.204831+00:00",
+  "cards": [
+    {
+      "card_id": "money_0178_01__de_en",
+      "word_id": "money_0178",
+      "sense_id": "money_0178_01",
+      "source_language": "de",
+      "target_language": "en",
+      "source_word": "Geld",
+      "target_word": "money",
+      "phonetic": "/ɡɛlt/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "ein Tauschmittel; Münzen und Banknoten",
+      "target_definition": "a medium of exchange; coins and banknotes",
+      "source_examples": [
+        "Ich habe kein Geld.",
+        "Geld ist wichtig."
+      ],
+      "target_examples": [
+        "I don't have any money.",
+        "Money is important."
+      ],
+      "synonyms": {
+        "source": [
+          "Geld",
+          "Bargeld",
+          "Mittel"
+        ],
+        "target": [
+          "cash",
+          "currency",
+          "funds"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Armut",
+          "Schulden"
+        ],
+        "target": [
+          "poverty",
+          "debt"
+        ]
+      },
+      "related_words": [
+        "monetary",
+        "financial",
+        "cash"
+      ],
+      "frequency": 370857,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "pay_0373_01__de_en",
+      "word_id": "pay_0373",
+      "sense_id": "pay_0373_01",
+      "source_language": "de",
+      "target_language": "en",
+      "source_word": "zahlen",
+      "target_word": "pay",
+      "phonetic": "/ˈtsaːlən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "Geld im Austausch für Waren oder Dienstleistungen geben",
+      "target_definition": "to give money in exchange for goods or services",
+      "source_examples": [
+        "Ich habe den Kaffee bezahlt.",
+        "Wie viel hast du bezahlt?"
+      ],
+      "target_examples": [
+        "I paid for the coffee.",
+        "How much did you pay?"
+      ],
+      "synonyms": {
+        "source": [
+          "bezahlen",
+          "ausgeben"
+        ],
+        "target": [
+          "compensate",
+          "pay out"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "erhalten",
+          "schulden"
+        ],
+        "target": [
+          "receive",
+          "owe"
+        ]
+      },
+      "related_words": [
+        "payment",
+        "paid",
+        "salary"
+      ],
+      "frequency": 148904,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "buy_0489_01__de_en",
+      "word_id": "buy_0489",
+      "sense_id": "buy_0489_01",
+      "source_language": "de",
+      "target_language": "en",
+      "source_word": "kaufen",
+      "target_word": "buy",
+      "phonetic": "/ˈkaʊfən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "etwas im Austausch gegen Geld erwerben",
+      "target_definition": "to obtain something in exchange for money",
+      "source_examples": [
+        "Ich muss Milch kaufen.",
+        "Sie kaufte ein neues Auto."
+      ],
+      "target_examples": [
+        "I need to buy some milk.",
+        "She bought a new car."
+      ],
+      "synonyms": {
+        "source": [
+          "kaufen",
+          "erwerben"
+        ],
+        "target": [
+          "purchase",
+          "acquire"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "verkaufen",
+          "geben"
+        ],
+        "target": [
+          "sell",
+          "give"
+        ]
+      },
+      "related_words": [
+        "buyer",
+        "buying",
+        "purchase"
+      ],
+      "frequency": 108052,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "order_0532_01__de_en",
+      "word_id": "order_0532",
+      "sense_id": "order_0532_01",
+      "source_language": "de",
+      "target_language": "en",
+      "source_word": "Bestellung",
+      "target_word": "order",
+      "phonetic": "/bəˈʃtɛlʊŋ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "eine Aufforderung zu kaufen oder etwas zu liefern; ein Befehl",
+      "target_definition": "a request to buy or supply something; a command",
+      "source_examples": [
+        "Ich möchte eine Pizza bestellen.",
+        "Die Befehle sind, hier zu warten."
+      ],
+      "target_examples": [
+        "I'd like to place an order for pizza.",
+        "The orders are to wait here."
+      ],
+      "synonyms": {
+        "source": [
+          "Befehl",
+          "Bestellung",
+          "Anweisung"
+        ],
+        "target": [
+          "command",
+          "request",
+          "instruction"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Chaos",
+          "Unordnung"
+        ],
+        "target": [
+          "chaos",
+          "disorder"
+        ]
+      },
+      "related_words": [
+        "orderly",
+        "disorder",
+        "commander"
+      ],
+      "frequency": 97797,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "order_0532_02__de_en",
+      "word_id": "order_0532",
+      "sense_id": "order_0532_02",
+      "source_language": "de",
+      "target_language": "en",
+      "source_word": "bestellen",
+      "target_word": "order",
+      "phonetic": "/bəˈʃtɛlən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "darum bitten, dass etwas gemacht, geliefert oder getan wird",
+      "target_definition": "to ask for something to be made, supplied, or done",
+      "source_examples": [
+        "Ich bestellte einen Kaffee.",
+        "Der Offizier befahl ihnen anzuhalten."
+      ],
+      "target_examples": [
+        "I ordered a coffee.",
+        "The officer ordered them to stop."
+      ],
+      "synonyms": {
+        "source": [
+          "befehlen",
+          "bestellen"
+        ],
+        "target": [
+          "command",
+          "request",
+          "instruct"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "gehorchen",
+          "folgen"
+        ],
+        "target": [
+          "obey",
+          "follow"
+        ]
+      },
+      "related_words": [
+        "orderly",
+        "disorder",
+        "commander"
+      ],
+      "frequency": 97797,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "sell_0744_01__de_en",
+      "word_id": "sell_0744",
+      "sense_id": "sell_0744_01",
+      "source_language": "de",
+      "target_language": "en",
+      "source_word": "verkaufen",
+      "target_word": "sell",
+      "phonetic": "/fɛɐ̯ˈkaʊfən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "jemandem etwas im Austausch gegen Geld geben",
+      "target_definition": "to give something to someone in exchange for money",
+      "source_examples": [
+        "Sie verkaufen Obst und Gemüse.",
+        "Ich habe mein altes Auto verkauft."
+      ],
+      "target_examples": [
+        "They sell fruits and vegetables.",
+        "I sold my old car."
+      ],
+      "synonyms": {
+        "source": [
+          "verkaufen",
+          "vertreiben"
+        ],
+        "target": [
+          "vend",
+          "market"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "kaufen",
+          "erwerben"
+        ],
+        "target": [
+          "buy",
+          "purchase"
+        ]
+      },
+      "related_words": [
+        "seller",
+        "sale",
+        "selling"
+      ],
+      "frequency": 57721,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "spend_0815_01__de_en",
+      "word_id": "spend_0815",
+      "sense_id": "spend_0815_01",
+      "source_language": "de",
+      "target_language": "en",
+      "source_word": "ausgeben",
+      "target_word": "spend",
+      "phonetic": "/ˈaʊsˌɡeːbən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "Geld für etwas ausgeben",
+      "target_definition": "to pay out money for something",
+      "source_examples": [
+        "Ich gebe viel Geld für Kleidung aus.",
+        "Sie gab 50 Dollar für Lebensmittel aus."
+      ],
+      "target_examples": [
+        "I spend a lot of money on clothes.",
+        "She spent $50 on groceries."
+      ],
+      "synonyms": {
+        "source": [
+          "ausgeben",
+          "zahlen"
+        ],
+        "target": [
+          "pay",
+          "disburse"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "sparen",
+          "verdienen"
+        ],
+        "target": [
+          "save",
+          "earn"
+        ]
+      },
+      "related_words": [
+        "spent",
+        "spender"
+      ],
+      "frequency": 51470,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "spend_0815_02__de_en",
+      "word_id": "spend_0815",
+      "sense_id": "spend_0815_02",
+      "source_language": "de",
+      "target_language": "en",
+      "source_word": "verbringen",
+      "target_word": "spend",
+      "phonetic": "/fɛɐ̯ˈbʁɪŋən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "Zeit auf eine bestimmte Weise verbringen",
+      "target_definition": "to use time in a particular way",
+      "source_examples": [
+        "Wir verbrachten den Tag am Strand.",
+        "Er verbringt seine Wochenenden mit Fußballspielen."
+      ],
+      "target_examples": [
+        "We spent the day at the beach.",
+        "He spends his weekends playing football."
+      ],
+      "synonyms": {
+        "source": [
+          "verbringen",
+          "aufwenden"
+        ],
+        "target": [
+          "pass",
+          "devote"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "verschwenden",
+          "vergeuden"
+        ],
+        "target": [
+          "waste",
+          "squander"
+        ]
+      },
+      "related_words": [
+        "spent",
+        "spender"
+      ],
+      "frequency": 51470,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "paid_0823_01__de_en",
+      "word_id": "paid_0823",
+      "sense_id": "paid_0823_01",
+      "source_language": "de",
+      "target_language": "en",
+      "source_word": "bezahlt",
+      "target_word": "paid",
+      "phonetic": "/bəˈt͡saːlt/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "Vergangenheit und Partizip Perfekt von 'bezahlen' – Geld für Waren oder Dienstleistungen gegeben",
+      "target_definition": "past tense and past participle of 'pay' – gave money for goods or services",
+      "source_examples": [
+        "Ich habe 10 Dollar für das Buch bezahlt.",
+        "Hast du die Miete bezahlt?"
+      ],
+      "target_examples": [
+        "I paid $10 for the book.",
+        "Have you paid the rent?"
+      ],
+      "synonyms": {
+        "source": [
+          "bezahlt",
+          "beglichen"
+        ],
+        "target": [
+          "settled",
+          "disbursed"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "geschuldet",
+          "unbezahlt"
+        ],
+        "target": [
+          "owed",
+          "unpaid"
+        ]
+      },
+      "related_words": [
+        "pay",
+        "payment"
+      ],
+      "frequency": 51338,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "bought_0824_01__de_en",
+      "word_id": "bought_0824",
+      "sense_id": "bought_0824_01",
+      "source_language": "de",
+      "target_language": "en",
+      "source_word": "kaufte",
+      "target_word": "bought",
+      "phonetic": "/ˈkaʊ̯ftə/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "Vergangenheit und Partizip Perfekt von 'kaufen' – durch Bezahlung erworben",
+      "target_definition": "past tense and past participle of 'buy' – acquired by paying money",
+      "source_examples": [
+        "Ich habe ein neues Auto gekauft.",
+        "Sie kaufte Lebensmittel für die Woche."
+      ],
+      "target_examples": [
+        "I bought a new car.",
+        "She bought groceries for the week."
+      ],
+      "synonyms": {
+        "source": [
+          "kaufte",
+          "erwarb"
+        ],
+        "target": [
+          "purchased",
+          "acquired"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "verkaufte",
+          "verschenkte"
+        ],
+        "target": [
+          "sold",
+          "gave away"
+        ]
+      },
+      "related_words": [
+        "buy",
+        "buyer"
+      ],
+      "frequency": 51325,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "bill_0846_01__de_en",
+      "word_id": "bill_0846",
+      "sense_id": "bill_0846_01",
+      "source_language": "de",
+      "target_language": "en",
+      "source_word": "Rechnung",
+      "target_word": "bill",
+      "phonetic": "/ˈʁɛçnʊŋ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "eine Auflistung des für Waren oder Dienstleistungen geschuldeten Geldes",
+      "target_definition": "a statement of money owed for goods or services",
+      "source_examples": [
+        "Ich bezahlte die Rechnung im Restaurant.",
+        "Die Stromrechnung ist fällig."
+      ],
+      "target_examples": [
+        "I paid the restaurant bill.",
+        "The electricity bill is due."
+      ],
+      "synonyms": {
+        "source": [
+          "Rechnung",
+          "Zahlungsaufforderung"
+        ],
+        "target": [
+          "invoice",
+          "tab"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Quittung",
+          "Erstattung"
+        ],
+        "target": [
+          "receipt",
+          "refund"
+        ]
+      },
+      "related_words": [
+        "billing",
+        "billboard"
+      ],
+      "frequency": 49727,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "bill_0846_02__de_en",
+      "word_id": "bill_0846",
+      "sense_id": "bill_0846_02",
+      "source_language": "de",
+      "target_language": "en",
+      "source_word": "Gesetzesvorlage",
+      "target_word": "bill",
+      "phonetic": "/ɡəˈzɛt͡səsfoːɐ̯ˌlaːɡə/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "ein Gesetzesvorschlag, der im Parlament diskutiert wird",
+      "target_definition": "a proposed law that is discussed in parliament",
+      "source_examples": [
+        "Die Gesetzesvorlage wurde vom Parlament verabschiedet.",
+        "Sie debattieren über eine neue Vorlage."
+      ],
+      "target_examples": [
+        "The bill was passed by the parliament.",
+        "They are debating a new bill."
+      ],
+      "synonyms": {
+        "source": [
+          "Gesetzentwurf",
+          "Vorlage"
+        ],
+        "target": [
+          "legislation",
+          "act"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Aufhebung"
+        ],
+        "target": [
+          "repeal"
+        ]
+      },
+      "related_words": [
+        "billing",
+        "billboard"
+      ],
+      "frequency": 49727,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "bank_0884_01__de_en",
+      "word_id": "bank_0884",
+      "sense_id": "bank_0884_01",
+      "source_language": "de",
+      "target_language": "en",
+      "source_word": "Bank",
+      "target_word": "bank",
+      "phonetic": "/baŋk/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "ein Ort, an dem Geld aufbewahrt oder geliehen wird; das Ufer eines Flusses",
+      "target_definition": "a place where money is kept or borrowed; the side of a river",
+      "source_examples": [
+        "Ich muss zur Bank gehen.",
+        "Wir saßen am Flussufer."
+      ],
+      "target_examples": [
+        "I need to go to the bank.",
+        "We sat on the river bank."
+      ],
+      "synonyms": {
+        "source": [
+          "Finanzinstitut",
+          "Rand"
+        ],
+        "target": [
+          "financial institution",
+          "edge"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Fluss",
+          "Strömung"
+        ],
+        "target": [
+          "river",
+          "current"
+        ]
+      },
+      "related_words": [
+        "banker",
+        "banking",
+        "account"
+      ],
+      "frequency": 47204,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "rich_0914_01__de_en",
+      "word_id": "rich_0914",
+      "sense_id": "rich_0914_01",
+      "source_language": "de",
+      "target_language": "en",
+      "source_word": "reich",
+      "target_word": "rich",
+      "phonetic": "/ʁaɪç/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "viel Geld oder Besitz haben",
+      "target_definition": "having a lot of money or possessions",
+      "source_examples": [
+        "Er ist ein sehr reicher Mann.",
+        "Sie träumt davon, reich zu werden."
+      ],
+      "target_examples": [
+        "He is a very rich man.",
+        "She dreams of becoming rich."
+      ],
+      "synonyms": {
+        "source": [
+          "wohlhabend",
+          "vermögend"
+        ],
+        "target": [
+          "wealthy",
+          "affluent"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "arm",
+          "mittellos"
+        ],
+        "target": [
+          "poor",
+          "penniless"
+        ]
+      },
+      "related_words": [
+        "riches",
+        "wealth",
+        "affluent",
+        "abundant"
+      ],
+      "frequency": 46092,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "spent_0961_01__de_en",
+      "word_id": "spent_0961",
+      "sense_id": "spent_0961_01",
+      "source_language": "de",
+      "target_language": "en",
+      "source_word": "gab aus",
+      "target_word": "spent",
+      "phonetic": "/ɡaːp ˈaʊs/, /fɛɐ̯ˈbʁaxtə/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "Vergangenheit und Partizip Perfekt von 'ausgeben' – Zeit oder Geld verwendet",
+      "target_definition": "past tense and past participle of 'spend' – used time or money",
+      "source_examples": [
+        "Ich gab mein ganzes Geld aus.",
+        "Wir verbrachten das Wochenende am Strand."
+      ],
+      "target_examples": [
+        "I spent all my money.",
+        "We spent the weekend at the beach."
+      ],
+      "synonyms": {
+        "source": [
+          "verbraucht",
+          "ausgegeben"
+        ],
+        "target": [
+          "used",
+          "consumed"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "gespart",
+          "verdient"
+        ],
+        "target": [
+          "saved",
+          "earned"
+        ]
+      },
+      "related_words": [
+        "spend",
+        "spender"
+      ],
+      "frequency": 43244,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "spent_0961_02__de_en",
+      "word_id": "spent_0961",
+      "sense_id": "spent_0961_02",
+      "source_language": "de",
+      "target_language": "en",
+      "source_word": "erschöpft",
+      "target_word": "spent",
+      "phonetic": "/ɛɐ̯ˈʃœpft/, /fɛɐ̯ˈbʁaʊxt/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "erschöpft oder aufgebraucht",
+      "target_definition": "exhausted or used up",
+      "source_examples": [
+        "Sie fühlte sich völlig erschöpft.",
+        "Die Patrone ist verbraucht."
+      ],
+      "target_examples": [
+        "She felt completely spent.",
+        "The cartridge is spent."
+      ],
+      "synonyms": {
+        "source": [
+          "erschöpft",
+          "abgenutzt"
+        ],
+        "target": [
+          "exhausted",
+          "worn out"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "frisch",
+          "ausgeruht"
+        ],
+        "target": [
+          "fresh",
+          "rested"
+        ]
+      },
+      "related_words": [
+        "spend",
+        "spender"
+      ],
+      "frequency": 43244,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "store_1025_01__de_en",
+      "word_id": "store_1025",
+      "sense_id": "store_1025_01",
+      "source_language": "de",
+      "target_language": "en",
+      "source_word": "Geschäft",
+      "target_word": "store",
+      "phonetic": "/ɡəˈʃɛft/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "ein Ort, an dem Waren an die Öffentlichkeit verkauft werden",
+      "target_definition": "a place where goods are sold to the public",
+      "source_examples": [
+        "Ich habe dieses Hemd in einem Geschäft gekauft.",
+        "Das Geschäft ist sonntags geschlossen."
+      ],
+      "target_examples": [
+        "I bought this shirt at a store.",
+        "The store is closed on Sundays."
+      ],
+      "synonyms": {
+        "source": [
+          "Laden",
+          "Geschäft"
+        ],
+        "target": [
+          "shop",
+          "market"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Online-Shop",
+          "Marktplatz"
+        ],
+        "target": [
+          "online store",
+          "marketplace"
+        ]
+      },
+      "related_words": [
+        "storage",
+        "storehouse",
+        "shop"
+      ],
+      "frequency": 39641,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "shop_1029_01__de_en",
+      "word_id": "shop_1029",
+      "sense_id": "shop_1029_01",
+      "source_language": "de",
+      "target_language": "en",
+      "source_word": "Laden",
+      "target_word": "shop",
+      "phonetic": "/ˈlaːdən/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "ein Gebäude oder Raum, in dem Waren oder Dienstleistungen verkauft werden",
+      "target_definition": "a building or room where goods or services are sold",
+      "source_examples": [
+        "Ich ging zum Laden, um Milch zu kaufen.",
+        "Der Laden öffnet um 9 Uhr."
+      ],
+      "target_examples": [
+        "I went to the shop to buy milk.",
+        "The shop opens at 9 am."
+      ],
+      "synonyms": {
+        "source": [
+          "Laden",
+          "Geschäft"
+        ],
+        "target": [
+          "store",
+          "outlet"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Markt",
+          "Online"
+        ],
+        "target": [
+          "market",
+          "online"
+        ]
+      },
+      "related_words": [
+        "shopping",
+        "shopper",
+        "shopkeeper"
+      ],
+      "frequency": 39570,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "shop_1029_02__de_en",
+      "word_id": "shop_1029",
+      "sense_id": "shop_1029_02",
+      "source_language": "de",
+      "target_language": "en",
+      "source_word": "einkaufen",
+      "target_word": "shop",
+      "phonetic": "/ˈaɪnˌkaʊfən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "in Geschäfte gehen, um Dinge zu kaufen",
+      "target_definition": "to go to shops to buy things",
+      "source_examples": [
+        "Wir haben den ganzen Tag Kleidung gekauft."
+      ],
+      "target_examples": [
+        "We shopped for clothes all day."
+      ],
+      "synonyms": {
+        "source": [
+          "kaufen",
+          "erwerben"
+        ],
+        "target": [
+          "buy",
+          "purchase"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "verkaufen",
+          "zurückgeben"
+        ],
+        "target": [
+          "sell",
+          "return"
+        ]
+      },
+      "related_words": [
+        "shopping",
+        "shopper",
+        "shopkeeper"
+      ],
+      "frequency": 39570,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "cash_1040_01__de_en",
+      "word_id": "cash_1040",
+      "sense_id": "cash_1040_01",
+      "source_language": "de",
+      "target_language": "en",
+      "source_word": "Bargeld",
+      "target_word": "cash",
+      "phonetic": "/ˈbaːɐ̯ɡɛlt/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "Geld in Form von Münzen oder Scheinen, nicht Schecks oder Kredit",
+      "target_definition": "money in the form of coins or notes, not checks or credit",
+      "source_examples": [
+        "Ich muss mit Bargeld bezahlen.",
+        "Hast du Bargeld dabei?"
+      ],
+      "target_examples": [
+        "I need to pay with cash.",
+        "Do you have any cash on you?"
+      ],
+      "synonyms": {
+        "source": [
+          "Bargeld",
+          "Geld"
+        ],
+        "target": [
+          "currency",
+          "money"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Kredit",
+          "Scheck"
+        ],
+        "target": [
+          "credit",
+          "check"
+        ]
+      },
+      "related_words": [
+        "cashier",
+        "cashless",
+        "payment"
+      ],
+      "frequency": 38862,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "gift_1053_01__de_en",
+      "word_id": "gift_1053",
+      "sense_id": "gift_1053_01",
+      "source_language": "de",
+      "target_language": "en",
+      "source_word": "Geschenk",
+      "target_word": "gift",
+      "phonetic": "/ɡəˈʃɛŋk/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "etwas, das jemandem ohne Bezahlung gegeben wird; ein Geschenk",
+      "target_definition": "something given to someone without payment; a present",
+      "source_examples": [
+        "Ich kaufte ein Geschenk für meine Mutter.",
+        "Die Uhr war ein Geschenk von meinem Vater."
+      ],
+      "target_examples": [
+        "I bought a gift for my mother.",
+        "The watch was a gift from my father."
+      ],
+      "synonyms": {
+        "source": [
+          "Geschenk",
+          "Präsent",
+          "Gabe"
+        ],
+        "target": [
+          "present",
+          "donation",
+          "offering"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Zahlung",
+          "Strafe"
+        ],
+        "target": [
+          "payment",
+          "fine"
+        ]
+      },
+      "related_words": [
+        "gifted",
+        "giftwrap",
+        "present"
+      ],
+      "frequency": 38293,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "owe_1094_01__de_en",
+      "word_id": "owe_1094",
+      "sense_id": "owe_1094_01",
+      "source_language": "de",
+      "target_language": "en",
+      "source_word": "schulden",
+      "target_word": "owe",
+      "phonetic": "/ˈʃʊldən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "jemandem Geld oder etwas schulden",
+      "target_definition": "to have to pay money or something to someone",
+      "source_examples": [
+        "Ich schulde dir 10 Dollar.",
+        "Sie schuldet der Bank Geld."
+      ],
+      "target_examples": [
+        "I owe you $10.",
+        "She owes the bank money."
+      ],
+      "synonyms": {
+        "source": [
+          "schulden",
+          "verpflichtet sein"
+        ],
+        "target": [
+          "be in debt",
+          "be obligated"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "besitzen",
+          "haben"
+        ],
+        "target": [
+          "own",
+          "be owed"
+        ]
+      },
+      "related_words": [
+        "owing",
+        "debt",
+        "obligation"
+      ],
+      "frequency": 36280,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "price_1161_01__de_en",
+      "word_id": "price_1161",
+      "sense_id": "price_1161_01",
+      "source_language": "de",
+      "target_language": "en",
+      "source_word": "Preis",
+      "target_word": "price",
+      "phonetic": "/pʁaɪs/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "der Geldbetrag, der zum Kauf von etwas erforderlich ist",
+      "target_definition": "the amount of money required to buy something",
+      "source_examples": [
+        "Der Preis dieses Buches beträgt 10 Dollar."
+      ],
+      "target_examples": [
+        "The price of this book is $10."
+      ],
+      "synonyms": {
+        "source": [
+          "Kosten",
+          "Wert"
+        ],
+        "target": [
+          "cost",
+          "value"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Wert",
+          "Nutzen"
+        ],
+        "target": [
+          "value",
+          "worth"
+        ]
+      },
+      "related_words": [
+        "priceless",
+        "cost",
+        "value"
+      ],
+      "frequency": 33684,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "dollars_1187_01__de_en",
+      "word_id": "dollars_1187",
+      "sense_id": "dollars_1187_01",
+      "source_language": "de",
+      "target_language": "en",
+      "source_word": "Dollar",
+      "target_word": "dollars",
+      "phonetic": "/ˈdɔlaʁ/",
+      "part_of_speech": "noun (plural)",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "Plural von Dollar – die Währung der USA und einiger anderer Länder",
+      "target_definition": "plural of dollar – the currency of the US and several other countries",
+      "source_examples": [
+        "Das Buch kostet zehn Dollar."
+      ],
+      "target_examples": [
+        "The book costs ten dollars."
+      ],
+      "synonyms": {
+        "source": [
+          "Dollar",
+          "US-Dollar"
+        ],
+        "target": [
+          "bucks",
+          "greenbacks"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Cent",
+          "Euro"
+        ],
+        "target": [
+          "cents",
+          "euros"
+        ]
+      },
+      "related_words": [
+        "dollar",
+        "money",
+        "currency"
+      ],
+      "frequency": 32945,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "sold_1234_01__de_en",
+      "word_id": "sold_1234",
+      "sense_id": "sold_1234_01",
+      "source_language": "de",
+      "target_language": "en",
+      "source_word": "verkaufte",
+      "target_word": "sold",
+      "phonetic": "/fɛɐ̯ˈkaʊftə/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "Vergangenheit und Partizip Perfekt von 'verkaufen' – gegen Geld getauscht",
+      "target_definition": "past tense and past participle of 'sell' – exchanged for money",
+      "source_examples": [
+        "Sie verkaufte ihr Auto.",
+        "Die Karten waren ausverkauft."
+      ],
+      "target_examples": [
+        "She sold her car.",
+        "The tickets were sold out."
+      ],
+      "synonyms": {
+        "source": [
+          "verkauft",
+          "gehandelt"
+        ],
+        "target": [
+          "vended",
+          "traded"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "gekauft",
+          "erworben"
+        ],
+        "target": [
+          "bought",
+          "purchased"
+        ]
+      },
+      "related_words": [
+        "sell",
+        "sale",
+        "seller"
+      ],
+      "frequency": 31691,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "cost_1292_01__de_en",
+      "word_id": "cost_1292",
+      "sense_id": "cost_1292_01",
+      "source_language": "de",
+      "target_language": "en",
+      "source_word": "Kosten",
+      "target_word": "cost",
+      "phonetic": "/ˈkɔstən/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "der Geldbetrag, der benötigt wird, um etwas zu kaufen, zu tun oder herzustellen",
+      "target_definition": "the amount of money needed to buy, do, or make something",
+      "source_examples": [
+        "Die Kosten für das Auto sind hoch.",
+        "Wir müssen die Kosten berechnen."
+      ],
+      "target_examples": [
+        "The cost of the car is high.",
+        "We need to calculate the costs."
+      ],
+      "synonyms": {
+        "source": [
+          "Preis",
+          "Ausgabe"
+        ],
+        "target": [
+          "price",
+          "expense"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Gewinn",
+          "Einkommen"
+        ],
+        "target": [
+          "profit",
+          "income"
+        ]
+      },
+      "related_words": [
+        "costly",
+        "cost-effective",
+        "expensive"
+      ],
+      "frequency": 30097,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "cost_1292_02__de_en",
+      "word_id": "cost_1292",
+      "sense_id": "cost_1292_02",
+      "source_language": "de",
+      "target_language": "en",
+      "source_word": "kosten",
+      "target_word": "cost",
+      "phonetic": "/ˈkɔstən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "einen bestimmten Preis haben; Verlust oder Opfer verursachen",
+      "target_definition": "to have a particular price; to cause loss or sacrifice",
+      "source_examples": [
+        "Dieses Buch kostet 20 Dollar.",
+        "Der Fehler kostete ihn seinen Job."
+      ],
+      "target_examples": [
+        "This book costs $20.",
+        "The mistake cost him his job."
+      ],
+      "synonyms": {
+        "source": [
+          "kosten",
+          "verursachen"
+        ],
+        "target": [
+          "price",
+          "sacrifice"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "sparen",
+          "profitieren"
+        ],
+        "target": [
+          "save",
+          "profit"
+        ]
+      },
+      "related_words": [
+        "costly",
+        "cost-effective",
+        "expensive"
+      ],
+      "frequency": 30097,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "paying_1531_01__de_en",
+      "word_id": "paying_1531",
+      "sense_id": "paying_1531_01",
+      "source_language": "de",
+      "target_language": "en",
+      "source_word": "zahlend",
+      "target_word": "paying",
+      "phonetic": "/ˈtsaːlənt/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "Partizip Präsens von 'zahlen' – Geld für Waren oder Dienstleistungen geben",
+      "target_definition": "present participle of 'pay' – giving money for goods or services",
+      "source_examples": [
+        "Ich bezahle die Tickets.",
+        "Sie achtet auf den Lehrer."
+      ],
+      "target_examples": [
+        "I am paying for the tickets.",
+        "She is paying attention to the teacher."
+      ],
+      "synonyms": {
+        "source": [
+          "bezahlend",
+          "entlohnend"
+        ],
+        "target": [
+          "spending",
+          "compensating"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "empfangend",
+          "ignorierend"
+        ],
+        "target": [
+          "receiving",
+          "ignoring"
+        ]
+      },
+      "related_words": [
+        "pay",
+        "paid",
+        "payment"
+      ],
+      "frequency": 24386,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

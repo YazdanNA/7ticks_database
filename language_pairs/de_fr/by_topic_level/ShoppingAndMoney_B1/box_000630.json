@@ -1,0 +1,172 @@
+{
+  "box_id": "box_000630",
+  "title": "Shopping & Money B1",
+  "language_pair": "de_fr",
+  "category": "by_topic_level",
+  "level": "B1",
+  "topic": "Shopping & Money",
+  "part_number": 1,
+  "card_count": 3,
+  "created_at": "2026-06-21T10:39:58.689385+00:00",
+  "cards": [
+    {
+      "card_id": "buy_0489_02__de_fr",
+      "word_id": "buy_0489",
+      "sense_id": "buy_0489_02",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "Kauf",
+      "target_word": "achat",
+      "phonetic": "/kaʊf/, /ˈʃnɛpçən/",
+      "part_of_speech": "noun (informal)",
+      "level": "B1",
+      "topic": "Shopping & Money",
+      "source_definition": "ein Kauf oder ein Schnäppchen",
+      "target_definition": "un achat ou une bonne affaire",
+      "source_examples": [
+        "Das war ein guter Kauf."
+      ],
+      "target_examples": [
+        "C'était une bonne affaire."
+      ],
+      "synonyms": {
+        "source": [
+          "Kauf",
+          "Schnäppchen"
+        ],
+        "target": [
+          "achat",
+          "bonne affaire"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Verkauf",
+          "Abzocke"
+        ],
+        "target": [
+          "vente",
+          "arnaque"
+        ]
+      },
+      "related_words": [
+        "buyer",
+        "buying",
+        "purchase"
+      ],
+      "frequency": 108052,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "cash_1040_02__de_fr",
+      "word_id": "cash_1040",
+      "sense_id": "cash_1040_02",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "einlösen",
+      "target_word": "encaisser",
+      "phonetic": "/ˈaɪnˌløːzən/",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Shopping & Money",
+      "source_definition": "einen Scheck in Geld umwandeln",
+      "target_definition": "échanger un chèque contre de l'argent",
+      "source_examples": [
+        "Ich muss diesen Scheck einlösen."
+      ],
+      "target_examples": [
+        "Je dois encaisser ce chèque."
+      ],
+      "synonyms": {
+        "source": [
+          "einlösen",
+          "wechseln"
+        ],
+        "target": [
+          "convertir",
+          "toucher"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Scheck ausstellen",
+          "auf Kredit"
+        ],
+        "target": [
+          "faire un chèque",
+          "créditer"
+        ]
+      },
+      "related_words": [
+        "cashier",
+        "cashless",
+        "payment"
+      ],
+      "frequency": 38862,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "owe_1094_02__de_fr",
+      "word_id": "owe_1094",
+      "sense_id": "owe_1094_02",
+      "source_language": "de",
+      "target_language": "fr",
+      "source_word": "verdanken",
+      "target_word": "devoir",
+      "phonetic": "/fɛɐ̯ˈdaŋkən/",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Shopping & Money",
+      "source_definition": "etwas aufgrund von etwas anderem haben",
+      "target_definition": "avoir quelque chose à cause de quelque chose d'autre",
+      "source_examples": [
+        "Ich verdanke meinen Erfolg meiner Familie."
+      ],
+      "target_examples": [
+        "Je dois mon succès à ma famille."
+      ],
+      "synonyms": {
+        "source": [
+          "verdanken",
+          "dankbar sein"
+        ],
+        "target": [
+          "devoir",
+          "être redevable"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "beschuldigen",
+          "verleugnen"
+        ],
+        "target": [
+          "blâmer",
+          "renier"
+        ]
+      },
+      "related_words": [
+        "owing",
+        "debt",
+        "obligation"
+      ],
+      "frequency": 36280,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

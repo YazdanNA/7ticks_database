@@ -1,0 +1,68 @@
+{
+  "box_id": "box_002291",
+  "title": "Senses B1",
+  "language_pair": "fr_de",
+  "category": "by_topic_level",
+  "level": "B1",
+  "topic": "Senses",
+  "part_number": 1,
+  "card_count": 1,
+  "created_at": "2026-06-21T10:40:00.332987+00:00",
+  "cards": [
+    {
+      "card_id": "sound_0592_03__fr_de",
+      "word_id": "sound_0592",
+      "sense_id": "sound_0592_03",
+      "source_language": "fr",
+      "target_language": "de",
+      "source_word": "sain",
+      "target_word": "gesund",
+      "phonetic": "/sɛ̃/, /sɔ.lid/",
+      "part_of_speech": "adjective",
+      "level": "B1",
+      "topic": "Senses",
+      "source_definition": "en bon état ; stable ou fiable",
+      "target_definition": "in gutem Zustand; stabil oder zuverlässig",
+      "source_examples": [
+        "C'est un penseur solide.",
+        "Le bâtiment est structurellement sain."
+      ],
+      "target_examples": [
+        "Er ist ein solider Denker.",
+        "Das Gebäude ist baulich einwandfrei."
+      ],
+      "synonyms": {
+        "source": [
+          "solide",
+          "stable"
+        ],
+        "target": [
+          "solide",
+          "stabil"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "faible",
+          "instable"
+        ],
+        "target": [
+          "schwach",
+          "instabil"
+        ]
+      },
+      "related_words": [
+        "soundly",
+        "soundproof",
+        "soundtrack"
+      ],
+      "frequency": 80575,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

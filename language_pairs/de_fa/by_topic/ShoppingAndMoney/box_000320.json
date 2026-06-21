@@ -1,0 +1,2022 @@
+{
+  "box_id": "box_000320",
+  "title": "Shopping & Money",
+  "language_pair": "de_fa",
+  "category": "by_topic",
+  "level": null,
+  "topic": "Shopping & Money",
+  "part_number": 1,
+  "card_count": 37,
+  "created_at": "2026-06-21T10:39:58.375606+00:00",
+  "cards": [
+    {
+      "card_id": "money_0178_01__de_fa",
+      "word_id": "money_0178",
+      "sense_id": "money_0178_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Geld",
+      "target_word": "پول",
+      "phonetic": "/ɡɛlt/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "ein Tauschmittel; Münzen und Banknoten",
+      "target_definition": "ابزار مبادله؛ سکه و اسکناس",
+      "source_examples": [
+        "Ich habe kein Geld.",
+        "Geld ist wichtig."
+      ],
+      "target_examples": [
+        "من پول ندارم.",
+        "پول مهم است."
+      ],
+      "synonyms": {
+        "source": [
+          "Geld",
+          "Bargeld",
+          "Mittel"
+        ],
+        "target": [
+          "پول",
+          "وجه نقد"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Armut",
+          "Schulden"
+        ],
+        "target": [
+          "فقر",
+          "بدهی"
+        ]
+      },
+      "related_words": [
+        "monetary",
+        "financial",
+        "cash"
+      ],
+      "frequency": 370857,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "pay_0373_01__de_fa",
+      "word_id": "pay_0373",
+      "sense_id": "pay_0373_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "zahlen",
+      "target_word": "پرداخت کردن",
+      "phonetic": "/ˈtsaːlən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "Geld im Austausch für Waren oder Dienstleistungen geben",
+      "target_definition": "پول در ازای کالا یا خدمات دادن",
+      "source_examples": [
+        "Ich habe den Kaffee bezahlt.",
+        "Wie viel hast du bezahlt?"
+      ],
+      "target_examples": [
+        "برای قهوه پول دادم.",
+        "چقدر پرداخت کردی؟"
+      ],
+      "synonyms": {
+        "source": [
+          "bezahlen",
+          "ausgeben"
+        ],
+        "target": [
+          "پرداخت",
+          "خرج کردن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "erhalten",
+          "schulden"
+        ],
+        "target": [
+          "دریافت کردن",
+          "بدهکار بودن"
+        ]
+      },
+      "related_words": [
+        "payment",
+        "paid",
+        "salary"
+      ],
+      "frequency": 148904,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "buy_0489_01__de_fa",
+      "word_id": "buy_0489",
+      "sense_id": "buy_0489_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "kaufen",
+      "target_word": "خریدن",
+      "phonetic": "/ˈkaʊfən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "etwas im Austausch gegen Geld erwerben",
+      "target_definition": "چیزی را در ازای پول به دست آوردن",
+      "source_examples": [
+        "Ich muss Milch kaufen.",
+        "Sie kaufte ein neues Auto."
+      ],
+      "target_examples": [
+        "باید شیر بخرم.",
+        "او یک ماشین جدید خرید."
+      ],
+      "synonyms": {
+        "source": [
+          "kaufen",
+          "erwerben"
+        ],
+        "target": [
+          "خرید کردن",
+          "تملک کردن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "verkaufen",
+          "geben"
+        ],
+        "target": [
+          "فروختن",
+          "دادن"
+        ]
+      },
+      "related_words": [
+        "buyer",
+        "buying",
+        "purchase"
+      ],
+      "frequency": 108052,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "buy_0489_02__de_fa",
+      "word_id": "buy_0489",
+      "sense_id": "buy_0489_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Kauf",
+      "target_word": "خرید",
+      "phonetic": "/kaʊf/, /ˈʃnɛpçən/",
+      "part_of_speech": "noun (informal)",
+      "level": "B1",
+      "topic": "Shopping & Money",
+      "source_definition": "ein Kauf oder ein Schnäppchen",
+      "target_definition": "یک خرید یا یک معامله خوب",
+      "source_examples": [
+        "Das war ein guter Kauf."
+      ],
+      "target_examples": [
+        "این یک خرید خوب بود."
+      ],
+      "synonyms": {
+        "source": [
+          "Kauf",
+          "Schnäppchen"
+        ],
+        "target": [
+          "خرید",
+          "معامله خوب"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Verkauf",
+          "Abzocke"
+        ],
+        "target": [
+          "فروش",
+          "کلاهبرداری"
+        ]
+      },
+      "related_words": [
+        "buyer",
+        "buying",
+        "purchase"
+      ],
+      "frequency": 108052,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "order_0532_01__de_fa",
+      "word_id": "order_0532",
+      "sense_id": "order_0532_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Bestellung",
+      "target_word": "سفارش",
+      "phonetic": "/bəˈʃtɛlʊŋ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "eine Aufforderung zu kaufen oder etwas zu liefern; ein Befehl",
+      "target_definition": "یک درخواست برای خرید یا تهیه چیزی؛ یک دستور",
+      "source_examples": [
+        "Ich möchte eine Pizza bestellen.",
+        "Die Befehle sind, hier zu warten."
+      ],
+      "target_examples": [
+        "می‌خواهم پیتزا سفارش بدهم.",
+        "دستورات این است که اینجا منتظر بمانیم."
+      ],
+      "synonyms": {
+        "source": [
+          "Befehl",
+          "Bestellung",
+          "Anweisung"
+        ],
+        "target": [
+          "دستور",
+          "سفارش",
+          "فرمان"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Chaos",
+          "Unordnung"
+        ],
+        "target": [
+          "بی‌نظمی",
+          "هرج و مرج"
+        ]
+      },
+      "related_words": [
+        "orderly",
+        "disorder",
+        "commander"
+      ],
+      "frequency": 97797,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "order_0532_02__de_fa",
+      "word_id": "order_0532",
+      "sense_id": "order_0532_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "bestellen",
+      "target_word": "سفارش دادن",
+      "phonetic": "/bəˈʃtɛlən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "darum bitten, dass etwas gemacht, geliefert oder getan wird",
+      "target_definition": "درخواست کردن برای ساخته شدن، تهیه شدن یا انجام شدن چیزی",
+      "source_examples": [
+        "Ich bestellte einen Kaffee.",
+        "Der Offizier befahl ihnen anzuhalten."
+      ],
+      "target_examples": [
+        "یک قهوه سفارش دادم.",
+        "افسر به آنها دستور ایست داد."
+      ],
+      "synonyms": {
+        "source": [
+          "befehlen",
+          "bestellen"
+        ],
+        "target": [
+          "دستور دادن",
+          "سفارش کردن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "gehorchen",
+          "folgen"
+        ],
+        "target": [
+          "اطاعت کردن",
+          "دنبال کردن"
+        ]
+      },
+      "related_words": [
+        "orderly",
+        "disorder",
+        "commander"
+      ],
+      "frequency": 97797,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "sell_0744_01__de_fa",
+      "word_id": "sell_0744",
+      "sense_id": "sell_0744_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "verkaufen",
+      "target_word": "فروختن",
+      "phonetic": "/fɛɐ̯ˈkaʊfən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "jemandem etwas im Austausch gegen Geld geben",
+      "target_definition": "چیزی را در ازای پول به کسی دادن",
+      "source_examples": [
+        "Sie verkaufen Obst und Gemüse.",
+        "Ich habe mein altes Auto verkauft."
+      ],
+      "target_examples": [
+        "آن‌ها میوه و سبزی می‌فروشند.",
+        "من ماشین قدیمی‌ام را فروختم."
+      ],
+      "synonyms": {
+        "source": [
+          "verkaufen",
+          "vertreiben"
+        ],
+        "target": [
+          "فروختن",
+          "عرضه کردن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "kaufen",
+          "erwerben"
+        ],
+        "target": [
+          "خریدن",
+          "تملک کردن"
+        ]
+      },
+      "related_words": [
+        "seller",
+        "sale",
+        "selling"
+      ],
+      "frequency": 57721,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "spend_0815_01__de_fa",
+      "word_id": "spend_0815",
+      "sense_id": "spend_0815_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "ausgeben",
+      "target_word": "خرج کردن",
+      "phonetic": "/ˈaʊsˌɡeːbən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "Geld für etwas ausgeben",
+      "target_definition": "پول خرج کردن برای چیزی",
+      "source_examples": [
+        "Ich gebe viel Geld für Kleidung aus.",
+        "Sie gab 50 Dollar für Lebensmittel aus."
+      ],
+      "target_examples": [
+        "من پول زیادی برای لباس خرج می‌کنم.",
+        "او ۵۰ دلار برای خرید مواد غذایی خرج کرد."
+      ],
+      "synonyms": {
+        "source": [
+          "ausgeben",
+          "zahlen"
+        ],
+        "target": [
+          "پرداخت کردن",
+          "خرج کردن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "sparen",
+          "verdienen"
+        ],
+        "target": [
+          "پس‌انداز کردن",
+          "درآمد داشتن"
+        ]
+      },
+      "related_words": [
+        "spent",
+        "spender"
+      ],
+      "frequency": 51470,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "spend_0815_02__de_fa",
+      "word_id": "spend_0815",
+      "sense_id": "spend_0815_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "verbringen",
+      "target_word": "گذراندن",
+      "phonetic": "/fɛɐ̯ˈbʁɪŋən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "Zeit auf eine bestimmte Weise verbringen",
+      "target_definition": "زمان را به روش خاصی سپری کردن",
+      "source_examples": [
+        "Wir verbrachten den Tag am Strand.",
+        "Er verbringt seine Wochenenden mit Fußballspielen."
+      ],
+      "target_examples": [
+        "ما روز را در ساحل گذراندیم.",
+        "او آخر هفته‌ها را با فوتبال بازی کردن می‌گذراند."
+      ],
+      "synonyms": {
+        "source": [
+          "verbringen",
+          "aufwenden"
+        ],
+        "target": [
+          "گذراندن",
+          "اختصاص دادن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "verschwenden",
+          "vergeuden"
+        ],
+        "target": [
+          "هدر دادن",
+          "تلف کردن"
+        ]
+      },
+      "related_words": [
+        "spent",
+        "spender"
+      ],
+      "frequency": 51470,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "paid_0823_01__de_fa",
+      "word_id": "paid_0823",
+      "sense_id": "paid_0823_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "bezahlt",
+      "target_word": "پرداخت کرد",
+      "phonetic": "/bəˈt͡saːlt/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "Vergangenheit und Partizip Perfekt von 'bezahlen' – Geld für Waren oder Dienstleistungen gegeben",
+      "target_definition": "گذشته و اسم مفعول 'پرداخت کردن' – برای کالا یا خدمات پول پرداخت کرد",
+      "source_examples": [
+        "Ich habe 10 Dollar für das Buch bezahlt.",
+        "Hast du die Miete bezahlt?"
+      ],
+      "target_examples": [
+        "من ۱۰ دلار برای کتاب پرداخت کردم.",
+        "اجاره را پرداخت کرده‌ای؟"
+      ],
+      "synonyms": {
+        "source": [
+          "bezahlt",
+          "beglichen"
+        ],
+        "target": [
+          "پرداخت شده",
+          "تسویه شده"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "geschuldet",
+          "unbezahlt"
+        ],
+        "target": [
+          "بدهکار",
+          "پرداخت نشده"
+        ]
+      },
+      "related_words": [
+        "pay",
+        "payment"
+      ],
+      "frequency": 51338,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "bought_0824_01__de_fa",
+      "word_id": "bought_0824",
+      "sense_id": "bought_0824_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "kaufte",
+      "target_word": "خرید",
+      "phonetic": "/ˈkaʊ̯ftə/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "Vergangenheit und Partizip Perfekt von 'kaufen' – durch Bezahlung erworben",
+      "target_definition": "گذشته و اسم مفعول 'خریدن' – با پرداخت پول به دست آورد",
+      "source_examples": [
+        "Ich habe ein neues Auto gekauft.",
+        "Sie kaufte Lebensmittel für die Woche."
+      ],
+      "target_examples": [
+        "من یک ماشین جدید خریدم.",
+        "او برای هفته مواد غذایی خرید."
+      ],
+      "synonyms": {
+        "source": [
+          "kaufte",
+          "erwarb"
+        ],
+        "target": [
+          "خریداری کرد",
+          "به دست آورد"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "verkaufte",
+          "verschenkte"
+        ],
+        "target": [
+          "فروخت",
+          "بخشید"
+        ]
+      },
+      "related_words": [
+        "buy",
+        "buyer"
+      ],
+      "frequency": 51325,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "bill_0846_01__de_fa",
+      "word_id": "bill_0846",
+      "sense_id": "bill_0846_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Rechnung",
+      "target_word": "قبض",
+      "phonetic": "/ˈʁɛçnʊŋ/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "eine Auflistung des für Waren oder Dienstleistungen geschuldeten Geldes",
+      "target_definition": "صورتحساب مبلغ پول بدهکار برای کالا یا خدمات",
+      "source_examples": [
+        "Ich bezahlte die Rechnung im Restaurant.",
+        "Die Stromrechnung ist fällig."
+      ],
+      "target_examples": [
+        "من قبض رستوران را پرداخت کردم.",
+        "قبض برق سررسید شده است."
+      ],
+      "synonyms": {
+        "source": [
+          "Rechnung",
+          "Zahlungsaufforderung"
+        ],
+        "target": [
+          "صورتحساب",
+          "فاکتور"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Quittung",
+          "Erstattung"
+        ],
+        "target": [
+          "رسید",
+          "بازپرداخت"
+        ]
+      },
+      "related_words": [
+        "billing",
+        "billboard"
+      ],
+      "frequency": 49727,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "bill_0846_02__de_fa",
+      "word_id": "bill_0846",
+      "sense_id": "bill_0846_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Gesetzesvorlage",
+      "target_word": "لایحه",
+      "phonetic": "/ɡəˈzɛt͡səsfoːɐ̯ˌlaːɡə/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "ein Gesetzesvorschlag, der im Parlament diskutiert wird",
+      "target_definition": "یک طرح قانون که در پارلمان مورد بحث قرار می‌گیرد",
+      "source_examples": [
+        "Die Gesetzesvorlage wurde vom Parlament verabschiedet.",
+        "Sie debattieren über eine neue Vorlage."
+      ],
+      "target_examples": [
+        "لایحه توسط پارلمان تصویب شد.",
+        "آنها در حال بحث درباره یک لایحه جدید هستند."
+      ],
+      "synonyms": {
+        "source": [
+          "Gesetzentwurf",
+          "Vorlage"
+        ],
+        "target": [
+          "طرح",
+          "قانون"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Aufhebung"
+        ],
+        "target": [
+          "لغو"
+        ]
+      },
+      "related_words": [
+        "billing",
+        "billboard"
+      ],
+      "frequency": 49727,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "bank_0884_01__de_fa",
+      "word_id": "bank_0884",
+      "sense_id": "bank_0884_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Bank",
+      "target_word": "بانک",
+      "phonetic": "/baŋk/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "ein Ort, an dem Geld aufbewahrt oder geliehen wird; das Ufer eines Flusses",
+      "target_definition": "محلی که پول در آن نگهداری یا قرض داده می‌شود؛ کنار رودخانه",
+      "source_examples": [
+        "Ich muss zur Bank gehen.",
+        "Wir saßen am Flussufer."
+      ],
+      "target_examples": [
+        "باید به بانک بروم.",
+        "کنار رودخانه نشستیم."
+      ],
+      "synonyms": {
+        "source": [
+          "Finanzinstitut",
+          "Rand"
+        ],
+        "target": [
+          "مؤسسه مالی",
+          "لبه"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Fluss",
+          "Strömung"
+        ],
+        "target": [
+          "رودخانه",
+          "جریان"
+        ]
+      },
+      "related_words": [
+        "banker",
+        "banking",
+        "account"
+      ],
+      "frequency": 47204,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "bank_0884_02__de_fa",
+      "word_id": "bank_0884",
+      "sense_id": "bank_0884_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "einzahlen",
+      "target_word": "واریز کردن",
+      "phonetic": "/ˈaɪnˌtsaːlən/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Shopping & Money",
+      "source_definition": "Geld auf ein Bankkonto einzahlen",
+      "target_definition": "پول را به حساب بانکی واریز کردن",
+      "source_examples": [
+        "Ich zahle mein Gehalt jeden Monat ein."
+      ],
+      "target_examples": [
+        "من هر ماه حقوقم را واریز می‌کنم."
+      ],
+      "synonyms": {
+        "source": [
+          "einzahlen",
+          "sparen"
+        ],
+        "target": [
+          "سپرده‌گذاری",
+          "پس‌انداز"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "abheben",
+          "ausgeben"
+        ],
+        "target": [
+          "برداشت کردن",
+          "خرج کردن"
+        ]
+      },
+      "related_words": [
+        "banker",
+        "banking",
+        "account"
+      ],
+      "frequency": 47204,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "rich_0914_01__de_fa",
+      "word_id": "rich_0914",
+      "sense_id": "rich_0914_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "reich",
+      "target_word": "ثروتمند",
+      "phonetic": "/ʁaɪç/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "viel Geld oder Besitz haben",
+      "target_definition": "داشتن پول یا دارایی زیاد",
+      "source_examples": [
+        "Er ist ein sehr reicher Mann.",
+        "Sie träumt davon, reich zu werden."
+      ],
+      "target_examples": [
+        "او مرد بسیار ثروتمندی است.",
+        "او آرزوی ثروتمند شدن دارد."
+      ],
+      "synonyms": {
+        "source": [
+          "wohlhabend",
+          "vermögend"
+        ],
+        "target": [
+          "پولدار",
+          "توانگر"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "arm",
+          "mittellos"
+        ],
+        "target": [
+          "فقیر",
+          "بی‌پول"
+        ]
+      },
+      "related_words": [
+        "riches",
+        "wealth",
+        "affluent",
+        "abundant"
+      ],
+      "frequency": 46092,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "rich_0914_02__de_fa",
+      "word_id": "rich_0914",
+      "sense_id": "rich_0914_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "gehaltvoll",
+      "target_word": "غنی",
+      "phonetic": "/ɡəˈhaltfɔl/",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Shopping & Money",
+      "source_definition": "einen starken oder vollen Geschmack habend; reichhaltig",
+      "target_definition": "داشتن طعم قوی یا کامل؛ فراوان",
+      "source_examples": [
+        "Dieser Kuchen ist sehr gehaltvoll."
+      ],
+      "target_examples": [
+        "این کیک بسیار غنی است."
+      ],
+      "synonyms": {
+        "source": [
+          "geschmackvoll",
+          "reichhaltig"
+        ],
+        "target": [
+          "پر طعم",
+          "فراوان"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "geschmacklos",
+          "arm"
+        ],
+        "target": [
+          "بی‌طعم",
+          "فقیر"
+        ]
+      },
+      "related_words": [
+        "riches",
+        "wealth",
+        "affluent",
+        "abundant"
+      ],
+      "frequency": 46092,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "spent_0961_01__de_fa",
+      "word_id": "spent_0961",
+      "sense_id": "spent_0961_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "gab aus",
+      "target_word": "خرج کرد",
+      "phonetic": "/ɡaːp ˈaʊs/, /fɛɐ̯ˈbʁaxtə/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "Vergangenheit und Partizip Perfekt von 'ausgeben' – Zeit oder Geld verwendet",
+      "target_definition": "گذشته و اسم مفعول 'خرج کردن' – زمان یا پول مصرف کرد",
+      "source_examples": [
+        "Ich gab mein ganzes Geld aus.",
+        "Wir verbrachten das Wochenende am Strand."
+      ],
+      "target_examples": [
+        "من تمام پولم را خرج کردم.",
+        "ما آخر هفته را در ساحل گذراندیم."
+      ],
+      "synonyms": {
+        "source": [
+          "verbraucht",
+          "ausgegeben"
+        ],
+        "target": [
+          "مصرف شده",
+          "به کار رفته"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "gespart",
+          "verdient"
+        ],
+        "target": [
+          "پس‌انداز شده",
+          "به دست آمده"
+        ]
+      },
+      "related_words": [
+        "spend",
+        "spender"
+      ],
+      "frequency": 43244,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "spent_0961_02__de_fa",
+      "word_id": "spent_0961",
+      "sense_id": "spent_0961_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "erschöpft",
+      "target_word": "خسته",
+      "phonetic": "/ɛɐ̯ˈʃœpft/, /fɛɐ̯ˈbʁaʊxt/",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "erschöpft oder aufgebraucht",
+      "target_definition": "خسته یا تمام شده",
+      "source_examples": [
+        "Sie fühlte sich völlig erschöpft.",
+        "Die Patrone ist verbraucht."
+      ],
+      "target_examples": [
+        "او کاملاً خسته احساس می‌کرد.",
+        "فشنگ تمام شده است."
+      ],
+      "synonyms": {
+        "source": [
+          "erschöpft",
+          "abgenutzt"
+        ],
+        "target": [
+          "فرسوده",
+          "تحلیل رفته"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "frisch",
+          "ausgeruht"
+        ],
+        "target": [
+          "تازه",
+          "استراحت کرده"
+        ]
+      },
+      "related_words": [
+        "spend",
+        "spender"
+      ],
+      "frequency": 43244,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "store_1025_01__de_fa",
+      "word_id": "store_1025",
+      "sense_id": "store_1025_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Geschäft",
+      "target_word": "فروشگاه",
+      "phonetic": "/ɡəˈʃɛft/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "ein Ort, an dem Waren an die Öffentlichkeit verkauft werden",
+      "target_definition": "محلی که کالاها به عموم فروخته می‌شود",
+      "source_examples": [
+        "Ich habe dieses Hemd in einem Geschäft gekauft.",
+        "Das Geschäft ist sonntags geschlossen."
+      ],
+      "target_examples": [
+        "من این پیراهن را از یک فروشگاه خریدم.",
+        "فروشگاه یکشنبه‌ها تعطیل است."
+      ],
+      "synonyms": {
+        "source": [
+          "Laden",
+          "Geschäft"
+        ],
+        "target": [
+          "مغازه",
+          "بازار"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Online-Shop",
+          "Marktplatz"
+        ],
+        "target": [
+          "فروشگاه آنلاین",
+          "بازار"
+        ]
+      },
+      "related_words": [
+        "storage",
+        "storehouse",
+        "shop"
+      ],
+      "frequency": 39641,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "store_1025_02__de_fa",
+      "word_id": "store_1025",
+      "sense_id": "store_1025_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "lagern",
+      "target_word": "ذخیره کردن",
+      "phonetic": "/ˈlaːɡɐn/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Shopping & Money",
+      "source_definition": "etwas an einem Ort für den späteren Gebrauch aufbewahren",
+      "target_definition": "چیزی را در یک مکان برای استفاده بعدی نگهداری کردن",
+      "source_examples": [
+        "Bewahre die Lebensmittel an einem kühlen Ort auf."
+      ],
+      "target_examples": [
+        "غذا را در جای خنک نگهداری کن."
+      ],
+      "synonyms": {
+        "source": [
+          "aufbewahren",
+          "lagern"
+        ],
+        "target": [
+          "نگهداری کردن",
+          "انبار کردن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "wegwerfen",
+          "entsorgen"
+        ],
+        "target": [
+          "دور انداختن",
+          "حذف کردن"
+        ]
+      },
+      "related_words": [
+        "storage",
+        "storehouse",
+        "shop"
+      ],
+      "frequency": 39641,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "shop_1029_01__de_fa",
+      "word_id": "shop_1029",
+      "sense_id": "shop_1029_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Laden",
+      "target_word": "مغازه",
+      "phonetic": "/ˈlaːdən/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "ein Gebäude oder Raum, in dem Waren oder Dienstleistungen verkauft werden",
+      "target_definition": "یک ساختمان یا اتاق که کالاها یا خدمات در آن فروخته می‌شود",
+      "source_examples": [
+        "Ich ging zum Laden, um Milch zu kaufen.",
+        "Der Laden öffnet um 9 Uhr."
+      ],
+      "target_examples": [
+        "برای خرید شیر به مغازه رفتم.",
+        "مغازه ساعت ۹ صبح باز می‌شود."
+      ],
+      "synonyms": {
+        "source": [
+          "Laden",
+          "Geschäft"
+        ],
+        "target": [
+          "فروشگاه",
+          "مغازه"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Markt",
+          "Online"
+        ],
+        "target": [
+          "بازار",
+          "اینترنتی"
+        ]
+      },
+      "related_words": [
+        "shopping",
+        "shopper",
+        "shopkeeper"
+      ],
+      "frequency": 39570,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "shop_1029_02__de_fa",
+      "word_id": "shop_1029",
+      "sense_id": "shop_1029_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "einkaufen",
+      "target_word": "خرید کردن",
+      "phonetic": "/ˈaɪnˌkaʊfən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "in Geschäfte gehen, um Dinge zu kaufen",
+      "target_definition": "رفتن به مغازه‌ها برای خرید چیزها",
+      "source_examples": [
+        "Wir haben den ganzen Tag Kleidung gekauft."
+      ],
+      "target_examples": [
+        "ما تمام روز لباس خریدیم."
+      ],
+      "synonyms": {
+        "source": [
+          "kaufen",
+          "erwerben"
+        ],
+        "target": [
+          "خرید کردن",
+          "خرید"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "verkaufen",
+          "zurückgeben"
+        ],
+        "target": [
+          "فروختن",
+          "برگرداندن"
+        ]
+      },
+      "related_words": [
+        "shopping",
+        "shopper",
+        "shopkeeper"
+      ],
+      "frequency": 39570,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "cash_1040_01__de_fa",
+      "word_id": "cash_1040",
+      "sense_id": "cash_1040_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Bargeld",
+      "target_word": "پول نقد",
+      "phonetic": "/ˈbaːɐ̯ɡɛlt/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "Geld in Form von Münzen oder Scheinen, nicht Schecks oder Kredit",
+      "target_definition": "پول به صورت سکه یا اسکناس، نه چک یا اعتبار",
+      "source_examples": [
+        "Ich muss mit Bargeld bezahlen.",
+        "Hast du Bargeld dabei?"
+      ],
+      "target_examples": [
+        "باید با پول نقد پرداخت کنم.",
+        "پول نقد همراه داری؟"
+      ],
+      "synonyms": {
+        "source": [
+          "Bargeld",
+          "Geld"
+        ],
+        "target": [
+          "پول",
+          "اسکناس"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Kredit",
+          "Scheck"
+        ],
+        "target": [
+          "اعتبار",
+          "چک"
+        ]
+      },
+      "related_words": [
+        "cashier",
+        "cashless",
+        "payment"
+      ],
+      "frequency": 38862,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "cash_1040_02__de_fa",
+      "word_id": "cash_1040",
+      "sense_id": "cash_1040_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "einlösen",
+      "target_word": "نقد کردن",
+      "phonetic": "/ˈaɪnˌløːzən/",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Shopping & Money",
+      "source_definition": "einen Scheck in Geld umwandeln",
+      "target_definition": "چک را به پول تبدیل کردن",
+      "source_examples": [
+        "Ich muss diesen Scheck einlösen."
+      ],
+      "target_examples": [
+        "باید این چک را نقد کنم."
+      ],
+      "synonyms": {
+        "source": [
+          "einlösen",
+          "wechseln"
+        ],
+        "target": [
+          "تبدیل کردن",
+          "دریافت"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Scheck ausstellen",
+          "auf Kredit"
+        ],
+        "target": [
+          "چک نوشتن",
+          "اعتبار"
+        ]
+      },
+      "related_words": [
+        "cashier",
+        "cashless",
+        "payment"
+      ],
+      "frequency": 38862,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "gift_1053_01__de_fa",
+      "word_id": "gift_1053",
+      "sense_id": "gift_1053_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Geschenk",
+      "target_word": "هدیه",
+      "phonetic": "/ɡəˈʃɛŋk/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "etwas, das jemandem ohne Bezahlung gegeben wird; ein Geschenk",
+      "target_definition": "چیزی که بدون پرداخت به کسی داده می‌شود؛ هدیه",
+      "source_examples": [
+        "Ich kaufte ein Geschenk für meine Mutter.",
+        "Die Uhr war ein Geschenk von meinem Vater."
+      ],
+      "target_examples": [
+        "من یک هدیه برای مادرم خریدم.",
+        "ساعت هدیه‌ای از پدرم بود."
+      ],
+      "synonyms": {
+        "source": [
+          "Geschenk",
+          "Präsent",
+          "Gabe"
+        ],
+        "target": [
+          "هدیه",
+          "بخشش"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Zahlung",
+          "Strafe"
+        ],
+        "target": [
+          "پرداخت",
+          "جریمه"
+        ]
+      },
+      "related_words": [
+        "gifted",
+        "giftwrap",
+        "present"
+      ],
+      "frequency": 38293,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "gift_1053_02__de_fa",
+      "word_id": "gift_1053",
+      "sense_id": "gift_1053_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Gabe",
+      "target_word": "استعداد",
+      "phonetic": "/ˈɡaːbə/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Shopping & Money",
+      "source_definition": "ein natürliches Talent oder eine Fähigkeit",
+      "target_definition": "یک استعداد یا توانایی طبیعی",
+      "source_examples": [
+        "Sie hat eine Gabe für Musik."
+      ],
+      "target_examples": [
+        "او استعدادی برای موسیقی دارد."
+      ],
+      "synonyms": {
+        "source": [
+          "Talent",
+          "Begabung",
+          "Gabe"
+        ],
+        "target": [
+          "استعداد",
+          "ذوق"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Unfähigkeit",
+          "Schwäche"
+        ],
+        "target": [
+          "ناتوانی",
+          "ضعف"
+        ]
+      },
+      "related_words": [
+        "gifted",
+        "giftwrap",
+        "present"
+      ],
+      "frequency": 38293,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "owe_1094_01__de_fa",
+      "word_id": "owe_1094",
+      "sense_id": "owe_1094_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "schulden",
+      "target_word": "بدهکار بودن",
+      "phonetic": "/ˈʃʊldən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "jemandem Geld oder etwas schulden",
+      "target_definition": "بدهکار بودن پول یا چیزی به کسی",
+      "source_examples": [
+        "Ich schulde dir 10 Dollar.",
+        "Sie schuldet der Bank Geld."
+      ],
+      "target_examples": [
+        "من ۱۰ دلار به تو بدهکارم.",
+        "او به بانک پول بدهکار است."
+      ],
+      "synonyms": {
+        "source": [
+          "schulden",
+          "verpflichtet sein"
+        ],
+        "target": [
+          "بدهکار بودن",
+          "متعهد بودن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "besitzen",
+          "haben"
+        ],
+        "target": [
+          "داشتن",
+          "طلبکار بودن"
+        ]
+      },
+      "related_words": [
+        "owing",
+        "debt",
+        "obligation"
+      ],
+      "frequency": 36280,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "owe_1094_02__de_fa",
+      "word_id": "owe_1094",
+      "sense_id": "owe_1094_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "verdanken",
+      "target_word": "مدیون بودن",
+      "phonetic": "/fɛɐ̯ˈdaŋkən/",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Shopping & Money",
+      "source_definition": "etwas aufgrund von etwas anderem haben",
+      "target_definition": "چیزی را به خاطر چیز دیگری داشتن",
+      "source_examples": [
+        "Ich verdanke meinen Erfolg meiner Familie."
+      ],
+      "target_examples": [
+        "من موفقیت خود را مدیون خانواده‌ام هستم."
+      ],
+      "synonyms": {
+        "source": [
+          "verdanken",
+          "dankbar sein"
+        ],
+        "target": [
+          "مدیون بودن",
+          "سپاسگزار بودن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "beschuldigen",
+          "verleugnen"
+        ],
+        "target": [
+          "مقصر دانستن",
+          "انکار"
+        ]
+      },
+      "related_words": [
+        "owing",
+        "debt",
+        "obligation"
+      ],
+      "frequency": 36280,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "price_1161_01__de_fa",
+      "word_id": "price_1161",
+      "sense_id": "price_1161_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Preis",
+      "target_word": "قیمت",
+      "phonetic": "/pʁaɪs/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "der Geldbetrag, der zum Kauf von etwas erforderlich ist",
+      "target_definition": "مبلغ پول مورد نیاز برای خرید چیزی",
+      "source_examples": [
+        "Der Preis dieses Buches beträgt 10 Dollar."
+      ],
+      "target_examples": [
+        "قیمت این کتاب ۱۰ دلار است."
+      ],
+      "synonyms": {
+        "source": [
+          "Kosten",
+          "Wert"
+        ],
+        "target": [
+          "هزینه",
+          "ارزش"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Wert",
+          "Nutzen"
+        ],
+        "target": [
+          "ارزش",
+          "بها"
+        ]
+      },
+      "related_words": [
+        "priceless",
+        "cost",
+        "value"
+      ],
+      "frequency": 33684,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "price_1161_02__de_fa",
+      "word_id": "price_1161",
+      "sense_id": "price_1161_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "preisgeben",
+      "target_word": "قیمت گذاری",
+      "phonetic": "/ˈpʁaɪsɡeːbən/",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Shopping & Money",
+      "source_definition": "einen Preis für etwas festlegen",
+      "target_definition": "قیمت گذاشتن روی چیزی",
+      "source_examples": [
+        "Sie setzten den Preis für das Haus zu hoch an."
+      ],
+      "target_examples": [
+        "آنها قیمت خانه را خیلی بالا گذاشتند."
+      ],
+      "synonyms": {
+        "source": [
+          "bewerten",
+          "preisen"
+        ],
+        "target": [
+          "ارزش‌گذاری",
+          "قیمت گذاشتن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "unterschätzen",
+          "unterbewerten"
+        ],
+        "target": [
+          "کم‌ارزش‌گذاری",
+          "دست کم گرفتن"
+        ]
+      },
+      "related_words": [
+        "priceless",
+        "cost",
+        "value"
+      ],
+      "frequency": 33684,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "dollars_1187_01__de_fa",
+      "word_id": "dollars_1187",
+      "sense_id": "dollars_1187_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Dollar",
+      "target_word": "دلارها",
+      "phonetic": "/ˈdɔlaʁ/",
+      "part_of_speech": "noun (plural)",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "Plural von Dollar – die Währung der USA und einiger anderer Länder",
+      "target_definition": "جمع دلار – واحد پول ایالات متحده و چند کشور دیگر",
+      "source_examples": [
+        "Das Buch kostet zehn Dollar."
+      ],
+      "target_examples": [
+        "قیمت کتاب ده دلار است."
+      ],
+      "synonyms": {
+        "source": [
+          "Dollar",
+          "US-Dollar"
+        ],
+        "target": [
+          "دلار",
+          "اسکناس"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Cent",
+          "Euro"
+        ],
+        "target": [
+          "سنت",
+          "یورو"
+        ]
+      },
+      "related_words": [
+        "dollar",
+        "money",
+        "currency"
+      ],
+      "frequency": 32945,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "sold_1234_01__de_fa",
+      "word_id": "sold_1234",
+      "sense_id": "sold_1234_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "verkaufte",
+      "target_word": "فروخت (گذشته)",
+      "phonetic": "/fɛɐ̯ˈkaʊftə/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "Vergangenheit und Partizip Perfekt von 'verkaufen' – gegen Geld getauscht",
+      "target_definition": "گذشته و اسم مفعول 'فروختن' – در ازای پول مبادله شد",
+      "source_examples": [
+        "Sie verkaufte ihr Auto.",
+        "Die Karten waren ausverkauft."
+      ],
+      "target_examples": [
+        "او ماشین خود را فروخت.",
+        "بلیت‌ها تمام شده بودند."
+      ],
+      "synonyms": {
+        "source": [
+          "verkauft",
+          "gehandelt"
+        ],
+        "target": [
+          "فروخته شده",
+          "مبادله"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "gekauft",
+          "erworben"
+        ],
+        "target": [
+          "خریداری شده"
+        ]
+      },
+      "related_words": [
+        "sell",
+        "sale",
+        "seller"
+      ],
+      "frequency": 31691,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "cost_1292_01__de_fa",
+      "word_id": "cost_1292",
+      "sense_id": "cost_1292_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Kosten",
+      "target_word": "هزینه",
+      "phonetic": "/ˈkɔstən/",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "der Geldbetrag, der benötigt wird, um etwas zu kaufen, zu tun oder herzustellen",
+      "target_definition": "مقدار پولی که برای خرید، انجام یا ساخت چیزی نیاز است",
+      "source_examples": [
+        "Die Kosten für das Auto sind hoch.",
+        "Wir müssen die Kosten berechnen."
+      ],
+      "target_examples": [
+        "هزینه ماشین بالا است.",
+        "ما باید هزینه‌ها را محاسبه کنیم."
+      ],
+      "synonyms": {
+        "source": [
+          "Preis",
+          "Ausgabe"
+        ],
+        "target": [
+          "قیمت",
+          "خرج"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Gewinn",
+          "Einkommen"
+        ],
+        "target": [
+          "سود",
+          "درآمد"
+        ]
+      },
+      "related_words": [
+        "costly",
+        "cost-effective",
+        "expensive"
+      ],
+      "frequency": 30097,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "cost_1292_02__de_fa",
+      "word_id": "cost_1292",
+      "sense_id": "cost_1292_02",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "kosten",
+      "target_word": "هزینه داشتن",
+      "phonetic": "/ˈkɔstən/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "einen bestimmten Preis haben; Verlust oder Opfer verursachen",
+      "target_definition": "قیمت خاصی داشتن؛ باعث ضرر یا فداکاری شدن",
+      "source_examples": [
+        "Dieses Buch kostet 20 Dollar.",
+        "Der Fehler kostete ihn seinen Job."
+      ],
+      "target_examples": [
+        "این کتاب ۲۰ دلار قیمت دارد.",
+        "این اشتباه باعث از دست دادن شغلش شد."
+      ],
+      "synonyms": {
+        "source": [
+          "kosten",
+          "verursachen"
+        ],
+        "target": [
+          "قیمت داشتن",
+          "از دست دادن"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "sparen",
+          "profitieren"
+        ],
+        "target": [
+          "صرفه‌جویی کردن",
+          "سود کردن"
+        ]
+      },
+      "related_words": [
+        "costly",
+        "cost-effective",
+        "expensive"
+      ],
+      "frequency": 30097,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "paying_1531_01__de_fa",
+      "word_id": "paying_1531",
+      "sense_id": "paying_1531_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "zahlend",
+      "target_word": "در حال پرداخت",
+      "phonetic": "/ˈtsaːlənt/",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Shopping & Money",
+      "source_definition": "Partizip Präsens von 'zahlen' – Geld für Waren oder Dienstleistungen geben",
+      "target_definition": "حال استمراری 'پرداخت کردن' – پول برای کالا یا خدمات دادن",
+      "source_examples": [
+        "Ich bezahle die Tickets.",
+        "Sie achtet auf den Lehrer."
+      ],
+      "target_examples": [
+        "من دارم بلیط‌ها را پرداخت می‌کنم.",
+        "او به معلم توجه می‌کند."
+      ],
+      "synonyms": {
+        "source": [
+          "bezahlend",
+          "entlohnend"
+        ],
+        "target": [
+          "هزینه‌کننده",
+          "جبران‌کننده"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "empfangend",
+          "ignorierend"
+        ],
+        "target": [
+          "دریافت‌کننده",
+          "نادیده‌گیرنده"
+        ]
+      },
+      "related_words": [
+        "pay",
+        "paid",
+        "payment"
+      ],
+      "frequency": 24386,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    },
+    {
+      "card_id": "credit_1538_01__de_fa",
+      "word_id": "credit_1538",
+      "sense_id": "credit_1538_01",
+      "source_language": "de",
+      "target_language": "fa",
+      "source_word": "Kredit",
+      "target_word": "اعتبار",
+      "phonetic": "/kʁeˈdiːt/",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Shopping & Money",
+      "source_definition": "die Möglichkeit, etwas zu kaufen und später zu bezahlen; Anerkennung für etwas Gutes",
+      "target_definition": "توانایی خرید چیزی و پرداخت بعداً؛ ستایش برای کار خوب",
+      "source_examples": [
+        "Ich habe das Telefon auf Kredit gekauft.",
+        "Sie verdient Anerkennung für ihre Arbeit."
+      ],
+      "target_examples": [
+        "من گوشی را به صورت اعتباری خریدم.",
+        "او شایسته تقدیر برای کارش است."
+      ],
+      "synonyms": {
+        "source": [
+          "Anerkennung",
+          "Darlehen"
+        ],
+        "target": [
+          "تقدیر",
+          "وام"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "Tadel",
+          "Schuld"
+        ],
+        "target": [
+          "سرزنش",
+          "بدهی"
+        ]
+      },
+      "related_words": [
+        "credit card",
+        "credible",
+        "loan"
+      ],
+      "frequency": 24208,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

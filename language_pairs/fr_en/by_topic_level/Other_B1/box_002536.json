@@ -1,0 +1,60 @@
+{
+  "box_id": "box_002536",
+  "title": "Other B1",
+  "language_pair": "fr_en",
+  "category": "by_topic_level",
+  "level": "B1",
+  "topic": "Other",
+  "part_number": 1,
+  "card_count": 1,
+  "created_at": "2026-06-21T10:40:00.553870+00:00",
+  "cards": [
+    {
+      "card_id": "de_1102_02__fr_en",
+      "word_id": "de_1102",
+      "sense_id": "de_1102_02",
+      "source_language": "fr",
+      "target_language": "en",
+      "source_word": "de",
+      "target_word": "de",
+      "phonetic": "/də/",
+      "part_of_speech": "preposition (in foreign phrases)",
+      "level": "B1",
+      "topic": "Other",
+      "source_definition": "une préposition signifiant 'de' ou 'dans' dans certaines expressions étrangères (par exemple 'de facto')",
+      "target_definition": "a preposition meaning 'of' or 'from' in some foreign phrases (e.g., 'de facto')",
+      "source_examples": [
+        "De facto signifie en fait."
+      ],
+      "target_examples": [
+        "De facto means in fact."
+      ],
+      "synonyms": {
+        "source": [
+          "de",
+          "d'"
+        ],
+        "target": [
+          "of",
+          "from"
+        ]
+      },
+      "antonyms": {
+        "source": [],
+        "target": []
+      },
+      "related_words": [
+        "solfege",
+        "note",
+        "do"
+      ],
+      "frequency": 35843,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}

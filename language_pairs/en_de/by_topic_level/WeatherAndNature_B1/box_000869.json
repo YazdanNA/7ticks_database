@@ -1,0 +1,70 @@
+{
+  "box_id": "box_000869",
+  "title": "Weather & Nature B1",
+  "language_pair": "en_de",
+  "category": "by_topic_level",
+  "level": "B1",
+  "topic": "Weather & Nature",
+  "part_number": 1,
+  "card_count": 1,
+  "created_at": "2026-06-21T10:39:58.920755+00:00",
+  "cards": [
+    {
+      "card_id": "cool_0508_02__en_de",
+      "word_id": "cool_0508",
+      "sense_id": "cool_0508_02",
+      "source_language": "en",
+      "target_language": "de",
+      "source_word": "cool",
+      "target_word": "cool",
+      "phonetic": "/kuːl/",
+      "part_of_speech": "adjective",
+      "level": "B1",
+      "topic": "Weather & Nature",
+      "source_definition": "fashionable, impressive, or excellent (informal)",
+      "target_definition": "modisch, beeindruckend oder ausgezeichnet (umgangssprachlich)",
+      "source_examples": [
+        "That jacket is really cool.",
+        "He's a cool guy."
+      ],
+      "target_examples": [
+        "Diese Jacke ist wirklich cool.",
+        "Er ist ein cooler Typ."
+      ],
+      "synonyms": {
+        "source": [
+          "awesome",
+          "great",
+          "hip"
+        ],
+        "target": [
+          "toll",
+          "klasse",
+          "hip"
+        ]
+      },
+      "antonyms": {
+        "source": [
+          "uncool",
+          "lame"
+        ],
+        "target": [
+          "uncool",
+          "langweilig"
+        ]
+      },
+      "related_words": [
+        "cooler",
+        "coolness",
+        "chill"
+      ],
+      "frequency": 104224,
+      "assets": {
+        "image": null,
+        "audio": null,
+        "video": null
+      },
+      "extra": {}
+    }
+  ]
+}
